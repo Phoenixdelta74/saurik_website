@@ -1,0 +1,46 @@
+{
+  "browser": "Chrome/158.0.8127.89",
+  "rows": [
+    {
+      "status": 404,
+      "path": "/no-such-page",
+      "title": "Page not found | SAURIK IT",
+      "robots": [
+        "noindex,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/no-such-page"
+      ],
+      "h1": "Page Not Found",
+      "mainLinks": [
+        "/",
+        "/contact"
+      ],
+      "homeShell": false,
+      "w": 390,
+      "req": "/no-such-page",
+      "pass": false
+    },
+    {
+      "status": 404,
+      "path": "/no-such-page",
+      "title": "Page not found | SAURIK IT",
+      "robots": [
+        "noindex,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/no-such-page"
+      ],
+      "h1": "Page Not Found",
+      "mainLinks": [
+        "/",
+        "/contact"
+      ],
+      "homeShell": false,
+      "w": 1440,
+      "req": "/no-such-page",
+      "pass": false
+    }
+  ],
+  "ok": false
+}

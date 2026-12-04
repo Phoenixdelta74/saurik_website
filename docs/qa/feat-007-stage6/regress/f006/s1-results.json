@@ -1,0 +1,4824 @@
+{
+  "summary": {
+    "TC-01": {
+      "pass": 42,
+      "fail": 0
+    },
+    "TC-02": {
+      "pass": 84,
+      "fail": 0
+    },
+    "TC-03": {
+      "pass": 49,
+      "fail": 0
+    },
+    "TC-04": {
+      "pass": 21,
+      "fail": 0
+    },
+    "TC-05": {
+      "pass": 21,
+      "fail": 0
+    },
+    "TC-06": {
+      "pass": 28,
+      "fail": 0
+    },
+    "TC-11": {
+      "pass": 35,
+      "fail": 0
+    },
+    "TC-12": {
+      "pass": 21,
+      "fail": 0
+    },
+    "TC-13": {
+      "pass": 42,
+      "fail": 0
+    },
+    "TC-14": {
+      "pass": 28,
+      "fail": 0
+    },
+    "TC-15": {
+      "pass": 42,
+      "fail": 0
+    },
+    "TC-16": {
+      "pass": 14,
+      "fail": 0
+    },
+    "TC-18": {
+      "pass": 21,
+      "fail": 0
+    },
+    "TC-25": {
+      "pass": 77,
+      "fail": 0
+    },
+    "TC-26": {
+      "pass": 7,
+      "fail": 0
+    },
+    "TC-35": {
+      "pass": 21,
+      "fail": 0
+    },
+    "TC-19": {
+      "pass": 7,
+      "fail": 0
+    },
+    "TC-34": {
+      "pass": 13,
+      "fail": 2
+    }
+  },
+  "results": {
+    "TC-01": [
+      {
+        "ok": true,
+        "what": "js360: six lower sections",
+        "detail": 6
+      },
+      {
+        "ok": true,
+        "what": "js360: one h2 each",
+        "detail": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js360: h2 texts in order"
+      },
+      {
+        "ok": true,
+        "what": "js360: lower headings are h2/h3 only",
+        "detail": [
+          "H2",
+          "H3"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js360: lower wrapper is the last block of <main> after Why",
+        "detail": [
+          "DIV.lower"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js360: element after <main> (recorded)",
+        "detail": "ASIDE.pv-fab pv-fab--whatsapp"
+      },
+      {
+        "ok": true,
+        "what": "js390: six lower sections",
+        "detail": 6
+      },
+      {
+        "ok": true,
+        "what": "js390: one h2 each",
+        "detail": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js390: h2 texts in order"
+      },
+      {
+        "ok": true,
+        "what": "js390: lower headings are h2/h3 only",
+        "detail": [
+          "H2",
+          "H3"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js390: lower wrapper is the last block of <main> after Why",
+        "detail": [
+          "DIV.lower"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js390: element after <main> (recorded)",
+        "detail": "ASIDE.pv-fab pv-fab--whatsapp"
+      },
+      {
+        "ok": true,
+        "what": "js768: six lower sections",
+        "detail": 6
+      },
+      {
+        "ok": true,
+        "what": "js768: one h2 each",
+        "detail": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js768: h2 texts in order"
+      },
+      {
+        "ok": true,
+        "what": "js768: lower headings are h2/h3 only",
+        "detail": [
+          "H2",
+          "H3"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js768: lower wrapper is the last block of <main> after Why",
+        "detail": [
+          "DIV.lower"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js768: element after <main> (recorded)",
+        "detail": "ASIDE.pv-fab pv-fab--whatsapp"
+      },
+      {
+        "ok": true,
+        "what": "js1024: six lower sections",
+        "detail": 6
+      },
+      {
+        "ok": true,
+        "what": "js1024: one h2 each",
+        "detail": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1024: h2 texts in order"
+      },
+      {
+        "ok": true,
+        "what": "js1024: lower headings are h2/h3 only",
+        "detail": [
+          "H2",
+          "H3"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1024: lower wrapper is the last block of <main> after Why",
+        "detail": [
+          "DIV.lower"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1024: element after <main> (recorded)",
+        "detail": "ASIDE.pv-fab pv-fab--whatsapp"
+      },
+      {
+        "ok": true,
+        "what": "js1440: six lower sections",
+        "detail": 6
+      },
+      {
+        "ok": true,
+        "what": "js1440: one h2 each",
+        "detail": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1440: h2 texts in order"
+      },
+      {
+        "ok": true,
+        "what": "js1440: lower headings are h2/h3 only",
+        "detail": [
+          "H2",
+          "H3"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1440: lower wrapper is the last block of <main> after Why",
+        "detail": [
+          "DIV.lower"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1440: element after <main> (recorded)",
+        "detail": "ASIDE.pv-fab pv-fab--whatsapp"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: six lower sections",
+        "detail": 6
+      },
+      {
+        "ok": true,
+        "what": "ssr390: one h2 each",
+        "detail": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr390: h2 texts in order"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: lower headings are h2/h3 only",
+        "detail": [
+          "H2",
+          "H3"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr390: lower wrapper is the last block of <main> after Why",
+        "detail": [
+          "DIV.lower"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr390: element after <main> (recorded)",
+        "detail": "ASIDE.pv-fab pv-fab--whatsapp"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: six lower sections",
+        "detail": 6
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: one h2 each",
+        "detail": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: h2 texts in order"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: lower headings are h2/h3 only",
+        "detail": [
+          "H2",
+          "H3"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: lower wrapper is the last block of <main> after Why",
+        "detail": [
+          "DIV.lower"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: element after <main> (recorded)",
+        "detail": "ASIDE.pv-fab pv-fab--whatsapp"
+      }
+    ],
+    "TC-02": [
+      {
+        "ok": true,
+        "what": "js360: S-1 label \"Who it's for\" precedes h2",
+        "detail": "Who it's for"
+      },
+      {
+        "ok": true,
+        "what": "js360: S-1 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 16,
+            "y": 1467.5,
+            "w": 328,
+            "h": 16.9
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js360: S-2 label \"What we do\" precedes h2",
+        "detail": "What we do"
+      },
+      {
+        "ok": true,
+        "what": "js360: S-2 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 16,
+            "y": 2334.6,
+            "w": 328,
+            "h": 16.9
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js360: S-3 label \"How it goes\" precedes h2",
+        "detail": "How it goes"
+      },
+      {
+        "ok": true,
+        "what": "js360: S-3 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 16,
+            "y": 4575.9,
+            "w": 328,
+            "h": 16.9
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js360: S-4 label \"What you end up with\" precedes h2",
+        "detail": "What you end up with"
+      },
+      {
+        "ok": true,
+        "what": "js360: S-4 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 16,
+            "y": 5820,
+            "w": 328,
+            "h": 16.9
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js360: S-5 label \"Who we are\" precedes h2",
+        "detail": "Who we are"
+      },
+      {
+        "ok": true,
+        "what": "js360: S-5 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 16,
+            "y": 7046.8,
+            "w": 328,
+            "h": 16.9
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js360: S-6 label \"Talk to us\" precedes h2",
+        "detail": "Talk to us"
+      },
+      {
+        "ok": true,
+        "what": "js360: S-6 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 16,
+            "y": 7603.3,
+            "w": 328,
+            "h": 16.9
+          },
+          "color": "rgb(159, 217, 207)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js390: S-1 label \"Who it's for\" precedes h2",
+        "detail": "Who it's for"
+      },
+      {
+        "ok": true,
+        "what": "js390: S-1 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 16,
+            "y": 1476,
+            "w": 358,
+            "h": 16.9
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js390: S-2 label \"What we do\" precedes h2",
+        "detail": "What we do"
+      },
+      {
+        "ok": true,
+        "what": "js390: S-2 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 16,
+            "y": 2271.7,
+            "w": 358,
+            "h": 16.9
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js390: S-3 label \"How it goes\" precedes h2",
+        "detail": "How it goes"
+      },
+      {
+        "ok": true,
+        "what": "js390: S-3 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 16,
+            "y": 4483.3,
+            "w": 358,
+            "h": 16.9
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js390: S-4 label \"What you end up with\" precedes h2",
+        "detail": "What you end up with"
+      },
+      {
+        "ok": true,
+        "what": "js390: S-4 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 16,
+            "y": 5680.8,
+            "w": 358,
+            "h": 16.9
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js390: S-5 label \"Who we are\" precedes h2",
+        "detail": "Who we are"
+      },
+      {
+        "ok": true,
+        "what": "js390: S-5 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 16,
+            "y": 6823.1,
+            "w": 358,
+            "h": 16.9
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js390: S-6 label \"Talk to us\" precedes h2",
+        "detail": "Talk to us"
+      },
+      {
+        "ok": true,
+        "what": "js390: S-6 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 16,
+            "y": 7315,
+            "w": 358,
+            "h": 16.9
+          },
+          "color": "rgb(159, 217, 207)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js768: S-1 label \"Who it's for\" precedes h2",
+        "detail": "Who it's for"
+      },
+      {
+        "ok": true,
+        "what": "js768: S-1 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 24,
+            "y": 1112.3,
+            "w": 720,
+            "h": 18.2
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js768: S-2 label \"What we do\" precedes h2",
+        "detail": "What we do"
+      },
+      {
+        "ok": true,
+        "what": "js768: S-2 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 24,
+            "y": 1887.9,
+            "w": 720,
+            "h": 18.2
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js768: S-3 label \"How it goes\" precedes h2",
+        "detail": "How it goes"
+      },
+      {
+        "ok": true,
+        "what": "js768: S-3 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 24,
+            "y": 4102.6,
+            "w": 720,
+            "h": 18.2
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js768: S-4 label \"What you end up with\" precedes h2",
+        "detail": "What you end up with"
+      },
+      {
+        "ok": true,
+        "what": "js768: S-4 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 24,
+            "y": 5072.5,
+            "w": 720,
+            "h": 18.2
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js768: S-5 label \"Who we are\" precedes h2",
+        "detail": "Who we are"
+      },
+      {
+        "ok": true,
+        "what": "js768: S-5 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 24,
+            "y": 5905.8,
+            "w": 720,
+            "h": 18.2
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js768: S-6 label \"Talk to us\" precedes h2",
+        "detail": "Talk to us"
+      },
+      {
+        "ok": true,
+        "what": "js768: S-6 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 24,
+            "y": 6357.5,
+            "w": 720,
+            "h": 18.2
+          },
+          "color": "rgb(159, 217, 207)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1024: S-1 label \"Who it's for\" precedes h2",
+        "detail": "Who it's for"
+      },
+      {
+        "ok": true,
+        "what": "js1024: S-1 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 32,
+            "y": 1092.1,
+            "w": 760,
+            "h": 18.2
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1024: S-2 label \"What we do\" precedes h2",
+        "detail": "What we do"
+      },
+      {
+        "ok": true,
+        "what": "js1024: S-2 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 32,
+            "y": 1803.1,
+            "w": 760,
+            "h": 18.2
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1024: S-3 label \"How it goes\" precedes h2",
+        "detail": "How it goes"
+      },
+      {
+        "ok": true,
+        "what": "js1024: S-3 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 32,
+            "y": 3225.2,
+            "w": 414.5,
+            "h": 18.2
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1024: S-4 label \"What you end up with\" precedes h2",
+        "detail": "What you end up with"
+      },
+      {
+        "ok": true,
+        "what": "js1024: S-4 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 32,
+            "y": 3834.4,
+            "w": 376.7,
+            "h": 18.2
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1024: S-5 label \"Who we are\" precedes h2",
+        "detail": "Who we are"
+      },
+      {
+        "ok": true,
+        "what": "js1024: S-5 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 32,
+            "y": 4499.1,
+            "w": 373.3,
+            "h": 18.2
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1024: S-6 label \"Talk to us\" precedes h2",
+        "detail": "Talk to us"
+      },
+      {
+        "ok": true,
+        "what": "js1024: S-6 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 32,
+            "y": 4907,
+            "w": 580.4,
+            "h": 18.2
+          },
+          "color": "rgb(159, 217, 207)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1440: S-1 label \"Who it's for\" precedes h2",
+        "detail": "Who it's for"
+      },
+      {
+        "ok": true,
+        "what": "js1440: S-1 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 112,
+            "y": 1103.3,
+            "w": 760,
+            "h": 18.2
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1440: S-2 label \"What we do\" precedes h2",
+        "detail": "What we do"
+      },
+      {
+        "ok": true,
+        "what": "js1440: S-2 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 112,
+            "y": 1854.5,
+            "w": 760,
+            "h": 18.2
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1440: S-3 label \"How it goes\" precedes h2",
+        "detail": "How it goes"
+      },
+      {
+        "ok": true,
+        "what": "js1440: S-3 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 112,
+            "y": 3189,
+            "w": 530.9,
+            "h": 18.2
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1440: S-4 label \"What you end up with\" precedes h2",
+        "detail": "What you end up with"
+      },
+      {
+        "ok": true,
+        "what": "js1440: S-4 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 112,
+            "y": 3792.5,
+            "w": 483.3,
+            "h": 18.2
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1440: S-5 label \"Who we are\" precedes h2",
+        "detail": "Who we are"
+      },
+      {
+        "ok": true,
+        "what": "js1440: S-5 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 112,
+            "y": 4455.8,
+            "w": 480,
+            "h": 18.2
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1440: S-6 label \"Talk to us\" precedes h2",
+        "detail": "Talk to us"
+      },
+      {
+        "ok": true,
+        "what": "js1440: S-6 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 112,
+            "y": 4887.8,
+            "w": 743.3,
+            "h": 18.2
+          },
+          "color": "rgb(159, 217, 207)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr390: S-1 label \"Who it's for\" precedes h2",
+        "detail": "Who it's for"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: S-1 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 16,
+            "y": 1476,
+            "w": 358,
+            "h": 16.9
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr390: S-2 label \"What we do\" precedes h2",
+        "detail": "What we do"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: S-2 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 16,
+            "y": 2271.7,
+            "w": 358,
+            "h": 16.9
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr390: S-3 label \"How it goes\" precedes h2",
+        "detail": "How it goes"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: S-3 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 16,
+            "y": 4483.3,
+            "w": 358,
+            "h": 16.9
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr390: S-4 label \"What you end up with\" precedes h2",
+        "detail": "What you end up with"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: S-4 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 16,
+            "y": 5680.8,
+            "w": 358,
+            "h": 16.9
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr390: S-5 label \"Who we are\" precedes h2",
+        "detail": "Who we are"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: S-5 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 16,
+            "y": 6823.1,
+            "w": 358,
+            "h": 16.9
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr390: S-6 label \"Talk to us\" precedes h2",
+        "detail": "Talk to us"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: S-6 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 16,
+            "y": 7315,
+            "w": 358,
+            "h": 16.9
+          },
+          "color": "rgb(159, 217, 207)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: S-1 label \"Who it's for\" precedes h2",
+        "detail": "Who it's for"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: S-1 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 112,
+            "y": 1103.3,
+            "w": 760,
+            "h": 18.2
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: S-2 label \"What we do\" precedes h2",
+        "detail": "What we do"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: S-2 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 112,
+            "y": 1854.5,
+            "w": 760,
+            "h": 18.2
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: S-3 label \"How it goes\" precedes h2",
+        "detail": "How it goes"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: S-3 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 112,
+            "y": 3189,
+            "w": 530.9,
+            "h": 18.2
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: S-4 label \"What you end up with\" precedes h2",
+        "detail": "What you end up with"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: S-4 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 112,
+            "y": 3792.5,
+            "w": 483.3,
+            "h": 18.2
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: S-5 label \"Who we are\" precedes h2",
+        "detail": "Who we are"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: S-5 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 112,
+            "y": 4455.8,
+            "w": 480,
+            "h": 18.2
+          },
+          "color": "rgb(77, 96, 113)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: S-6 label \"Talk to us\" precedes h2",
+        "detail": "Talk to us"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: S-6 label not a heading, visible",
+        "detail": {
+          "tag": "P",
+          "role": null,
+          "vis": "visible",
+          "op": "1",
+          "rect": {
+            "x": 112,
+            "y": 4887.8,
+            "w": 743.3,
+            "h": 18.2
+          },
+          "color": "rgb(159, 217, 207)"
+        }
+      }
+    ],
+    "TC-03": [
+      {
+        "ok": true,
+        "what": "js360: D-33 intro"
+      },
+      {
+        "ok": true,
+        "what": "js360: three h3 groups + lines exact",
+        "detail": [
+          [
+            "Homes in Tripura.",
+            "CCTV and intercom for your home, installed on-site. You do not need a company name to enquire."
+          ],
+          [
+            "Shops, offices and businesses in Tripura.",
+            "CCTV and intercom installation, computer sales and service, server installation and service, and AMC, on-site."
+          ],
+          [
+            "Businesses across India and worldwide.",
+            "Software and AI, from data analytics and workflow automation to web and mobile apps, delivered remotely."
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js360: 0 links/buttons in S-1",
+        "detail": 0
+      },
+      {
+        "ok": true,
+        "what": "js360: 0 digits in S-1 text incl. alt",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js360: S-1 banned whole-word hits",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js360: S-1 substring pass (triage)",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js360: group geography"
+      },
+      {
+        "ok": true,
+        "what": "js390: D-33 intro"
+      },
+      {
+        "ok": true,
+        "what": "js390: three h3 groups + lines exact",
+        "detail": [
+          [
+            "Homes in Tripura.",
+            "CCTV and intercom for your home, installed on-site. You do not need a company name to enquire."
+          ],
+          [
+            "Shops, offices and businesses in Tripura.",
+            "CCTV and intercom installation, computer sales and service, server installation and service, and AMC, on-site."
+          ],
+          [
+            "Businesses across India and worldwide.",
+            "Software and AI, from data analytics and workflow automation to web and mobile apps, delivered remotely."
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js390: 0 links/buttons in S-1",
+        "detail": 0
+      },
+      {
+        "ok": true,
+        "what": "js390: 0 digits in S-1 text incl. alt",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js390: S-1 banned whole-word hits",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js390: S-1 substring pass (triage)",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js390: group geography"
+      },
+      {
+        "ok": true,
+        "what": "js768: D-33 intro"
+      },
+      {
+        "ok": true,
+        "what": "js768: three h3 groups + lines exact",
+        "detail": [
+          [
+            "Homes in Tripura.",
+            "CCTV and intercom for your home, installed on-site. You do not need a company name to enquire."
+          ],
+          [
+            "Shops, offices and businesses in Tripura.",
+            "CCTV and intercom installation, computer sales and service, server installation and service, and AMC, on-site."
+          ],
+          [
+            "Businesses across India and worldwide.",
+            "Software and AI, from data analytics and workflow automation to web and mobile apps, delivered remotely."
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js768: 0 links/buttons in S-1",
+        "detail": 0
+      },
+      {
+        "ok": true,
+        "what": "js768: 0 digits in S-1 text incl. alt",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js768: S-1 banned whole-word hits",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js768: S-1 substring pass (triage)",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js768: group geography"
+      },
+      {
+        "ok": true,
+        "what": "js1024: D-33 intro"
+      },
+      {
+        "ok": true,
+        "what": "js1024: three h3 groups + lines exact",
+        "detail": [
+          [
+            "Homes in Tripura.",
+            "CCTV and intercom for your home, installed on-site. You do not need a company name to enquire."
+          ],
+          [
+            "Shops, offices and businesses in Tripura.",
+            "CCTV and intercom installation, computer sales and service, server installation and service, and AMC, on-site."
+          ],
+          [
+            "Businesses across India and worldwide.",
+            "Software and AI, from data analytics and workflow automation to web and mobile apps, delivered remotely."
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1024: 0 links/buttons in S-1",
+        "detail": 0
+      },
+      {
+        "ok": true,
+        "what": "js1024: 0 digits in S-1 text incl. alt",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js1024: S-1 banned whole-word hits",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js1024: S-1 substring pass (triage)",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js1024: group geography"
+      },
+      {
+        "ok": true,
+        "what": "js1440: D-33 intro"
+      },
+      {
+        "ok": true,
+        "what": "js1440: three h3 groups + lines exact",
+        "detail": [
+          [
+            "Homes in Tripura.",
+            "CCTV and intercom for your home, installed on-site. You do not need a company name to enquire."
+          ],
+          [
+            "Shops, offices and businesses in Tripura.",
+            "CCTV and intercom installation, computer sales and service, server installation and service, and AMC, on-site."
+          ],
+          [
+            "Businesses across India and worldwide.",
+            "Software and AI, from data analytics and workflow automation to web and mobile apps, delivered remotely."
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1440: 0 links/buttons in S-1",
+        "detail": 0
+      },
+      {
+        "ok": true,
+        "what": "js1440: 0 digits in S-1 text incl. alt",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js1440: S-1 banned whole-word hits",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js1440: S-1 substring pass (triage)",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js1440: group geography"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: D-33 intro"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: three h3 groups + lines exact",
+        "detail": [
+          [
+            "Homes in Tripura.",
+            "CCTV and intercom for your home, installed on-site. You do not need a company name to enquire."
+          ],
+          [
+            "Shops, offices and businesses in Tripura.",
+            "CCTV and intercom installation, computer sales and service, server installation and service, and AMC, on-site."
+          ],
+          [
+            "Businesses across India and worldwide.",
+            "Software and AI, from data analytics and workflow automation to web and mobile apps, delivered remotely."
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr390: 0 links/buttons in S-1",
+        "detail": 0
+      },
+      {
+        "ok": true,
+        "what": "ssr390: 0 digits in S-1 text incl. alt",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "ssr390: S-1 banned whole-word hits",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "ssr390: S-1 substring pass (triage)",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "ssr390: group geography"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: D-33 intro"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: three h3 groups + lines exact",
+        "detail": [
+          [
+            "Homes in Tripura.",
+            "CCTV and intercom for your home, installed on-site. You do not need a company name to enquire."
+          ],
+          [
+            "Shops, offices and businesses in Tripura.",
+            "CCTV and intercom installation, computer sales and service, server installation and service, and AMC, on-site."
+          ],
+          [
+            "Businesses across India and worldwide.",
+            "Software and AI, from data analytics and workflow automation to web and mobile apps, delivered remotely."
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: 0 links/buttons in S-1",
+        "detail": 0
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: 0 digits in S-1 text incl. alt",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: S-1 banned whole-word hits",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: S-1 substring pass (triage)",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: group geography"
+      }
+    ],
+    "TC-04": [
+      {
+        "ok": true,
+        "what": "js360: #service-paths/#service-paths-heading",
+        "detail": [
+          "service-paths",
+          "service-paths-heading"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js360: panel order Infrastructure then Software & AI",
+        "detail": [
+          196,
+          630
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js360: D-37/D-38 coverage lines"
+      },
+      {
+        "ok": true,
+        "what": "js390: #service-paths/#service-paths-heading",
+        "detail": [
+          "service-paths",
+          "service-paths-heading"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js390: panel order Infrastructure then Software & AI",
+        "detail": [
+          196,
+          630
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js390: D-37/D-38 coverage lines"
+      },
+      {
+        "ok": true,
+        "what": "js768: #service-paths/#service-paths-heading",
+        "detail": [
+          "service-paths",
+          "service-paths-heading"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js768: panel order Infrastructure then Software & AI",
+        "detail": [
+          196,
+          630
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js768: D-37/D-38 coverage lines"
+      },
+      {
+        "ok": true,
+        "what": "js1024: #service-paths/#service-paths-heading",
+        "detail": [
+          "service-paths",
+          "service-paths-heading"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1024: panel order Infrastructure then Software & AI",
+        "detail": [
+          196,
+          630
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1024: D-37/D-38 coverage lines"
+      },
+      {
+        "ok": true,
+        "what": "js1440: #service-paths/#service-paths-heading",
+        "detail": [
+          "service-paths",
+          "service-paths-heading"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1440: panel order Infrastructure then Software & AI",
+        "detail": [
+          196,
+          630
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1440: D-37/D-38 coverage lines"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: #service-paths/#service-paths-heading",
+        "detail": [
+          "service-paths",
+          "service-paths-heading"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr390: panel order Infrastructure then Software & AI",
+        "detail": [
+          196,
+          630
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr390: D-37/D-38 coverage lines"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: #service-paths/#service-paths-heading",
+        "detail": [
+          "service-paths",
+          "service-paths-heading"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: panel order Infrastructure then Software & AI",
+        "detail": [
+          196,
+          630
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: D-37/D-38 coverage lines"
+      }
+    ],
+    "TC-05": [
+      {
+        "ok": true,
+        "what": "js360: infrastructure links and order",
+        "detail": [
+          [
+            "CCTV and intercom installation",
+            "/hardware#cctv"
+          ],
+          [
+            "For my home",
+            "/contact?topic=cctv_residential"
+          ],
+          [
+            "For my business",
+            "/contact?topic=cctv_commercial"
+          ],
+          [
+            "Computer sales and service",
+            "/hardware#computers"
+          ],
+          [
+            "Server installation and service",
+            "/hardware#servers"
+          ],
+          [
+            "AMC (annual maintenance contract)",
+            "/contact?topic=hardware_quote"
+          ],
+          [
+            "Request a hardware quote",
+            "/contact?topic=hardware_quote"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js360: 4 infrastructure item titles + lines (title full stop optional)",
+        "detail": [
+          [
+            "CCTV and intercom installation",
+            "For homes and businesses."
+          ],
+          [
+            "Computer sales and service",
+            "Requirements, upgrades, diagnostics and setup."
+          ],
+          [
+            "Server installation and service",
+            "On-premise installation, configuration and servicing."
+          ],
+          [
+            "AMC (annual maintenance contract)",
+            "Maintenance for your equipment, with terms agreed in your quotation."
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js360: no raw href with / before # or ?"
+      },
+      {
+        "ok": true,
+        "what": "js390: infrastructure links and order",
+        "detail": [
+          [
+            "CCTV and intercom installation",
+            "/hardware#cctv"
+          ],
+          [
+            "For my home",
+            "/contact?topic=cctv_residential"
+          ],
+          [
+            "For my business",
+            "/contact?topic=cctv_commercial"
+          ],
+          [
+            "Computer sales and service",
+            "/hardware#computers"
+          ],
+          [
+            "Server installation and service",
+            "/hardware#servers"
+          ],
+          [
+            "AMC (annual maintenance contract)",
+            "/contact?topic=hardware_quote"
+          ],
+          [
+            "Request a hardware quote",
+            "/contact?topic=hardware_quote"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js390: 4 infrastructure item titles + lines (title full stop optional)",
+        "detail": [
+          [
+            "CCTV and intercom installation",
+            "For homes and businesses."
+          ],
+          [
+            "Computer sales and service",
+            "Requirements, upgrades, diagnostics and setup."
+          ],
+          [
+            "Server installation and service",
+            "On-premise installation, configuration and servicing."
+          ],
+          [
+            "AMC (annual maintenance contract)",
+            "Maintenance for your equipment, with terms agreed in your quotation."
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js390: no raw href with / before # or ?"
+      },
+      {
+        "ok": true,
+        "what": "js768: infrastructure links and order",
+        "detail": [
+          [
+            "CCTV and intercom installation",
+            "/hardware#cctv"
+          ],
+          [
+            "For my home",
+            "/contact?topic=cctv_residential"
+          ],
+          [
+            "For my business",
+            "/contact?topic=cctv_commercial"
+          ],
+          [
+            "Computer sales and service",
+            "/hardware#computers"
+          ],
+          [
+            "Server installation and service",
+            "/hardware#servers"
+          ],
+          [
+            "AMC (annual maintenance contract)",
+            "/contact?topic=hardware_quote"
+          ],
+          [
+            "Request a hardware quote",
+            "/contact?topic=hardware_quote"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js768: 4 infrastructure item titles + lines (title full stop optional)",
+        "detail": [
+          [
+            "CCTV and intercom installation",
+            "For homes and businesses."
+          ],
+          [
+            "Computer sales and service",
+            "Requirements, upgrades, diagnostics and setup."
+          ],
+          [
+            "Server installation and service",
+            "On-premise installation, configuration and servicing."
+          ],
+          [
+            "AMC (annual maintenance contract)",
+            "Maintenance for your equipment, with terms agreed in your quotation."
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js768: no raw href with / before # or ?"
+      },
+      {
+        "ok": true,
+        "what": "js1024: infrastructure links and order",
+        "detail": [
+          [
+            "CCTV and intercom installation",
+            "/hardware#cctv"
+          ],
+          [
+            "For my home",
+            "/contact?topic=cctv_residential"
+          ],
+          [
+            "For my business",
+            "/contact?topic=cctv_commercial"
+          ],
+          [
+            "Computer sales and service",
+            "/hardware#computers"
+          ],
+          [
+            "Server installation and service",
+            "/hardware#servers"
+          ],
+          [
+            "AMC (annual maintenance contract)",
+            "/contact?topic=hardware_quote"
+          ],
+          [
+            "Request a hardware quote",
+            "/contact?topic=hardware_quote"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1024: 4 infrastructure item titles + lines (title full stop optional)",
+        "detail": [
+          [
+            "CCTV and intercom installation",
+            "For homes and businesses."
+          ],
+          [
+            "Computer sales and service",
+            "Requirements, upgrades, diagnostics and setup."
+          ],
+          [
+            "Server installation and service",
+            "On-premise installation, configuration and servicing."
+          ],
+          [
+            "AMC (annual maintenance contract)",
+            "Maintenance for your equipment, with terms agreed in your quotation."
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1024: no raw href with / before # or ?"
+      },
+      {
+        "ok": true,
+        "what": "js1440: infrastructure links and order",
+        "detail": [
+          [
+            "CCTV and intercom installation",
+            "/hardware#cctv"
+          ],
+          [
+            "For my home",
+            "/contact?topic=cctv_residential"
+          ],
+          [
+            "For my business",
+            "/contact?topic=cctv_commercial"
+          ],
+          [
+            "Computer sales and service",
+            "/hardware#computers"
+          ],
+          [
+            "Server installation and service",
+            "/hardware#servers"
+          ],
+          [
+            "AMC (annual maintenance contract)",
+            "/contact?topic=hardware_quote"
+          ],
+          [
+            "Request a hardware quote",
+            "/contact?topic=hardware_quote"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1440: 4 infrastructure item titles + lines (title full stop optional)",
+        "detail": [
+          [
+            "CCTV and intercom installation",
+            "For homes and businesses."
+          ],
+          [
+            "Computer sales and service",
+            "Requirements, upgrades, diagnostics and setup."
+          ],
+          [
+            "Server installation and service",
+            "On-premise installation, configuration and servicing."
+          ],
+          [
+            "AMC (annual maintenance contract)",
+            "Maintenance for your equipment, with terms agreed in your quotation."
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1440: no raw href with / before # or ?"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: infrastructure links and order",
+        "detail": [
+          [
+            "CCTV and intercom installation",
+            "/hardware#cctv"
+          ],
+          [
+            "For my home",
+            "/contact?topic=cctv_residential"
+          ],
+          [
+            "For my business",
+            "/contact?topic=cctv_commercial"
+          ],
+          [
+            "Computer sales and service",
+            "/hardware#computers"
+          ],
+          [
+            "Server installation and service",
+            "/hardware#servers"
+          ],
+          [
+            "AMC (annual maintenance contract)",
+            "/contact?topic=hardware_quote"
+          ],
+          [
+            "Request a hardware quote",
+            "/contact?topic=hardware_quote"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr390: 4 infrastructure item titles + lines (title full stop optional)",
+        "detail": [
+          [
+            "CCTV and intercom installation",
+            "For homes and businesses."
+          ],
+          [
+            "Computer sales and service",
+            "Requirements, upgrades, diagnostics and setup."
+          ],
+          [
+            "Server installation and service",
+            "On-premise installation, configuration and servicing."
+          ],
+          [
+            "AMC (annual maintenance contract)",
+            "Maintenance for your equipment, with terms agreed in your quotation."
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr390: no raw href with / before # or ?"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: infrastructure links and order",
+        "detail": [
+          [
+            "CCTV and intercom installation",
+            "/hardware#cctv"
+          ],
+          [
+            "For my home",
+            "/contact?topic=cctv_residential"
+          ],
+          [
+            "For my business",
+            "/contact?topic=cctv_commercial"
+          ],
+          [
+            "Computer sales and service",
+            "/hardware#computers"
+          ],
+          [
+            "Server installation and service",
+            "/hardware#servers"
+          ],
+          [
+            "AMC (annual maintenance contract)",
+            "/contact?topic=hardware_quote"
+          ],
+          [
+            "Request a hardware quote",
+            "/contact?topic=hardware_quote"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: 4 infrastructure item titles + lines (title full stop optional)",
+        "detail": [
+          [
+            "CCTV and intercom installation",
+            "For homes and businesses."
+          ],
+          [
+            "Computer sales and service",
+            "Requirements, upgrades, diagnostics and setup."
+          ],
+          [
+            "Server installation and service",
+            "On-premise installation, configuration and servicing."
+          ],
+          [
+            "AMC (annual maintenance contract)",
+            "Maintenance for your equipment, with terms agreed in your quotation."
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: no raw href with / before # or ?"
+      }
+    ],
+    "TC-06": [
+      {
+        "ok": true,
+        "what": "js360: 6 software items equal SOFTWARE_CAPABILITIES (title, subtitle, /software#id)",
+        "detail": [
+          [
+            "Data Analytics as a Service",
+            "Data review, predictive modelling, forecasting, and reporting",
+            "/software#data-analytics"
+          ],
+          [
+            "Generative AI Systems",
+            "Knowledge assistance and content workflows with review controls",
+            "/software#generative-ai"
+          ],
+          [
+            "Agentic AI & Workflow Automation",
+            "Multi-step workflows with scoped permissions and human review",
+            "/software#agentic-ai"
+          ],
+          [
+            "Custom Web Applications",
+            "Operational portals, internal tools, and customer-facing workflows",
+            "/software#custom-apps"
+          ],
+          [
+            "Website Design & Support",
+            "Business websites with an agreed launch and support scope",
+            "/software#web-design"
+          ],
+          [
+            "Mobile App Development",
+            "Mobile experiences with an agreed platform and release scope",
+            "/software#mobile-apps"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js360: agentic item has scoped permissions + human review"
+      },
+      {
+        "ok": true,
+        "what": "js360: software action + no other links",
+        "detail": 14
+      },
+      {
+        "ok": true,
+        "what": "js360: software panel has no Tripura/on-site"
+      },
+      {
+        "ok": true,
+        "what": "js390: 6 software items equal SOFTWARE_CAPABILITIES (title, subtitle, /software#id)",
+        "detail": [
+          [
+            "Data Analytics as a Service",
+            "Data review, predictive modelling, forecasting, and reporting",
+            "/software#data-analytics"
+          ],
+          [
+            "Generative AI Systems",
+            "Knowledge assistance and content workflows with review controls",
+            "/software#generative-ai"
+          ],
+          [
+            "Agentic AI & Workflow Automation",
+            "Multi-step workflows with scoped permissions and human review",
+            "/software#agentic-ai"
+          ],
+          [
+            "Custom Web Applications",
+            "Operational portals, internal tools, and customer-facing workflows",
+            "/software#custom-apps"
+          ],
+          [
+            "Website Design & Support",
+            "Business websites with an agreed launch and support scope",
+            "/software#web-design"
+          ],
+          [
+            "Mobile App Development",
+            "Mobile experiences with an agreed platform and release scope",
+            "/software#mobile-apps"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js390: agentic item has scoped permissions + human review"
+      },
+      {
+        "ok": true,
+        "what": "js390: software action + no other links",
+        "detail": 14
+      },
+      {
+        "ok": true,
+        "what": "js390: software panel has no Tripura/on-site"
+      },
+      {
+        "ok": true,
+        "what": "js768: 6 software items equal SOFTWARE_CAPABILITIES (title, subtitle, /software#id)",
+        "detail": [
+          [
+            "Data Analytics as a Service",
+            "Data review, predictive modelling, forecasting, and reporting",
+            "/software#data-analytics"
+          ],
+          [
+            "Generative AI Systems",
+            "Knowledge assistance and content workflows with review controls",
+            "/software#generative-ai"
+          ],
+          [
+            "Agentic AI & Workflow Automation",
+            "Multi-step workflows with scoped permissions and human review",
+            "/software#agentic-ai"
+          ],
+          [
+            "Custom Web Applications",
+            "Operational portals, internal tools, and customer-facing workflows",
+            "/software#custom-apps"
+          ],
+          [
+            "Website Design & Support",
+            "Business websites with an agreed launch and support scope",
+            "/software#web-design"
+          ],
+          [
+            "Mobile App Development",
+            "Mobile experiences with an agreed platform and release scope",
+            "/software#mobile-apps"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js768: agentic item has scoped permissions + human review"
+      },
+      {
+        "ok": true,
+        "what": "js768: software action + no other links",
+        "detail": 14
+      },
+      {
+        "ok": true,
+        "what": "js768: software panel has no Tripura/on-site"
+      },
+      {
+        "ok": true,
+        "what": "js1024: 6 software items equal SOFTWARE_CAPABILITIES (title, subtitle, /software#id)",
+        "detail": [
+          [
+            "Data Analytics as a Service",
+            "Data review, predictive modelling, forecasting, and reporting",
+            "/software#data-analytics"
+          ],
+          [
+            "Generative AI Systems",
+            "Knowledge assistance and content workflows with review controls",
+            "/software#generative-ai"
+          ],
+          [
+            "Agentic AI & Workflow Automation",
+            "Multi-step workflows with scoped permissions and human review",
+            "/software#agentic-ai"
+          ],
+          [
+            "Custom Web Applications",
+            "Operational portals, internal tools, and customer-facing workflows",
+            "/software#custom-apps"
+          ],
+          [
+            "Website Design & Support",
+            "Business websites with an agreed launch and support scope",
+            "/software#web-design"
+          ],
+          [
+            "Mobile App Development",
+            "Mobile experiences with an agreed platform and release scope",
+            "/software#mobile-apps"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1024: agentic item has scoped permissions + human review"
+      },
+      {
+        "ok": true,
+        "what": "js1024: software action + no other links",
+        "detail": 14
+      },
+      {
+        "ok": true,
+        "what": "js1024: software panel has no Tripura/on-site"
+      },
+      {
+        "ok": true,
+        "what": "js1440: 6 software items equal SOFTWARE_CAPABILITIES (title, subtitle, /software#id)",
+        "detail": [
+          [
+            "Data Analytics as a Service",
+            "Data review, predictive modelling, forecasting, and reporting",
+            "/software#data-analytics"
+          ],
+          [
+            "Generative AI Systems",
+            "Knowledge assistance and content workflows with review controls",
+            "/software#generative-ai"
+          ],
+          [
+            "Agentic AI & Workflow Automation",
+            "Multi-step workflows with scoped permissions and human review",
+            "/software#agentic-ai"
+          ],
+          [
+            "Custom Web Applications",
+            "Operational portals, internal tools, and customer-facing workflows",
+            "/software#custom-apps"
+          ],
+          [
+            "Website Design & Support",
+            "Business websites with an agreed launch and support scope",
+            "/software#web-design"
+          ],
+          [
+            "Mobile App Development",
+            "Mobile experiences with an agreed platform and release scope",
+            "/software#mobile-apps"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1440: agentic item has scoped permissions + human review"
+      },
+      {
+        "ok": true,
+        "what": "js1440: software action + no other links",
+        "detail": 14
+      },
+      {
+        "ok": true,
+        "what": "js1440: software panel has no Tripura/on-site"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: 6 software items equal SOFTWARE_CAPABILITIES (title, subtitle, /software#id)",
+        "detail": [
+          [
+            "Data Analytics as a Service",
+            "Data review, predictive modelling, forecasting, and reporting",
+            "/software#data-analytics"
+          ],
+          [
+            "Generative AI Systems",
+            "Knowledge assistance and content workflows with review controls",
+            "/software#generative-ai"
+          ],
+          [
+            "Agentic AI & Workflow Automation",
+            "Multi-step workflows with scoped permissions and human review",
+            "/software#agentic-ai"
+          ],
+          [
+            "Custom Web Applications",
+            "Operational portals, internal tools, and customer-facing workflows",
+            "/software#custom-apps"
+          ],
+          [
+            "Website Design & Support",
+            "Business websites with an agreed launch and support scope",
+            "/software#web-design"
+          ],
+          [
+            "Mobile App Development",
+            "Mobile experiences with an agreed platform and release scope",
+            "/software#mobile-apps"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr390: agentic item has scoped permissions + human review"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: software action + no other links",
+        "detail": 14
+      },
+      {
+        "ok": true,
+        "what": "ssr390: software panel has no Tripura/on-site"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: 6 software items equal SOFTWARE_CAPABILITIES (title, subtitle, /software#id)",
+        "detail": [
+          [
+            "Data Analytics as a Service",
+            "Data review, predictive modelling, forecasting, and reporting",
+            "/software#data-analytics"
+          ],
+          [
+            "Generative AI Systems",
+            "Knowledge assistance and content workflows with review controls",
+            "/software#generative-ai"
+          ],
+          [
+            "Agentic AI & Workflow Automation",
+            "Multi-step workflows with scoped permissions and human review",
+            "/software#agentic-ai"
+          ],
+          [
+            "Custom Web Applications",
+            "Operational portals, internal tools, and customer-facing workflows",
+            "/software#custom-apps"
+          ],
+          [
+            "Website Design & Support",
+            "Business websites with an agreed launch and support scope",
+            "/software#web-design"
+          ],
+          [
+            "Mobile App Development",
+            "Mobile experiences with an agreed platform and release scope",
+            "/software#mobile-apps"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: agentic item has scoped permissions + human review"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: software action + no other links",
+        "detail": 14
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: software panel has no Tripura/on-site"
+      }
+    ],
+    "TC-11": [
+      {
+        "ok": true,
+        "what": "js360: S-6 single action",
+        "detail": [
+          [
+            "/contact",
+            "Discuss your requirement"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js360: only one bare /contact in lower"
+      },
+      {
+        "ok": true,
+        "what": "js360: 0 WhatsApp links in lower"
+      },
+      {
+        "ok": true,
+        "what": "js360: D-23 body"
+      },
+      {
+        "ok": true,
+        "what": "js360: 0 banned status phrases",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js390: S-6 single action",
+        "detail": [
+          [
+            "/contact",
+            "Discuss your requirement"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js390: only one bare /contact in lower"
+      },
+      {
+        "ok": true,
+        "what": "js390: 0 WhatsApp links in lower"
+      },
+      {
+        "ok": true,
+        "what": "js390: D-23 body"
+      },
+      {
+        "ok": true,
+        "what": "js390: 0 banned status phrases",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js768: S-6 single action",
+        "detail": [
+          [
+            "/contact",
+            "Discuss your requirement"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js768: only one bare /contact in lower"
+      },
+      {
+        "ok": true,
+        "what": "js768: 0 WhatsApp links in lower"
+      },
+      {
+        "ok": true,
+        "what": "js768: D-23 body"
+      },
+      {
+        "ok": true,
+        "what": "js768: 0 banned status phrases",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js1024: S-6 single action",
+        "detail": [
+          [
+            "/contact",
+            "Discuss your requirement"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1024: only one bare /contact in lower"
+      },
+      {
+        "ok": true,
+        "what": "js1024: 0 WhatsApp links in lower"
+      },
+      {
+        "ok": true,
+        "what": "js1024: D-23 body"
+      },
+      {
+        "ok": true,
+        "what": "js1024: 0 banned status phrases",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js1440: S-6 single action",
+        "detail": [
+          [
+            "/contact",
+            "Discuss your requirement"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1440: only one bare /contact in lower"
+      },
+      {
+        "ok": true,
+        "what": "js1440: 0 WhatsApp links in lower"
+      },
+      {
+        "ok": true,
+        "what": "js1440: D-23 body"
+      },
+      {
+        "ok": true,
+        "what": "js1440: 0 banned status phrases",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "ssr390: S-6 single action",
+        "detail": [
+          [
+            "/contact",
+            "Discuss your requirement"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr390: only one bare /contact in lower"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: 0 WhatsApp links in lower"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: D-23 body"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: 0 banned status phrases",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: S-6 single action",
+        "detail": [
+          [
+            "/contact",
+            "Discuss your requirement"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: only one bare /contact in lower"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: 0 WhatsApp links in lower"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: D-23 body"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: 0 banned status phrases",
+        "detail": []
+      }
+    ],
+    "TC-12": [
+      {
+        "ok": true,
+        "what": "js360: one ol, 4 li, no role override",
+        "detail": [
+          {
+            "n": 4,
+            "role": null,
+            "ls": "none"
+          }
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js360: each li = DELIVERY_PROCESS step, name, description, output"
+      },
+      {
+        "ok": true,
+        "what": "js360: D-12 + D-13"
+      },
+      {
+        "ok": true,
+        "what": "js390: one ol, 4 li, no role override",
+        "detail": [
+          {
+            "n": 4,
+            "role": null,
+            "ls": "none"
+          }
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js390: each li = DELIVERY_PROCESS step, name, description, output"
+      },
+      {
+        "ok": true,
+        "what": "js390: D-12 + D-13"
+      },
+      {
+        "ok": true,
+        "what": "js768: one ol, 4 li, no role override",
+        "detail": [
+          {
+            "n": 4,
+            "role": null,
+            "ls": "none"
+          }
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js768: each li = DELIVERY_PROCESS step, name, description, output"
+      },
+      {
+        "ok": true,
+        "what": "js768: D-12 + D-13"
+      },
+      {
+        "ok": true,
+        "what": "js1024: one ol, 4 li, no role override",
+        "detail": [
+          {
+            "n": 4,
+            "role": null,
+            "ls": "none"
+          }
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1024: each li = DELIVERY_PROCESS step, name, description, output"
+      },
+      {
+        "ok": true,
+        "what": "js1024: D-12 + D-13"
+      },
+      {
+        "ok": true,
+        "what": "js1440: one ol, 4 li, no role override",
+        "detail": [
+          {
+            "n": 4,
+            "role": null,
+            "ls": "none"
+          }
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1440: each li = DELIVERY_PROCESS step, name, description, output"
+      },
+      {
+        "ok": true,
+        "what": "js1440: D-12 + D-13"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: one ol, 4 li, no role override",
+        "detail": [
+          {
+            "n": 4,
+            "role": null,
+            "ls": "none"
+          }
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr390: each li = DELIVERY_PROCESS step, name, description, output"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: D-12 + D-13"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: one ol, 4 li, no role override",
+        "detail": [
+          {
+            "n": 4,
+            "role": null,
+            "ls": "none"
+          }
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: each li = DELIVERY_PROCESS step, name, description, output"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: D-12 + D-13"
+      }
+    ],
+    "TC-13": [
+      {
+        "ok": true,
+        "what": "js360: D-15 label above h2"
+      },
+      {
+        "ok": true,
+        "what": "js360: D-17 body"
+      },
+      {
+        "ok": true,
+        "what": "js360: D-42 steps"
+      },
+      {
+        "ok": true,
+        "what": "js360: D-18 strings absent"
+      },
+      {
+        "ok": true,
+        "what": "js360: no digits, quotes",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js360: only IL-06 decorative, no raster, no caption",
+        "detail": [
+          [
+            "IL-06",
+            "true"
+          ],
+          [
+            "IL-06",
+            "true"
+          ],
+          [
+            "IL-06",
+            "true"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js390: D-15 label above h2"
+      },
+      {
+        "ok": true,
+        "what": "js390: D-17 body"
+      },
+      {
+        "ok": true,
+        "what": "js390: D-42 steps"
+      },
+      {
+        "ok": true,
+        "what": "js390: D-18 strings absent"
+      },
+      {
+        "ok": true,
+        "what": "js390: no digits, quotes",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js390: only IL-06 decorative, no raster, no caption",
+        "detail": [
+          [
+            "IL-06",
+            "true"
+          ],
+          [
+            "IL-06",
+            "true"
+          ],
+          [
+            "IL-06",
+            "true"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js768: D-15 label above h2"
+      },
+      {
+        "ok": true,
+        "what": "js768: D-17 body"
+      },
+      {
+        "ok": true,
+        "what": "js768: D-42 steps"
+      },
+      {
+        "ok": true,
+        "what": "js768: D-18 strings absent"
+      },
+      {
+        "ok": true,
+        "what": "js768: no digits, quotes",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js768: only IL-06 decorative, no raster, no caption",
+        "detail": [
+          [
+            "IL-06",
+            "true"
+          ],
+          [
+            "IL-06",
+            "true"
+          ],
+          [
+            "IL-06",
+            "true"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1024: D-15 label above h2"
+      },
+      {
+        "ok": true,
+        "what": "js1024: D-17 body"
+      },
+      {
+        "ok": true,
+        "what": "js1024: D-42 steps"
+      },
+      {
+        "ok": true,
+        "what": "js1024: D-18 strings absent"
+      },
+      {
+        "ok": true,
+        "what": "js1024: no digits, quotes",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js1024: only IL-06 decorative, no raster, no caption",
+        "detail": [
+          [
+            "IL-06",
+            "true"
+          ],
+          [
+            "IL-06",
+            "true"
+          ],
+          [
+            "IL-06",
+            "true"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1440: D-15 label above h2"
+      },
+      {
+        "ok": true,
+        "what": "js1440: D-17 body"
+      },
+      {
+        "ok": true,
+        "what": "js1440: D-42 steps"
+      },
+      {
+        "ok": true,
+        "what": "js1440: D-18 strings absent"
+      },
+      {
+        "ok": true,
+        "what": "js1440: no digits, quotes",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js1440: only IL-06 decorative, no raster, no caption",
+        "detail": [
+          [
+            "IL-06",
+            "true"
+          ],
+          [
+            "IL-06",
+            "true"
+          ],
+          [
+            "IL-06",
+            "true"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr390: D-15 label above h2"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: D-17 body"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: D-42 steps"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: D-18 strings absent"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: no digits, quotes",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "ssr390: only IL-06 decorative, no raster, no caption",
+        "detail": [
+          [
+            "IL-06",
+            "true"
+          ],
+          [
+            "IL-06",
+            "true"
+          ],
+          [
+            "IL-06",
+            "true"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: D-15 label above h2"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: D-17 body"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: D-42 steps"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: D-18 strings absent"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: no digits, quotes",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: only IL-06 decorative, no raster, no caption",
+        "detail": [
+          [
+            "IL-06",
+            "true"
+          ],
+          [
+            "IL-06",
+            "true"
+          ],
+          [
+            "IL-06",
+            "true"
+          ]
+        ]
+      }
+    ],
+    "TC-14": [
+      {
+        "ok": true,
+        "what": "js360: h2"
+      },
+      {
+        "ok": true,
+        "what": "js360: D-20 + D-40 + legal name"
+      },
+      {
+        "ok": true,
+        "what": "js360: /about link D-21",
+        "detail": [
+          [
+            "/about",
+            "About SAURIK IT"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js360: D-41 location line from data"
+      },
+      {
+        "ok": true,
+        "what": "js390: h2"
+      },
+      {
+        "ok": true,
+        "what": "js390: D-20 + D-40 + legal name"
+      },
+      {
+        "ok": true,
+        "what": "js390: /about link D-21",
+        "detail": [
+          [
+            "/about",
+            "About SAURIK IT"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js390: D-41 location line from data"
+      },
+      {
+        "ok": true,
+        "what": "js768: h2"
+      },
+      {
+        "ok": true,
+        "what": "js768: D-20 + D-40 + legal name"
+      },
+      {
+        "ok": true,
+        "what": "js768: /about link D-21",
+        "detail": [
+          [
+            "/about",
+            "About SAURIK IT"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js768: D-41 location line from data"
+      },
+      {
+        "ok": true,
+        "what": "js1024: h2"
+      },
+      {
+        "ok": true,
+        "what": "js1024: D-20 + D-40 + legal name"
+      },
+      {
+        "ok": true,
+        "what": "js1024: /about link D-21",
+        "detail": [
+          [
+            "/about",
+            "About SAURIK IT"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1024: D-41 location line from data"
+      },
+      {
+        "ok": true,
+        "what": "js1440: h2"
+      },
+      {
+        "ok": true,
+        "what": "js1440: D-20 + D-40 + legal name"
+      },
+      {
+        "ok": true,
+        "what": "js1440: /about link D-21",
+        "detail": [
+          [
+            "/about",
+            "About SAURIK IT"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1440: D-41 location line from data"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: h2"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: D-20 + D-40 + legal name"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: /about link D-21",
+        "detail": [
+          [
+            "/about",
+            "About SAURIK IT"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr390: D-41 location line from data"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: h2"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: D-20 + D-40 + legal name"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: /about link D-21",
+        "detail": [
+          [
+            "/about",
+            "About SAURIK IT"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: D-41 location line from data"
+      }
+    ],
+    "TC-15": [
+      {
+        "ok": true,
+        "what": "js360: banned whole-word / prefix hits",
+        "detail": {
+          "wh": [],
+          "ph": []
+        }
+      },
+      {
+        "ok": true,
+        "what": "js360: substring pass (triage only)",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js360: no \"48\""
+      },
+      {
+        "ok": true,
+        "what": "js360: 0 % and 0 digit-plus"
+      },
+      {
+        "ok": true,
+        "what": "js360: 0 product links"
+      },
+      {
+        "ok": true,
+        "what": "js360: 0 emoji"
+      },
+      {
+        "ok": true,
+        "what": "js390: banned whole-word / prefix hits",
+        "detail": {
+          "wh": [],
+          "ph": []
+        }
+      },
+      {
+        "ok": true,
+        "what": "js390: substring pass (triage only)",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js390: no \"48\""
+      },
+      {
+        "ok": true,
+        "what": "js390: 0 % and 0 digit-plus"
+      },
+      {
+        "ok": true,
+        "what": "js390: 0 product links"
+      },
+      {
+        "ok": true,
+        "what": "js390: 0 emoji"
+      },
+      {
+        "ok": true,
+        "what": "js768: banned whole-word / prefix hits",
+        "detail": {
+          "wh": [],
+          "ph": []
+        }
+      },
+      {
+        "ok": true,
+        "what": "js768: substring pass (triage only)",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js768: no \"48\""
+      },
+      {
+        "ok": true,
+        "what": "js768: 0 % and 0 digit-plus"
+      },
+      {
+        "ok": true,
+        "what": "js768: 0 product links"
+      },
+      {
+        "ok": true,
+        "what": "js768: 0 emoji"
+      },
+      {
+        "ok": true,
+        "what": "js1024: banned whole-word / prefix hits",
+        "detail": {
+          "wh": [],
+          "ph": []
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1024: substring pass (triage only)",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js1024: no \"48\""
+      },
+      {
+        "ok": true,
+        "what": "js1024: 0 % and 0 digit-plus"
+      },
+      {
+        "ok": true,
+        "what": "js1024: 0 product links"
+      },
+      {
+        "ok": true,
+        "what": "js1024: 0 emoji"
+      },
+      {
+        "ok": true,
+        "what": "js1440: banned whole-word / prefix hits",
+        "detail": {
+          "wh": [],
+          "ph": []
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1440: substring pass (triage only)",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js1440: no \"48\""
+      },
+      {
+        "ok": true,
+        "what": "js1440: 0 % and 0 digit-plus"
+      },
+      {
+        "ok": true,
+        "what": "js1440: 0 product links"
+      },
+      {
+        "ok": true,
+        "what": "js1440: 0 emoji"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: banned whole-word / prefix hits",
+        "detail": {
+          "wh": [],
+          "ph": []
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr390: substring pass (triage only)",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "ssr390: no \"48\""
+      },
+      {
+        "ok": true,
+        "what": "ssr390: 0 % and 0 digit-plus"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: 0 product links"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: 0 emoji"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: banned whole-word / prefix hits",
+        "detail": {
+          "wh": [],
+          "ph": []
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: substring pass (triage only)",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: no \"48\""
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: 0 % and 0 digit-plus"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: 0 product links"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: 0 emoji"
+      }
+    ],
+    "TC-16": [
+      {
+        "ok": true,
+        "what": "js360: geography attribution",
+        "detail": [
+          "S-1 group 1: onsite=true tripura=true india=false world=false | Homes in Tripura. CCTV and intercom for your home, installed on-site. You do not need a co",
+          "S-1 group 2: onsite=true tripura=true india=false world=false | Shops, offices and businesses in Tripura. CCTV and intercom installation, computer sales a",
+          "S-1 group 3: onsite=false tripura=false india=true world=true | Businesses across India and worldwide. Software and AI, from data analytics and workflow a",
+          "S-2 infra panel: onsite=true tripura=true india=false world=false | IT Infrastructure Installed and serviced on-site in Tripura. CCTV and intercom installatio",
+          "S-2 software panel: onsite=false tripura=false india=true world=true | Software & AI Delivered remotely for businesses across India and worldwide. Example interf",
+          "S-5 sentence 2: onsite=false tripura=true india=false world=false | Based in Agartala, Tripura.",
+          "S-5 sentence 5: onsite=true tripura=true india=false world=false | On-site support is available in Tripura.",
+          "S-5 sentence 6: onsite=false tripura=false india=true world=true | Software and AI projects are delivered remotely for businesses across India and worldwide.",
+          "S-4: onsite=false tripura=true india=false world=false | What you end up with Illustrative example — not a client case study One requirement can in"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js360: office/branch/located in/presence mentions (manual triage)",
+        "detail": [
+          "ing a home, running a shop or office, or building software for a g",
+          "ire. IT Infrastructure Shops, offices and businesses in Tripura. CC",
+          " Illustration of an office desk with a desktop computer "
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js390: geography attribution",
+        "detail": [
+          "S-1 group 1: onsite=true tripura=true india=false world=false | Homes in Tripura. CCTV and intercom for your home, installed on-site. You do not need a co",
+          "S-1 group 2: onsite=true tripura=true india=false world=false | Shops, offices and businesses in Tripura. CCTV and intercom installation, computer sales a",
+          "S-1 group 3: onsite=false tripura=false india=true world=true | Businesses across India and worldwide. Software and AI, from data analytics and workflow a",
+          "S-2 infra panel: onsite=true tripura=true india=false world=false | IT Infrastructure Installed and serviced on-site in Tripura. CCTV and intercom installatio",
+          "S-2 software panel: onsite=false tripura=false india=true world=true | Software & AI Delivered remotely for businesses across India and worldwide. Example interf",
+          "S-5 sentence 2: onsite=false tripura=true india=false world=false | Based in Agartala, Tripura.",
+          "S-5 sentence 5: onsite=true tripura=true india=false world=false | On-site support is available in Tripura.",
+          "S-5 sentence 6: onsite=false tripura=false india=true world=true | Software and AI projects are delivered remotely for businesses across India and worldwide.",
+          "S-4: onsite=false tripura=true india=false world=false | What you end up with Illustrative example — not a client case study One requirement can in"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js390: office/branch/located in/presence mentions (manual triage)",
+        "detail": [
+          "ing a home, running a shop or office, or building software for a g",
+          "ire. IT Infrastructure Shops, offices and businesses in Tripura. CC",
+          " Illustration of an office desk with a desktop computer "
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js768: geography attribution",
+        "detail": [
+          "S-1 group 1: onsite=true tripura=true india=false world=false | Homes in Tripura. CCTV and intercom for your home, installed on-site. You do not need a co",
+          "S-1 group 2: onsite=true tripura=true india=false world=false | Shops, offices and businesses in Tripura. CCTV and intercom installation, computer sales a",
+          "S-1 group 3: onsite=false tripura=false india=true world=true | Businesses across India and worldwide. Software and AI, from data analytics and workflow a",
+          "S-2 infra panel: onsite=true tripura=true india=false world=false | IT Infrastructure Installed and serviced on-site in Tripura. CCTV and intercom installatio",
+          "S-2 software panel: onsite=false tripura=false india=true world=true | Software & AI Delivered remotely for businesses across India and worldwide. Example interf",
+          "S-5 sentence 2: onsite=false tripura=true india=false world=false | Based in Agartala, Tripura.",
+          "S-5 sentence 5: onsite=true tripura=true india=false world=false | On-site support is available in Tripura.",
+          "S-5 sentence 6: onsite=false tripura=false india=true world=true | Software and AI projects are delivered remotely for businesses across India and worldwide.",
+          "S-4: onsite=false tripura=true india=false world=false | What you end up with Illustrative example — not a client case study One requirement can in"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js768: office/branch/located in/presence mentions (manual triage)",
+        "detail": [
+          "ing a home, running a shop or office, or building software for a g",
+          "ire. IT Infrastructure Shops, offices and businesses in Tripura. CC",
+          " Illustration of an office desk with a desktop computer "
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1024: geography attribution",
+        "detail": [
+          "S-1 group 1: onsite=true tripura=true india=false world=false | Homes in Tripura. CCTV and intercom for your home, installed on-site. You do not need a co",
+          "S-1 group 2: onsite=true tripura=true india=false world=false | Shops, offices and businesses in Tripura. CCTV and intercom installation, computer sales a",
+          "S-1 group 3: onsite=false tripura=false india=true world=true | Businesses across India and worldwide. Software and AI, from data analytics and workflow a",
+          "S-2 infra panel: onsite=true tripura=true india=false world=false | IT Infrastructure Installed and serviced on-site in Tripura. CCTV and intercom installatio",
+          "S-2 software panel: onsite=false tripura=false india=true world=true | Software & AI Delivered remotely for businesses across India and worldwide. Example interf",
+          "S-5 sentence 2: onsite=false tripura=true india=false world=false | Based in Agartala, Tripura.",
+          "S-5 sentence 5: onsite=true tripura=true india=false world=false | On-site support is available in Tripura.",
+          "S-5 sentence 6: onsite=false tripura=false india=true world=true | Software and AI projects are delivered remotely for businesses across India and worldwide.",
+          "S-4: onsite=false tripura=true india=false world=false | What you end up with Illustrative example — not a client case study One requirement can in"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1024: office/branch/located in/presence mentions (manual triage)",
+        "detail": [
+          "ing a home, running a shop or office, or building software for a g",
+          "ire. IT Infrastructure Shops, offices and businesses in Tripura. CC",
+          " Illustration of an office desk with a desktop computer "
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1440: geography attribution",
+        "detail": [
+          "S-1 group 1: onsite=true tripura=true india=false world=false | Homes in Tripura. CCTV and intercom for your home, installed on-site. You do not need a co",
+          "S-1 group 2: onsite=true tripura=true india=false world=false | Shops, offices and businesses in Tripura. CCTV and intercom installation, computer sales a",
+          "S-1 group 3: onsite=false tripura=false india=true world=true | Businesses across India and worldwide. Software and AI, from data analytics and workflow a",
+          "S-2 infra panel: onsite=true tripura=true india=false world=false | IT Infrastructure Installed and serviced on-site in Tripura. CCTV and intercom installatio",
+          "S-2 software panel: onsite=false tripura=false india=true world=true | Software & AI Delivered remotely for businesses across India and worldwide. Example interf",
+          "S-5 sentence 2: onsite=false tripura=true india=false world=false | Based in Agartala, Tripura.",
+          "S-5 sentence 5: onsite=true tripura=true india=false world=false | On-site support is available in Tripura.",
+          "S-5 sentence 6: onsite=false tripura=false india=true world=true | Software and AI projects are delivered remotely for businesses across India and worldwide.",
+          "S-4: onsite=false tripura=true india=false world=false | What you end up with Illustrative example — not a client case study One requirement can in"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1440: office/branch/located in/presence mentions (manual triage)",
+        "detail": [
+          "ing a home, running a shop or office, or building software for a g",
+          "ire. IT Infrastructure Shops, offices and businesses in Tripura. CC",
+          " Illustration of an office desk with a desktop computer "
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr390: geography attribution",
+        "detail": [
+          "S-1 group 1: onsite=true tripura=true india=false world=false | Homes in Tripura. CCTV and intercom for your home, installed on-site. You do not need a co",
+          "S-1 group 2: onsite=true tripura=true india=false world=false | Shops, offices and businesses in Tripura. CCTV and intercom installation, computer sales a",
+          "S-1 group 3: onsite=false tripura=false india=true world=true | Businesses across India and worldwide. Software and AI, from data analytics and workflow a",
+          "S-2 infra panel: onsite=true tripura=true india=false world=false | IT Infrastructure Installed and serviced on-site in Tripura. CCTV and intercom installatio",
+          "S-2 software panel: onsite=false tripura=false india=true world=true | Software & AI Delivered remotely for businesses across India and worldwide. Example interf",
+          "S-5 sentence 2: onsite=false tripura=true india=false world=false | Based in Agartala, Tripura.",
+          "S-5 sentence 5: onsite=true tripura=true india=false world=false | On-site support is available in Tripura.",
+          "S-5 sentence 6: onsite=false tripura=false india=true world=true | Software and AI projects are delivered remotely for businesses across India and worldwide.",
+          "S-4: onsite=false tripura=true india=false world=false | What you end up with Illustrative example — not a client case study One requirement can in"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr390: office/branch/located in/presence mentions (manual triage)",
+        "detail": [
+          "ing a home, running a shop or office, or building software for a g",
+          "ire. IT Infrastructure Shops, offices and businesses in Tripura. CC",
+          " Illustration of an office desk with a desktop computer "
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: geography attribution",
+        "detail": [
+          "S-1 group 1: onsite=true tripura=true india=false world=false | Homes in Tripura. CCTV and intercom for your home, installed on-site. You do not need a co",
+          "S-1 group 2: onsite=true tripura=true india=false world=false | Shops, offices and businesses in Tripura. CCTV and intercom installation, computer sales a",
+          "S-1 group 3: onsite=false tripura=false india=true world=true | Businesses across India and worldwide. Software and AI, from data analytics and workflow a",
+          "S-2 infra panel: onsite=true tripura=true india=false world=false | IT Infrastructure Installed and serviced on-site in Tripura. CCTV and intercom installatio",
+          "S-2 software panel: onsite=false tripura=false india=true world=true | Software & AI Delivered remotely for businesses across India and worldwide. Example interf",
+          "S-5 sentence 2: onsite=false tripura=true india=false world=false | Based in Agartala, Tripura.",
+          "S-5 sentence 5: onsite=true tripura=true india=false world=false | On-site support is available in Tripura.",
+          "S-5 sentence 6: onsite=false tripura=false india=true world=true | Software and AI projects are delivered remotely for businesses across India and worldwide.",
+          "S-4: onsite=false tripura=true india=false world=false | What you end up with Illustrative example — not a client case study One requirement can in"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: office/branch/located in/presence mentions (manual triage)",
+        "detail": [
+          "ing a home, running a shop or office, or building software for a g",
+          "ire. IT Infrastructure Shops, offices and businesses in Tripura. CC",
+          " Illustration of an office desk with a desktop computer "
+        ]
+      }
+    ],
+    "TC-18": [
+      {
+        "ok": true,
+        "what": "js360: server wording",
+        "detail": "Server installation and service On-premise installation, configuration and servicing."
+      },
+      {
+        "ok": true,
+        "what": "js360: AMC title",
+        "detail": "AMC (annual maintenance contract)"
+      },
+      {
+        "ok": true,
+        "what": "js360: AMC text 0 term hits",
+        "detail": {
+          "amcHits": [],
+          "amc": "AMC (annual maintenance contract) Maintenance for your equipment, with terms agreed in your quotation."
+        }
+      },
+      {
+        "ok": true,
+        "what": "js390: server wording",
+        "detail": "Server installation and service On-premise installation, configuration and servicing."
+      },
+      {
+        "ok": true,
+        "what": "js390: AMC title",
+        "detail": "AMC (annual maintenance contract)"
+      },
+      {
+        "ok": true,
+        "what": "js390: AMC text 0 term hits",
+        "detail": {
+          "amcHits": [],
+          "amc": "AMC (annual maintenance contract) Maintenance for your equipment, with terms agreed in your quotation."
+        }
+      },
+      {
+        "ok": true,
+        "what": "js768: server wording",
+        "detail": "Server installation and service On-premise installation, configuration and servicing."
+      },
+      {
+        "ok": true,
+        "what": "js768: AMC title",
+        "detail": "AMC (annual maintenance contract)"
+      },
+      {
+        "ok": true,
+        "what": "js768: AMC text 0 term hits",
+        "detail": {
+          "amcHits": [],
+          "amc": "AMC (annual maintenance contract) Maintenance for your equipment, with terms agreed in your quotation."
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1024: server wording",
+        "detail": "Server installation and service On-premise installation, configuration and servicing."
+      },
+      {
+        "ok": true,
+        "what": "js1024: AMC title",
+        "detail": "AMC (annual maintenance contract)"
+      },
+      {
+        "ok": true,
+        "what": "js1024: AMC text 0 term hits",
+        "detail": {
+          "amcHits": [],
+          "amc": "AMC (annual maintenance contract) Maintenance for your equipment, with terms agreed in your quotation."
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1440: server wording",
+        "detail": "Server installation and service On-premise installation, configuration and servicing."
+      },
+      {
+        "ok": true,
+        "what": "js1440: AMC title",
+        "detail": "AMC (annual maintenance contract)"
+      },
+      {
+        "ok": true,
+        "what": "js1440: AMC text 0 term hits",
+        "detail": {
+          "amcHits": [],
+          "amc": "AMC (annual maintenance contract) Maintenance for your equipment, with terms agreed in your quotation."
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr390: server wording",
+        "detail": "Server installation and service On-premise installation, configuration and servicing."
+      },
+      {
+        "ok": true,
+        "what": "ssr390: AMC title",
+        "detail": "AMC (annual maintenance contract)"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: AMC text 0 term hits",
+        "detail": {
+          "amcHits": [],
+          "amc": "AMC (annual maintenance contract) Maintenance for your equipment, with terms agreed in your quotation."
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: server wording",
+        "detail": "Server installation and service On-premise installation, configuration and servicing."
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: AMC title",
+        "detail": "AMC (annual maintenance contract)"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: AMC text 0 term hits",
+        "detail": {
+          "amcHits": [],
+          "amc": "AMC (annual maintenance contract) Maintenance for your equipment, with terms agreed in your quotation."
+        }
+      }
+    ],
+    "TC-25": [
+      {
+        "ok": true,
+        "what": "js360: IL-01 name/caption/section/dims",
+        "detail": {
+          "sec": "S-1",
+          "role": "img",
+          "hidden": null,
+          "cap": null,
+          "vb": "0 0 320 200",
+          "w": "320",
+          "h": "200"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js360: IL-02 name/caption/section/dims",
+        "detail": {
+          "sec": "S-1",
+          "role": "img",
+          "hidden": null,
+          "cap": null,
+          "vb": "0 0 320 200",
+          "w": "320",
+          "h": "200"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js360: IL-03 name/caption/section/dims",
+        "detail": {
+          "sec": "S-1",
+          "role": "img",
+          "hidden": null,
+          "cap": "Example interface",
+          "vb": "0 0 320 200",
+          "w": "320",
+          "h": "200"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js360: IL-04 name/caption/section/dims",
+        "detail": {
+          "sec": "S-2",
+          "role": "img",
+          "hidden": null,
+          "cap": null,
+          "vb": "0 0 560 220",
+          "w": "560",
+          "h": "220"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js360: IL-05 name/caption/section/dims",
+        "detail": {
+          "sec": "S-2",
+          "role": "img",
+          "hidden": null,
+          "cap": "Example interface",
+          "vb": "0 0 560 220",
+          "w": "560",
+          "h": "220"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js360: IL-06 x3 decorative in S-4",
+        "detail": 3
+      },
+      {
+        "ok": true,
+        "what": "js360: exactly two captions \"Example interface\" (IL-03, IL-05)",
+        "detail": [
+          "Example interface",
+          "Example interface"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js360: no img/picture/CSS background-image url in lower",
+        "detail": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js360: no visuals in S-5/S-6 (icons only)"
+      },
+      {
+        "ok": true,
+        "what": "js360: no text/ids/hrefs inside illustrations"
+      },
+      {
+        "ok": true,
+        "what": "js360: every non-registered svg is aria-hidden (Lucide icon)",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js390: IL-01 name/caption/section/dims",
+        "detail": {
+          "sec": "S-1",
+          "role": "img",
+          "hidden": null,
+          "cap": null,
+          "vb": "0 0 320 200",
+          "w": "320",
+          "h": "200"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js390: IL-02 name/caption/section/dims",
+        "detail": {
+          "sec": "S-1",
+          "role": "img",
+          "hidden": null,
+          "cap": null,
+          "vb": "0 0 320 200",
+          "w": "320",
+          "h": "200"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js390: IL-03 name/caption/section/dims",
+        "detail": {
+          "sec": "S-1",
+          "role": "img",
+          "hidden": null,
+          "cap": "Example interface",
+          "vb": "0 0 320 200",
+          "w": "320",
+          "h": "200"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js390: IL-04 name/caption/section/dims",
+        "detail": {
+          "sec": "S-2",
+          "role": "img",
+          "hidden": null,
+          "cap": null,
+          "vb": "0 0 560 220",
+          "w": "560",
+          "h": "220"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js390: IL-05 name/caption/section/dims",
+        "detail": {
+          "sec": "S-2",
+          "role": "img",
+          "hidden": null,
+          "cap": "Example interface",
+          "vb": "0 0 560 220",
+          "w": "560",
+          "h": "220"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js390: IL-06 x3 decorative in S-4",
+        "detail": 3
+      },
+      {
+        "ok": true,
+        "what": "js390: exactly two captions \"Example interface\" (IL-03, IL-05)",
+        "detail": [
+          "Example interface",
+          "Example interface"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js390: no img/picture/CSS background-image url in lower",
+        "detail": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js390: no visuals in S-5/S-6 (icons only)"
+      },
+      {
+        "ok": true,
+        "what": "js390: no text/ids/hrefs inside illustrations"
+      },
+      {
+        "ok": true,
+        "what": "js390: every non-registered svg is aria-hidden (Lucide icon)",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js768: IL-01 name/caption/section/dims",
+        "detail": {
+          "sec": "S-1",
+          "role": "img",
+          "hidden": null,
+          "cap": null,
+          "vb": "0 0 320 200",
+          "w": "320",
+          "h": "200"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js768: IL-02 name/caption/section/dims",
+        "detail": {
+          "sec": "S-1",
+          "role": "img",
+          "hidden": null,
+          "cap": null,
+          "vb": "0 0 320 200",
+          "w": "320",
+          "h": "200"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js768: IL-03 name/caption/section/dims",
+        "detail": {
+          "sec": "S-1",
+          "role": "img",
+          "hidden": null,
+          "cap": "Example interface",
+          "vb": "0 0 320 200",
+          "w": "320",
+          "h": "200"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js768: IL-04 name/caption/section/dims",
+        "detail": {
+          "sec": "S-2",
+          "role": "img",
+          "hidden": null,
+          "cap": null,
+          "vb": "0 0 560 220",
+          "w": "560",
+          "h": "220"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js768: IL-05 name/caption/section/dims",
+        "detail": {
+          "sec": "S-2",
+          "role": "img",
+          "hidden": null,
+          "cap": "Example interface",
+          "vb": "0 0 560 220",
+          "w": "560",
+          "h": "220"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js768: IL-06 x3 decorative in S-4",
+        "detail": 3
+      },
+      {
+        "ok": true,
+        "what": "js768: exactly two captions \"Example interface\" (IL-03, IL-05)",
+        "detail": [
+          "Example interface",
+          "Example interface"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js768: no img/picture/CSS background-image url in lower",
+        "detail": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js768: no visuals in S-5/S-6 (icons only)"
+      },
+      {
+        "ok": true,
+        "what": "js768: no text/ids/hrefs inside illustrations"
+      },
+      {
+        "ok": true,
+        "what": "js768: every non-registered svg is aria-hidden (Lucide icon)",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js1024: IL-01 name/caption/section/dims",
+        "detail": {
+          "sec": "S-1",
+          "role": "img",
+          "hidden": null,
+          "cap": null,
+          "vb": "0 0 320 200",
+          "w": "320",
+          "h": "200"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1024: IL-02 name/caption/section/dims",
+        "detail": {
+          "sec": "S-1",
+          "role": "img",
+          "hidden": null,
+          "cap": null,
+          "vb": "0 0 320 200",
+          "w": "320",
+          "h": "200"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1024: IL-03 name/caption/section/dims",
+        "detail": {
+          "sec": "S-1",
+          "role": "img",
+          "hidden": null,
+          "cap": "Example interface",
+          "vb": "0 0 320 200",
+          "w": "320",
+          "h": "200"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1024: IL-04 name/caption/section/dims",
+        "detail": {
+          "sec": "S-2",
+          "role": "img",
+          "hidden": null,
+          "cap": null,
+          "vb": "0 0 560 220",
+          "w": "560",
+          "h": "220"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1024: IL-05 name/caption/section/dims",
+        "detail": {
+          "sec": "S-2",
+          "role": "img",
+          "hidden": null,
+          "cap": "Example interface",
+          "vb": "0 0 560 220",
+          "w": "560",
+          "h": "220"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1024: IL-06 x3 decorative in S-4",
+        "detail": 3
+      },
+      {
+        "ok": true,
+        "what": "js1024: exactly two captions \"Example interface\" (IL-03, IL-05)",
+        "detail": [
+          "Example interface",
+          "Example interface"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1024: no img/picture/CSS background-image url in lower",
+        "detail": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1024: no visuals in S-5/S-6 (icons only)"
+      },
+      {
+        "ok": true,
+        "what": "js1024: no text/ids/hrefs inside illustrations"
+      },
+      {
+        "ok": true,
+        "what": "js1024: every non-registered svg is aria-hidden (Lucide icon)",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "js1440: IL-01 name/caption/section/dims",
+        "detail": {
+          "sec": "S-1",
+          "role": "img",
+          "hidden": null,
+          "cap": null,
+          "vb": "0 0 320 200",
+          "w": "320",
+          "h": "200"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1440: IL-02 name/caption/section/dims",
+        "detail": {
+          "sec": "S-1",
+          "role": "img",
+          "hidden": null,
+          "cap": null,
+          "vb": "0 0 320 200",
+          "w": "320",
+          "h": "200"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1440: IL-03 name/caption/section/dims",
+        "detail": {
+          "sec": "S-1",
+          "role": "img",
+          "hidden": null,
+          "cap": "Example interface",
+          "vb": "0 0 320 200",
+          "w": "320",
+          "h": "200"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1440: IL-04 name/caption/section/dims",
+        "detail": {
+          "sec": "S-2",
+          "role": "img",
+          "hidden": null,
+          "cap": null,
+          "vb": "0 0 560 220",
+          "w": "560",
+          "h": "220"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1440: IL-05 name/caption/section/dims",
+        "detail": {
+          "sec": "S-2",
+          "role": "img",
+          "hidden": null,
+          "cap": "Example interface",
+          "vb": "0 0 560 220",
+          "w": "560",
+          "h": "220"
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1440: IL-06 x3 decorative in S-4",
+        "detail": 3
+      },
+      {
+        "ok": true,
+        "what": "js1440: exactly two captions \"Example interface\" (IL-03, IL-05)",
+        "detail": [
+          "Example interface",
+          "Example interface"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1440: no img/picture/CSS background-image url in lower",
+        "detail": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ]
+      },
+      {
+        "ok": true,
+        "what": "js1440: no visuals in S-5/S-6 (icons only)"
+      },
+      {
+        "ok": true,
+        "what": "js1440: no text/ids/hrefs inside illustrations"
+      },
+      {
+        "ok": true,
+        "what": "js1440: every non-registered svg is aria-hidden (Lucide icon)",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "ssr390: IL-01 name/caption/section/dims",
+        "detail": {
+          "sec": "S-1",
+          "role": "img",
+          "hidden": null,
+          "cap": null,
+          "vb": "0 0 320 200",
+          "w": "320",
+          "h": "200"
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr390: IL-02 name/caption/section/dims",
+        "detail": {
+          "sec": "S-1",
+          "role": "img",
+          "hidden": null,
+          "cap": null,
+          "vb": "0 0 320 200",
+          "w": "320",
+          "h": "200"
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr390: IL-03 name/caption/section/dims",
+        "detail": {
+          "sec": "S-1",
+          "role": "img",
+          "hidden": null,
+          "cap": "Example interface",
+          "vb": "0 0 320 200",
+          "w": "320",
+          "h": "200"
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr390: IL-04 name/caption/section/dims",
+        "detail": {
+          "sec": "S-2",
+          "role": "img",
+          "hidden": null,
+          "cap": null,
+          "vb": "0 0 560 220",
+          "w": "560",
+          "h": "220"
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr390: IL-05 name/caption/section/dims",
+        "detail": {
+          "sec": "S-2",
+          "role": "img",
+          "hidden": null,
+          "cap": "Example interface",
+          "vb": "0 0 560 220",
+          "w": "560",
+          "h": "220"
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr390: IL-06 x3 decorative in S-4",
+        "detail": 3
+      },
+      {
+        "ok": true,
+        "what": "ssr390: exactly two captions \"Example interface\" (IL-03, IL-05)",
+        "detail": [
+          "Example interface",
+          "Example interface"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr390: no img/picture/CSS background-image url in lower",
+        "detail": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr390: no visuals in S-5/S-6 (icons only)"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: no text/ids/hrefs inside illustrations"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: every non-registered svg is aria-hidden (Lucide icon)",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: IL-01 name/caption/section/dims",
+        "detail": {
+          "sec": "S-1",
+          "role": "img",
+          "hidden": null,
+          "cap": null,
+          "vb": "0 0 320 200",
+          "w": "320",
+          "h": "200"
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: IL-02 name/caption/section/dims",
+        "detail": {
+          "sec": "S-1",
+          "role": "img",
+          "hidden": null,
+          "cap": null,
+          "vb": "0 0 320 200",
+          "w": "320",
+          "h": "200"
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: IL-03 name/caption/section/dims",
+        "detail": {
+          "sec": "S-1",
+          "role": "img",
+          "hidden": null,
+          "cap": "Example interface",
+          "vb": "0 0 320 200",
+          "w": "320",
+          "h": "200"
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: IL-04 name/caption/section/dims",
+        "detail": {
+          "sec": "S-2",
+          "role": "img",
+          "hidden": null,
+          "cap": null,
+          "vb": "0 0 560 220",
+          "w": "560",
+          "h": "220"
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: IL-05 name/caption/section/dims",
+        "detail": {
+          "sec": "S-2",
+          "role": "img",
+          "hidden": null,
+          "cap": "Example interface",
+          "vb": "0 0 560 220",
+          "w": "560",
+          "h": "220"
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: IL-06 x3 decorative in S-4",
+        "detail": 3
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: exactly two captions \"Example interface\" (IL-03, IL-05)",
+        "detail": [
+          "Example interface",
+          "Example interface"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: no img/picture/CSS background-image url in lower",
+        "detail": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ]
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: no visuals in S-5/S-6 (icons only)"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: no text/ids/hrefs inside illustrations"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: every non-registered svg is aria-hidden (Lucide icon)",
+        "detail": []
+      }
+    ],
+    "TC-26": [
+      {
+        "ok": true,
+        "what": "js360: per-svg <= 30 KB and total <= 60 KB (outerHTML UTF-8 bytes)",
+        "detail": {
+          "per": {
+            "IL-01": 1361,
+            "IL-02": 1510,
+            "IL-03": 1633,
+            "IL-04": 1614,
+            "IL-05": 2120,
+            "IL-06.1": 664,
+            "IL-06.2": 626,
+            "IL-06.3": 589
+          },
+          "total": 10117
+        }
+      },
+      {
+        "ok": true,
+        "what": "js390: per-svg <= 30 KB and total <= 60 KB (outerHTML UTF-8 bytes)",
+        "detail": {
+          "per": {
+            "IL-01": 1361,
+            "IL-02": 1510,
+            "IL-03": 1633,
+            "IL-04": 1614,
+            "IL-05": 2120,
+            "IL-06.1": 664,
+            "IL-06.2": 626,
+            "IL-06.3": 589
+          },
+          "total": 10117
+        }
+      },
+      {
+        "ok": true,
+        "what": "js768: per-svg <= 30 KB and total <= 60 KB (outerHTML UTF-8 bytes)",
+        "detail": {
+          "per": {
+            "IL-01": 1361,
+            "IL-02": 1510,
+            "IL-03": 1633,
+            "IL-04": 1614,
+            "IL-05": 2120,
+            "IL-06.1": 664,
+            "IL-06.2": 626,
+            "IL-06.3": 589
+          },
+          "total": 10117
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1024: per-svg <= 30 KB and total <= 60 KB (outerHTML UTF-8 bytes)",
+        "detail": {
+          "per": {
+            "IL-01": 1361,
+            "IL-02": 1510,
+            "IL-03": 1633,
+            "IL-04": 1614,
+            "IL-05": 2120,
+            "IL-06.1": 664,
+            "IL-06.2": 626,
+            "IL-06.3": 589
+          },
+          "total": 10117
+        }
+      },
+      {
+        "ok": true,
+        "what": "js1440: per-svg <= 30 KB and total <= 60 KB (outerHTML UTF-8 bytes)",
+        "detail": {
+          "per": {
+            "IL-01": 1361,
+            "IL-02": 1510,
+            "IL-03": 1633,
+            "IL-04": 1614,
+            "IL-05": 2120,
+            "IL-06.1": 664,
+            "IL-06.2": 626,
+            "IL-06.3": 589
+          },
+          "total": 10117
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr390: per-svg <= 30 KB and total <= 60 KB (outerHTML UTF-8 bytes)",
+        "detail": {
+          "per": {
+            "IL-01": 1361,
+            "IL-02": 1510,
+            "IL-03": 1633,
+            "IL-04": 1614,
+            "IL-05": 2120,
+            "IL-06.1": 664,
+            "IL-06.2": 626,
+            "IL-06.3": 589
+          },
+          "total": 10117
+        }
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: per-svg <= 30 KB and total <= 60 KB (outerHTML UTF-8 bytes)",
+        "detail": {
+          "per": {
+            "IL-01": 1361,
+            "IL-02": 1510,
+            "IL-03": 1633,
+            "IL-04": 1614,
+            "IL-05": 2120,
+            "IL-06.1": 664,
+            "IL-06.2": 626,
+            "IL-06.3": 589
+          },
+          "total": 10117
+        }
+      }
+    ],
+    "TC-35": [
+      {
+        "ok": true,
+        "what": "js360: Agartala exactly once, in S-5",
+        "detail": 1
+      },
+      {
+        "ok": true,
+        "what": "js360: no h1 in lower sections, one h1 on page"
+      },
+      {
+        "ok": true,
+        "what": "js360: S-2 detail link text is service names"
+      },
+      {
+        "ok": true,
+        "what": "js390: Agartala exactly once, in S-5",
+        "detail": 1
+      },
+      {
+        "ok": true,
+        "what": "js390: no h1 in lower sections, one h1 on page"
+      },
+      {
+        "ok": true,
+        "what": "js390: S-2 detail link text is service names"
+      },
+      {
+        "ok": true,
+        "what": "js768: Agartala exactly once, in S-5",
+        "detail": 1
+      },
+      {
+        "ok": true,
+        "what": "js768: no h1 in lower sections, one h1 on page"
+      },
+      {
+        "ok": true,
+        "what": "js768: S-2 detail link text is service names"
+      },
+      {
+        "ok": true,
+        "what": "js1024: Agartala exactly once, in S-5",
+        "detail": 1
+      },
+      {
+        "ok": true,
+        "what": "js1024: no h1 in lower sections, one h1 on page"
+      },
+      {
+        "ok": true,
+        "what": "js1024: S-2 detail link text is service names"
+      },
+      {
+        "ok": true,
+        "what": "js1440: Agartala exactly once, in S-5",
+        "detail": 1
+      },
+      {
+        "ok": true,
+        "what": "js1440: no h1 in lower sections, one h1 on page"
+      },
+      {
+        "ok": true,
+        "what": "js1440: S-2 detail link text is service names"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: Agartala exactly once, in S-5",
+        "detail": 1
+      },
+      {
+        "ok": true,
+        "what": "ssr390: no h1 in lower sections, one h1 on page"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: S-2 detail link text is service names"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: Agartala exactly once, in S-5",
+        "detail": 1
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: no h1 in lower sections, one h1 on page"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: S-2 detail link text is service names"
+      }
+    ],
+    "TC-19": [
+      {
+        "ok": true,
+        "what": "js360: old sector strings absent in lower"
+      },
+      {
+        "ok": true,
+        "what": "js390: old sector strings absent in lower"
+      },
+      {
+        "ok": true,
+        "what": "js768: old sector strings absent in lower"
+      },
+      {
+        "ok": true,
+        "what": "js1024: old sector strings absent in lower"
+      },
+      {
+        "ok": true,
+        "what": "js1440: old sector strings absent in lower"
+      },
+      {
+        "ok": true,
+        "what": "ssr390: old sector strings absent in lower"
+      },
+      {
+        "ok": true,
+        "what": "ssr1440: old sector strings absent in lower"
+      }
+    ],
+    "TC-34": [
+      {
+        "ok": true,
+        "what": "390: S-1 SSR text/links/alt == hydrated"
+      },
+      {
+        "ok": true,
+        "what": "390: S-2 SSR text/links/alt == hydrated"
+      },
+      {
+        "ok": true,
+        "what": "390: S-3 SSR text/links/alt == hydrated"
+      },
+      {
+        "ok": true,
+        "what": "390: S-4 SSR text/links/alt == hydrated"
+      },
+      {
+        "ok": true,
+        "what": "390: S-5 SSR text/links/alt == hydrated"
+      },
+      {
+        "ok": true,
+        "what": "390: S-6 SSR text/links/alt == hydrated"
+      },
+      {
+        "ok": false,
+        "what": "390: SSR robots noindex + canonical /",
+        "detail": [
+          "index,follow",
+          "https://www.saurikit.in/"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "1440: S-1 SSR text/links/alt == hydrated"
+      },
+      {
+        "ok": true,
+        "what": "1440: S-2 SSR text/links/alt == hydrated"
+      },
+      {
+        "ok": true,
+        "what": "1440: S-3 SSR text/links/alt == hydrated"
+      },
+      {
+        "ok": true,
+        "what": "1440: S-4 SSR text/links/alt == hydrated"
+      },
+      {
+        "ok": true,
+        "what": "1440: S-5 SSR text/links/alt == hydrated"
+      },
+      {
+        "ok": true,
+        "what": "1440: S-6 SSR text/links/alt == hydrated"
+      },
+      {
+        "ok": false,
+        "what": "1440: SSR robots noindex + canonical /",
+        "detail": [
+          "index,follow",
+          "https://www.saurikit.in/"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "no hydration warnings or exceptions on preview loads",
+        "detail": []
+      }
+    ]
+  }
+}

@@ -3,10 +3,14 @@ import { Link } from 'react-router-dom';
 import { Mail, Phone, MapPin, ArrowUpRight } from 'lucide-react';
 import Logo from './Logo';
 import { COMPANY_INFO } from '../data/companyData';
+import { SERVICE_NAV_COPY } from '../data/navigationContent';
+import { COMPACT_FOOTER_CLASS, useCompactFloatingControls } from './HomeFloatingControls';
 
 const Footer = () => {
+  // DEF-08: the homepage (/) reserves end-of-page space for its compact launchers (FEAT-007 FR-09).
+  const compactControls = useCompactFloatingControls();
   return (
-    <footer className="bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary">
+    <footer className={compactControls ? COMPACT_FOOTER_CLASS : "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary"}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Main Grid */}
@@ -92,7 +96,7 @@ const Footer = () => {
               </li>
               <li>
                 <Link to="/services/website-development" className="hover:text-ink-primary hover:underline transition-colors font-medium">
-                  Website Development &amp; Design (Tripura)
+                  {SERVICE_NAV_COPY.websiteDevelopment.footerLabel}
                 </Link>
               </li>
               <li>

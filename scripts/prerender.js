@@ -41,11 +41,27 @@ async function prerender() {
     server: { middlewareMode: true, watch: null },
     appType: 'custom',
     root: rootDir,
+    mode: 'production',
   });
 
   try {
     const { render } = await vite.ssrLoadModule('/src/entry-server.jsx');
     const { PAGE_METADATA } = await vite.ssrLoadModule('/src/components/PageMetadata.jsx');
+    const { hasClosingVideo } = await vite.ssrLoadModule('/src/data/homepageLowerContent.js');
+    const { CLOSING_MEDIA } = await vite.ssrLoadModule('/src/config/homepageMedia.js');
+
+    // FEAT-007 (ADR-008): the S-6 video and poster ship only when the CLOSING_VIDEO_ENABLED switch puts VID-01 and
+    // VID-02 in the image register. The tracked sources live in media/closing-band/; a missing file throws.
+    if (hasClosingVideo()) {
+      const sourceDirectory = path.join(rootDir, CLOSING_MEDIA.sourceDirectory);
+      const targetDirectory = path.join(distDir, CLOSING_MEDIA.urlBase.slice(1));
+      fs.mkdirSync(targetDirectory, { recursive: true });
+      const { webm, mp4, posterWebp, posterJpg } = CLOSING_MEDIA;
+      for (const mediaFile of [webm, mp4, posterWebp, posterJpg]) {
+        fs.copyFileSync(path.join(sourceDirectory, mediaFile), path.join(targetDirectory, mediaFile));
+      }
+      console.log(`  ✔ Copied closing media -> ${path.relative(rootDir, targetDirectory)}`);
+    }
 
     for (const route of routes) {
       const appHtml = render(route);

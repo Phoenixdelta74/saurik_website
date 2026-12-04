@@ -1,0 +1,28 @@
+[
+  {
+    "origin": "http://127.0.0.1:4186",
+    "seededDismissed": false,
+    "at120ms": [],
+    "at3s": []
+  },
+  {
+    "origin": "http://127.0.0.1:4290",
+    "seededDismissed": true,
+    "at120ms": [
+      "pv-fab-pulse:running",
+      "pv-fab-pulse:running"
+    ],
+    "at3s": []
+  },
+  {
+    "origin": "http://127.0.0.1:4290",
+    "seededDismissed": false,
+    "at120ms": [
+      "pv-fab-pulse:running",
+      "pv-fab-pulse:running"
+    ],
+    "at3s": [
+      "pv-fab-pulse:running"
+    ]
+  }
+]

@@ -1,0 +1,101 @@
+{
+  "origin": "http://127.0.0.1:4290",
+  "date": "2026-12-04T14:57:36.846Z",
+  "label": "local harness for /api/chat; no live API",
+  "results": [
+    {
+      "run": "preview consent=yes",
+      "route": "/",
+      "browser": "Chrome/158.0.8127.89",
+      "env": {
+        "consent": "yes",
+        "dnt": null,
+        "metricsScript": true
+      },
+      "flow": {
+        "shown": true,
+        "siteMetricsCalls": [
+          "view:",
+          "record:\"chat_opened\"",
+          "record:\"first_question_sent\""
+        ],
+        "beacons": []
+      },
+      "metricsRequests": 3,
+      "metricsDetail": [
+        "POST /api/metrics",
+        "POST /api/metrics",
+        "POST /api/metrics"
+      ],
+      "sameOriginApi": [
+        "/api/metrics",
+        "/api/chat"
+      ],
+      "externalHosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com"
+      ],
+      "exceptions": []
+    },
+    {
+      "run": "preview consent=yes + GPC",
+      "route": "/",
+      "browser": "Chrome/158.0.8127.89",
+      "env": {
+        "consent": "yes",
+        "gpc": true,
+        "dnt": null,
+        "metricsScript": true
+      },
+      "flow": {
+        "shown": true,
+        "siteMetricsCalls": [
+          "view:",
+          "record:\"chat_opened\"",
+          "record:\"first_question_sent\""
+        ],
+        "beacons": []
+      },
+      "metricsRequests": 0,
+      "metricsDetail": [],
+      "sameOriginApi": [
+        "/api/chat"
+      ],
+      "externalHosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com"
+      ],
+      "exceptions": []
+    },
+    {
+      "run": "CONTROL \"/\" consent=yes (not preview)",
+      "route": "/",
+      "browser": "Chrome/158.0.8127.89",
+      "env": {
+        "consent": "yes",
+        "dnt": null,
+        "metricsScript": true
+      },
+      "flow": {
+        "siteMetricsCalls": [
+          "view:",
+          "record:\"chat_opened\""
+        ],
+        "beacons": []
+      },
+      "metricsRequests": 2,
+      "metricsDetail": [
+        "POST /api/metrics",
+        "POST /api/metrics"
+      ],
+      "sameOriginApi": [
+        "/api/metrics"
+      ],
+      "externalHosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com"
+      ],
+      "exceptions": []
+    }
+  ]
+}

@@ -1,0 +1,448 @@
+{
+  "origin": "http://127.0.0.1:4290",
+  "date": "2026-12-04T14:42:21.987Z",
+  "live": [
+    {
+      "viewport": "1440x900",
+      "browser": "Chrome/158.0.8127.89",
+      "focusedBefore": {
+        "text": "IT Infrastructure & Support",
+        "scrollY": 800
+      },
+      "shownAfterScrollMs": 3170,
+      "sem": {
+        "statusEl": {
+          "tag": "P",
+          "role": "status",
+          "ariaLive": null,
+          "text": "Hi! Ask me about CCTV, computers, servers or software."
+        },
+        "forbidden": [],
+        "controls": [
+          {
+            "name": "Dismiss assistant suggestion",
+            "r": {
+              "x": 311,
+              "y": 584.4871215820312,
+              "width": 44,
+              "height": 44,
+              "top": 584.4871215820312,
+              "right": 355,
+              "bottom": 628.4871215820312,
+              "left": 311
+            }
+          },
+          {
+            "name": "Do you install CCTV at home?",
+            "r": {
+              "x": 41,
+              "y": 649.0808715820312,
+              "width": 302,
+              "height": 44,
+              "top": 649.0808715820312,
+              "right": 343,
+              "bottom": 693.0808715820312,
+              "left": 41
+            }
+          },
+          {
+            "name": "Do you build custom software?",
+            "r": {
+              "x": 41,
+              "y": 701.0808715820312,
+              "width": 302,
+              "height": 44,
+              "top": 701.0808715820312,
+              "right": 343,
+              "bottom": 745.0808715820312,
+              "left": 41
+            }
+          },
+          {
+            "name": "Can you service my server?",
+            "r": {
+              "x": 41,
+              "y": 753.0808715820312,
+              "width": 302,
+              "height": 44,
+              "top": 753.0808715820312,
+              "right": 343,
+              "bottom": 797.0808715820312,
+              "left": 41
+            }
+          }
+        ],
+        "dialogOpen": false,
+        "active": "IT Infrastructure & Support",
+        "scrollY": 800
+      },
+      "ax": [
+        {
+          "role": "generic",
+          "name": "",
+          "live": ""
+        }
+      ],
+      "axSub": [
+        {
+          "sel": ".pv-nudge__message",
+          "role": "status",
+          "name": "",
+          "props": "live=\"polite\" atomic=true relevant=\"additions text\""
+        },
+        {
+          "sel": ".pv-nudge__close",
+          "role": "button",
+          "name": "Dismiss assistant suggestion",
+          "props": "invalid=\"false\" focusable=true"
+        },
+        {
+          "sel": ".pv-nudge__suggestions",
+          "role": "list",
+          "name": "Suggested questions",
+          "props": ""
+        },
+        {
+          "sel": ".pv-nudge__suggestions li:nth-child(1) button",
+          "role": "button",
+          "name": "Do you install CCTV at home?",
+          "props": "invalid=\"false\" focusable=true"
+        },
+        {
+          "sel": ".pv-nudge__suggestions li:nth-child(2) button",
+          "role": "button",
+          "name": "Do you build custom software?",
+          "props": "invalid=\"false\" focusable=true"
+        },
+        {
+          "sel": ".pv-nudge__suggestions li:nth-child(3) button",
+          "role": "button",
+          "name": "Can you service my server?",
+          "props": "invalid=\"false\" focusable=true"
+        }
+      ],
+      "liveMutations": [
+        {
+          "t": 6006,
+          "type": "childList",
+          "text": "Hi! Ask me about CCTV, computers, servers or software."
+        },
+        {
+          "t": 26018,
+          "type": "childList",
+          "text": ""
+        }
+      ],
+      "contentInsertions": 1,
+      "focusSamples": [
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support"
+      ],
+      "focusUnchanged": true,
+      "exceptions": []
+    },
+    {
+      "viewport": "390x844",
+      "browser": "Chrome/158.0.8127.89",
+      "focusedBefore": {
+        "text": "IT Infrastructure & Support",
+        "scrollY": 800
+      },
+      "shownAfterScrollMs": 3256,
+      "sem": {
+        "statusEl": {
+          "tag": "P",
+          "role": "status",
+          "ariaLive": null,
+          "text": "Hi! Ask me about CCTV, computers, servers or software."
+        },
+        "forbidden": [],
+        "controls": [
+          {
+            "name": "Dismiss assistant suggestion",
+            "r": {
+              "x": 303,
+              "y": 539.4334716796875,
+              "width": 44,
+              "height": 44,
+              "top": 539.4334716796875,
+              "right": 347,
+              "bottom": 583.4334716796875,
+              "left": 303
+            }
+          },
+          {
+            "name": "Do you install CCTV at home?",
+            "r": {
+              "x": 33,
+              "y": 604.0272216796875,
+              "width": 302,
+              "height": 44,
+              "top": 604.0272216796875,
+              "right": 335,
+              "bottom": 648.0272216796875,
+              "left": 33
+            }
+          },
+          {
+            "name": "Do you build custom software?",
+            "r": {
+              "x": 33,
+              "y": 656.0272216796875,
+              "width": 302,
+              "height": 44,
+              "top": 656.0272216796875,
+              "right": 335,
+              "bottom": 700.0272216796875,
+              "left": 33
+            }
+          },
+          {
+            "name": "Can you service my server?",
+            "r": {
+              "x": 33,
+              "y": 708.0272216796875,
+              "width": 302,
+              "height": 44,
+              "top": 708.0272216796875,
+              "right": 335,
+              "bottom": 752.0272216796875,
+              "left": 33
+            }
+          }
+        ],
+        "dialogOpen": false,
+        "active": "IT Infrastructure & Support",
+        "scrollY": 800
+      },
+      "ax": [
+        {
+          "role": "generic",
+          "name": "",
+          "live": ""
+        }
+      ],
+      "axSub": [
+        {
+          "sel": ".pv-nudge__message",
+          "role": "status",
+          "name": "",
+          "props": "live=\"polite\" atomic=true relevant=\"additions text\""
+        },
+        {
+          "sel": ".pv-nudge__close",
+          "role": "button",
+          "name": "Dismiss assistant suggestion",
+          "props": "invalid=\"false\" focusable=true"
+        },
+        {
+          "sel": ".pv-nudge__suggestions",
+          "role": "list",
+          "name": "Suggested questions",
+          "props": ""
+        },
+        {
+          "sel": ".pv-nudge__suggestions li:nth-child(1) button",
+          "role": "button",
+          "name": "Do you install CCTV at home?",
+          "props": "invalid=\"false\" focusable=true"
+        },
+        {
+          "sel": ".pv-nudge__suggestions li:nth-child(2) button",
+          "role": "button",
+          "name": "Do you build custom software?",
+          "props": "invalid=\"false\" focusable=true"
+        },
+        {
+          "sel": ".pv-nudge__suggestions li:nth-child(3) button",
+          "role": "button",
+          "name": "Can you service my server?",
+          "props": "invalid=\"false\" focusable=true"
+        }
+      ],
+      "liveMutations": [
+        {
+          "t": 6010,
+          "type": "childList",
+          "text": "Hi! Ask me about CCTV, computers, servers or software."
+        },
+        {
+          "t": 26016,
+          "type": "childList",
+          "text": ""
+        }
+      ],
+      "contentInsertions": 1,
+      "focusSamples": [
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support",
+        "IT Infrastructure & Support"
+      ],
+      "focusUnchanged": true,
+      "exceptions": []
+    }
+  ],
+  "tab": [
+    {
+      "viewport": "1440x900",
+      "browser": "Chrome/158.0.8127.89",
+      "shown": true,
+      "visual": [
+        {
+          "name": "Dismiss assistant suggestion",
+          "y": 584,
+          "x": 311
+        },
+        {
+          "name": "Do you install CCTV at home?",
+          "y": 649,
+          "x": 41
+        },
+        {
+          "name": "Do you build custom software?",
+          "y": 701,
+          "x": 41
+        },
+        {
+          "name": "Can you service my server?",
+          "y": 753,
+          "x": 41
+        }
+      ],
+      "visualOrder": [
+        "Dismiss assistant suggestion",
+        "Do you install CCTV at home?",
+        "Do you build custom software?",
+        "Can you service my server?"
+      ],
+      "tabOrder": [
+        "AI Voice & Chat, Talk or Ask: open assistant",
+        "Dismiss assistant suggestion",
+        "Do you install CCTV at home?",
+        "Do you build custom software?",
+        "Can you service my server?",
+        "SAURIK IT Private Limited Home [outside aside: FOOTER]",
+        "contact@saurikit.in [outside aside: FOOTER]"
+      ],
+      "bubbleStillVisibleAfterTabs": true,
+      "keyboardSelectFrom": "Do you install CCTV at home?",
+      "focusAfterKeyboardSelect": [
+        {
+          "ms": 200,
+          "active": "BODY  inDialog=false"
+        },
+        {
+          "ms": 800,
+          "active": "BODY  inDialog=false"
+        },
+        {
+          "ms": 2000,
+          "active": "BODY  inDialog=false"
+        },
+        {
+          "ms": 4000,
+          "active": "BODY  inDialog=false"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "viewport": "390x844",
+      "browser": "Chrome/158.0.8127.89",
+      "shown": true,
+      "visual": [
+        {
+          "name": "Dismiss assistant suggestion",
+          "y": 540,
+          "x": 303
+        },
+        {
+          "name": "Do you install CCTV at home?",
+          "y": 605,
+          "x": 33
+        },
+        {
+          "name": "Do you build custom software?",
+          "y": 657,
+          "x": 33
+        },
+        {
+          "name": "Can you service my server?",
+          "y": 709,
+          "x": 33
+        }
+      ],
+      "visualOrder": [
+        "Dismiss assistant suggestion",
+        "Do you install CCTV at home?",
+        "Do you build custom software?",
+        "Can you service my server?"
+      ],
+      "tabOrder": [
+        "AI Voice & Chat, Talk or Ask: open assistant",
+        "Dismiss assistant suggestion",
+        "Do you install CCTV at home?",
+        "Do you build custom software?",
+        "Can you service my server?",
+        "SAURIK IT Private Limited Home [outside aside: FOOTER]",
+        "contact@saurikit.in [outside aside: FOOTER]"
+      ],
+      "bubbleStillVisibleAfterTabs": true,
+      "keyboardSelectFrom": "Do you install CCTV at home?",
+      "focusAfterKeyboardSelect": [
+        {
+          "ms": 200,
+          "active": "BODY  inDialog=false"
+        },
+        {
+          "ms": 800,
+          "active": "BODY  inDialog=false"
+        },
+        {
+          "ms": 2000,
+          "active": "BODY  inDialog=false"
+        },
+        {
+          "ms": 4000,
+          "active": "BODY  inDialog=false"
+        }
+      ],
+      "exceptions": []
+    }
+  ]
+}

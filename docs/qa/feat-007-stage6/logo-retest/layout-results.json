@@ -1,0 +1,65 @@
+{
+  "browser": "Chrome/158.0.8127.89",
+  "results": [
+    {
+      "width": 360,
+      "overflow": 0,
+      "logo": {
+        "src": "/logo-mark-home.webp",
+        "width": 44,
+        "height": 44
+      },
+      "headlineFont": "\"Inter Variable\", \"Segoe UI\", system-ui, sans-serif",
+      "tripuraSentences": 3,
+      "actionsFit": true
+    },
+    {
+      "width": 390,
+      "overflow": 0,
+      "logo": {
+        "src": "/logo-mark-home.webp",
+        "width": 44,
+        "height": 44
+      },
+      "headlineFont": "\"Inter Variable\", \"Segoe UI\", system-ui, sans-serif",
+      "tripuraSentences": 3,
+      "actionsFit": true
+    },
+    {
+      "width": 768,
+      "overflow": 0,
+      "logo": {
+        "src": "/logo-mark-home.webp",
+        "width": 44,
+        "height": 44
+      },
+      "headlineFont": "\"Inter Variable\", \"Segoe UI\", system-ui, sans-serif",
+      "tripuraSentences": 3,
+      "actionsFit": true
+    },
+    {
+      "width": 1024,
+      "overflow": 0,
+      "logo": {
+        "src": "/logo-mark-home.webp",
+        "width": 44,
+        "height": 44
+      },
+      "headlineFont": "\"Inter Variable\", \"Segoe UI\", system-ui, sans-serif",
+      "tripuraSentences": 3,
+      "actionsFit": true
+    },
+    {
+      "width": 1440,
+      "overflow": 0,
+      "logo": {
+        "src": "/logo-mark-home.webp",
+        "width": 44,
+        "height": 44
+      },
+      "headlineFont": "\"Inter Variable\", \"Segoe UI\", system-ui, sans-serif",
+      "tripuraSentences": 3,
+      "actionsFit": true
+    }
+  ]
+}

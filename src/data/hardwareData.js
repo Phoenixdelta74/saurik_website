@@ -58,3 +58,15 @@ export const HARDWARE_FAQS = [
   { q: 'What condition and warranty apply to computers or components?', a: 'Brand, model, condition, included accessories, invoice details, and manufacturer or seller warranty terms are identified in the quotation. Do not assume a warranty or sealed-new condition unless it is recorded there.' },
   { q: 'What can server servicing include?', a: 'The scope may include hardware inspection, storage-health checks, cleaning, cooling review, firmware review, or backup checks. The actual tasks depend on the equipment, access, condition, and accepted service quotation.' },
 ];
+
+// FEAT-003 A1 (FR-16): owner-confirmed hardware offerings. No AMC terms are published (publishedTerms: null).
+// Networking is intentionally absent (A1.10 item 3). Not rendered by /hardware, contact, or the chat grounding.
+export const HARDWARE_CONFIRMED_OFFERINGS = {
+  amc: { offered: true, name: 'AMC', publishedTerms: null },
+  cctvIntercomInstallation: {
+    offered: true,
+    name: 'CCTV and intercom',
+    systems: ['CCTV', 'intercom'],
+    service: 'installation',
+  },
+};

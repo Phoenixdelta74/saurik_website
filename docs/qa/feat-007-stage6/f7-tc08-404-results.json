@@ -1,0 +1,126 @@
+{
+  "browser": "Chrome/158.0.8127.89",
+  "rows": [
+    {
+      "status": 404,
+      "path": "/homepage-preview",
+      "title": "Page not found | SAURIK IT",
+      "robots": [
+        "noindex,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/homepage-preview"
+      ],
+      "h1": "Page Not Found",
+      "mainLinks": [
+        "/",
+        "/contact"
+      ],
+      "homeShell": false,
+      "w": 390,
+      "req": "/homepage-preview",
+      "pass": false
+    },
+    {
+      "status": 404,
+      "path": "/homepage-preview/",
+      "title": "Page not found | SAURIK IT",
+      "robots": [
+        "noindex,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/homepage-preview/"
+      ],
+      "h1": "Page Not Found",
+      "mainLinks": [
+        "/",
+        "/contact"
+      ],
+      "homeShell": false,
+      "w": 390,
+      "req": "/homepage-preview/",
+      "pass": false
+    },
+    {
+      "status": 404,
+      "path": "/homepage-preview.html",
+      "title": "Page not found | SAURIK IT",
+      "robots": [
+        "noindex,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/homepage-preview.html"
+      ],
+      "h1": "Page Not Found",
+      "mainLinks": [
+        "/",
+        "/contact"
+      ],
+      "homeShell": false,
+      "w": 390,
+      "req": "/homepage-preview.html",
+      "pass": false
+    },
+    {
+      "status": 404,
+      "path": "/homepage-preview",
+      "title": "Page not found | SAURIK IT",
+      "robots": [
+        "noindex,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/homepage-preview"
+      ],
+      "h1": "Page Not Found",
+      "mainLinks": [
+        "/",
+        "/contact"
+      ],
+      "homeShell": false,
+      "w": 1440,
+      "req": "/homepage-preview",
+      "pass": false
+    },
+    {
+      "status": 404,
+      "path": "/homepage-preview/",
+      "title": "Page not found | SAURIK IT",
+      "robots": [
+        "noindex,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/homepage-preview/"
+      ],
+      "h1": "Page Not Found",
+      "mainLinks": [
+        "/",
+        "/contact"
+      ],
+      "homeShell": false,
+      "w": 1440,
+      "req": "/homepage-preview/",
+      "pass": false
+    },
+    {
+      "status": 404,
+      "path": "/homepage-preview.html",
+      "title": "Page not found | SAURIK IT",
+      "robots": [
+        "noindex,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/homepage-preview.html"
+      ],
+      "h1": "Page Not Found",
+      "mainLinks": [
+        "/",
+        "/contact"
+      ],
+      "homeShell": false,
+      "w": 1440,
+      "req": "/homepage-preview.html",
+      "pass": false
+    }
+  ],
+  "ok": false
+}

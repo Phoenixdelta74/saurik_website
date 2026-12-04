@@ -1,0 +1,545 @@
+{
+  "origin": "http://127.0.0.1:4290",
+  "date": "2026-12-04T14:33:00.170Z",
+  "results": [
+    {
+      "run": 1,
+      "mode": "assets/*.js blocked",
+      "width": 360,
+      "height": 640,
+      "browser": "Chrome/158.0.8127.89",
+      "reset": {
+        "blockedURLs": [
+          "*/assets/*.js"
+        ],
+        "network": "no throttling",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "viewport": "360x640@1",
+        "scriptExecutionDisabled": false
+      },
+      "blockedRequests": 9,
+      "requests": [
+        "/",
+        "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap",
+        "/site-metrics.js",
+        "/assets/index-DZ1ZG2yO.css",
+        "/logo-mark.png",
+        "/fonts/InterVariable-latin.woff2",
+        "/assets/index-DMltQR5J.js",
+        "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+        "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2",
+        "/favicon.svg",
+        "/hardware",
+        "/software"
+      ],
+      "info": {
+        "jsRan": false,
+        "anims": 0,
+        "layerAnims": 0,
+        "layer": {
+          "x": 0,
+          "y": 81,
+          "w": 360,
+          "h": 909.015625,
+          "display": "block",
+          "dataState": null
+        },
+        "toggle": {
+          "display": "none",
+          "visible": false
+        },
+        "nudgeVisible": true,
+        "h1": "IT infrastructure in Tripura. Software and AI across India. Infrastructure that runs. Software that thinks.",
+        "cls": [],
+        "clsErr": null,
+        "links": [
+          {
+            "text": "IT Infrastructure & Support",
+            "href": "/hardware"
+          },
+          {
+            "text": "Software & AI",
+            "href": "/software"
+          },
+          {
+            "text": "IT InfrastructureCCTV and intercom, serv",
+            "href": "/hardware"
+          },
+          {
+            "text": "Software & AICustom apps, automation and",
+            "href": "/software"
+          }
+        ]
+      },
+      "diff": {
+        "changedPixels": 0,
+        "comparedPixels": 201240
+      },
+      "cls": 0,
+      "nav": [
+        {
+          "name": "action hardware",
+          "href": "/hardware",
+          "fullPageLoad": true,
+          "destination": "/hardware",
+          "title": "CCTV, Computers & Server Infrastructure | SAURIK IT",
+          "pass": true
+        },
+        {
+          "name": "action software",
+          "href": "/software",
+          "fullPageLoad": true,
+          "destination": "/software",
+          "title": "Software Development, AI & Operational Systems | SAURIK IT",
+          "pass": true
+        },
+        {
+          "name": "card hardware",
+          "href": "/hardware",
+          "fullPageLoad": true,
+          "destination": "/hardware",
+          "title": "CCTV, Computers & Server Infrastructure | SAURIK IT",
+          "pass": true
+        },
+        {
+          "name": "card software",
+          "href": "/software",
+          "fullPageLoad": true,
+          "destination": "/software",
+          "title": "Software Development, AI & Operational Systems | SAURIK IT",
+          "pass": true
+        }
+      ],
+      "checks": {
+        "jsDidNotRun": true,
+        "zeroAnimations": true,
+        "identical": true,
+        "toggleNotShown": true,
+        "navOk": true,
+        "cls": true,
+        "heroText": true,
+        "jsBlocked": true
+      },
+      "pass": true
+    },
+    {
+      "run": 1,
+      "mode": "assets/*.js blocked",
+      "width": 1440,
+      "height": 900,
+      "browser": "Chrome/158.0.8127.89",
+      "reset": {
+        "blockedURLs": [
+          "*/assets/*.js"
+        ],
+        "network": "no throttling",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "viewport": "1440x900@1",
+        "scriptExecutionDisabled": false
+      },
+      "blockedRequests": 9,
+      "requests": [
+        "/",
+        "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap",
+        "/site-metrics.js",
+        "/assets/index-DZ1ZG2yO.css",
+        "/logo-mark.png",
+        "/fonts/InterVariable-latin.woff2",
+        "/assets/index-DMltQR5J.js",
+        "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+        "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2",
+        "/favicon.svg",
+        "/hardware",
+        "/software"
+      ],
+      "info": {
+        "jsRan": false,
+        "anims": 0,
+        "layerAnims": 0,
+        "layer": {
+          "x": 0,
+          "y": 81,
+          "w": 1440,
+          "h": 663.1875,
+          "display": "block",
+          "dataState": null
+        },
+        "toggle": {
+          "display": "none",
+          "visible": false
+        },
+        "nudgeVisible": true,
+        "h1": "IT infrastructure in Tripura. Software and AI across India. Infrastructure that runs. Software that thinks.",
+        "cls": [
+          {
+            "v": 0.00027358425229338134,
+            "r": false,
+            "t": 698
+          }
+        ],
+        "clsErr": null,
+        "links": [
+          {
+            "text": "IT Infrastructure & Support",
+            "href": "/hardware"
+          },
+          {
+            "text": "Software & AI",
+            "href": "/software"
+          },
+          {
+            "text": "IT InfrastructureCCTV and intercom, serv",
+            "href": "/hardware"
+          },
+          {
+            "text": "Software & AICustom apps, automation and",
+            "href": "/software"
+          }
+        ]
+      },
+      "diff": {
+        "changedPixels": 0,
+        "comparedPixels": 956160
+      },
+      "cls": 0.00027358425229338134,
+      "nav": [
+        {
+          "name": "action hardware",
+          "href": "/hardware",
+          "fullPageLoad": true,
+          "destination": "/hardware",
+          "title": "CCTV, Computers & Server Infrastructure | SAURIK IT",
+          "pass": true
+        },
+        {
+          "name": "action software",
+          "href": "/software",
+          "fullPageLoad": true,
+          "destination": "/software",
+          "title": "Software Development, AI & Operational Systems | SAURIK IT",
+          "pass": true
+        },
+        {
+          "name": "card hardware",
+          "href": "/hardware",
+          "fullPageLoad": true,
+          "destination": "/hardware",
+          "title": "CCTV, Computers & Server Infrastructure | SAURIK IT",
+          "pass": true
+        },
+        {
+          "name": "card software",
+          "href": "/software",
+          "fullPageLoad": true,
+          "destination": "/software",
+          "title": "Software Development, AI & Operational Systems | SAURIK IT",
+          "pass": true
+        }
+      ],
+      "checks": {
+        "jsDidNotRun": true,
+        "zeroAnimations": true,
+        "identical": true,
+        "toggleNotShown": true,
+        "navOk": true,
+        "cls": true,
+        "heroText": true,
+        "jsBlocked": true
+      },
+      "pass": true
+    },
+    {
+      "run": 2,
+      "mode": "script execution disabled",
+      "width": 360,
+      "height": 640,
+      "browser": "Chrome/158.0.8127.89",
+      "reset": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "viewport": "360x640@1",
+        "scriptExecutionDisabled": true
+      },
+      "blockedRequests": 0,
+      "requests": [
+        "/",
+        "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap",
+        "/assets/index-DZ1ZG2yO.css",
+        "/logo-mark.png",
+        "/fonts/InterVariable-latin.woff2",
+        "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+        "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2",
+        "/favicon.svg",
+        "/hardware",
+        "/software"
+      ],
+      "info": {
+        "jsRan": false,
+        "anims": 0,
+        "layerAnims": 0,
+        "layer": {
+          "x": 0,
+          "y": 81,
+          "w": 360,
+          "h": 909.015625,
+          "display": "block",
+          "dataState": null
+        },
+        "toggle": {
+          "display": "none",
+          "visible": false
+        },
+        "nudgeVisible": true,
+        "h1": "IT infrastructure in Tripura. Software and AI across India. Infrastructure that runs. Software that thinks.",
+        "cls": null,
+        "clsErr": null,
+        "links": [
+          {
+            "text": "IT Infrastructure & Support",
+            "href": "/hardware"
+          },
+          {
+            "text": "Software & AI",
+            "href": "/software"
+          },
+          {
+            "text": "IT InfrastructureCCTV and intercom, serv",
+            "href": "/hardware"
+          },
+          {
+            "text": "Software & AICustom apps, automation and",
+            "href": "/software"
+          }
+        ]
+      },
+      "diff": {
+        "changedPixels": 0,
+        "comparedPixels": 201240
+      },
+      "cls": null,
+      "nav": [
+        {
+          "name": "action hardware",
+          "href": "/hardware",
+          "fullPageLoad": true,
+          "destination": "/hardware",
+          "title": "CCTV, Computers & Server Infrastructure | SAURIK IT",
+          "pass": true
+        },
+        {
+          "name": "action software",
+          "href": "/software",
+          "fullPageLoad": true,
+          "destination": "/software",
+          "title": "Software Development, AI & Operational Systems | SAURIK IT",
+          "pass": true
+        },
+        {
+          "name": "card hardware",
+          "href": "/hardware",
+          "fullPageLoad": true,
+          "destination": "/hardware",
+          "title": "CCTV, Computers & Server Infrastructure | SAURIK IT",
+          "pass": true
+        },
+        {
+          "name": "card software",
+          "href": "/software",
+          "fullPageLoad": true,
+          "destination": "/software",
+          "title": "Software Development, AI & Operational Systems | SAURIK IT",
+          "pass": true
+        }
+      ],
+      "checks": {
+        "jsDidNotRun": true,
+        "zeroAnimations": true,
+        "identical": true,
+        "toggleNotShown": true,
+        "navOk": true,
+        "cls": "n/a (run 2: observer cannot run)",
+        "heroText": true
+      },
+      "pass": true
+    },
+    {
+      "run": 2,
+      "mode": "script execution disabled",
+      "width": 1440,
+      "height": 900,
+      "browser": "Chrome/158.0.8127.89",
+      "reset": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "viewport": "1440x900@1",
+        "scriptExecutionDisabled": true
+      },
+      "blockedRequests": 0,
+      "requests": [
+        "/",
+        "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap",
+        "/assets/index-DZ1ZG2yO.css",
+        "/logo-mark.png",
+        "/fonts/InterVariable-latin.woff2",
+        "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+        "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2",
+        "/favicon.svg",
+        "/hardware",
+        "/software"
+      ],
+      "info": {
+        "jsRan": false,
+        "anims": 0,
+        "layerAnims": 0,
+        "layer": {
+          "x": 0,
+          "y": 81,
+          "w": 1440,
+          "h": 663.1875,
+          "display": "block",
+          "dataState": null
+        },
+        "toggle": {
+          "display": "none",
+          "visible": false
+        },
+        "nudgeVisible": true,
+        "h1": "IT infrastructure in Tripura. Software and AI across India. Infrastructure that runs. Software that thinks.",
+        "cls": null,
+        "clsErr": null,
+        "links": [
+          {
+            "text": "IT Infrastructure & Support",
+            "href": "/hardware"
+          },
+          {
+            "text": "Software & AI",
+            "href": "/software"
+          },
+          {
+            "text": "IT InfrastructureCCTV and intercom, serv",
+            "href": "/hardware"
+          },
+          {
+            "text": "Software & AICustom apps, automation and",
+            "href": "/software"
+          }
+        ]
+      },
+      "diff": {
+        "changedPixels": 0,
+        "comparedPixels": 956160
+      },
+      "cls": null,
+      "nav": [
+        {
+          "name": "action hardware",
+          "href": "/hardware",
+          "fullPageLoad": true,
+          "destination": "/hardware",
+          "title": "CCTV, Computers & Server Infrastructure | SAURIK IT",
+          "pass": true
+        },
+        {
+          "name": "action software",
+          "href": "/software",
+          "fullPageLoad": true,
+          "destination": "/software",
+          "title": "Software Development, AI & Operational Systems | SAURIK IT",
+          "pass": true
+        },
+        {
+          "name": "card hardware",
+          "href": "/hardware",
+          "fullPageLoad": true,
+          "destination": "/hardware",
+          "title": "CCTV, Computers & Server Infrastructure | SAURIK IT",
+          "pass": true
+        },
+        {
+          "name": "card software",
+          "href": "/software",
+          "fullPageLoad": true,
+          "destination": "/software",
+          "title": "Software Development, AI & Operational Systems | SAURIK IT",
+          "pass": true
+        }
+      ],
+      "checks": {
+        "jsDidNotRun": true,
+        "zeroAnimations": true,
+        "identical": true,
+        "toggleNotShown": true,
+        "navOk": true,
+        "cls": "n/a (run 2: observer cannot run)",
+        "heroText": true
+      },
+      "pass": true
+    }
+  ],
+  "ssr": {
+    "bytes": 67642,
+    "h1": "<span class=\"hero-title__intent\"><span class=\"hero-title__hw\">IT infrastructure in Tripura.</span> <span class=\"hero-title__sw\">Software and AI across India.</span></span> <span class=\"hero-title__display\">Infrastructure that runs. Software that thinks.</span>",
+    "introSnippet": "From CCTV, intercom and server installation to custom software and practical AI,",
+    "heroHrefs": [
+      "/fonts/InterVariable-latin.woff2",
+      "/hardware",
+      "/software",
+      "/hardware",
+      "/software"
+    ],
+    "layerInSSR": true,
+    "dataStateInSSR": false,
+    "toggleInSSR": true
+  }
+}

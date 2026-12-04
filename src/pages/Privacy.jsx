@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, ExternalLink, ShieldCheck, UserCheck, Lock, Database, Mail } from 'lucide-react';
 import { COMPANY_INFO } from '../data/companyData';
+import { HOMEPAGE_STORAGE_NOTICE } from '../data/livingSiteContent';
 
 const Privacy = () => {
   const [enabled, setEnabled] = useState(false);
@@ -55,6 +56,8 @@ const Privacy = () => {
             window.siteMetrics?.setConsent(event.target.checked);
             setEnabled(Boolean(window.siteMetrics?.enabled()));
           }} />Allow optional website analytics on this browser</label>
+          {/* FEAT-007 FR-10 (P-20): the homepage's functional browser storage, last in this section (design.md 6.3). */}
+          <p>{HOMEPAGE_STORAGE_NOTICE}</p>
         </section>
 
         {/* Section 1: DPDP Roles */}

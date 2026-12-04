@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SAURIK IT Homepage · Design Review</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #102443;
+      --muted: #425573;
+      --line: #d9e4ed;
+      --blue: #1949ae;
+      --teal: #006b62;
+      font-family: Inter, "Segoe UI", system-ui, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: #fff; }
+    a { color: inherit; }
+    :focus-visible { outline: 3px solid #1949ae; outline-offset: 5px; }
+    .wrap { width: min(100% - 64px, 1240px); margin-inline: auto; }
+    .header { border-bottom: 1px solid #10244315; }
+    .header .wrap {
+      min-height: 76px; display: flex; align-items: center;
+      justify-content: space-between; gap: 20px;
+    }
+    .brand {
+      display: inline-flex; align-items: center; min-height: 44px;
+      gap: 10px; font-size: 18px; font-weight: 800; text-decoration: none;
+    }
+    .brand img { width: 36px; height: 36px; object-fit: contain; }
+    .header nav { display: flex; gap: 24px; font-size: 14px; font-weight: 650; }
+    .header nav a { display: flex; align-items: center; min-height: 44px; text-decoration: none; }
+    .header nav a:hover, .brand:hover { text-decoration: underline; }
+    .opening {
+      background: radial-gradient(ellipse at 85% 15%, #c4d9ff, transparent 57%),
+        radial-gradient(ellipse at 95% 94%, #c6f1e9, transparent 55%), #f8fbff;
+    }
+    .hero {
+      display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
+      align-items: center; column-gap: clamp(28px, 4vw, 70px); padding-block: 90px;
+    }
+    h1, h2, h3, p { margin: 0; }
+    h1 { font-size: clamp(50px, 5.7vw, 86px); line-height: 1.02; letter-spacing: -.065em; }
+    h1 span { color: #1e4780; }
+    .intro p {
+      max-width: 36ch; margin-top: 22px; color: var(--muted);
+      font-size: clamp(17px, 1.55vw, 22px); line-height: 1.55;
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+    .action {
+      display: inline-flex; justify-content: space-between; align-items: center;
+      gap: 10px; min-height: 52px; padding: 12px 15px; border-radius: 10px;
+      color: #fff; font-size: 14px; font-weight: 700; text-decoration: none;
+    }
+    .action:hover { filter: brightness(.91); }
+    .hardware { background: var(--blue); }
+    .software { background: var(--teal); }
+    .arrow { font-size: 18px; line-height: 1; }
+    figure { margin: 0; min-width: 0; }
+    .scene {
+      position: relative; isolation: isolate; height: clamp(340px, 37vw, 455px);
+      overflow: hidden; border-radius: 26px; border: 1px solid #9db7d4;
+      background: linear-gradient(145deg, #edf5ff 2%, #d5e5fb 50%, #dff6ef);
+      box-shadow: 0 26px 60px #203f7924, inset 0 1px #fff;
+    }
+    .scene::before {
+      content: ""; position: absolute; inset: 0; z-index: -1;
+      background-image: radial-gradient(#5879a87a 1px, transparent 1px);
+      background-size: 15px 15px; opacity: .46;
+    }
+    .scene-label {
+      position: absolute; top: 6%; left: 6%;
+      color: #274674; font-size: 13px; font-weight: 750;
+    }
+    .endpoint {
+      position: absolute; display: flex; align-items: center; gap: 8px;
+      padding: 8px 10px; border: 1px solid #9eb5d2; border-radius: 100px;
+      background: #f5faff; color: #29436b; font-size: 12px; font-weight: 700;
+    }
+    .endpoint::before, .route-point::before {
+      content: ""; flex: 0 0 auto; width: 8px; height: 8px;
+      border-radius: 50%; background: #2863c5; box-shadow: 0 0 0 3px #c9defd;
+    }
+    .office { top: 19%; left: 6%; }
+    .field { top: 39%; right: 6%; }
+    .connection {
+      position: absolute; z-index: -1; left: 14%; right: 14%; top: 26%; height: 18%;
+      border-top: 2px solid #4e79c4; border-right: 2px solid #4e79c4;
+      border-radius: 0 24px 0 0;
+    }
+    .connection::after {
+      content: ""; position: absolute; top: -3px; left: 20%; width: 45%; height: 4px;
+      border-radius: 5px; background: linear-gradient(90deg, transparent, #3cb9b9, #fff);
+    }
+    .dashboard {
+      position: absolute; top: 33%; left: 6%; width: 69%;
+      border: 1px solid #b4c8de; border-radius: 17px; padding: clamp(12px, 1.5vw, 22px);
+      background: #fcfdff; box-shadow: 0 14px 28px #203f7922;
+    }
+    .dashboard-title { font-weight: 800; font-size: clamp(14px, 1.6vw, 20px); }
+    .dashboard-subtitle { margin-top: 3px; color: var(--muted); font-size: 12px; }
+    .map {
+      position: relative; display: grid; align-items: center; min-height: 72px;
+      margin-top: 14px; border-radius: 10px; overflow: hidden;
+      background:
+        repeating-linear-gradient(153deg, transparent 0 14px, #fff 14px 16px, transparent 16px 36px),
+        repeating-linear-gradient(32deg, #dfeaf6 0 24px, #fcfdff 24px 27px, #e6f2f2 27px 48px);
+    }
+    .route-point {
+      display: inline-flex; align-items: center; gap: 8px; justify-self: center;
+      padding: 8px 10px; border-radius: 7px; background: #fff;
+      color: #204569; font-size: 12px; font-weight: 750; box-shadow: 0 4px 14px #10244318;
+    }
+    .dashboard-status { margin-top: 10px; color: var(--teal); font-size: 12px; font-weight: 750; }
+    .event {
+      position: absolute; bottom: 7%; right: 4%; width: 44%; padding: 12px 14px;
+      border: 1px solid #9ccbc8; border-radius: 12px; background: #f5fffd;
+      box-shadow: 0 10px 24px #203f7922;
+    }
+    .event strong, .event span { display: block; }
+    .event strong { color: #00584e; font-size: 13px; }
+    .event span { margin-top: 3px; color: var(--muted); font-size: 11px; }
+    figcaption { margin-top: 10px; color: var(--muted); font-size: 12px; }
+    @media (prefers-reduced-motion: no-preference) {
+      .hero-scene .connection::after { animation: signal 1.35s ease-out both; }
+      .hero-scene .event { animation: arrive .46s .55s ease-out both; }
+      .hero-scene .dashboard { animation: arrive .60s 1.2s ease-out both; }
+    }
+    @keyframes signal { from { transform: translateX(-34%); opacity: 0; } to { transform: translateX(62%); opacity: 1; } }
+    @keyframes arrive { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    .story { padding-block: 72px; }
+    .story h2 { max-width: 21ch; font-size: clamp(32px, 4vw, 60px); line-height: 1.06; letter-spacing: -.045em; }
+    .story ol, .frames {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px; margin: 26px 0; padding: 0; list-style: none;
+    }
+    .story li { border-top: 2px solid #b3d6df; padding-top: 16px; }
+    .story h3, .frames h3 { margin-bottom: 6px; font-size: 17px; }
+    .story p, .frames p { color: var(--muted); line-height: 1.55; }
+    .story > a { display: inline-flex; align-items: center; gap: 9px; min-height: 44px; color: var(--blue); font-weight: 700; }
+    .review { padding-block: 44px; border-top: 1px solid var(--line); background: #f6f8fc; }
+    .review h2 { font-size: 26px; letter-spacing: -.03em; }
+    .frames .scene { height: 205px; margin-bottom: 12px; border-radius: 16px; box-shadow: none; }
+    .frames .dashboard { padding: 9px; border-radius: 10px; top: 34%; width: 64%; }
+    .frames .dashboard-title { font-size: 14px; }
+    .frames .map { margin-top: 6px; min-height: 40px; }
+    .frames .route-point { padding: 4px 7px; }
+    .frames .event { padding: 7px; }
+    .frames .scene-label { top: 7%; }
+    @media (max-width: 900px) {
+      .wrap { width: min(100% - 40px, 620px); }
+      .hero { grid-template-columns: 1fr; gap: 30px; padding-block: 58px 32px; }
+      h1 { max-width: 10.5ch; font-size: clamp(45px, 8.5vw, 70px); }
+      .scene { height: clamp(255px, 68vw, 380px); }
+      .story { padding-block: 48px; }
+      .frames { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 520px) {
+      .header .wrap { min-height: 62px; }
+      .header nav a:not(:last-child) { display: none; }
+      .hero { padding-top: 38px; gap: 24px; }
+      .intro p { margin-top: 15px; }
+      .actions { display: grid; grid-template-columns: 1fr; margin-top: 21px; }
+      .action { min-height: 48px; }
+      .story ol { grid-template-columns: 1fr; }
+      .dashboard { top: 33%; width: 74%; }
+      .event { width: 51%; bottom: 5%; padding: 8px 9px; }
+      .field { top: 23%; }
+      .map { min-height: 56px; margin-top: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="wrap">
+      <a class="brand" href="https://www.saurikit.in/"><img src="../../public/logo-mark.png" alt="">SAURIK IT</a>
+      <nav aria-label="Website">
+        <a href="https://www.saurikit.in/hardware">Infrastructure</a>
+        <a href="https://www.saurikit.in/software">Software &amp; AI</a>
+        <a href="https://www.saurikit.in/contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="opening">
+      <div class="hero wrap">
+        <div class="intro">
+          <h1>Build what’s next <span>for your business.</span></h1>
+          <p>Custom software, practical AI, and the IT infrastructure to run it.</p>
+          <div class="actions">
+            <a class="action hardware" href="https://www.saurikit.in/hardware">Explore IT Infrastructure <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="action software" href="https://www.saurikit.in/software">Explore Software &amp; AI <span class="arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <figure>
+          <div class="scene hero-scene" aria-hidden="true">
+            <div class="scene-label">Field operations</div>
+            <div class="connection"></div>
+            <div class="endpoint office">Office</div>
+            <div class="endpoint field">Field team</div>
+            <div class="dashboard">
+              <div class="dashboard-title">Saurik Track</div>
+              <div class="dashboard-subtitle">Visit activity</div>
+              <div class="map"><span class="route-point">Customer site</span></div>
+              <div class="dashboard-status">Visit recorded</div>
+            </div>
+            <div class="event"><strong>Site check-in</strong><span>Field team · 9:41 AM</span></div>
+          </div>
+          <figcaption>Illustrative Saurik Track workflow. A site check-in appears in the office’s visit activity.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="story wrap">
+      <h2>From the field to the office</h2>
+      <ol>
+        <li><h3>Check in at the site</h3><p>The field team records a visit as work begins.</p></li>
+        <li><h3>See the update</h3><p>The office can see the check-in in Saurik Track.</p></li>
+        <li><h3>Review the visit</h3><p>A manager can look back at the recorded activity.</p></li>
+      </ol>
+      <a href="https://www.saurikit.in/track/">Explore Saurik Track <span class="arrow" aria-hidden="true">↗</span></a>
+    </section>
+    <section class="review" id="storyboard">
+      <div class="wrap">
+        <h2>Motion storyboard</h2>
+        <ol class="frames">
+          <li>
+            <div class="scene" aria-hidden="true">
+              <div class="connection"></div><div class="endpoint office">Office</div><div class="endpoint field">Field team</div>
+            </div>
+            <h3>Connect the office and field team</h3><p>A signal travels along the line between them.</p>
+          </li>
+          <li>
+            <div class="scene" aria-hidden="true">
+              <div class="connection"></div><div class="endpoint office">Office</div><div class="endpoint field">Field team</div>
+              <div class="event"><strong>Site check-in</strong><span>Field team · 9:41 AM</span></div>
+            </div>
+            <h3>Show the site check-in</h3><p>The visit card appears beside the field team.</p>
+          </li>
+          <li>
+            <div class="scene" aria-hidden="true">
+              <div class="connection"></div><div class="endpoint office">Office</div><div class="endpoint field">Field team</div>
+              <div class="dashboard">
+                <div class="dashboard-title">Saurik Track</div>
+                <div class="map"><span class="route-point">Customer site</span></div>
+                <div class="dashboard-status">Visit recorded</div>
+              </div>
+              <div class="event"><strong>Site check-in</strong><span>Field team · 9:41 AM</span></div>
+            </div>
+            <h3>Hold on the result</h3><p>The activity appears in Saurik Track and the scene stays still.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

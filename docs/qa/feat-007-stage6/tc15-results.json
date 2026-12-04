@@ -1,0 +1,1833 @@
+{
+  "date": "2026-12-04T15:07:14.793Z",
+  "builds": {
+    "pre": {
+      "origin": "http://127.0.0.1:4291",
+      "dist": "C:\\Users\\soura\\AppData\\Local\\Temp\\saurik-feat007-before\\dist"
+    },
+    "post": {
+      "origin": "http://127.0.0.1:4290",
+      "dist": "C:\\Saurik\\saurik_website\\dist"
+    }
+  },
+  "summary": {
+    "pre": {
+      "lcp": [
+        968,
+        980,
+        948,
+        956,
+        924
+      ],
+      "lcpEl": [
+        "P#null h1:false intro:false Headquartered in Agartala, SAU",
+        "P#null h1:false intro:false Headquartered in Agartala, SAU",
+        "P#null h1:false intro:false Headquartered in Agartala, SAU",
+        "P#null h1:false intro:false Headquartered in Agartala, SAU",
+        "P#null h1:false intro:false Headquartered in Agartala, SAU"
+      ],
+      "medianLcp": 956,
+      "cls": [
+        0.0254,
+        0.0254,
+        0.0254,
+        0.0254,
+        0.0254
+      ],
+      "requests": [
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "bytesBeforeScroll": [
+        503265,
+        503265,
+        503265,
+        503265,
+        503265
+      ],
+      "origins": [
+        "http://127.0.0.1:4291",
+        "https://fonts.googleapis.com",
+        "https://fonts.gstatic.com"
+      ],
+      "routeBytes": [
+        {
+          "path": "/assets/index-CEWjqQuU.js",
+          "raw": 533286,
+          "gzip9": 139689,
+          "brotli11": 115184
+        },
+        {
+          "path": "/assets/index-uVycFBY8.css",
+          "raw": 109788,
+          "gzip9": 17361,
+          "brotli11": 14323
+        },
+        {
+          "path": "/site-metrics.js",
+          "raw": 2894,
+          "gzip9": 1248,
+          "brotli11": 1026
+        }
+      ]
+    },
+    "post": {
+      "lcp": [
+        1324,
+        1368,
+        1420,
+        1324,
+        1296
+      ],
+      "lcpEl": [
+        "SPAN#null h1:true intro:false Infrastructure that runs. Soft",
+        "SPAN#null h1:true intro:false Infrastructure that runs. Soft",
+        "SPAN#null h1:true intro:false Infrastructure that runs. Soft",
+        "SPAN#null h1:true intro:false Infrastructure that runs. Soft",
+        "SPAN#null h1:true intro:false Infrastructure that runs. Soft"
+      ],
+      "medianLcp": 1324,
+      "cls": [
+        0.0008,
+        0.0008,
+        0.0008,
+        0.0008,
+        0.0008
+      ],
+      "requests": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "bytesBeforeScroll": [
+        591804,
+        591804,
+        591804,
+        591804,
+        591804
+      ],
+      "origins": [
+        "http://127.0.0.1:4290",
+        "https://fonts.googleapis.com",
+        "https://fonts.gstatic.com"
+      ],
+      "routeBytes": [
+        {
+          "path": "/assets/index-DMltQR5J.js",
+          "raw": 562701,
+          "gzip9": 151733,
+          "brotli11": 124365
+        },
+        {
+          "path": "/assets/index-DZ1ZG2yO.css",
+          "raw": 147838,
+          "gzip9": 24142,
+          "brotli11": 20068
+        },
+        {
+          "path": "/site-metrics.js",
+          "raw": 2794,
+          "gzip9": 1212,
+          "brotli11": 1001
+        }
+      ]
+    }
+  },
+  "runs": [
+    {
+      "label": "pre",
+      "n": 1,
+      "version": "Chrome/158.0.8127.89",
+      "setup": {
+        "blockedURLs": [],
+        "cacheDisabled": true,
+        "conditions": {
+          "offline": false,
+          "latency": 150,
+          "downloadThroughput": 180000,
+          "uploadThroughput": 180000
+        },
+        "media": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": true,
+        "cpu": 1,
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 2,
+          "mobile": true
+        }
+      },
+      "title": "Software, Field-Team Tools & IT Services in Tripura | SAURIK IT",
+      "loadEventEndMs": 2992,
+      "lcp": {
+        "startTime": 968,
+        "tag": "P",
+        "id": null,
+        "text": "Headquartered in Agartala, SAURIK IT delivers field workforc",
+        "inHero": true,
+        "inH1": false,
+        "heroIntro": false,
+        "size": 64874,
+        "url": null
+      },
+      "lcpCandidates": [
+        {
+          "startTime": 968,
+          "tag": "P",
+          "id": null,
+          "text": "Headquartered in Agartala, SAURIK IT delivers field workforc",
+          "inHero": true,
+          "inH1": false,
+          "heroIntro": false,
+          "size": 64874,
+          "url": null
+        }
+      ],
+      "cls": 0.02541093669279666,
+      "shifts": [
+        {
+          "startTime": 1953.6000001430511,
+          "value": 0.02541093669279666,
+          "hadRecentInput": false,
+          "sources": [
+            "DIV.relative",
+            "SPAN.flex",
+            "SPAN.flex",
+            "SPAN",
+            "svg"
+          ]
+        }
+      ],
+      "requests": [
+        {
+          "id": "0CDDE550798553F2252E552CDE17E683",
+          "url": "http://127.0.0.1:4291/",
+          "type": "Document",
+          "status": 200,
+          "mime": "text/html",
+          "encoding": null,
+          "encodedBytes": 62836,
+          "norm": "/"
+        },
+        {
+          "id": "87868.2",
+          "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "encoding": "gzip",
+          "encodedBytes": 1314,
+          "norm": "fonts.googleapis.com/css2"
+        },
+        {
+          "id": "87868.3",
+          "url": "http://127.0.0.1:4291/site-metrics.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "encoding": "gzip",
+          "encodedBytes": 1566,
+          "norm": "/site-metrics.js"
+        },
+        {
+          "id": "87868.4",
+          "url": "http://127.0.0.1:4291/assets/index-CEWjqQuU.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "encoding": "gzip",
+          "encodedBytes": 140654,
+          "norm": "/assets/index-[hash].js"
+        },
+        {
+          "id": "87868.5",
+          "url": "http://127.0.0.1:4291/assets/index-uVycFBY8.css",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "encoding": "gzip",
+          "encodedBytes": 17884,
+          "norm": "/assets/index-[hash].css"
+        },
+        {
+          "id": "87868.6",
+          "url": "http://127.0.0.1:4291/logo-mark.png",
+          "type": "Image",
+          "status": 200,
+          "mime": "image/png",
+          "encoding": null,
+          "encodedBytes": 197259,
+          "norm": "/logo-mark.png"
+        },
+        {
+          "id": "87868.13",
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "encoding": null,
+          "encodedBytes": 48288,
+          "norm": "fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2"
+        },
+        {
+          "id": "87868.36",
+          "url": "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "encoding": null,
+          "encodedBytes": 32321,
+          "norm": "fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2"
+        },
+        {
+          "id": "87868.44",
+          "url": "http://127.0.0.1:4291/favicon.svg",
+          "type": "Other",
+          "status": 200,
+          "mime": "image/svg+xml",
+          "encoding": null,
+          "encodedBytes": 1143,
+          "norm": "/favicon.svg"
+        }
+      ]
+    },
+    {
+      "label": "post",
+      "n": 1,
+      "version": "Chrome/158.0.8127.89",
+      "setup": {
+        "blockedURLs": [],
+        "cacheDisabled": true,
+        "conditions": {
+          "offline": false,
+          "latency": 150,
+          "downloadThroughput": 180000,
+          "uploadThroughput": 180000
+        },
+        "media": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": true,
+        "cpu": 1,
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 2,
+          "mobile": true
+        }
+      },
+      "title": "IT Infrastructure in Tripura, Software & AI Across India | SAURIK IT",
+      "loadEventEndMs": 3503,
+      "lcp": {
+        "startTime": 1324,
+        "tag": "SPAN",
+        "id": null,
+        "text": "Infrastructure that runs. Software that thinks.",
+        "inHero": true,
+        "inH1": true,
+        "heroIntro": false,
+        "size": 42174,
+        "url": null
+      },
+      "lcpCandidates": [
+        {
+          "startTime": 1324,
+          "tag": "SPAN",
+          "id": null,
+          "text": "Infrastructure that runs. Software that thinks.",
+          "inHero": true,
+          "inH1": true,
+          "heroIntro": false,
+          "size": 42174,
+          "url": null
+        }
+      ],
+      "cls": 0.0007590660813911499,
+      "shifts": [
+        {
+          "startTime": 2238.100000143051,
+          "value": 0.0007590660813911499,
+          "hadRecentInput": false,
+          "sources": [
+            "#text"
+          ]
+        }
+      ],
+      "requests": [
+        {
+          "id": "28BE6AB03531208DF22BC35060529A81",
+          "url": "http://127.0.0.1:4290/",
+          "type": "Document",
+          "status": 200,
+          "mime": "text/html",
+          "encoding": null,
+          "encodedBytes": 67808,
+          "norm": "/"
+        },
+        {
+          "id": "49464.2",
+          "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "encoding": "gzip",
+          "encodedBytes": 1314,
+          "norm": "fonts.googleapis.com/css2"
+        },
+        {
+          "id": "49464.3",
+          "url": "http://127.0.0.1:4290/site-metrics.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "encoding": "gzip",
+          "encodedBytes": 1530,
+          "norm": "/site-metrics.js"
+        },
+        {
+          "id": "49464.4",
+          "url": "http://127.0.0.1:4290/assets/index-DMltQR5J.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "encoding": "gzip",
+          "encodedBytes": 152704,
+          "norm": "/assets/index-[hash].js"
+        },
+        {
+          "id": "49464.5",
+          "url": "http://127.0.0.1:4290/assets/index-DZ1ZG2yO.css",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "encoding": "gzip",
+          "encodedBytes": 24761,
+          "norm": "/assets/index-[hash].css"
+        },
+        {
+          "id": "49464.6",
+          "url": "http://127.0.0.1:4290/logo-mark.png",
+          "type": "Image",
+          "status": 200,
+          "mime": "image/png",
+          "encoding": null,
+          "encodedBytes": 197259,
+          "norm": "/logo-mark.png"
+        },
+        {
+          "id": "49464.7",
+          "url": "http://127.0.0.1:4290/fonts/InterVariable-latin.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "encoding": null,
+          "encodedBytes": 64676,
+          "norm": "/fonts/InterVariable-latin.woff2"
+        },
+        {
+          "id": "49464.14",
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "encoding": null,
+          "encodedBytes": 48288,
+          "norm": "fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2"
+        },
+        {
+          "id": "49464.37",
+          "url": "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "encoding": null,
+          "encodedBytes": 32321,
+          "norm": "fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2"
+        },
+        {
+          "id": "49464.46",
+          "url": "http://127.0.0.1:4290/favicon.svg",
+          "type": "Other",
+          "status": 200,
+          "mime": "image/svg+xml",
+          "encoding": null,
+          "encodedBytes": 1143,
+          "norm": "/favicon.svg"
+        }
+      ]
+    },
+    {
+      "label": "pre",
+      "n": 2,
+      "version": "Chrome/158.0.8127.89",
+      "setup": {
+        "blockedURLs": [],
+        "cacheDisabled": true,
+        "conditions": {
+          "offline": false,
+          "latency": 150,
+          "downloadThroughput": 180000,
+          "uploadThroughput": 180000
+        },
+        "media": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": true,
+        "cpu": 1,
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 2,
+          "mobile": true
+        }
+      },
+      "title": "Software, Field-Team Tools & IT Services in Tripura | SAURIK IT",
+      "loadEventEndMs": 2973,
+      "lcp": {
+        "startTime": 980,
+        "tag": "P",
+        "id": null,
+        "text": "Headquartered in Agartala, SAURIK IT delivers field workforc",
+        "inHero": true,
+        "inH1": false,
+        "heroIntro": false,
+        "size": 64874,
+        "url": null
+      },
+      "lcpCandidates": [
+        {
+          "startTime": 980,
+          "tag": "P",
+          "id": null,
+          "text": "Headquartered in Agartala, SAURIK IT delivers field workforc",
+          "inHero": true,
+          "inH1": false,
+          "heroIntro": false,
+          "size": 64874,
+          "url": null
+        }
+      ],
+      "cls": 0.02541093669279666,
+      "shifts": [
+        {
+          "startTime": 1976,
+          "value": 0.02541093669279666,
+          "hadRecentInput": false,
+          "sources": [
+            "DIV.relative",
+            "SPAN.flex",
+            "SPAN.flex",
+            "SPAN",
+            "svg"
+          ]
+        }
+      ],
+      "requests": [
+        {
+          "id": "176DA3536CF0328CFF080364B3DAFE4B",
+          "url": "http://127.0.0.1:4291/",
+          "type": "Document",
+          "status": 200,
+          "mime": "text/html",
+          "encoding": null,
+          "encodedBytes": 62836,
+          "norm": "/"
+        },
+        {
+          "id": "90120.2",
+          "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "encoding": "gzip",
+          "encodedBytes": 1314,
+          "norm": "fonts.googleapis.com/css2"
+        },
+        {
+          "id": "90120.3",
+          "url": "http://127.0.0.1:4291/site-metrics.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "encoding": "gzip",
+          "encodedBytes": 1566,
+          "norm": "/site-metrics.js"
+        },
+        {
+          "id": "90120.4",
+          "url": "http://127.0.0.1:4291/assets/index-CEWjqQuU.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "encoding": "gzip",
+          "encodedBytes": 140654,
+          "norm": "/assets/index-[hash].js"
+        },
+        {
+          "id": "90120.5",
+          "url": "http://127.0.0.1:4291/assets/index-uVycFBY8.css",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "encoding": "gzip",
+          "encodedBytes": 17884,
+          "norm": "/assets/index-[hash].css"
+        },
+        {
+          "id": "90120.6",
+          "url": "http://127.0.0.1:4291/logo-mark.png",
+          "type": "Image",
+          "status": 200,
+          "mime": "image/png",
+          "encoding": null,
+          "encodedBytes": 197259,
+          "norm": "/logo-mark.png"
+        },
+        {
+          "id": "90120.13",
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "encoding": null,
+          "encodedBytes": 48288,
+          "norm": "fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2"
+        },
+        {
+          "id": "90120.36",
+          "url": "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "encoding": null,
+          "encodedBytes": 32321,
+          "norm": "fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2"
+        },
+        {
+          "id": "90120.44",
+          "url": "http://127.0.0.1:4291/favicon.svg",
+          "type": "Other",
+          "status": 200,
+          "mime": "image/svg+xml",
+          "encoding": null,
+          "encodedBytes": 1143,
+          "norm": "/favicon.svg"
+        }
+      ]
+    },
+    {
+      "label": "post",
+      "n": 2,
+      "version": "Chrome/158.0.8127.89",
+      "setup": {
+        "blockedURLs": [],
+        "cacheDisabled": true,
+        "conditions": {
+          "offline": false,
+          "latency": 150,
+          "downloadThroughput": 180000,
+          "uploadThroughput": 180000
+        },
+        "media": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": true,
+        "cpu": 1,
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 2,
+          "mobile": true
+        }
+      },
+      "title": "IT Infrastructure in Tripura, Software & AI Across India | SAURIK IT",
+      "loadEventEndMs": 3504,
+      "lcp": {
+        "startTime": 1368,
+        "tag": "SPAN",
+        "id": null,
+        "text": "Infrastructure that runs. Software that thinks.",
+        "inHero": true,
+        "inH1": true,
+        "heroIntro": false,
+        "size": 42174,
+        "url": null
+      },
+      "lcpCandidates": [
+        {
+          "startTime": 1368,
+          "tag": "SPAN",
+          "id": null,
+          "text": "Infrastructure that runs. Software that thinks.",
+          "inHero": true,
+          "inH1": true,
+          "heroIntro": false,
+          "size": 42174,
+          "url": null
+        }
+      ],
+      "cls": 0.0007590660813911499,
+      "shifts": [
+        {
+          "startTime": 2258.2000000476837,
+          "value": 0.0007590660813911499,
+          "hadRecentInput": false,
+          "sources": [
+            "#text"
+          ]
+        }
+      ],
+      "requests": [
+        {
+          "id": "735EE49EA514C578683C0113CFDA120C",
+          "url": "http://127.0.0.1:4290/",
+          "type": "Document",
+          "status": 200,
+          "mime": "text/html",
+          "encoding": null,
+          "encodedBytes": 67808,
+          "norm": "/"
+        },
+        {
+          "id": "77804.2",
+          "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "encoding": "gzip",
+          "encodedBytes": 1314,
+          "norm": "fonts.googleapis.com/css2"
+        },
+        {
+          "id": "77804.3",
+          "url": "http://127.0.0.1:4290/site-metrics.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "encoding": "gzip",
+          "encodedBytes": 1530,
+          "norm": "/site-metrics.js"
+        },
+        {
+          "id": "77804.4",
+          "url": "http://127.0.0.1:4290/assets/index-DMltQR5J.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "encoding": "gzip",
+          "encodedBytes": 152704,
+          "norm": "/assets/index-[hash].js"
+        },
+        {
+          "id": "77804.5",
+          "url": "http://127.0.0.1:4290/assets/index-DZ1ZG2yO.css",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "encoding": "gzip",
+          "encodedBytes": 24761,
+          "norm": "/assets/index-[hash].css"
+        },
+        {
+          "id": "77804.6",
+          "url": "http://127.0.0.1:4290/logo-mark.png",
+          "type": "Image",
+          "status": 200,
+          "mime": "image/png",
+          "encoding": null,
+          "encodedBytes": 197259,
+          "norm": "/logo-mark.png"
+        },
+        {
+          "id": "77804.7",
+          "url": "http://127.0.0.1:4290/fonts/InterVariable-latin.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "encoding": null,
+          "encodedBytes": 64676,
+          "norm": "/fonts/InterVariable-latin.woff2"
+        },
+        {
+          "id": "77804.14",
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "encoding": null,
+          "encodedBytes": 48288,
+          "norm": "fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2"
+        },
+        {
+          "id": "77804.37",
+          "url": "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "encoding": null,
+          "encodedBytes": 32321,
+          "norm": "fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2"
+        },
+        {
+          "id": "77804.46",
+          "url": "http://127.0.0.1:4290/favicon.svg",
+          "type": "Other",
+          "status": 200,
+          "mime": "image/svg+xml",
+          "encoding": null,
+          "encodedBytes": 1143,
+          "norm": "/favicon.svg"
+        }
+      ]
+    },
+    {
+      "label": "pre",
+      "n": 3,
+      "version": "Chrome/158.0.8127.89",
+      "setup": {
+        "blockedURLs": [],
+        "cacheDisabled": true,
+        "conditions": {
+          "offline": false,
+          "latency": 150,
+          "downloadThroughput": 180000,
+          "uploadThroughput": 180000
+        },
+        "media": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": true,
+        "cpu": 1,
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 2,
+          "mobile": true
+        }
+      },
+      "title": "Software, Field-Team Tools & IT Services in Tripura | SAURIK IT",
+      "loadEventEndMs": 2979,
+      "lcp": {
+        "startTime": 948,
+        "tag": "P",
+        "id": null,
+        "text": "Headquartered in Agartala, SAURIK IT delivers field workforc",
+        "inHero": true,
+        "inH1": false,
+        "heroIntro": false,
+        "size": 64874,
+        "url": null
+      },
+      "lcpCandidates": [
+        {
+          "startTime": 948,
+          "tag": "P",
+          "id": null,
+          "text": "Headquartered in Agartala, SAURIK IT delivers field workforc",
+          "inHero": true,
+          "inH1": false,
+          "heroIntro": false,
+          "size": 64874,
+          "url": null
+        }
+      ],
+      "cls": 0.02541093669279666,
+      "shifts": [
+        {
+          "startTime": 1952.6000001430511,
+          "value": 0.02541093669279666,
+          "hadRecentInput": false,
+          "sources": [
+            "DIV.relative",
+            "SPAN.flex",
+            "SPAN.flex",
+            "SPAN",
+            "svg"
+          ]
+        }
+      ],
+      "requests": [
+        {
+          "id": "B364334F354F3AE97F98845AA57A19EB",
+          "url": "http://127.0.0.1:4291/",
+          "type": "Document",
+          "status": 200,
+          "mime": "text/html",
+          "encoding": null,
+          "encodedBytes": 62836,
+          "norm": "/"
+        },
+        {
+          "id": "86408.2",
+          "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "encoding": "gzip",
+          "encodedBytes": 1314,
+          "norm": "fonts.googleapis.com/css2"
+        },
+        {
+          "id": "86408.3",
+          "url": "http://127.0.0.1:4291/site-metrics.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "encoding": "gzip",
+          "encodedBytes": 1566,
+          "norm": "/site-metrics.js"
+        },
+        {
+          "id": "86408.4",
+          "url": "http://127.0.0.1:4291/assets/index-CEWjqQuU.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "encoding": "gzip",
+          "encodedBytes": 140654,
+          "norm": "/assets/index-[hash].js"
+        },
+        {
+          "id": "86408.5",
+          "url": "http://127.0.0.1:4291/assets/index-uVycFBY8.css",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "encoding": "gzip",
+          "encodedBytes": 17884,
+          "norm": "/assets/index-[hash].css"
+        },
+        {
+          "id": "86408.6",
+          "url": "http://127.0.0.1:4291/logo-mark.png",
+          "type": "Image",
+          "status": 200,
+          "mime": "image/png",
+          "encoding": null,
+          "encodedBytes": 197259,
+          "norm": "/logo-mark.png"
+        },
+        {
+          "id": "86408.13",
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "encoding": null,
+          "encodedBytes": 48288,
+          "norm": "fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2"
+        },
+        {
+          "id": "86408.36",
+          "url": "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "encoding": null,
+          "encodedBytes": 32321,
+          "norm": "fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2"
+        },
+        {
+          "id": "86408.44",
+          "url": "http://127.0.0.1:4291/favicon.svg",
+          "type": "Other",
+          "status": 200,
+          "mime": "image/svg+xml",
+          "encoding": null,
+          "encodedBytes": 1143,
+          "norm": "/favicon.svg"
+        }
+      ]
+    },
+    {
+      "label": "post",
+      "n": 3,
+      "version": "Chrome/158.0.8127.89",
+      "setup": {
+        "blockedURLs": [],
+        "cacheDisabled": true,
+        "conditions": {
+          "offline": false,
+          "latency": 150,
+          "downloadThroughput": 180000,
+          "uploadThroughput": 180000
+        },
+        "media": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": true,
+        "cpu": 1,
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 2,
+          "mobile": true
+        }
+      },
+      "title": "IT Infrastructure in Tripura, Software & AI Across India | SAURIK IT",
+      "loadEventEndMs": 3502,
+      "lcp": {
+        "startTime": 1420,
+        "tag": "SPAN",
+        "id": null,
+        "text": "Infrastructure that runs. Software that thinks.",
+        "inHero": true,
+        "inH1": true,
+        "heroIntro": false,
+        "size": 42174,
+        "url": null
+      },
+      "lcpCandidates": [
+        {
+          "startTime": 1420,
+          "tag": "SPAN",
+          "id": null,
+          "text": "Infrastructure that runs. Software that thinks.",
+          "inHero": true,
+          "inH1": true,
+          "heroIntro": false,
+          "size": 42174,
+          "url": null
+        }
+      ],
+      "cls": 0.0007590660813911499,
+      "shifts": [
+        {
+          "startTime": 2259,
+          "value": 0.0007590660813911499,
+          "hadRecentInput": false,
+          "sources": [
+            "#text"
+          ]
+        }
+      ],
+      "requests": [
+        {
+          "id": "5A7A4A7B44F5C5B7FCEEC00F36418F2E",
+          "url": "http://127.0.0.1:4290/",
+          "type": "Document",
+          "status": 200,
+          "mime": "text/html",
+          "encoding": null,
+          "encodedBytes": 67808,
+          "norm": "/"
+        },
+        {
+          "id": "79608.2",
+          "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "encoding": "gzip",
+          "encodedBytes": 1314,
+          "norm": "fonts.googleapis.com/css2"
+        },
+        {
+          "id": "79608.3",
+          "url": "http://127.0.0.1:4290/site-metrics.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "encoding": "gzip",
+          "encodedBytes": 1530,
+          "norm": "/site-metrics.js"
+        },
+        {
+          "id": "79608.4",
+          "url": "http://127.0.0.1:4290/assets/index-DMltQR5J.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "encoding": "gzip",
+          "encodedBytes": 152704,
+          "norm": "/assets/index-[hash].js"
+        },
+        {
+          "id": "79608.5",
+          "url": "http://127.0.0.1:4290/assets/index-DZ1ZG2yO.css",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "encoding": "gzip",
+          "encodedBytes": 24761,
+          "norm": "/assets/index-[hash].css"
+        },
+        {
+          "id": "79608.6",
+          "url": "http://127.0.0.1:4290/logo-mark.png",
+          "type": "Image",
+          "status": 200,
+          "mime": "image/png",
+          "encoding": null,
+          "encodedBytes": 197259,
+          "norm": "/logo-mark.png"
+        },
+        {
+          "id": "79608.7",
+          "url": "http://127.0.0.1:4290/fonts/InterVariable-latin.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "encoding": null,
+          "encodedBytes": 64676,
+          "norm": "/fonts/InterVariable-latin.woff2"
+        },
+        {
+          "id": "79608.14",
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "encoding": null,
+          "encodedBytes": 48288,
+          "norm": "fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2"
+        },
+        {
+          "id": "79608.37",
+          "url": "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "encoding": null,
+          "encodedBytes": 32321,
+          "norm": "fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2"
+        },
+        {
+          "id": "79608.46",
+          "url": "http://127.0.0.1:4290/favicon.svg",
+          "type": "Other",
+          "status": 200,
+          "mime": "image/svg+xml",
+          "encoding": null,
+          "encodedBytes": 1143,
+          "norm": "/favicon.svg"
+        }
+      ]
+    },
+    {
+      "label": "pre",
+      "n": 4,
+      "version": "Chrome/158.0.8127.89",
+      "setup": {
+        "blockedURLs": [],
+        "cacheDisabled": true,
+        "conditions": {
+          "offline": false,
+          "latency": 150,
+          "downloadThroughput": 180000,
+          "uploadThroughput": 180000
+        },
+        "media": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": true,
+        "cpu": 1,
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 2,
+          "mobile": true
+        }
+      },
+      "title": "Software, Field-Team Tools & IT Services in Tripura | SAURIK IT",
+      "loadEventEndMs": 2971,
+      "lcp": {
+        "startTime": 956,
+        "tag": "P",
+        "id": null,
+        "text": "Headquartered in Agartala, SAURIK IT delivers field workforc",
+        "inHero": true,
+        "inH1": false,
+        "heroIntro": false,
+        "size": 64874,
+        "url": null
+      },
+      "lcpCandidates": [
+        {
+          "startTime": 956,
+          "tag": "P",
+          "id": null,
+          "text": "Headquartered in Agartala, SAURIK IT delivers field workforc",
+          "inHero": true,
+          "inH1": false,
+          "heroIntro": false,
+          "size": 64874,
+          "url": null
+        }
+      ],
+      "cls": 0.02541093669279666,
+      "shifts": [
+        {
+          "startTime": 1982.8000001907349,
+          "value": 0.02541093669279666,
+          "hadRecentInput": false,
+          "sources": [
+            "DIV.relative",
+            "SPAN.flex",
+            "SPAN.flex",
+            "SPAN",
+            "svg"
+          ]
+        }
+      ],
+      "requests": [
+        {
+          "id": "8289CDE314819F48BDFB844C679A3883",
+          "url": "http://127.0.0.1:4291/",
+          "type": "Document",
+          "status": 200,
+          "mime": "text/html",
+          "encoding": null,
+          "encodedBytes": 62836,
+          "norm": "/"
+        },
+        {
+          "id": "87800.2",
+          "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "encoding": "gzip",
+          "encodedBytes": 1314,
+          "norm": "fonts.googleapis.com/css2"
+        },
+        {
+          "id": "87800.3",
+          "url": "http://127.0.0.1:4291/site-metrics.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "encoding": "gzip",
+          "encodedBytes": 1566,
+          "norm": "/site-metrics.js"
+        },
+        {
+          "id": "87800.4",
+          "url": "http://127.0.0.1:4291/assets/index-CEWjqQuU.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "encoding": "gzip",
+          "encodedBytes": 140654,
+          "norm": "/assets/index-[hash].js"
+        },
+        {
+          "id": "87800.5",
+          "url": "http://127.0.0.1:4291/assets/index-uVycFBY8.css",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "encoding": "gzip",
+          "encodedBytes": 17884,
+          "norm": "/assets/index-[hash].css"
+        },
+        {
+          "id": "87800.6",
+          "url": "http://127.0.0.1:4291/logo-mark.png",
+          "type": "Image",
+          "status": 200,
+          "mime": "image/png",
+          "encoding": null,
+          "encodedBytes": 197259,
+          "norm": "/logo-mark.png"
+        },
+        {
+          "id": "87800.13",
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "encoding": null,
+          "encodedBytes": 48288,
+          "norm": "fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2"
+        },
+        {
+          "id": "87800.36",
+          "url": "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "encoding": null,
+          "encodedBytes": 32321,
+          "norm": "fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2"
+        },
+        {
+          "id": "87800.44",
+          "url": "http://127.0.0.1:4291/favicon.svg",
+          "type": "Other",
+          "status": 200,
+          "mime": "image/svg+xml",
+          "encoding": null,
+          "encodedBytes": 1143,
+          "norm": "/favicon.svg"
+        }
+      ]
+    },
+    {
+      "label": "post",
+      "n": 4,
+      "version": "Chrome/158.0.8127.89",
+      "setup": {
+        "blockedURLs": [],
+        "cacheDisabled": true,
+        "conditions": {
+          "offline": false,
+          "latency": 150,
+          "downloadThroughput": 180000,
+          "uploadThroughput": 180000
+        },
+        "media": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": true,
+        "cpu": 1,
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 2,
+          "mobile": true
+        }
+      },
+      "title": "IT Infrastructure in Tripura, Software & AI Across India | SAURIK IT",
+      "loadEventEndMs": 3483,
+      "lcp": {
+        "startTime": 1324,
+        "tag": "SPAN",
+        "id": null,
+        "text": "Infrastructure that runs. Software that thinks.",
+        "inHero": true,
+        "inH1": true,
+        "heroIntro": false,
+        "size": 42174,
+        "url": null
+      },
+      "lcpCandidates": [
+        {
+          "startTime": 1324,
+          "tag": "SPAN",
+          "id": null,
+          "text": "Infrastructure that runs. Software that thinks.",
+          "inHero": true,
+          "inH1": true,
+          "heroIntro": false,
+          "size": 42174,
+          "url": null
+        }
+      ],
+      "cls": 0.0007590660813911499,
+      "shifts": [
+        {
+          "startTime": 2217.9000000953674,
+          "value": 0.0007590660813911499,
+          "hadRecentInput": false,
+          "sources": [
+            "#text"
+          ]
+        }
+      ],
+      "requests": [
+        {
+          "id": "2725CF1E219A5EBD17E2F27C765174B6",
+          "url": "http://127.0.0.1:4290/",
+          "type": "Document",
+          "status": 200,
+          "mime": "text/html",
+          "encoding": null,
+          "encodedBytes": 67808,
+          "norm": "/"
+        },
+        {
+          "id": "86372.2",
+          "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "encoding": "gzip",
+          "encodedBytes": 1314,
+          "norm": "fonts.googleapis.com/css2"
+        },
+        {
+          "id": "86372.3",
+          "url": "http://127.0.0.1:4290/site-metrics.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "encoding": "gzip",
+          "encodedBytes": 1530,
+          "norm": "/site-metrics.js"
+        },
+        {
+          "id": "86372.4",
+          "url": "http://127.0.0.1:4290/assets/index-DMltQR5J.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "encoding": "gzip",
+          "encodedBytes": 152704,
+          "norm": "/assets/index-[hash].js"
+        },
+        {
+          "id": "86372.5",
+          "url": "http://127.0.0.1:4290/assets/index-DZ1ZG2yO.css",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "encoding": "gzip",
+          "encodedBytes": 24761,
+          "norm": "/assets/index-[hash].css"
+        },
+        {
+          "id": "86372.6",
+          "url": "http://127.0.0.1:4290/logo-mark.png",
+          "type": "Image",
+          "status": 200,
+          "mime": "image/png",
+          "encoding": null,
+          "encodedBytes": 197259,
+          "norm": "/logo-mark.png"
+        },
+        {
+          "id": "86372.7",
+          "url": "http://127.0.0.1:4290/fonts/InterVariable-latin.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "encoding": null,
+          "encodedBytes": 64676,
+          "norm": "/fonts/InterVariable-latin.woff2"
+        },
+        {
+          "id": "86372.14",
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "encoding": null,
+          "encodedBytes": 48288,
+          "norm": "fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2"
+        },
+        {
+          "id": "86372.37",
+          "url": "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "encoding": null,
+          "encodedBytes": 32321,
+          "norm": "fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2"
+        },
+        {
+          "id": "86372.46",
+          "url": "http://127.0.0.1:4290/favicon.svg",
+          "type": "Other",
+          "status": 200,
+          "mime": "image/svg+xml",
+          "encoding": null,
+          "encodedBytes": 1143,
+          "norm": "/favicon.svg"
+        }
+      ]
+    },
+    {
+      "label": "pre",
+      "n": 5,
+      "version": "Chrome/158.0.8127.89",
+      "setup": {
+        "blockedURLs": [],
+        "cacheDisabled": true,
+        "conditions": {
+          "offline": false,
+          "latency": 150,
+          "downloadThroughput": 180000,
+          "uploadThroughput": 180000
+        },
+        "media": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": true,
+        "cpu": 1,
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 2,
+          "mobile": true
+        }
+      },
+      "title": "Software, Field-Team Tools & IT Services in Tripura | SAURIK IT",
+      "loadEventEndMs": 2984,
+      "lcp": {
+        "startTime": 924,
+        "tag": "P",
+        "id": null,
+        "text": "Headquartered in Agartala, SAURIK IT delivers field workforc",
+        "inHero": true,
+        "inH1": false,
+        "heroIntro": false,
+        "size": 64874,
+        "url": null
+      },
+      "lcpCandidates": [
+        {
+          "startTime": 924,
+          "tag": "P",
+          "id": null,
+          "text": "Headquartered in Agartala, SAURIK IT delivers field workforc",
+          "inHero": true,
+          "inH1": false,
+          "heroIntro": false,
+          "size": 64874,
+          "url": null
+        }
+      ],
+      "cls": 0.02541093669279666,
+      "shifts": [
+        {
+          "startTime": 1971.7999999523163,
+          "value": 0.02541093669279666,
+          "hadRecentInput": false,
+          "sources": [
+            "DIV.relative",
+            "SPAN.flex",
+            "SPAN.flex",
+            "SPAN",
+            "svg"
+          ]
+        }
+      ],
+      "requests": [
+        {
+          "id": "5C358B862066B9F1754B2A40F812ACB7",
+          "url": "http://127.0.0.1:4291/",
+          "type": "Document",
+          "status": 200,
+          "mime": "text/html",
+          "encoding": null,
+          "encodedBytes": 62836,
+          "norm": "/"
+        },
+        {
+          "id": "66856.2",
+          "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "encoding": "gzip",
+          "encodedBytes": 1314,
+          "norm": "fonts.googleapis.com/css2"
+        },
+        {
+          "id": "66856.3",
+          "url": "http://127.0.0.1:4291/site-metrics.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "encoding": "gzip",
+          "encodedBytes": 1566,
+          "norm": "/site-metrics.js"
+        },
+        {
+          "id": "66856.4",
+          "url": "http://127.0.0.1:4291/assets/index-CEWjqQuU.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "encoding": "gzip",
+          "encodedBytes": 140654,
+          "norm": "/assets/index-[hash].js"
+        },
+        {
+          "id": "66856.5",
+          "url": "http://127.0.0.1:4291/assets/index-uVycFBY8.css",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "encoding": "gzip",
+          "encodedBytes": 17884,
+          "norm": "/assets/index-[hash].css"
+        },
+        {
+          "id": "66856.6",
+          "url": "http://127.0.0.1:4291/logo-mark.png",
+          "type": "Image",
+          "status": 200,
+          "mime": "image/png",
+          "encoding": null,
+          "encodedBytes": 197259,
+          "norm": "/logo-mark.png"
+        },
+        {
+          "id": "66856.13",
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "encoding": null,
+          "encodedBytes": 48288,
+          "norm": "fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2"
+        },
+        {
+          "id": "66856.36",
+          "url": "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "encoding": null,
+          "encodedBytes": 32321,
+          "norm": "fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2"
+        },
+        {
+          "id": "66856.44",
+          "url": "http://127.0.0.1:4291/favicon.svg",
+          "type": "Other",
+          "status": 200,
+          "mime": "image/svg+xml",
+          "encoding": null,
+          "encodedBytes": 1143,
+          "norm": "/favicon.svg"
+        }
+      ]
+    },
+    {
+      "label": "post",
+      "n": 5,
+      "version": "Chrome/158.0.8127.89",
+      "setup": {
+        "blockedURLs": [],
+        "cacheDisabled": true,
+        "conditions": {
+          "offline": false,
+          "latency": 150,
+          "downloadThroughput": 180000,
+          "uploadThroughput": 180000
+        },
+        "media": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": true,
+        "cpu": 1,
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 2,
+          "mobile": true
+        }
+      },
+      "title": "IT Infrastructure in Tripura, Software & AI Across India | SAURIK IT",
+      "loadEventEndMs": 3483,
+      "lcp": {
+        "startTime": 1296,
+        "tag": "SPAN",
+        "id": null,
+        "text": "Infrastructure that runs. Software that thinks.",
+        "inHero": true,
+        "inH1": true,
+        "heroIntro": false,
+        "size": 42174,
+        "url": null
+      },
+      "lcpCandidates": [
+        {
+          "startTime": 1296,
+          "tag": "SPAN",
+          "id": null,
+          "text": "Infrastructure that runs. Software that thinks.",
+          "inHero": true,
+          "inH1": true,
+          "heroIntro": false,
+          "size": 42174,
+          "url": null
+        }
+      ],
+      "cls": 0.0007590660813911499,
+      "shifts": [
+        {
+          "startTime": 2249.4000000953674,
+          "value": 0.0007590660813911499,
+          "hadRecentInput": false,
+          "sources": [
+            "#text"
+          ]
+        }
+      ],
+      "requests": [
+        {
+          "id": "6417C46A7B9BBA8C1C946671AA29D841",
+          "url": "http://127.0.0.1:4290/",
+          "type": "Document",
+          "status": 200,
+          "mime": "text/html",
+          "encoding": null,
+          "encodedBytes": 67808,
+          "norm": "/"
+        },
+        {
+          "id": "42900.2",
+          "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "encoding": "gzip",
+          "encodedBytes": 1314,
+          "norm": "fonts.googleapis.com/css2"
+        },
+        {
+          "id": "42900.3",
+          "url": "http://127.0.0.1:4290/site-metrics.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "encoding": "gzip",
+          "encodedBytes": 1530,
+          "norm": "/site-metrics.js"
+        },
+        {
+          "id": "42900.4",
+          "url": "http://127.0.0.1:4290/assets/index-DMltQR5J.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "encoding": "gzip",
+          "encodedBytes": 152704,
+          "norm": "/assets/index-[hash].js"
+        },
+        {
+          "id": "42900.5",
+          "url": "http://127.0.0.1:4290/assets/index-DZ1ZG2yO.css",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "encoding": "gzip",
+          "encodedBytes": 24761,
+          "norm": "/assets/index-[hash].css"
+        },
+        {
+          "id": "42900.6",
+          "url": "http://127.0.0.1:4290/logo-mark.png",
+          "type": "Image",
+          "status": 200,
+          "mime": "image/png",
+          "encoding": null,
+          "encodedBytes": 197259,
+          "norm": "/logo-mark.png"
+        },
+        {
+          "id": "42900.7",
+          "url": "http://127.0.0.1:4290/fonts/InterVariable-latin.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "encoding": null,
+          "encodedBytes": 64676,
+          "norm": "/fonts/InterVariable-latin.woff2"
+        },
+        {
+          "id": "42900.14",
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "encoding": null,
+          "encodedBytes": 48288,
+          "norm": "fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2"
+        },
+        {
+          "id": "42900.37",
+          "url": "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "encoding": null,
+          "encodedBytes": 32321,
+          "norm": "fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2"
+        },
+        {
+          "id": "42900.46",
+          "url": "http://127.0.0.1:4290/favicon.svg",
+          "type": "Other",
+          "status": 200,
+          "mime": "image/svg+xml",
+          "encoding": null,
+          "encodedBytes": 1143,
+          "norm": "/favicon.svg"
+        }
+      ]
+    }
+  ]
+}

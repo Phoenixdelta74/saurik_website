@@ -1,3 +1,5 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import { defineConfig, loadEnv } from 'vite';
 import react from '@vitejs/plugin-react';
 
@@ -88,11 +90,49 @@ function apiDevPlugin(env) {
   };
 }
 
+// FEAT-007 (ADR-008, PR-2.4): `vite preview` only. Mirrors Vercel cleanUrls with no SPA catch-all, so local checks
+// see production-like HTML: an extensionless HTML request gets dist/<path>/index.html (200) when that file exists,
+// otherwise dist/404.html with status 404. Changes nothing in dist/ and nothing in the `vite` dev server.
+function previewCleanUrls() {
+  return {
+    name: 'preview-clean-urls',
+    configurePreviewServer(server) {
+      const outDir = path.resolve(server.config.root, server.config.build.outDir);
+      server.middlewares.use((req, res, next) => {
+        if (req.method !== 'GET' && req.method !== 'HEAD') return next();
+        let pathname;
+        try {
+          pathname = decodeURIComponent((req.url || '/').split(/[?#]/)[0]);
+        } catch {
+          return next();
+        }
+        if (pathname.startsWith('/api/')) return next();
+        const extension = path.posix.extname(pathname);
+        if (extension && extension !== '.html') return next();
+        if (!extension && !(req.headers.accept || '').includes('text/html')) return next();
+        // A missing *.html file is a 404 too (Vercel has no SPA fallback); an existing one is served by Vite as usual.
+        const routePath = pathname.replace(/\/+$/, '');
+        const candidate = extension
+          ? path.resolve(outDir, `.${routePath}`)
+          : path.resolve(outDir, `.${routePath}`, 'index.html');
+        // Never serve outside dist/ (path traversal guard).
+        const found = candidate.startsWith(outDir + path.sep) && fs.existsSync(candidate);
+        if (found && extension) return next();
+        const file = found ? candidate : path.join(outDir, '404.html');
+        if (!fs.existsSync(file)) return next();
+        res.statusCode = found ? 200 : 404;
+        res.setHeader('Content-Type', 'text/html; charset=utf-8');
+        res.end(req.method === 'HEAD' ? undefined : fs.readFileSync(file));
+      });
+    },
+  };
+}
+
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), '');
 
   return {
-    plugins: [react(), apiDevPlugin(env)],
+    plugins: [react(), apiDevPlugin(env), previewCleanUrls()],
     server: {
       port: 3000,
       open: false,

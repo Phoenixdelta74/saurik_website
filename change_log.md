@@ -4,9 +4,78 @@ All notable changes to the SAURIK IT Private Limited website codebase will be do
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] - 2026-12-04
+
+### Fixed
+
+- **FEAT-007 DEF-007-01:** Both hardware audience descriptions now name Tripura in the same sentence as on-site work.
+
+### Changed
+
+- **Homepage audience artwork:** The three “Who we work with” cards use the owner's selected generated illustrations, with an example-interface caption and fictional-illustration disclosure. Mobile displays each scene at its landscape aspect ratio.
+- **FEAT-007 DEF-007-02:** The homepage header and footer use a 13.1 KB logo derivative. The reduction in transfer size is verified. The mobile LCP release budget remains open.
+
+## [Unreleased] - 2026-11-29
+
+### Fixed
+- **FEAT-006 Amendment V1, DEF-V1-01 (`/homepage-preview` only):** A poster that fails to load is now concealed, so the closing band shows the overlay only, with no broken-image icon or 1 px frame. The check also runs on mount, because the error can fire before hydration. With JavaScript off, a blocked poster still shows the browser's icon; this residual is noted for the planner.
+- **FEAT-006 Amendment V1, DEF-V1-02:** A network failure on the WebM source alone now falls through to the MP4 instead of removing the video. React was passing the `<source>` error to the video's `onError`. The video now fails only on its own MEDIA_ERR, or when the last playable `<source>` fails. New pure helpers `isOwnMediaError`, `laterSourceRemains` and `posterBroken` in `closingVideoPolicy.js` are covered by `verifyClosingVideo`.
+- Verified: `npm.cmd test` and `npm.cmd run build` exit 0 with the flag off (17 routes) and on (18). The flag-off `dist/` is byte-identical to the V0 baseline (`diff -r`). Flag-on gzip growth over the first V1 build is about +370 B (JS +294, `preview.css` +73, HTML +1). Designer and QA retests are pending.
+
+### Added
+- **FEAT-006 Amendment V1, S-6 background video (`/homepage-preview` only):** A muted, looping, decorative video plays behind the closing band. It is loaded after hydration only near S-6, at 768 px and wider, and never under reduced motion, forced colours or Save-Data. Narrower viewports and JavaScript-off visitors get a lazy poster under the same overlay. A pause control (D-44 "Pause background video", `aria-pressed`) stores `closing-band-video = "paused"`. A paused `living-background` also starts the video paused. New modules: `ClosingBandVideo.jsx`, `useClosingVideo.js`, `closingVideoPolicy.js`. The video and poster are registered as `VID-01`/`VID-02` (AI-generated, Google Gemini; account terms not yet confirmed). `test/verify_homepage_preview.cjs` gains a `// FEAT-006 V1` section and rescoped base checks.
+- **FEAT-006 Amendment V1:** The flag-on prerender copies the four web files (WebM 1,541,767 B, MP4 1,582,885 B, WebP 13,848 B, JPEG 24,257 B) into `dist/homepage-preview/`. Their SHA-256 values are pinned in the test.
+
+### Verified
+- **FEAT-006 Amendment V1:** `npm.cmd run build` and `npm.cmd test` exit 0 with the flag off (17 routes) and on (18). The flag-off `dist/` is byte-identical to the pre-V1 baseline (`diff -r`), with no `closing-band` file or string. With the flag on, `<main>` changed only in the two preview HTML files.
+  - Flag-on gzip growth: JS +2,178 B, `preview.css` +666 B, preview HTML +140 B.
+  - A developer smoke run in headless Chrome passed at 768, 1024, 1440, 390 and 360 px, plus reduced motion and four failure paths (`docs/homepage-lower/task.md` T-V1-16).
+  - Awaiting the design check (stage 5), QA (stage 6) and Gate C. The owner's confirmation of the generator account terms is a Gate C precondition for any public rollout (GV-4).
+
+## [Unreleased] - 2026-11-26
+
+### Added
+- **FEAT-006, homepage lower-section story (`/homepage-preview` only):** The preview no longer reuses the `/` sections below the opening. A new `HomepageLower` component renders six sections in the preview root: who we work with, service paths, how we work, illustrative example, about, and closing. Supporting changes:
+  - All copy comes from the new `src/data/homepageLowerContent.js`, which also holds the image register for six designer-drawn inline SVG illustrations (`HomepageLowerIllustrations.jsx`).
+  - New fact exports `COMPANY_LOCATION` and `SOFTWARE_DELIVERY` in `companyData.js`. Only the new module uses them.
+  - A one-time, transform-only scroll-in rise per section (`useSectionRise`, `sectionRisePolicy.js`) uses Web Animations and has no start state in HTML or CSS (ADR-007).
+  - `test/verify_homepage_preview.cjs` is extended.
+
+### Removed
+- **FEAT-006:** Removed the HA-02/HA-03 preview card images, `SERVICE_IMAGES`, and the `homepage-preview-media` WebP copy step in `prerender.js` (Gate B G-6).
+
+### Verified
+- **FEAT-006:** `npm.cmd run build` and `npm.cmd test` pass with the flag off (17 routes) and on (plus `/homepage-preview`). `<main>` hashes for `/` and every default route equal the pre-change baseline in both modes. Only the two preview HTML files changed.
+  - The flag-off JS bundle is 533,286 bytes against a 533,315-byte baseline and contains no FEAT-006 code.
+  - Flag-on gzip transfer grew by about 12.2 KB.
+  - Awaiting the design check, QA and Gate C.
+
+## [Unreleased] - 2026-11-25
+
+### Changed
+- **FEAT-003 Amendment A1, company-first preview (`/homepage-preview` only):** Replaced the Saurik Track hero scene and field-visit story with the approved company copy: new H1, supporting copy and action labels, two linked division cards (IT Infrastructure, Software & AI) with a three-item strip, and a "Why businesses choose SAURIK IT" section. All copy lives in the new `src/data/homepagePreviewContent.js`, built from new owner-confirmed fact exports (`SUPPORT_COMMITMENT`, `ON_SITE_SUPPORT`, `HARDWARE_CONFIRMED_OFFERINGS`). Extended `test/verify_homepage_preview.cjs`. `/` and every other route keep the same `<main>` HTML in both build modes; the flag-off entry bundle was renamed by a module-order change and contains no A1 code. Awaiting design check, QA, and Gate C.
+
+### Fixed
+- **FEAT-003 A1 DEF-09 (`/homepage-preview` only):** The division-card settle animation now uses `animation-fill-mode: backwards` instead of `both`, so its finished transform no longer overrides the pressed `translateY(1px)`. The settle still runs once, transform only. `test/verify_homepage_preview.cjs` checks the fill mode. Flag-off `<main>` hashes for `/` and `/hardware` are unchanged. Awaiting the designer's recheck.
+
+## [Unreleased] - 2026-11-24
+
+### Added
+- **Design system proposal (draft, not binding) — `docs/design/design-system-proposal.md`:** Another agent session drafted a site-wide design system (Inter Variable typography, colour and surface tokens, 4-phase uplift roadmap) from the Stripe/Superlist references and the FEAT-003 preview. On 2026-11-24 the owner downgraded it from "binding" to a draft input for the future FEAT-004 spec: it was moved out of `agent-memory/`, annotated with known issues, the related lessons were set to Proposed, and its wording-only test (`verify_design_constitution.cjs`) was archived to `archive/design-constitution/` and removed from `npm test`.
+
+### Changed
+- **Governance & Instruction Synchronization (`AGENTS.md`):**
+  - **Full Parity with `CLAUDE.md`:** Synchronized `AGENTS.md` with explicit human stakeholder approval under the Human Gatekeeper Rule.
+  - **Feature Delivery Pipeline Codification:** Embedded the owner-defined 6-stage lifecycle table (`Spec` → `Gate A` → `Technical Solution` → `Gate B` → `Test Cases` → `Build` → `Design Check` → `Verification` → `Gate C`) and single `task.md` checklist rule.
+  - **Route & Build Inventory:** Added build-gated preview route `/homepage-preview`, clean-URL `.html` alias architecture, and preview build command (`$env:HOMEPAGE_PREVIEW = 'true'; npm.cmd run build`).
+  - **Pre-Release Testing Gate Update:** Formally mandated all 14 automated test suites (13 scripted verification suites `test/verify_*.cjs` + `node --test test/visitor-assistant.test.js`) and 17 pre-rendered static routes.
+  - **Responsive & Callback Invariants:** Added the Header desktop navigation boundary rule (`xl` $\ge 1280$px) and the `CallbackForm.jsx` → `api/callback.js` → Supabase callback intake architecture.
+
 ## [Unreleased] - 2026-11-13
 
 ### Added
+- **FEAT-003 homepage preview:** Added a build-gated, statically rendered review route with refined typography, one-time Saurik Track motion, and a responsive pair of illustrative service-card images. Added regression checks for original and preview output, image delivery, and analytics isolation.
+- Added four project-scoped Codex agents that use the shared roles and skills in .agents/skills/.
 - Added FastAPI handler authentication integration coverage and warmup failure and throttling checks. Modal logs on 2026-11-17 report an L4 GPU capacity wait; live synthesis remains unverified.
 
 ### Fixed
@@ -649,3 +718,16 @@ When committing changes, prepend an entry under `## [Unreleased]` or a new versi
 - Added context-specific welcomes, direct public FAQ answers, a voluntary phone or email follow-up form and a private database schema.
 - Added opt-in page and action measurement, including standalone product pages, with controls on the privacy page.
 - Changed the assistant prompt to ask follow-up questions when they help the visitor resolve an enquiry.
+
+## Homepage preview
+
+- Restored the original homepage and archived the corporate preview.
+- Fixed horizontal overflow in the shared navigation at tablet and narrow desktop widths.
+
+## 2026-11-25 — FEAT-005 local preview
+
+### Added
+- Added a preview-only pausable ambient hero background and an assistant question prompt with functional local preferences.
+
+### Changed
+- Extended homepage-preview checks for the fixed question copy, policy boundaries, static markup and flag isolation. Production promotion remains subject to the owner decision and QA.

@@ -1,0 +1,41 @@
+[
+  {
+    "width": 360,
+    "browser": "Chrome/158.0.8127.89",
+    "focusedAfterLoad": "MAIN#main-content.flex-grow focus:outline-none",
+    "startFrom": "Skip to content",
+    "tabPressesFromFirstFocusable": 7,
+    "seq": [
+      "Skip to content",
+      "SAURIK IT Private Limited Home",
+      "Open navigation menu",
+      "IT Infrastructure & Support",
+      "Software & AI",
+      "IT Infrastructure: CCTV and intercom, se",
+      "Software & AI: Custom apps, automation a",
+      "Pause background animation"
+    ]
+  },
+  {
+    "width": 1440,
+    "browser": "Chrome/158.0.8127.89",
+    "focusedAfterLoad": "MAIN#main-content.flex-grow focus:outline-none",
+    "startFrom": "Skip to content",
+    "tabPressesFromFirstFocusable": 12,
+    "seq": [
+      "Skip to content",
+      "SAURIK IT Private Limited Home",
+      "Products",
+      "Services",
+      "Software & IT",
+      "Hardware & IT Support",
+      "About",
+      "Discuss your requirement",
+      "IT Infrastructure & Support",
+      "Software & AI",
+      "IT Infrastructure: CCTV and intercom, se",
+      "Software & AI: Custom apps, automation a",
+      "Pause background animation"
+    ]
+  }
+]

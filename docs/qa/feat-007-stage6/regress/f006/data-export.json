@@ -1,0 +1,592 @@
+{
+  "SOFTWARE_CAPABILITIES": [
+    {
+      "id": "data-analytics",
+      "title": "Data Analytics as a Service",
+      "subtitle": "Data review, predictive modelling, forecasting, and reporting"
+    },
+    {
+      "id": "generative-ai",
+      "title": "Generative AI Systems",
+      "subtitle": "Knowledge assistance and content workflows with review controls"
+    },
+    {
+      "id": "agentic-ai",
+      "title": "Agentic AI & Workflow Automation",
+      "subtitle": "Multi-step workflows with scoped permissions and human review"
+    },
+    {
+      "id": "custom-apps",
+      "title": "Custom Web Applications",
+      "subtitle": "Operational portals, internal tools, and customer-facing workflows"
+    },
+    {
+      "id": "web-design",
+      "title": "Website Design & Support",
+      "subtitle": "Business websites with an agreed launch and support scope"
+    },
+    {
+      "id": "mobile-apps",
+      "title": "Mobile App Development",
+      "subtitle": "Mobile experiences with an agreed platform and release scope"
+    }
+  ],
+  "DELIVERY_PROCESS": [
+    {
+      "step": "01",
+      "name": "Understand",
+      "summary": "Requirement review",
+      "description": "Review the workflow, users, information, equipment, or site context relevant to the enquiry.",
+      "output": "A requirement summary for the customer to review."
+    },
+    {
+      "step": "02",
+      "name": "Plan",
+      "summary": "Proposed scope",
+      "description": "Define the proposed solution, responsibilities, assumptions, commercial terms, and delivery stages.",
+      "output": "A proposal or quotation with scope-specific terms."
+    },
+    {
+      "step": "03",
+      "name": "Deliver",
+      "summary": "Implementation",
+      "description": "Carry out the software work, configuration, supply, installation, or service included in the accepted scope.",
+      "output": "The agreed implementation and its verification evidence."
+    },
+    {
+      "step": "04",
+      "name": "Support",
+      "summary": "Handover and next steps",
+      "description": "Complete the agreed handover and identify any maintenance or support arrangements included in the engagement.",
+      "output": "The handover items and support terms stated in the agreement."
+    }
+  ],
+  "companyName": "SAURIK IT Private Limited",
+  "COMPANY_LOCATION": {
+    "city": "Agartala",
+    "region": "Tripura",
+    "label": "Agartala, Tripura",
+    "source": "FEAT-006 Q9a"
+  },
+  "SOFTWARE_DELIVERY": {
+    "mode": "remote",
+    "markets": [
+      "India",
+      "worldwide"
+    ],
+    "source": "FEAT-006 Q9"
+  },
+  "lowerExports": [
+    "CLOSING_VIDEO_ENABLED",
+    "CLOSING_VIDEO_REGISTER_ENTRIES",
+    "HOMEPAGE_LOWER_ABOUT",
+    "HOMEPAGE_LOWER_AUDIENCE",
+    "HOMEPAGE_LOWER_BRAND",
+    "HOMEPAGE_LOWER_CLOSING",
+    "HOMEPAGE_LOWER_CLOSING_VIDEO",
+    "HOMEPAGE_LOWER_CONTACT_TOPICS",
+    "HOMEPAGE_LOWER_EXAMPLE",
+    "HOMEPAGE_LOWER_IMAGE_REGISTER",
+    "HOMEPAGE_LOWER_PROCESS",
+    "HOMEPAGE_LOWER_SECTIONS",
+    "HOMEPAGE_LOWER_SERVICES",
+    "hasClosingVideo"
+  ],
+  "register": [
+    {
+      "type": "B",
+      "source": "Original artwork, inline SVG in src/components/HomepageLowerIllustrations.jsx",
+      "author": "SAURIK IT (designer agent draft, FEAT-006)",
+      "licence": "Original, SAURIK IT",
+      "consentRecord": null,
+      "date": "2026-11-26",
+      "permittedUse": "Homepage and site use",
+      "id": "IL-01",
+      "section": "S-1",
+      "alt": "Illustration of a home entrance with a CCTV camera on the wall and an intercom panel beside the door",
+      "caption": null,
+      "width": 320,
+      "height": 200
+    },
+    {
+      "type": "B",
+      "source": "Original artwork, inline SVG in src/components/HomepageLowerIllustrations.jsx",
+      "author": "SAURIK IT (designer agent draft, FEAT-006)",
+      "licence": "Original, SAURIK IT",
+      "consentRecord": null,
+      "date": "2026-11-26",
+      "permittedUse": "Homepage and site use",
+      "id": "IL-02",
+      "section": "S-1",
+      "alt": "Illustration of an office desk with a desktop computer and a CCTV camera in the ceiling corner",
+      "caption": null,
+      "width": 320,
+      "height": 200
+    },
+    {
+      "type": "B",
+      "source": "Original artwork, inline SVG in src/components/HomepageLowerIllustrations.jsx",
+      "author": "SAURIK IT (designer agent draft, FEAT-006)",
+      "licence": "Original, SAURIK IT",
+      "consentRecord": null,
+      "date": "2026-11-26",
+      "permittedUse": "Homepage and site use",
+      "id": "IL-03",
+      "section": "S-1",
+      "alt": "Illustration of a browser window and a phone showing a generic app layout",
+      "caption": "Example interface",
+      "width": 320,
+      "height": 200
+    },
+    {
+      "type": "B",
+      "source": "Original artwork, inline SVG in src/components/HomepageLowerIllustrations.jsx",
+      "author": "SAURIK IT (designer agent draft, FEAT-006)",
+      "licence": "Original, SAURIK IT",
+      "consentRecord": null,
+      "date": "2026-11-26",
+      "permittedUse": "Homepage and site use",
+      "id": "IL-04",
+      "section": "S-2",
+      "alt": "Line illustration of a CCTV camera, an intercom unit and a tower server",
+      "caption": null,
+      "width": 560,
+      "height": 220
+    },
+    {
+      "type": "B",
+      "source": "Original artwork, inline SVG in src/components/HomepageLowerIllustrations.jsx",
+      "author": "SAURIK IT (designer agent draft, FEAT-006)",
+      "licence": "Original, SAURIK IT",
+      "consentRecord": null,
+      "date": "2026-11-26",
+      "permittedUse": "Homepage and site use",
+      "id": "IL-05",
+      "section": "S-2",
+      "alt": "Generic dashboard with a trend chart and a workflow that pauses at a human review step",
+      "caption": "Example interface",
+      "width": 560,
+      "height": 220
+    },
+    {
+      "type": "B",
+      "source": "Original artwork, inline SVG in src/components/HomepageLowerIllustrations.jsx",
+      "author": "SAURIK IT (designer agent draft, FEAT-006)",
+      "licence": "Original, SAURIK IT",
+      "consentRecord": null,
+      "date": "2026-11-26",
+      "permittedUse": "Homepage and site use",
+      "id": "IL-06",
+      "section": "S-4",
+      "alt": "",
+      "caption": null,
+      "width": 120,
+      "height": 80
+    }
+  ],
+  "rawLower": {
+    "CLOSING_VIDEO_ENABLED": false,
+    "CLOSING_VIDEO_REGISTER_ENTRIES": [
+      {
+        "type": "B",
+        "section": "S-6",
+        "source": "AI-generated (Google Gemini), abstract, no people",
+        "author": "Owner, generated with Google Gemini",
+        "generator": "Google Gemini",
+        "licence": "Owner-supplied AI-generated media; provenance recorded",
+        "provenance": "Generated 2026-11-26; visible watermark cropped out, as the owner directed at Gate A (VQ-7); account terms confirmed by the owner on 2026-12-04 (GV-4); SynthID retained; 1280x400 seamless loop, darkened, desaturated, lightly blurred, audio removed",
+        "termsConfirmed": true,
+        "consentRecord": null,
+        "date": "2026-11-26",
+        "permittedUse": "Decorative background, S-6, homepage",
+        "alt": "",
+        "caption": null,
+        "width": 1280,
+        "height": 400,
+        "id": "VID-01",
+        "medium": "video"
+      },
+      {
+        "type": "B",
+        "section": "S-6",
+        "source": "AI-generated (Google Gemini), abstract, no people",
+        "author": "Owner, generated with Google Gemini",
+        "generator": "Google Gemini",
+        "licence": "Owner-supplied AI-generated media; provenance recorded",
+        "provenance": "Generated 2026-11-26; visible watermark cropped out, as the owner directed at Gate A (VQ-7); account terms confirmed by the owner on 2026-12-04 (GV-4); SynthID retained; 1280x400 seamless loop, darkened, desaturated, lightly blurred, audio removed",
+        "termsConfirmed": true,
+        "consentRecord": null,
+        "date": "2026-11-26",
+        "permittedUse": "Decorative background, S-6, homepage",
+        "alt": "",
+        "caption": null,
+        "width": 1280,
+        "height": 400,
+        "id": "VID-02",
+        "medium": "poster"
+      }
+    ],
+    "HOMEPAGE_LOWER_ABOUT": {
+      "heading": "Technology, Deliberately.",
+      "body": "SAURIK IT Private Limited works across IT infrastructure and software. We start with your requirement, then agree the scope and terms with you before work begins. On-site support is available in Tripura. Software and AI projects are delivered remotely for businesses across India and worldwide.",
+      "location": "Based in Agartala, Tripura.",
+      "link": {
+        "label": "About SAURIK IT",
+        "to": "/about"
+      }
+    },
+    "HOMEPAGE_LOWER_AUDIENCE": {
+      "heading": "Who we work with.",
+      "intro": "Whether you are protecting a home, running a shop or office, or building software for a growing business, here is where SAURIK IT fits.",
+      "groups": [
+        {
+          "id": "homes",
+          "division": "hardware",
+          "tag": "IT Infrastructure",
+          "title": "Homes in Tripura.",
+          "line": "CCTV and intercom for your home, installed on-site. You do not need a company name to enquire.",
+          "illustration": "IL-01"
+        },
+        {
+          "id": "businesses",
+          "division": "hardware",
+          "tag": "IT Infrastructure",
+          "title": "Shops, offices and businesses in Tripura.",
+          "line": "CCTV and intercom installation, computer sales and service, server installation and service, and AMC, on-site.",
+          "illustration": "IL-02"
+        },
+        {
+          "id": "software",
+          "division": "software",
+          "tag": "Software & AI",
+          "title": "Businesses across India and worldwide.",
+          "line": "Software and AI, from data analytics and workflow automation to web and mobile apps, delivered remotely.",
+          "illustration": "IL-03"
+        }
+      ]
+    },
+    "HOMEPAGE_LOWER_BRAND": "SAURIK IT",
+    "HOMEPAGE_LOWER_CLOSING": {
+      "heading": "Tell us what you need to install, build or service.",
+      "body": "Describe your requirement on the contact page. It prepares an email draft or a WhatsApp message with your topic included, and you send it yourself.",
+      "action": {
+        "label": "Discuss your requirement",
+        "to": "/contact"
+      }
+    },
+    "HOMEPAGE_LOWER_CLOSING_VIDEO": {
+      "pauseLabel": "Pause background video"
+    },
+    "HOMEPAGE_LOWER_CONTACT_TOPICS": {
+      "cctvResidential": "cctv_residential",
+      "cctvCommercial": "cctv_commercial",
+      "hardwareQuote": "hardware_quote",
+      "customApps": "custom_apps"
+    },
+    "HOMEPAGE_LOWER_EXAMPLE": {
+      "notice": "Illustrative example — not a client case study",
+      "heading": "One requirement can involve both infrastructure and software.",
+      "body": "This hypothetical example shows the kind of scope we could discuss. It does not describe completed work or measured outcomes.",
+      "nodes": [
+        {
+          "id": "cameras",
+          "label": "Cameras"
+        },
+        {
+          "id": "recorder",
+          "label": "Recorder or server"
+        },
+        {
+          "id": "dashboard",
+          "label": "Permission-aware dashboard"
+        }
+      ],
+      "steps": [
+        {
+          "id": "requirement",
+          "label": "Requirement",
+          "text": "A business with several premises in Tripura wants to review security incidents and equipment status in one place."
+        },
+        {
+          "id": "scope",
+          "label": "Possible scope",
+          "text": "Review the existing cameras and recording equipment, then define a permission-aware dashboard for event records and follow-up tasks."
+        },
+        {
+          "id": "output",
+          "label": "Agreed output",
+          "text": "The quotation would identify selected equipment, software functions, access roles, delivery stages, and support terms."
+        }
+      ],
+      "illustration": "IL-06"
+    },
+    "HOMEPAGE_LOWER_IMAGE_REGISTER": [
+      {
+        "type": "B",
+        "source": "Original artwork, inline SVG in src/components/HomepageLowerIllustrations.jsx",
+        "author": "SAURIK IT (designer agent draft, FEAT-006)",
+        "licence": "Original, SAURIK IT",
+        "consentRecord": null,
+        "date": "2026-11-26",
+        "permittedUse": "Homepage and site use",
+        "id": "IL-01",
+        "section": "S-1",
+        "alt": "Illustration of a home entrance with a CCTV camera on the wall and an intercom panel beside the door",
+        "caption": null,
+        "width": 320,
+        "height": 200
+      },
+      {
+        "type": "B",
+        "source": "Original artwork, inline SVG in src/components/HomepageLowerIllustrations.jsx",
+        "author": "SAURIK IT (designer agent draft, FEAT-006)",
+        "licence": "Original, SAURIK IT",
+        "consentRecord": null,
+        "date": "2026-11-26",
+        "permittedUse": "Homepage and site use",
+        "id": "IL-02",
+        "section": "S-1",
+        "alt": "Illustration of an office desk with a desktop computer and a CCTV camera in the ceiling corner",
+        "caption": null,
+        "width": 320,
+        "height": 200
+      },
+      {
+        "type": "B",
+        "source": "Original artwork, inline SVG in src/components/HomepageLowerIllustrations.jsx",
+        "author": "SAURIK IT (designer agent draft, FEAT-006)",
+        "licence": "Original, SAURIK IT",
+        "consentRecord": null,
+        "date": "2026-11-26",
+        "permittedUse": "Homepage and site use",
+        "id": "IL-03",
+        "section": "S-1",
+        "alt": "Illustration of a browser window and a phone showing a generic app layout",
+        "caption": "Example interface",
+        "width": 320,
+        "height": 200
+      },
+      {
+        "type": "B",
+        "source": "Original artwork, inline SVG in src/components/HomepageLowerIllustrations.jsx",
+        "author": "SAURIK IT (designer agent draft, FEAT-006)",
+        "licence": "Original, SAURIK IT",
+        "consentRecord": null,
+        "date": "2026-11-26",
+        "permittedUse": "Homepage and site use",
+        "id": "IL-04",
+        "section": "S-2",
+        "alt": "Line illustration of a CCTV camera, an intercom unit and a tower server",
+        "caption": null,
+        "width": 560,
+        "height": 220
+      },
+      {
+        "type": "B",
+        "source": "Original artwork, inline SVG in src/components/HomepageLowerIllustrations.jsx",
+        "author": "SAURIK IT (designer agent draft, FEAT-006)",
+        "licence": "Original, SAURIK IT",
+        "consentRecord": null,
+        "date": "2026-11-26",
+        "permittedUse": "Homepage and site use",
+        "id": "IL-05",
+        "section": "S-2",
+        "alt": "Generic dashboard with a trend chart and a workflow that pauses at a human review step",
+        "caption": "Example interface",
+        "width": 560,
+        "height": 220
+      },
+      {
+        "type": "B",
+        "source": "Original artwork, inline SVG in src/components/HomepageLowerIllustrations.jsx",
+        "author": "SAURIK IT (designer agent draft, FEAT-006)",
+        "licence": "Original, SAURIK IT",
+        "consentRecord": null,
+        "date": "2026-11-26",
+        "permittedUse": "Homepage and site use",
+        "id": "IL-06",
+        "section": "S-4",
+        "alt": "",
+        "caption": null,
+        "width": 120,
+        "height": 80
+      }
+    ],
+    "HOMEPAGE_LOWER_PROCESS": {
+      "heading": "From requirement to agreed handover.",
+      "intro": "The detail varies by engagement, but every conversation follows four stages, so responsibilities and outputs are clear.",
+      "steps": [
+        {
+          "step": "01",
+          "name": "Understand",
+          "summary": "Requirement review",
+          "description": "Review the workflow, users, information, equipment, or site context relevant to the enquiry.",
+          "output": "A requirement summary for the customer to review."
+        },
+        {
+          "step": "02",
+          "name": "Plan",
+          "summary": "Proposed scope",
+          "description": "Define the proposed solution, responsibilities, assumptions, commercial terms, and delivery stages.",
+          "output": "A proposal or quotation with scope-specific terms."
+        },
+        {
+          "step": "03",
+          "name": "Deliver",
+          "summary": "Implementation",
+          "description": "Carry out the software work, configuration, supply, installation, or service included in the accepted scope.",
+          "output": "The agreed implementation and its verification evidence."
+        },
+        {
+          "step": "04",
+          "name": "Support",
+          "summary": "Handover and next steps",
+          "description": "Complete the agreed handover and identify any maintenance or support arrangements included in the engagement.",
+          "output": "The handover items and support terms stated in the agreement."
+        }
+      ]
+    },
+    "HOMEPAGE_LOWER_SECTIONS": [
+      {
+        "id": "S-1",
+        "anchor": "who-we-work-with",
+        "headingId": "who-we-work-with-heading",
+        "label": "Who it's for"
+      },
+      {
+        "id": "S-2",
+        "anchor": "service-paths",
+        "headingId": "service-paths-heading",
+        "label": "What we do"
+      },
+      {
+        "id": "S-3",
+        "anchor": "how-we-work",
+        "headingId": "how-we-work-heading",
+        "label": "How it goes"
+      },
+      {
+        "id": "S-4",
+        "anchor": "example",
+        "headingId": "example-heading",
+        "label": "What you end up with"
+      },
+      {
+        "id": "S-5",
+        "anchor": "about-saurik-it",
+        "headingId": "about-saurik-it-heading",
+        "label": "Who we are"
+      },
+      {
+        "id": "S-6",
+        "anchor": "start-enquiry",
+        "headingId": "start-enquiry-heading",
+        "label": "Talk to us"
+      }
+    ],
+    "HOMEPAGE_LOWER_SERVICES": {
+      "heading": "Find the service you need.",
+      "intro": "Choose a service to see how it works, or start an enquiry with your topic already selected. Scope, pricing and support terms are confirmed in your quotation.",
+      "hardware": {
+        "label": "IT Infrastructure",
+        "coverage": "Installed and serviced on-site in Tripura.",
+        "items": [
+          {
+            "id": "cctv",
+            "categoryId": "cctv",
+            "title": "CCTV and intercom installation",
+            "line": "For homes and businesses.",
+            "to": "/hardware#cctv",
+            "enquiries": [
+              {
+                "id": "home",
+                "label": "For my home",
+                "accessibleName": "CCTV and intercom for my home: start an enquiry",
+                "to": "/contact?topic=cctv_residential"
+              },
+              {
+                "id": "business",
+                "label": "For my business",
+                "accessibleName": "CCTV and intercom for my business: start an enquiry",
+                "to": "/contact?topic=cctv_commercial"
+              }
+            ]
+          },
+          {
+            "id": "computers",
+            "categoryId": "computers",
+            "title": "Computer sales and service",
+            "line": "Requirements, upgrades, diagnostics and setup.",
+            "to": "/hardware#computers"
+          },
+          {
+            "id": "servers",
+            "categoryId": "servers",
+            "title": "Server installation and service",
+            "line": "On-premise installation, configuration and servicing.",
+            "to": "/hardware#servers"
+          },
+          {
+            "id": "amc",
+            "categoryId": null,
+            "title": "AMC (annual maintenance contract)",
+            "line": "Maintenance for your equipment, with terms agreed in your quotation.",
+            "to": "/contact?topic=hardware_quote"
+          }
+        ],
+        "action": {
+          "label": "Request a hardware quote",
+          "to": "/contact?topic=hardware_quote"
+        },
+        "illustration": "IL-04"
+      },
+      "software": {
+        "label": "Software & AI",
+        "coverage": "Delivered remotely for businesses across India and worldwide.",
+        "items": [
+          {
+            "id": "data-analytics",
+            "title": "Data Analytics as a Service",
+            "line": "Data review, predictive modelling, forecasting, and reporting",
+            "to": "/software#data-analytics"
+          },
+          {
+            "id": "generative-ai",
+            "title": "Generative AI Systems",
+            "line": "Knowledge assistance and content workflows with review controls",
+            "to": "/software#generative-ai"
+          },
+          {
+            "id": "agentic-ai",
+            "title": "Agentic AI & Workflow Automation",
+            "line": "Multi-step workflows with scoped permissions and human review",
+            "to": "/software#agentic-ai"
+          },
+          {
+            "id": "custom-apps",
+            "title": "Custom Web Applications",
+            "line": "Operational portals, internal tools, and customer-facing workflows",
+            "to": "/software#custom-apps"
+          },
+          {
+            "id": "web-design",
+            "title": "Website Design & Support",
+            "line": "Business websites with an agreed launch and support scope",
+            "to": "/software#web-design"
+          },
+          {
+            "id": "mobile-apps",
+            "title": "Mobile App Development",
+            "line": "Mobile experiences with an agreed platform and release scope",
+            "to": "/software#mobile-apps"
+          }
+        ],
+        "action": {
+          "label": "Discuss a software project",
+          "to": "/contact?topic=custom_apps"
+        },
+        "illustration": "IL-05"
+      }
+    }
+  }
+}

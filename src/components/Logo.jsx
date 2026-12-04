@@ -1,5 +1,5 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 
 const Logo = ({ 
   size = 42, 
@@ -7,6 +7,7 @@ const Logo = ({
   isLight = false,
   className = '' 
 }) => {
+  const isHome = useLocation().pathname === '/';
   const primaryTextColor = isLight ? '#FFFFFF' : '#102A43';
   const subtitleColor = isLight ? '#94A3B8' : '#829AB1';
   const tagColor = isLight ? '#94A3B8' : '#486174';
@@ -23,7 +24,8 @@ const Logo = ({
     >
       {/* Official S-Constellation Mark */}
       <img
-        src="/logo-mark.png"
+        src={isHome ? '/logo-mark-home.webp' : '/logo-mark.png'}
+        fetchpriority={isHome ? 'low' : undefined}
         alt="SAURIK Logo Mark"
         style={{ height: `${size}px`, width: `${size}px` }}
         className="object-contain flex-shrink-0 transition-transform duration-300 group-hover:scale-105"

@@ -91,6 +91,8 @@ The footer should contain the company name, a short service description, page li
 
 ### Home
 
+The FEAT-003 review variant uses a warm canvas, lighter Inter Variable headline, two equally prominent service routes, and a short 2D Saurik Track story. The lower service cards show a paired set of illustrative images in the opt-in preview. See the [homepage product spec](docs/homepage-redesign/spec.md) and [asset plan](docs/homepage-redesign/asset-plan.md).
+
 **Objective:** explain the two service divisions quickly and give visitors a useful next step.
 
 1. **Header:** compact logo and navigation, with a clearly differentiated Contact action.

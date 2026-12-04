@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { ArrowRight, Menu, X, ChevronDown, Compass, Receipt, Sparkles, Globe, Camera, Layers, Bot } from 'lucide-react';
 import Logo from './Logo';
+import { SERVICE_NAV_COPY } from '../data/navigationContent';
 
 const corporateLinks = [
   ['/software', 'Software & IT'],
@@ -76,7 +77,7 @@ export default function Header() {
         <Logo size={44} />
         
         {/* Desktop Navigation */}
-        <nav aria-label="Main navigation" className="hidden lg:flex items-center gap-1.5">
+        <nav aria-label="Main navigation" className="hidden xl:flex items-center gap-1.5">
           {/* Products Dropdown */}
           <div className="relative" ref={dropdownRef}>
             <button
@@ -224,7 +225,7 @@ export default function Header() {
                       Website Development
                     </span>
                     <p className="text-xs text-ink-secondary mt-0.5 leading-relaxed">
-                      Custom websites, portals &amp; local SEO for Tripura &amp; Northeast India.
+                      {SERVICE_NAV_COPY.websiteDevelopment.desktopLine}
                     </p>
                   </div>
                 </Link>
@@ -290,14 +291,14 @@ export default function Header() {
         </nav>
 
         {/* Action Button */}
-        <div className="hidden lg:block">
+        <div className="hidden xl:block">
           <Link to="/contact" className="btn-primary text-sm whitespace-nowrap">
             Discuss your requirement <ArrowRight size={16} />
           </Link>
         </div>
 
         {/* Mobile Menu Toggle */}
-        <div className="flex lg:hidden gap-2 items-center">
+        <div className="flex xl:hidden gap-2 items-center">
           <div className="hidden sm:block">
             <Link to="/contact" className="btn-primary px-3 text-sm whitespace-nowrap">Contact</Link>
           </div>
@@ -311,7 +312,9 @@ export default function Header() {
     {/* Mobile Navigation Drawer */}
     <dialog ref={dialog} id="mobile-navigation" aria-labelledby="menu-title" onCancel={close} className="m-0 ml-auto h-dvh max-h-none w-full sm:w-96 max-w-full bg-canvas p-6 backdrop:bg-ink-primary/40">
       <div className="flex items-center justify-between mb-6">
-        <h2 id="menu-title" className="text-xl font-semibold text-ink-primary">Navigation</h2>
+        {/* FEAT-007 B-5 (SEO-07): not a heading, so no header heading precedes the page h1. The dialog keeps the
+            accessible name "Navigation" through aria-labelledby; tracking restores the base h2 letter spacing. */}
+        <p id="menu-title" className="font-heading text-xl font-semibold text-ink-primary tracking-[-0.02em]">Navigation</p>
         <button autoFocus type="button" onClick={close} aria-label="Close navigation menu" className="p-3"><X size={24} /></button>
       </div>
 
@@ -380,7 +383,7 @@ export default function Header() {
               <Globe size={18} className="text-accent-teal flex-shrink-0" />
               <div className="min-w-0">
                 <div className="font-semibold text-xs text-ink-primary">Website Development</div>
-                <div className="text-[11px] text-ink-secondary">Tripura &amp; Northeast India</div>
+                <div className="text-[11px] text-ink-secondary">{SERVICE_NAV_COPY.websiteDevelopment.mobileLine}</div>
               </div>
             </NavLink>
             <NavLink

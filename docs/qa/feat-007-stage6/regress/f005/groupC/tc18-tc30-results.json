@@ -1,0 +1,239 @@
+{
+  "origin": "http://127.0.0.1:4290",
+  "date": "2026-12-04T14:47:17.122Z",
+  "note": "engaged run uses local harness for /api/chat",
+  "runs": [
+    {
+      "outcome": "dismissed",
+      "browser": "Chrome/158.0.8127.89",
+      "steps": [
+        {
+          "step": "1-2 produced",
+          "produced": "close button click",
+          "bubbleNowVisible": false,
+          "recordWhenShown": "{\"v\":1,\"at\":1796395445246,\"outcome\":\"shown\"}",
+          "record": "{\"v\":1,\"at\":1796395445246,\"outcome\":\"dismissed\"}",
+          "storageBefore": {
+            "local": {},
+            "session": {},
+            "cookie": ""
+          },
+          "storageAfter": {
+            "local": {
+              "assistant-nudge": "{\"v\":1,\"at\":1796395445246,\"outcome\":\"dismissed\"}"
+            },
+            "session": {},
+            "cookie": ""
+          },
+          "cookies": []
+        },
+        {
+          "step": "3 reload",
+          "bubble": false,
+          "record": "{\"v\":1,\"at\":1796395445246,\"outcome\":\"dismissed\"}"
+        },
+        {
+          "step": "4 new tab",
+          "bubble": false,
+          "record": "{\"v\":1,\"at\":1796395445246,\"outcome\":\"dismissed\"}"
+        },
+        {
+          "step": "5 now-1d",
+          "bubble": false,
+          "record": "{\"v\":1,\"at\":1796309067888,\"outcome\":\"dismissed\"}",
+          "seeded": "{\"v\":1,\"at\":1796309067888,\"outcome\":\"dismissed\"}"
+        },
+        {
+          "step": "6 now-29d23h",
+          "bubble": false,
+          "record": "{\"v\":1,\"at\":1793807078539,\"outcome\":\"dismissed\"}",
+          "seeded": "{\"v\":1,\"at\":1793807078539,\"outcome\":\"dismissed\"}"
+        },
+        {
+          "step": "7 now-30d-1min",
+          "bubble": true,
+          "record": "{\"v\":1,\"at\":1796395495319,\"outcome\":\"shown\"}",
+          "seeded": "{\"v\":1,\"at\":1793803429302,\"outcome\":\"dismissed\"}"
+        }
+      ],
+      "exceptions": [],
+      "checks": {
+        "producedHidden": true,
+        "noReshow3to6": true,
+        "step7": true
+      },
+      "tc30": {
+        "addedKeys": [
+          "assistant-nudge"
+        ],
+        "oneKey": true,
+        "valueKeys": [
+          "v",
+          "at",
+          "outcome"
+        ],
+        "onlyTimestampOutcome": true,
+        "noIdentifierPattern": true,
+        "cookies": 0,
+        "docCookie": "",
+        "metricsKeysUntouched": true
+      },
+      "pass": true
+    },
+    {
+      "outcome": "auto-hidden",
+      "browser": "Chrome/158.0.8127.89",
+      "steps": [
+        {
+          "step": "1-2 produced",
+          "produced": "auto-hide after 23597 ms from first visible poll (approx)",
+          "bubbleNowVisible": false,
+          "recordWhenShown": "{\"v\":1,\"at\":1796395502596,\"outcome\":\"shown\"}",
+          "record": "{\"v\":1,\"at\":1796395502596,\"outcome\":\"shown\"}",
+          "storageBefore": {
+            "local": {},
+            "session": {},
+            "cookie": ""
+          },
+          "storageAfter": {
+            "local": {
+              "assistant-nudge": "{\"v\":1,\"at\":1796395502596,\"outcome\":\"shown\"}"
+            },
+            "session": {},
+            "cookie": ""
+          },
+          "cookies": []
+        },
+        {
+          "step": "3 reload",
+          "bubble": false,
+          "record": "{\"v\":1,\"at\":1796395502596,\"outcome\":\"shown\"}"
+        },
+        {
+          "step": "4 new tab",
+          "bubble": false,
+          "record": "{\"v\":1,\"at\":1796395502596,\"outcome\":\"shown\"}"
+        },
+        {
+          "step": "5 now-1d",
+          "bubble": false,
+          "record": "{\"v\":1,\"at\":1796309144680,\"outcome\":\"shown\"}",
+          "seeded": "{\"v\":1,\"at\":1796309144680,\"outcome\":\"shown\"}"
+        },
+        {
+          "step": "6 now-29d23h",
+          "bubble": false,
+          "record": "{\"v\":1,\"at\":1793807155417,\"outcome\":\"shown\"}",
+          "seeded": "{\"v\":1,\"at\":1793807155417,\"outcome\":\"shown\"}"
+        },
+        {
+          "step": "7 now-30d-1min",
+          "bubble": true,
+          "record": "{\"v\":1,\"at\":1796395572168,\"outcome\":\"shown\"}",
+          "seeded": "{\"v\":1,\"at\":1793803506153,\"outcome\":\"shown\"}"
+        }
+      ],
+      "exceptions": [],
+      "checks": {
+        "producedHidden": true,
+        "noReshow3to6": true,
+        "step7": true
+      },
+      "tc30": {
+        "addedKeys": [
+          "assistant-nudge"
+        ],
+        "oneKey": true,
+        "valueKeys": [
+          "v",
+          "at",
+          "outcome"
+        ],
+        "onlyTimestampOutcome": true,
+        "noIdentifierPattern": true,
+        "cookies": 0,
+        "docCookie": "",
+        "metricsKeysUntouched": true
+      },
+      "pass": true
+    },
+    {
+      "outcome": "engaged",
+      "browser": "Chrome/158.0.8127.89",
+      "steps": [
+        {
+          "step": "1-2 produced",
+          "produced": "suggestion 1 click",
+          "bubbleNowVisible": false,
+          "recordWhenShown": "{\"v\":1,\"at\":1796395579352,\"outcome\":\"shown\"}",
+          "record": "{\"v\":1,\"at\":1796395579352,\"outcome\":\"engaged\"}",
+          "storageBefore": {
+            "local": {},
+            "session": {},
+            "cookie": ""
+          },
+          "storageAfter": {
+            "local": {
+              "assistant-nudge": "{\"v\":1,\"at\":1796395579352,\"outcome\":\"engaged\"}"
+            },
+            "session": {},
+            "cookie": ""
+          },
+          "cookies": []
+        },
+        {
+          "step": "3 reload",
+          "bubble": false,
+          "record": "{\"v\":1,\"at\":1796395579352,\"outcome\":\"engaged\"}"
+        },
+        {
+          "step": "4 new tab",
+          "bubble": false,
+          "record": "{\"v\":1,\"at\":1796395579352,\"outcome\":\"engaged\"}"
+        },
+        {
+          "step": "5 now-1d",
+          "bubble": false,
+          "record": "{\"v\":1,\"at\":1796309204136,\"outcome\":\"engaged\"}",
+          "seeded": "{\"v\":1,\"at\":1796309204136,\"outcome\":\"engaged\"}"
+        },
+        {
+          "step": "6 now-29d23h",
+          "bubble": false,
+          "record": "{\"v\":1,\"at\":1793807214878,\"outcome\":\"engaged\"}",
+          "seeded": "{\"v\":1,\"at\":1793807214878,\"outcome\":\"engaged\"}"
+        },
+        {
+          "step": "7 now-30d-1min",
+          "bubble": false,
+          "record": "{\"v\":1,\"at\":1793803565641,\"outcome\":\"engaged\"}",
+          "seeded": "{\"v\":1,\"at\":1793803565641,\"outcome\":\"engaged\"}"
+        }
+      ],
+      "exceptions": [],
+      "chat": [],
+      "checks": {
+        "producedHidden": true,
+        "noReshow3to6": true,
+        "step7": true
+      },
+      "tc30": {
+        "addedKeys": [
+          "assistant-nudge"
+        ],
+        "oneKey": true,
+        "valueKeys": [
+          "v",
+          "at",
+          "outcome"
+        ],
+        "onlyTimestampOutcome": true,
+        "noIdentifierPattern": true,
+        "cookies": 0,
+        "docCookie": "",
+        "metricsKeysUntouched": true
+      },
+      "pass": true
+    }
+  ]
+}

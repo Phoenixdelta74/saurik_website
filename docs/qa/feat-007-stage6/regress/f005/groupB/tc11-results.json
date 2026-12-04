@@ -1,0 +1,139 @@
+{
+  "tc": "TC-11",
+  "url": "http://127.0.0.1:4290/",
+  "runs": [
+    {
+      "width": "390x844",
+      "env": {
+        "blocked": [],
+        "net": "none",
+        "media": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": true,
+        "cpu": 1,
+        "storage": "cleared"
+      },
+      "samplesAtTop": 196,
+      "maxScrollYAtTop": 0,
+      "visibleAtTop": 0,
+      "launcherOpacityAtTop": [
+        "0"
+      ],
+      "revealedAtTop": [
+        "false"
+      ],
+      "scroll": {
+        "t": 20002,
+        "v": {}
+      },
+      "extraScrolls": [
+        {
+          "t": 21321,
+          "y": 300
+        },
+        {
+          "t": 22628,
+          "y": 400
+        },
+        {
+          "t": 23935,
+          "y": 500
+        },
+        {
+          "t": 25244,
+          "y": 600
+        }
+      ],
+      "appearT": 25302,
+      "appearScrollY": 529,
+      "lagFromQualifyingScrollMs": 58,
+      "log": [
+        {
+          "t": 385,
+          "why": "init",
+          "state": "hidden",
+          "scrollY": 0
+        },
+        {
+          "t": 25302,
+          "why": "mut",
+          "state": "visible",
+          "scrollY": 529
+        }
+      ],
+      "checks": {
+        "noBubbleAtTop": true,
+        "launcherOpacity0": true,
+        "appearsWithin1s": true
+      },
+      "pass": true
+    },
+    {
+      "width": "1440x900",
+      "env": {
+        "blocked": [],
+        "net": "none",
+        "media": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "storage": "cleared"
+      },
+      "samplesAtTop": 195,
+      "maxScrollYAtTop": 0,
+      "visibleAtTop": 0,
+      "launcherOpacityAtTop": [
+        "0"
+      ],
+      "revealedAtTop": [
+        "false"
+      ],
+      "scroll": {
+        "t": 20003,
+        "v": {}
+      },
+      "extraScrolls": [],
+      "appearT": 20108,
+      "appearScrollY": 148,
+      "lagFromQualifyingScrollMs": 105,
+      "log": [
+        {
+          "t": 435,
+          "why": "init",
+          "state": "hidden",
+          "scrollY": 0
+        },
+        {
+          "t": 20108,
+          "why": "mut",
+          "state": "visible",
+          "scrollY": 148
+        }
+      ],
+      "checks": {
+        "noBubbleAtTop": true,
+        "launcherOpacity0": true,
+        "appearsWithin1s": true
+      },
+      "pass": true
+    }
+  ],
+  "browser": "Chrome/158.0.8127.89",
+  "pass": true
+}

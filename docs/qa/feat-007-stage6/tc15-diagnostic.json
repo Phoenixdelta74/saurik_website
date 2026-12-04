@@ -1,0 +1,1925 @@
+{
+  "date": "2026-12-04T15:36:50.277Z",
+  "builds": {
+    "pre": {
+      "origin": "http://127.0.0.1:4291",
+      "dist": "C:\\Users\\soura\\AppData\\Local\\Temp\\saurik-feat007-before\\dist"
+    },
+    "post": {
+      "origin": "http://127.0.0.1:4290",
+      "dist": "C:\\Saurik\\saurik_website\\dist"
+    }
+  },
+  "summary": {
+    "pre": {
+      "lcp": [
+        1060
+      ],
+      "lcpEl": [
+        "P#null h1:false intro:false Headquartered in Agartala, SAU"
+      ],
+      "medianLcp": 1060,
+      "cls": [
+        0.0254
+      ],
+      "requests": [
+        9
+      ],
+      "bytesBeforeScroll": [
+        503265
+      ],
+      "origins": [
+        "http://127.0.0.1:4291",
+        "https://fonts.googleapis.com",
+        "https://fonts.gstatic.com"
+      ],
+      "routeBytes": [
+        {
+          "path": "/assets/index-CEWjqQuU.js",
+          "raw": 533286,
+          "gzip9": 139689,
+          "brotli11": 115184
+        },
+        {
+          "path": "/assets/index-uVycFBY8.css",
+          "raw": 109788,
+          "gzip9": 17361,
+          "brotli11": 14323
+        },
+        {
+          "path": "/site-metrics.js",
+          "raw": 2894,
+          "gzip9": 1248,
+          "brotli11": 1026
+        }
+      ]
+    },
+    "post": {
+      "lcp": [
+        1348
+      ],
+      "lcpEl": [
+        "SPAN#null h1:true intro:false Infrastructure that runs. Soft"
+      ],
+      "medianLcp": 1348,
+      "cls": [
+        0.0008
+      ],
+      "requests": [
+        10
+      ],
+      "bytesBeforeScroll": [
+        591804
+      ],
+      "origins": [
+        "http://127.0.0.1:4290",
+        "https://fonts.googleapis.com",
+        "https://fonts.gstatic.com"
+      ],
+      "routeBytes": [
+        {
+          "path": "/assets/index-DMltQR5J.js",
+          "raw": 562701,
+          "gzip9": 151733,
+          "brotli11": 124365
+        },
+        {
+          "path": "/assets/index-DZ1ZG2yO.css",
+          "raw": 147838,
+          "gzip9": 24142,
+          "brotli11": 20068
+        },
+        {
+          "path": "/site-metrics.js",
+          "raw": 2794,
+          "gzip9": 1212,
+          "brotli11": 1001
+        }
+      ]
+    }
+  },
+  "runs": [
+    {
+      "label": "pre",
+      "n": 1,
+      "version": "Chrome/158.0.8127.89",
+      "setup": {
+        "blockedURLs": [],
+        "cacheDisabled": true,
+        "conditions": {
+          "offline": false,
+          "latency": 150,
+          "downloadThroughput": 180000,
+          "uploadThroughput": 180000
+        },
+        "media": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": true,
+        "cpu": 1,
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 2,
+          "mobile": true
+        }
+      },
+      "title": "Software, Field-Team Tools & IT Services in Tripura | SAURIK IT",
+      "loadEventEndMs": 2994,
+      "lcp": {
+        "startTime": 1060,
+        "tag": "P",
+        "id": null,
+        "text": "Headquartered in Agartala, SAURIK IT delivers field workforc",
+        "inHero": true,
+        "inH1": false,
+        "heroIntro": false,
+        "size": 64874,
+        "url": null
+      },
+      "lcpCandidates": [
+        {
+          "startTime": 1060,
+          "tag": "P",
+          "id": null,
+          "text": "Headquartered in Agartala, SAURIK IT delivers field workforc",
+          "inHero": true,
+          "inH1": false,
+          "heroIntro": false,
+          "size": 64874,
+          "url": null
+        }
+      ],
+      "cls": 0.02541093669279666,
+      "shifts": [
+        {
+          "startTime": 1961.2000000476837,
+          "value": 0.02541093669279666,
+          "hadRecentInput": false,
+          "sources": [
+            "DIV.relative",
+            "SPAN.flex",
+            "SPAN.flex",
+            "SPAN",
+            "svg"
+          ]
+        }
+      ],
+      "requests": [
+        {
+          "id": "FF97890A840DFE54FD589DB4DCB16EDE",
+          "url": "http://127.0.0.1:4291/",
+          "type": "Document",
+          "status": 200,
+          "mime": "text/html",
+          "timing": {
+            "requestTime": 1155526.231227,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": -1,
+            "dnsEnd": -1,
+            "connectStart": -1,
+            "connectEnd": -1,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 0.87,
+            "sendEnd": 1.512,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 151.512,
+            "receiveHeadersEnd": 158.714
+          },
+          "encoding": null,
+          "encodedBytes": 62836,
+          "norm": "/"
+        },
+        {
+          "id": "93336.2",
+          "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "timing": {
+            "requestTime": 1155526.411742,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 0.924,
+            "dnsEnd": 227.047,
+            "connectStart": 227.263,
+            "connectEnd": 291.4,
+            "sslStart": 256.597,
+            "sslEnd": 291.388,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 291.553,
+            "sendEnd": 291.694,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 441.694,
+            "receiveHeadersEnd": 482.208
+          },
+          "encoding": "gzip",
+          "encodedBytes": 1314,
+          "norm": "fonts.googleapis.com/css2"
+        },
+        {
+          "id": "93336.3",
+          "url": "http://127.0.0.1:4291/site-metrics.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "timing": {
+            "requestTime": 1155526.412154,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 3.296,
+            "dnsEnd": 3.299,
+            "connectStart": 3.299,
+            "connectEnd": 3.966,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 4.289,
+            "sendEnd": 4.355,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 154.355,
+            "receiveHeadersEnd": 176.427
+          },
+          "encoding": "gzip",
+          "encodedBytes": 1566,
+          "norm": "/site-metrics.js"
+        },
+        {
+          "id": "93336.4",
+          "url": "http://127.0.0.1:4291/assets/index-CEWjqQuU.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "timing": {
+            "requestTime": 1155526.412363,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 2.784,
+            "dnsEnd": 2.792,
+            "connectStart": 2.792,
+            "connectEnd": 3.747,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 3.983,
+            "sendEnd": 4.052,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 161.226,
+            "receiveHeadersEnd": 202.4
+          },
+          "encoding": "gzip",
+          "encodedBytes": 140654,
+          "norm": "/assets/index-[hash].js"
+        },
+        {
+          "id": "93336.5",
+          "url": "http://127.0.0.1:4291/assets/index-uVycFBY8.css",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "timing": {
+            "requestTime": 1155526.412486,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 2.112,
+            "dnsEnd": 2.119,
+            "connectStart": 2.119,
+            "connectEnd": 3.59,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 3.673,
+            "sendEnd": 3.789,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 153.789,
+            "receiveHeadersEnd": 177.027
+          },
+          "encoding": "gzip",
+          "encodedBytes": 17884,
+          "norm": "/assets/index-[hash].css"
+        },
+        {
+          "id": "93336.6",
+          "url": "http://127.0.0.1:4291/logo-mark.png",
+          "type": "Image",
+          "status": 200,
+          "mime": "image/png",
+          "timing": {
+            "requestTime": 1155526.417219,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 0.218,
+            "dnsEnd": 0.226,
+            "connectStart": 0.226,
+            "connectEnd": 0.554,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 0.593,
+            "sendEnd": 0.666,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 150.666,
+            "receiveHeadersEnd": 155.335
+          },
+          "encoding": null,
+          "encodedBytes": 197259,
+          "norm": "/logo-mark.png"
+        },
+        {
+          "id": "93336.13",
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "timing": {
+            "requestTime": 1155526.98455,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 0,
+            "dnsEnd": 0,
+            "connectStart": 0,
+            "connectEnd": 0,
+            "sslStart": 0,
+            "sslEnd": 0,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 0.532,
+            "sendEnd": 0.871,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 150.871,
+            "receiveHeadersEnd": 187.324
+          },
+          "encoding": null,
+          "encodedBytes": 48288,
+          "norm": "fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2"
+        },
+        {
+          "id": "93336.36",
+          "url": "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "timing": {
+            "requestTime": 1155526.984731,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": -1,
+            "dnsEnd": -1,
+            "connectStart": -1,
+            "connectEnd": -1,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 0.841,
+            "sendEnd": 0.923,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 150.923,
+            "receiveHeadersEnd": 171.276
+          },
+          "encoding": null,
+          "encodedBytes": 32321,
+          "norm": "fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2"
+        },
+        {
+          "id": "93336.44",
+          "url": "http://127.0.0.1:4291/favicon.svg",
+          "type": "Other",
+          "status": 200,
+          "mime": "image/svg+xml",
+          "timing": {
+            "requestTime": 1155529.222667,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 0.713,
+            "dnsEnd": 0.746,
+            "connectStart": 0.746,
+            "connectEnd": 2.344,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 2.473,
+            "sendEnd": 2.741,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 152.741,
+            "receiveHeadersEnd": 179.279
+          },
+          "encoding": null,
+          "encodedBytes": 1143,
+          "norm": "/favicon.svg"
+        }
+      ]
+    },
+    {
+      "label": "post",
+      "n": 1,
+      "version": "Chrome/158.0.8127.89",
+      "setup": {
+        "blockedURLs": [],
+        "cacheDisabled": true,
+        "conditions": {
+          "offline": false,
+          "latency": 150,
+          "downloadThroughput": 180000,
+          "uploadThroughput": 180000
+        },
+        "media": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": true,
+        "cpu": 1,
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 2,
+          "mobile": true
+        }
+      },
+      "title": "IT Infrastructure in Tripura, Software & AI Across India | SAURIK IT",
+      "loadEventEndMs": 3486,
+      "lcp": {
+        "startTime": 1348,
+        "tag": "SPAN",
+        "id": null,
+        "text": "Infrastructure that runs. Software that thinks.",
+        "inHero": true,
+        "inH1": true,
+        "heroIntro": false,
+        "size": 42174,
+        "url": null
+      },
+      "lcpCandidates": [
+        {
+          "startTime": 1348,
+          "tag": "SPAN",
+          "id": null,
+          "text": "Infrastructure that runs. Software that thinks.",
+          "inHero": true,
+          "inH1": true,
+          "heroIntro": false,
+          "size": 42174,
+          "url": null
+        }
+      ],
+      "cls": 0.0007590660813911499,
+      "shifts": [
+        {
+          "startTime": 2255,
+          "value": 0.0007590660813911499,
+          "hadRecentInput": false,
+          "sources": [
+            "#text"
+          ]
+        }
+      ],
+      "requests": [
+        {
+          "id": "4E6EC810043C0A44AF1758DBCE11D2F9",
+          "url": "http://127.0.0.1:4290/",
+          "type": "Document",
+          "status": 200,
+          "mime": "text/html",
+          "timing": {
+            "requestTime": 1155535.170073,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": -1,
+            "dnsEnd": -1,
+            "connectStart": -1,
+            "connectEnd": -1,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 1.655,
+            "sendEnd": 2.056,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 152.056,
+            "receiveHeadersEnd": 162.815
+          },
+          "encoding": null,
+          "encodedBytes": 67808,
+          "norm": "/"
+        },
+        {
+          "id": "93248.2",
+          "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "timing": {
+            "requestTime": 1155535.365735,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 0.977,
+            "dnsEnd": 27.866,
+            "connectStart": 28.014,
+            "connectEnd": 109.78,
+            "sslStart": 67.112,
+            "sslEnd": 109.772,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 109.905,
+            "sendEnd": 110.021,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 260.021,
+            "receiveHeadersEnd": 307.849
+          },
+          "encoding": "gzip",
+          "encodedBytes": 1314,
+          "norm": "fonts.googleapis.com/css2"
+        },
+        {
+          "id": "93248.3",
+          "url": "http://127.0.0.1:4290/site-metrics.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "timing": {
+            "requestTime": 1155535.366229,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 2.136,
+            "dnsEnd": 2.139,
+            "connectStart": 2.139,
+            "connectEnd": 2.645,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 2.92,
+            "sendEnd": 2.967,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 152.967,
+            "receiveHeadersEnd": 162.764
+          },
+          "encoding": "gzip",
+          "encodedBytes": 1530,
+          "norm": "/site-metrics.js"
+        },
+        {
+          "id": "93248.4",
+          "url": "http://127.0.0.1:4290/assets/index-DMltQR5J.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "timing": {
+            "requestTime": 1155535.366352,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 1.652,
+            "dnsEnd": 1.661,
+            "connectStart": 1.661,
+            "connectEnd": 2.502,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 2.721,
+            "sendEnd": 2.771,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 152.771,
+            "receiveHeadersEnd": 187.434
+          },
+          "encoding": "gzip",
+          "encodedBytes": 152704,
+          "norm": "/assets/index-[hash].js"
+        },
+        {
+          "id": "93248.5",
+          "url": "http://127.0.0.1:4290/assets/index-DZ1ZG2yO.css",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "timing": {
+            "requestTime": 1155535.366418,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 1.118,
+            "dnsEnd": 1.127,
+            "connectStart": 1.127,
+            "connectEnd": 2.418,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 2.518,
+            "sendEnd": 2.618,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 152.618,
+            "receiveHeadersEnd": 183.148
+          },
+          "encoding": "gzip",
+          "encodedBytes": 24761,
+          "norm": "/assets/index-[hash].css"
+        },
+        {
+          "id": "93248.6",
+          "url": "http://127.0.0.1:4290/logo-mark.png",
+          "type": "Image",
+          "status": 200,
+          "mime": "image/png",
+          "timing": {
+            "requestTime": 1155535.36649,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 2.112,
+            "dnsEnd": 2.114,
+            "connectStart": 2.114,
+            "connectEnd": 2.393,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 2.74,
+            "sendEnd": 2.799,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 152.799,
+            "receiveHeadersEnd": 182.546
+          },
+          "encoding": null,
+          "encodedBytes": 197259,
+          "norm": "/logo-mark.png"
+        },
+        {
+          "id": "93248.7",
+          "url": "http://127.0.0.1:4290/fonts/InterVariable-latin.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "timing": {
+            "requestTime": 1155535.42612,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 0.382,
+            "dnsEnd": 0.391,
+            "connectStart": 0.391,
+            "connectEnd": 0.955,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 1.01,
+            "sendEnd": 1.103,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 151.103,
+            "receiveHeadersEnd": 186.219
+          },
+          "encoding": null,
+          "encodedBytes": 64676,
+          "norm": "/fonts/InterVariable-latin.woff2"
+        },
+        {
+          "id": "93248.14",
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "timing": {
+            "requestTime": 1155536.236379,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 0,
+            "dnsEnd": 0,
+            "connectStart": 0,
+            "connectEnd": 0,
+            "sslStart": 0,
+            "sslEnd": 0,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 0.44,
+            "sendEnd": 0.794,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 150.794,
+            "receiveHeadersEnd": 193.165
+          },
+          "encoding": null,
+          "encodedBytes": 48288,
+          "norm": "fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2"
+        },
+        {
+          "id": "93248.37",
+          "url": "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "timing": {
+            "requestTime": 1155536.236585,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": -1,
+            "dnsEnd": -1,
+            "connectStart": -1,
+            "connectEnd": -1,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 0.86,
+            "sendEnd": 1.164,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 151.164,
+            "receiveHeadersEnd": 193.322
+          },
+          "encoding": null,
+          "encodedBytes": 32321,
+          "norm": "fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2"
+        },
+        {
+          "id": "93248.46",
+          "url": "http://127.0.0.1:4290/favicon.svg",
+          "type": "Other",
+          "status": 200,
+          "mime": "image/svg+xml",
+          "timing": {
+            "requestTime": 1155538.656351,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": -1,
+            "dnsEnd": -1,
+            "connectStart": -1,
+            "connectEnd": -1,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 0.466,
+            "sendEnd": 0.565,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 150.565,
+            "receiveHeadersEnd": 176.213
+          },
+          "encoding": null,
+          "encodedBytes": 1143,
+          "norm": "/favicon.svg"
+        }
+      ]
+    },
+    {
+      "label": "font-blocked",
+      "n": 1,
+      "version": "Chrome/158.0.8127.89",
+      "setup": {
+        "blockedURLs": [
+          "*/fonts/InterVariable-latin.woff2"
+        ],
+        "cacheDisabled": true,
+        "conditions": {
+          "offline": false,
+          "latency": 150,
+          "downloadThroughput": 180000,
+          "uploadThroughput": 180000
+        },
+        "media": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": true,
+        "cpu": 1,
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 2,
+          "mobile": true
+        }
+      },
+      "title": "IT Infrastructure in Tripura, Software & AI Across India | SAURIK IT",
+      "loadEventEndMs": 3128,
+      "lcp": {
+        "startTime": 1272,
+        "tag": "SPAN",
+        "id": null,
+        "text": "Infrastructure that runs. Software that thinks.",
+        "inHero": true,
+        "inH1": true,
+        "heroIntro": false,
+        "size": 42174,
+        "url": null
+      },
+      "lcpCandidates": [
+        {
+          "startTime": 1272,
+          "tag": "SPAN",
+          "id": null,
+          "text": "Infrastructure that runs. Software that thinks.",
+          "inHero": true,
+          "inH1": true,
+          "heroIntro": false,
+          "size": 42174,
+          "url": null
+        }
+      ],
+      "cls": 0,
+      "shifts": [],
+      "requests": [
+        {
+          "id": "920B8404D114BC4AA983A541808807B1",
+          "url": "http://127.0.0.1:4290/",
+          "type": "Document",
+          "status": 200,
+          "mime": "text/html",
+          "timing": {
+            "requestTime": 1155544.733248,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": -1,
+            "dnsEnd": -1,
+            "connectStart": -1,
+            "connectEnd": -1,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 1.163,
+            "sendEnd": 1.647,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 151.647,
+            "receiveHeadersEnd": 162.047
+          },
+          "encoding": null,
+          "encodedBytes": 67808,
+          "norm": "/"
+        },
+        {
+          "id": "69136.2",
+          "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "timing": {
+            "requestTime": 1155544.921021,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 1.265,
+            "dnsEnd": 179.115,
+            "connectStart": 179.564,
+            "connectEnd": 278.087,
+            "sslStart": 222.158,
+            "sslEnd": 278.082,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 278.18,
+            "sendEnd": 278.271,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 428.271,
+            "receiveHeadersEnd": 475.025
+          },
+          "encoding": "gzip",
+          "encodedBytes": 1314,
+          "norm": "fonts.googleapis.com/css2"
+        },
+        {
+          "id": "69136.3",
+          "url": "http://127.0.0.1:4290/site-metrics.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "timing": {
+            "requestTime": 1155544.921577,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 3.578,
+            "dnsEnd": 3.581,
+            "connectStart": 3.581,
+            "connectEnd": 4.494,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 5.231,
+            "sendEnd": 5.289,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 155.289,
+            "receiveHeadersEnd": 196.415
+          },
+          "encoding": "gzip",
+          "encodedBytes": 1530,
+          "norm": "/site-metrics.js"
+        },
+        {
+          "id": "69136.4",
+          "url": "http://127.0.0.1:4290/assets/index-DMltQR5J.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "timing": {
+            "requestTime": 1155544.921759,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 2.889,
+            "dnsEnd": 2.894,
+            "connectStart": 2.894,
+            "connectEnd": 4.291,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 4.847,
+            "sendEnd": 5.002,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 155.002,
+            "receiveHeadersEnd": 196.514
+          },
+          "encoding": "gzip",
+          "encodedBytes": 152704,
+          "norm": "/assets/index-[hash].js"
+        },
+        {
+          "id": "69136.5",
+          "url": "http://127.0.0.1:4290/assets/index-DZ1ZG2yO.css",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "timing": {
+            "requestTime": 1155544.921883,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 2.161,
+            "dnsEnd": 2.173,
+            "connectStart": 2.173,
+            "connectEnd": 4.057,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 4.427,
+            "sendEnd": 4.63,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 154.63,
+            "receiveHeadersEnd": 179.967
+          },
+          "encoding": "gzip",
+          "encodedBytes": 24761,
+          "norm": "/assets/index-[hash].css"
+        },
+        {
+          "id": "69136.6",
+          "url": "http://127.0.0.1:4290/logo-mark.png",
+          "type": "Image",
+          "status": 200,
+          "mime": "image/png",
+          "timing": {
+            "requestTime": 1155544.921988,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 3.48,
+            "dnsEnd": 3.485,
+            "connectStart": 3.485,
+            "connectEnd": 4.1,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 4.908,
+            "sendEnd": 4.964,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 154.964,
+            "receiveHeadersEnd": 179.471
+          },
+          "encoding": null,
+          "encodedBytes": 197259,
+          "norm": "/logo-mark.png"
+        },
+        {
+          "id": "69136.7",
+          "url": "http://127.0.0.1:4290/fonts/InterVariable-latin.woff2",
+          "type": "Font",
+          "encodedBytes": null,
+          "norm": "/fonts/InterVariable-latin.woff2"
+        },
+        {
+          "id": "69136.44",
+          "url": "http://127.0.0.1:4290/fonts/InterVariable-latin.woff2",
+          "type": "Font",
+          "encodedBytes": null,
+          "norm": "/fonts/InterVariable-latin.woff2"
+        },
+        {
+          "id": "69136.14",
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "timing": {
+            "requestTime": 1155545.69299,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 0,
+            "dnsEnd": 0,
+            "connectStart": 0,
+            "connectEnd": 0,
+            "sslStart": 0,
+            "sslEnd": 0,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 0.791,
+            "sendEnd": 1.027,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 151.027,
+            "receiveHeadersEnd": 179.042
+          },
+          "encoding": null,
+          "encodedBytes": 48288,
+          "norm": "fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2"
+        },
+        {
+          "id": "69136.37",
+          "url": "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "timing": {
+            "requestTime": 1155545.693162,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": -1,
+            "dnsEnd": -1,
+            "connectStart": -1,
+            "connectEnd": -1,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 0.948,
+            "sendEnd": 1.022,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 151.022,
+            "receiveHeadersEnd": 179.486
+          },
+          "encoding": null,
+          "encodedBytes": 32321,
+          "norm": "fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2"
+        },
+        {
+          "id": "69136.46",
+          "url": "http://127.0.0.1:4290/favicon.svg",
+          "type": "Other",
+          "status": 200,
+          "mime": "image/svg+xml",
+          "timing": {
+            "requestTime": 1155547.86277,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 0.318,
+            "dnsEnd": 0.328,
+            "connectStart": 0.328,
+            "connectEnd": 0.929,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 1.016,
+            "sendEnd": 1.172,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 151.172,
+            "receiveHeadersEnd": 177.983
+          },
+          "encoding": null,
+          "encodedBytes": 1143,
+          "norm": "/favicon.svg"
+        }
+      ]
+    },
+    {
+      "label": "entry-blocked",
+      "n": 1,
+      "version": "Chrome/158.0.8127.89",
+      "setup": {
+        "blockedURLs": [
+          "*/assets/index-*.js"
+        ],
+        "cacheDisabled": true,
+        "conditions": {
+          "offline": false,
+          "latency": 150,
+          "downloadThroughput": 180000,
+          "uploadThroughput": 180000
+        },
+        "media": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": true,
+        "cpu": 1,
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 2,
+          "mobile": true
+        }
+      },
+      "title": "IT Infrastructure in Tripura, Software & AI Across India | SAURIK IT",
+      "loadEventEndMs": 2649,
+      "lcp": {
+        "startTime": 1248,
+        "tag": "SPAN",
+        "id": null,
+        "text": "Infrastructure that runs. Software that thinks.",
+        "inHero": true,
+        "inH1": true,
+        "heroIntro": false,
+        "size": 42174,
+        "url": null
+      },
+      "lcpCandidates": [
+        {
+          "startTime": 1248,
+          "tag": "SPAN",
+          "id": null,
+          "text": "Infrastructure that runs. Software that thinks.",
+          "inHero": true,
+          "inH1": true,
+          "heroIntro": false,
+          "size": 42174,
+          "url": null
+        }
+      ],
+      "cls": 0.0007590660813911499,
+      "shifts": [
+        {
+          "startTime": 1858.5999999046326,
+          "value": 0.0007590660813911499,
+          "hadRecentInput": false,
+          "sources": [
+            "#text"
+          ]
+        }
+      ],
+      "requests": [
+        {
+          "id": "B029490D9157A0CF2BD4700A678DA94C",
+          "url": "http://127.0.0.1:4290/",
+          "type": "Document",
+          "status": 200,
+          "mime": "text/html",
+          "timing": {
+            "requestTime": 1155553.920766,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": -1,
+            "dnsEnd": -1,
+            "connectStart": -1,
+            "connectEnd": -1,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 0.612,
+            "sendEnd": 0.999,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 150.999,
+            "receiveHeadersEnd": 171.691
+          },
+          "encoding": null,
+          "encodedBytes": 67808,
+          "norm": "/"
+        },
+        {
+          "id": "61388.2",
+          "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "timing": {
+            "requestTime": 1155554.10989,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 0.71,
+            "dnsEnd": 33.53,
+            "connectStart": 33.684,
+            "connectEnd": 115.624,
+            "sslStart": 63.68,
+            "sslEnd": 115.617,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 115.768,
+            "sendEnd": 116.007,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 266.007,
+            "receiveHeadersEnd": 309.378
+          },
+          "encoding": "gzip",
+          "encodedBytes": 1314,
+          "norm": "fonts.googleapis.com/css2"
+        },
+        {
+          "id": "61388.3",
+          "url": "http://127.0.0.1:4290/site-metrics.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "timing": {
+            "requestTime": 1155554.110115,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 3.308,
+            "dnsEnd": 3.318,
+            "connectStart": 3.318,
+            "connectEnd": 4.577,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 4.969,
+            "sendEnd": 5.044,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 155.044,
+            "receiveHeadersEnd": 186.462
+          },
+          "encoding": "gzip",
+          "encodedBytes": 1530,
+          "norm": "/site-metrics.js"
+        },
+        {
+          "id": "61388.4",
+          "url": "http://127.0.0.1:4290/assets/index-DMltQR5J.js",
+          "type": "Script",
+          "encodedBytes": null,
+          "norm": "/assets/index-[hash].js"
+        },
+        {
+          "id": "61388.5",
+          "url": "http://127.0.0.1:4290/assets/index-DZ1ZG2yO.css",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "timing": {
+            "requestTime": 1155554.110234,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 2.504,
+            "dnsEnd": 2.514,
+            "connectStart": 2.514,
+            "connectEnd": 4.433,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 4.581,
+            "sendEnd": 4.746,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 154.746,
+            "receiveHeadersEnd": 171.583
+          },
+          "encoding": "gzip",
+          "encodedBytes": 24761,
+          "norm": "/assets/index-[hash].css"
+        },
+        {
+          "id": "61388.6",
+          "url": "http://127.0.0.1:4290/logo-mark.png",
+          "type": "Image",
+          "status": 200,
+          "mime": "image/png",
+          "timing": {
+            "requestTime": 1155554.110344,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 3.899,
+            "dnsEnd": 3.905,
+            "connectStart": 3.905,
+            "connectEnd": 4.398,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 4.847,
+            "sendEnd": 4.936,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 154.936,
+            "receiveHeadersEnd": 171.226
+          },
+          "encoding": null,
+          "encodedBytes": 197259,
+          "norm": "/logo-mark.png"
+        },
+        {
+          "id": "61388.7",
+          "url": "http://127.0.0.1:4290/fonts/InterVariable-latin.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "timing": {
+            "requestTime": 1155554.174811,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 0.283,
+            "dnsEnd": 0.293,
+            "connectStart": 0.293,
+            "connectEnd": 0.864,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 0.929,
+            "sendEnd": 1.045,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 151.045,
+            "receiveHeadersEnd": 184.447
+          },
+          "encoding": null,
+          "encodedBytes": 64676,
+          "norm": "/fonts/InterVariable-latin.woff2"
+        },
+        {
+          "id": "61388.14",
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "timing": {
+            "requestTime": 1155554.862092,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 0,
+            "dnsEnd": 0,
+            "connectStart": 0,
+            "connectEnd": 0,
+            "sslStart": 0,
+            "sslEnd": 0,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 1.269,
+            "sendEnd": 1.478,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 151.478,
+            "receiveHeadersEnd": 174.972
+          },
+          "encoding": null,
+          "encodedBytes": 48288,
+          "norm": "fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2"
+        },
+        {
+          "id": "61388.37",
+          "url": "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "timing": {
+            "requestTime": 1155554.862266,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": -1,
+            "dnsEnd": -1,
+            "connectStart": -1,
+            "connectEnd": -1,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 1.363,
+            "sendEnd": 1.434,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 151.434,
+            "receiveHeadersEnd": 189.932
+          },
+          "encoding": null,
+          "encodedBytes": 32321,
+          "norm": "fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2"
+        },
+        {
+          "id": "61388.46",
+          "url": "http://127.0.0.1:4290/favicon.svg",
+          "type": "Other",
+          "status": 200,
+          "mime": "image/svg+xml",
+          "timing": {
+            "requestTime": 1155556.569827,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": -1,
+            "dnsEnd": -1,
+            "connectStart": -1,
+            "connectEnd": -1,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 0.567,
+            "sendEnd": 0.683,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 150.683,
+            "receiveHeadersEnd": 166.83
+          },
+          "encoding": null,
+          "encodedBytes": 1143,
+          "norm": "/favicon.svg"
+        }
+      ]
+    },
+    {
+      "label": "logo-blocked",
+      "n": 1,
+      "version": "Chrome/158.0.8127.89",
+      "setup": {
+        "blockedURLs": [
+          "*/logo-mark.png"
+        ],
+        "cacheDisabled": true,
+        "conditions": {
+          "offline": false,
+          "latency": 150,
+          "downloadThroughput": 180000,
+          "uploadThroughput": 180000
+        },
+        "media": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": true,
+        "cpu": 1,
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 2,
+          "mobile": true
+        }
+      },
+      "title": "IT Infrastructure in Tripura, Software & AI Across India | SAURIK IT",
+      "loadEventEndMs": 2412,
+      "lcp": {
+        "startTime": 1076,
+        "tag": "SPAN",
+        "id": null,
+        "text": "Infrastructure that runs. Software that thinks.",
+        "inHero": true,
+        "inH1": true,
+        "heroIntro": false,
+        "size": 42174,
+        "url": null
+      },
+      "lcpCandidates": [
+        {
+          "startTime": 1076,
+          "tag": "SPAN",
+          "id": null,
+          "text": "Infrastructure that runs. Software that thinks.",
+          "inHero": true,
+          "inH1": true,
+          "heroIntro": false,
+          "size": 42174,
+          "url": null
+        }
+      ],
+      "cls": 0.0007590660813911499,
+      "shifts": [
+        {
+          "startTime": 1868,
+          "value": 0.0007590660813911499,
+          "hadRecentInput": false,
+          "sources": [
+            "#text"
+          ]
+        }
+      ],
+      "requests": [
+        {
+          "id": "73EC527F12F15DEC933897AD8593AB7E",
+          "url": "http://127.0.0.1:4290/",
+          "type": "Document",
+          "status": 200,
+          "mime": "text/html",
+          "timing": {
+            "requestTime": 1155562.514519,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": -1,
+            "dnsEnd": -1,
+            "connectStart": -1,
+            "connectEnd": -1,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 0.935,
+            "sendEnd": 1.398,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 151.398,
+            "receiveHeadersEnd": 160.481
+          },
+          "encoding": null,
+          "encodedBytes": 67808,
+          "norm": "/"
+        },
+        {
+          "id": "91948.2",
+          "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "timing": {
+            "requestTime": 1155562.701935,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 0.484,
+            "dnsEnd": 59.787,
+            "connectStart": 59.952,
+            "connectEnd": 145.168,
+            "sslStart": 100.849,
+            "sslEnd": 145.157,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 145.487,
+            "sendEnd": 145.768,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 295.768,
+            "receiveHeadersEnd": 338.024
+          },
+          "encoding": "gzip",
+          "encodedBytes": 1314,
+          "norm": "fonts.googleapis.com/css2"
+        },
+        {
+          "id": "91948.3",
+          "url": "http://127.0.0.1:4290/site-metrics.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "timing": {
+            "requestTime": 1155562.702128,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 2.632,
+            "dnsEnd": 2.634,
+            "connectStart": 2.634,
+            "connectEnd": 3.503,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 3.967,
+            "sendEnd": 4.036,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 154.036,
+            "receiveHeadersEnd": 166.299
+          },
+          "encoding": "gzip",
+          "encodedBytes": 1530,
+          "norm": "/site-metrics.js"
+        },
+        {
+          "id": "91948.4",
+          "url": "http://127.0.0.1:4290/assets/index-DMltQR5J.js",
+          "type": "Script",
+          "status": 200,
+          "mime": "text/javascript",
+          "timing": {
+            "requestTime": 1155562.702235,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 2.169,
+            "dnsEnd": 2.177,
+            "connectStart": 2.177,
+            "connectEnd": 3.377,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 3.752,
+            "sendEnd": 3.831,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 153.831,
+            "receiveHeadersEnd": 181.986
+          },
+          "encoding": "gzip",
+          "encodedBytes": 152704,
+          "norm": "/assets/index-[hash].js"
+        },
+        {
+          "id": "91948.5",
+          "url": "http://127.0.0.1:4290/assets/index-DZ1ZG2yO.css",
+          "type": "Stylesheet",
+          "status": 200,
+          "mime": "text/css",
+          "timing": {
+            "requestTime": 1155562.702322,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 1.318,
+            "dnsEnd": 1.336,
+            "connectStart": 1.336,
+            "connectEnd": 3.273,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 3.46,
+            "sendEnd": 3.608,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 153.608,
+            "receiveHeadersEnd": 173.577
+          },
+          "encoding": "gzip",
+          "encodedBytes": 24761,
+          "norm": "/assets/index-[hash].css"
+        },
+        {
+          "id": "91948.6",
+          "url": "http://127.0.0.1:4290/logo-mark.png",
+          "type": "Image",
+          "encodedBytes": null,
+          "norm": "/logo-mark.png"
+        },
+        {
+          "id": "91948.7",
+          "url": "http://127.0.0.1:4290/fonts/InterVariable-latin.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "timing": {
+            "requestTime": 1155562.779842,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 0.262,
+            "dnsEnd": 0.274,
+            "connectStart": 0.274,
+            "connectEnd": 0.812,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 0.878,
+            "sendEnd": 0.992,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 150.992,
+            "receiveHeadersEnd": 167.054
+          },
+          "encoding": null,
+          "encodedBytes": 64676,
+          "norm": "/fonts/InterVariable-latin.woff2"
+        },
+        {
+          "id": "91948.14",
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "timing": {
+            "requestTime": 1155563.429276,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": 0,
+            "dnsEnd": 0,
+            "connectStart": 0,
+            "connectEnd": 0,
+            "sslStart": 0,
+            "sslEnd": 0,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 0.784,
+            "sendEnd": 1.296,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 151.296,
+            "receiveHeadersEnd": 192.672
+          },
+          "encoding": null,
+          "encodedBytes": 48288,
+          "norm": "fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2"
+        },
+        {
+          "id": "91948.37",
+          "url": "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2",
+          "type": "Font",
+          "status": 200,
+          "mime": "font/woff2",
+          "timing": {
+            "requestTime": 1155563.42976,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": -1,
+            "dnsEnd": -1,
+            "connectStart": -1,
+            "connectEnd": -1,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 1.119,
+            "sendEnd": 1.268,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 151.268,
+            "receiveHeadersEnd": 192.57
+          },
+          "encoding": null,
+          "encodedBytes": 32321,
+          "norm": "fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2"
+        },
+        {
+          "id": "91948.45",
+          "url": "http://127.0.0.1:4290/logo-mark.png",
+          "type": "Image",
+          "encodedBytes": null,
+          "norm": "/logo-mark.png"
+        },
+        {
+          "id": "91948.46",
+          "url": "http://127.0.0.1:4290/favicon.svg",
+          "type": "Other",
+          "status": 200,
+          "mime": "image/svg+xml",
+          "timing": {
+            "requestTime": 1155564.953841,
+            "proxyStart": -1,
+            "proxyEnd": -1,
+            "dnsStart": -1,
+            "dnsEnd": -1,
+            "connectStart": -1,
+            "connectEnd": -1,
+            "sslStart": -1,
+            "sslEnd": -1,
+            "workerStart": -1,
+            "workerReady": -1,
+            "workerFetchStart": -1,
+            "workerRespondWithSettled": -1,
+            "sendStart": 0.498,
+            "sendEnd": 0.6,
+            "pushStart": 0,
+            "pushEnd": 0,
+            "receiveHeadersStart": 150.6,
+            "receiveHeadersEnd": 166.283
+          },
+          "encoding": null,
+          "encodedBytes": 1143,
+          "norm": "/favicon.svg"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "origin": "http://127.0.0.1:4290",
+  "date": "2026-12-04T14:52:38.333Z",
+  "results": [
+    {
+      "viewport": "390x844",
+      "variant": "mouse",
+      "browser": "Chrome/158.0.8127.89",
+      "timeline": [
+        {
+          "t": 3485,
+          "what": "after open",
+          "scrollY": 200,
+          "record": "{\"v\":1,\"at\":1796395690617,\"outcome\":\"engaged\"}",
+          "dialog": true,
+          "nudge": false
+        },
+        {
+          "t": 4010,
+          "what": "after close",
+          "scrollY": 200,
+          "record": "{\"v\":1,\"at\":1796395690617,\"outcome\":\"engaged\"}",
+          "dialog": false,
+          "nudge": false
+        },
+        {
+          "t": 34304,
+          "what": "after 30 s scrolling",
+          "scrollY": 810,
+          "record": "{\"v\":1,\"at\":1796395690617,\"outcome\":\"engaged\"}",
+          "dialog": false,
+          "nudge": false
+        },
+        {
+          "t": 66594,
+          "what": "after reload + 30 s scrolling",
+          "scrollY": 660,
+          "record": "{\"v\":1,\"at\":1796395690617,\"outcome\":\"engaged\"}",
+          "dialog": false,
+          "nudge": false
+        }
+      ],
+      "loop1": {
+        "polls": 95,
+        "bubbleVisiblePolls": 0,
+        "pageCounterAppearances": 0
+      },
+      "loop2": {
+        "polls": 94,
+        "bubbleVisiblePolls": 0,
+        "pageCounterAppearances": 0
+      },
+      "exceptions": [],
+      "checks": {
+        "dialogOpened": true,
+        "noBubbleVisit": true,
+        "noBubbleReload": true,
+        "engaged": true,
+        "noExceptions": true
+      },
+      "pass": true
+    },
+    {
+      "viewport": "390x844",
+      "variant": "keyboard",
+      "browser": "Chrome/158.0.8127.89",
+      "timeline": [
+        {
+          "what": "shift-tab path",
+          "path": [
+            "WhatsApp enquiry: open contact options",
+            "AI Voice & Chat, Talk or Ask: open assistant"
+          ]
+        },
+        {
+          "t": 2019,
+          "what": "launcher focused (hidden at rest)",
+          "scrollY": 0,
+          "record": null,
+          "dialog": false,
+          "nudge": false
+        },
+        {
+          "t": 2843,
+          "what": "after open",
+          "scrollY": 0,
+          "record": "{\"v\":1,\"at\":1796395758359,\"outcome\":\"engaged\"}",
+          "dialog": true,
+          "nudge": false
+        },
+        {
+          "t": 3370,
+          "what": "after close",
+          "scrollY": 0,
+          "record": "{\"v\":1,\"at\":1796395758359,\"outcome\":\"engaged\"}",
+          "dialog": false,
+          "nudge": false
+        },
+        {
+          "t": 33461,
+          "what": "after 30 s scrolling",
+          "scrollY": 660,
+          "record": "{\"v\":1,\"at\":1796395758359,\"outcome\":\"engaged\"}",
+          "dialog": false,
+          "nudge": false
+        },
+        {
+          "t": 65712,
+          "what": "after reload + 30 s scrolling",
+          "scrollY": 660,
+          "record": "{\"v\":1,\"at\":1796395758359,\"outcome\":\"engaged\"}",
+          "dialog": false,
+          "nudge": false
+        }
+      ],
+      "loop1": {
+        "polls": 94,
+        "bubbleVisiblePolls": 0,
+        "pageCounterAppearances": 0
+      },
+      "loop2": {
+        "polls": 94,
+        "bubbleVisiblePolls": 0,
+        "pageCounterAppearances": 0
+      },
+      "exceptions": [],
+      "checks": {
+        "dialogOpened": true,
+        "noBubbleVisit": true,
+        "noBubbleReload": true,
+        "engaged": true,
+        "noExceptions": true,
+        "openedAtTop": true
+      },
+      "pass": true
+    },
+    {
+      "viewport": "1440x900",
+      "variant": "mouse",
+      "browser": "Chrome/158.0.8127.89",
+      "timeline": [
+        {
+          "t": 3504,
+          "what": "after open",
+          "scrollY": 200,
+          "record": "{\"v\":1,\"at\":1796395826404,\"outcome\":\"engaged\"}",
+          "dialog": true,
+          "nudge": false
+        },
+        {
+          "t": 4032,
+          "what": "after close",
+          "scrollY": 200,
+          "record": "{\"v\":1,\"at\":1796395826404,\"outcome\":\"engaged\"}",
+          "dialog": false,
+          "nudge": false
+        },
+        {
+          "t": 34272,
+          "what": "after 30 s scrolling",
+          "scrollY": 810,
+          "record": "{\"v\":1,\"at\":1796395826404,\"outcome\":\"engaged\"}",
+          "dialog": false,
+          "nudge": false
+        },
+        {
+          "t": 66607,
+          "what": "after reload + 30 s scrolling",
+          "scrollY": 810,
+          "record": "{\"v\":1,\"at\":1796395826404,\"outcome\":\"engaged\"}",
+          "dialog": false,
+          "nudge": false
+        }
+      ],
+      "loop1": {
+        "polls": 95,
+        "bubbleVisiblePolls": 0,
+        "pageCounterAppearances": 0
+      },
+      "loop2": {
+        "polls": 95,
+        "bubbleVisiblePolls": 0,
+        "pageCounterAppearances": 0
+      },
+      "exceptions": [],
+      "checks": {
+        "dialogOpened": true,
+        "noBubbleVisit": true,
+        "noBubbleReload": true,
+        "engaged": true,
+        "noExceptions": true
+      },
+      "pass": true
+    },
+    {
+      "viewport": "1440x900",
+      "variant": "keyboard",
+      "browser": "Chrome/158.0.8127.89",
+      "timeline": [
+        {
+          "what": "shift-tab path",
+          "path": [
+            "WhatsApp enquiry: open contact options",
+            "AI Voice & Chat, Talk or Ask: open assistant"
+          ]
+        },
+        {
+          "t": 2019,
+          "what": "launcher focused (hidden at rest)",
+          "scrollY": 0,
+          "record": null,
+          "dialog": false,
+          "nudge": false
+        },
+        {
+          "t": 2856,
+          "what": "after open",
+          "scrollY": 0,
+          "record": "{\"v\":1,\"at\":1796395893944,\"outcome\":\"engaged\"}",
+          "dialog": true,
+          "nudge": false
+        },
+        {
+          "t": 3385,
+          "what": "after close",
+          "scrollY": 0,
+          "record": "{\"v\":1,\"at\":1796395893944,\"outcome\":\"engaged\"}",
+          "dialog": false,
+          "nudge": false
+        },
+        {
+          "t": 33534,
+          "what": "after 30 s scrolling",
+          "scrollY": 660,
+          "record": "{\"v\":1,\"at\":1796395893944,\"outcome\":\"engaged\"}",
+          "dialog": false,
+          "nudge": false
+        },
+        {
+          "t": 65681,
+          "what": "after reload + 30 s scrolling",
+          "scrollY": 660,
+          "record": "{\"v\":1,\"at\":1796395893944,\"outcome\":\"engaged\"}",
+          "dialog": false,
+          "nudge": false
+        }
+      ],
+      "loop1": {
+        "polls": 94,
+        "bubbleVisiblePolls": 0,
+        "pageCounterAppearances": 0
+      },
+      "loop2": {
+        "polls": 94,
+        "bubbleVisiblePolls": 0,
+        "pageCounterAppearances": 0
+      },
+      "exceptions": [],
+      "checks": {
+        "dialogOpened": true,
+        "noBubbleVisit": true,
+        "noBubbleReload": true,
+        "engaged": true,
+        "noExceptions": true,
+        "openedAtTop": true
+      },
+      "pass": true
+    }
+  ]
+}

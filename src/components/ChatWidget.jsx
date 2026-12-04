@@ -15,6 +15,7 @@ import {
 import { COMPANY_INFO } from '../data/companyData';
 import { useVoiceAgent } from '../hooks/useVoiceAgent';
 import CallbackForm from './CallbackForm';
+import { CompactChatLauncher, isHomePath } from './HomeFloatingControls';
 import VoiceAgentPanel from './voice/VoiceAgentPanel';
 
 const FALLBACK_MESSAGE =
@@ -286,6 +287,9 @@ const ChatWidget = () => {
     }
   };
 
+  // DEF-08: compact launcher on the homepage (/) only (FEAT-007 FR-09); every other route keeps the legacy launcher.
+  const compactLauncher = isHomePath(location.pathname);
+
   const panelAnimationClass = prefersReducedMotion()
     ? ''
     : 'animate-in fade-in zoom-in-95 duration-200';
@@ -293,7 +297,15 @@ const ChatWidget = () => {
   return (
     <>
       {/* Floating Trigger Button (Always visible on bottom-left) */}
-      <aside
+      {compactLauncher ? (
+        <CompactChatLauncher isOpen={isOpen} onToggle={() => setIsOpen((prev) => !prev)} buttonRef={toggleButtonRef}
+          onNudgeQuestion={(question) => {
+            if (status === 'sending') return;
+            setActiveMobileTab('chat');
+            setIsOpen(true);
+            window.setTimeout(() => sendToAssistant(question, 'text'), 0);
+          }} />
+      ) : <aside
         aria-label="SAURIK IT Voice and Chat Advisor"
         className="fixed bottom-6 left-6 z-40 flex flex-col items-start print:hidden"
       >
@@ -345,7 +357,7 @@ const ChatWidget = () => {
             )}
           </button>
         </div>
-      </aside>
+      </aside>}
 
       {/* Dual-Panel Studio Modal Popup Window */}
       {isOpen && (
