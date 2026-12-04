@@ -1,0 +1,320 @@
+{
+  "origin": "http://127.0.0.1:4290",
+  "date": "2026-12-04T15:06:33.795Z",
+  "label": "part 2 chat via local harness",
+  "checks": {
+    "noAutoOpenBeforeAction": true,
+    "noMediaSpeechMic": true,
+    "focusNotMoved": true,
+    "flashBelow3PerSec": true,
+    "renderedEqualsGateA": true,
+    "renderedNoBanned": true,
+    "noSentReceivedInBubble": true,
+    "noExceptions": true
+  },
+  "transcriptClaims": [],
+  "part1": {
+    "browser": "Chrome/158.0.8127.89",
+    "active0": "MAIN",
+    "shownAtScrollY": 600,
+    "tShownPerf": 14127.700000047684,
+    "frames": [
+      {
+        "t": 110,
+        "L": 0.9301454735543744
+      },
+      {
+        "t": 231,
+        "L": 0.9301451583381269
+      },
+      {
+        "t": 293,
+        "L": 0.9301444132754759
+      },
+      {
+        "t": 347,
+        "L": 0.9301451594997708
+      },
+      {
+        "t": 437,
+        "L": 0.9301452610303986
+      },
+      {
+        "t": 735,
+        "L": 0.9301446584133117
+      },
+      {
+        "t": 786,
+        "L": 0.9301448513695879
+      },
+      {
+        "t": 830,
+        "L": 0.9301449598479364
+      },
+      {
+        "t": 887,
+        "L": 0.930144917652248
+      },
+      {
+        "t": 941,
+        "L": 0.930144868467548
+      },
+      {
+        "t": 1050,
+        "L": 0.9301451369327312
+      },
+      {
+        "t": 1145,
+        "L": 0.9301451510553467
+      },
+      {
+        "t": 1263,
+        "L": 0.9301450279268391
+      },
+      {
+        "t": 1352,
+        "L": 0.9301455712955544
+      },
+      {
+        "t": 1449,
+        "L": 0.9301452245396498
+      },
+      {
+        "t": 1559,
+        "L": 0.9301453118251952
+      },
+      {
+        "t": 1649,
+        "L": 0.9301453280197651
+      },
+      {
+        "t": 1745,
+        "L": 0.9301445621716555
+      },
+      {
+        "t": 1856,
+        "L": 0.9301444831776284
+      },
+      {
+        "t": 1940,
+        "L": 0.9301444033560128
+      },
+      {
+        "t": 2044,
+        "L": 0.9301447034852217
+      },
+      {
+        "t": 2140,
+        "L": 0.9301442185008568
+      },
+      {
+        "t": 2252,
+        "L": 0.9301444411507737
+      },
+      {
+        "t": 2348,
+        "L": 0.9301450696924335
+      },
+      {
+        "t": 2457,
+        "L": 0.930145169841607
+      },
+      {
+        "t": 2548,
+        "L": 0.9301459494219161
+      },
+      {
+        "t": 2637,
+        "L": 0.9301458757695371
+      },
+      {
+        "t": 2742,
+        "L": 0.9301460819313444
+      },
+      {
+        "t": 2843,
+        "L": 0.9301467625911738
+      },
+      {
+        "t": 2948,
+        "L": 0.9301466442690576
+      },
+      {
+        "t": 3043,
+        "L": 0.9301464189441766
+      },
+      {
+        "t": 3154,
+        "L": 0.9301459198504988
+      },
+      {
+        "t": 3237,
+        "L": 0.9301456701613527
+      },
+      {
+        "t": 3339,
+        "L": 0.9301458587867484
+      },
+      {
+        "t": 3445,
+        "L": 0.9301462031008084
+      },
+      {
+        "t": 3539,
+        "L": 0.9301462717409952
+      },
+      {
+        "t": 3649,
+        "L": 0.9301460800592335
+      },
+      {
+        "t": 3745,
+        "L": 0.9301456411737217
+      },
+      {
+        "t": 3849,
+        "L": 0.9301449624563761
+      },
+      {
+        "t": 3951,
+        "L": 0.9301445937152207
+      },
+      {
+        "t": 4056,
+        "L": 0.9301457173562228
+      },
+      {
+        "t": 4143,
+        "L": 0.9301457332970642
+      },
+      {
+        "t": 4254,
+        "L": 0.9301454434498682
+      },
+      {
+        "t": 4346,
+        "L": 0.9301452161642552
+      },
+      {
+        "t": 4454,
+        "L": 0.9301457310789492
+      },
+      {
+        "t": 4548,
+        "L": 0.9301466582857051
+      },
+      {
+        "t": 4654,
+        "L": 0.930146786005589
+      },
+      {
+        "t": 4746,
+        "L": 0.9301473776110711
+      },
+      {
+        "t": 4854,
+        "L": 0.9301470968876556
+      },
+      {
+        "t": 4945,
+        "L": 0.9301468868625962
+      },
+      {
+        "t": 5049,
+        "L": 0.930147047744796
+      }
+    ],
+    "flash": {
+      "changes": 0,
+      "flashes": 0
+    },
+    "maxDeltaL": 0.000001123641002021003,
+    "rendered": {
+      "message": "Hi! Ask me about CCTV, computers, servers or software.",
+      "suggestions": [
+        "Do you install CCTV at home?",
+        "Do you build custom software?",
+        "Can you service my server?"
+      ],
+      "close": "Dismiss assistant suggestion",
+      "all": "Hi! Ask me about CCTV, computers, servers or software.\n\nDo you install CCTV at home?\nDo you build custom software?\nCan you service my server?"
+    },
+    "preAction": {
+      "spy": {
+        "speak": 0,
+        "recStart": 0,
+        "gum": 0,
+        "play": 0,
+        "beacon": [],
+        "events": []
+      },
+      "dlg": [],
+      "acts": [],
+      "dialogOpen": false,
+      "active": "MAIN",
+      "audio": [],
+      "speaking": false
+    },
+    "afterClose": {
+      "spy": {
+        "speak": 0,
+        "recStart": 0,
+        "gum": 0,
+        "play": 0,
+        "beacon": [],
+        "events": []
+      },
+      "dlg": [],
+      "dialogOpen": false,
+      "nudge": "hidden",
+      "rec": "{\"v\":1,\"at\":1796396774917,\"outcome\":\"dismissed\"}"
+    },
+    "exceptions": [],
+    "requests": []
+  },
+  "part2": {
+    "browser": "Chrome/158.0.8127.89",
+    "shown": true,
+    "beforeClick": {
+      "spy": {
+        "speak": 0,
+        "recStart": 0,
+        "gum": 0,
+        "play": 0,
+        "beacon": [],
+        "events": []
+      },
+      "dlg": [],
+      "dialogOpen": false,
+      "t": 6020.700000047684
+    },
+    "after": {
+      "spy": {
+        "speak": 0,
+        "recStart": 0,
+        "gum": 0,
+        "play": 0,
+        "beacon": [],
+        "events": []
+      },
+      "dlg": [
+        {
+          "t": 6057.5,
+          "tag": "DIV",
+          "role": "dialog",
+          "label": "Saurik AI Advisor"
+        }
+      ],
+      "acts": [
+        "pointerdown@6042",
+        "mousedown@6042"
+      ],
+      "speaking": false,
+      "transcript": "Saurik AI Advisor\nChat\nVoice\nSAURIK IT AI\nWelcome to SAURIK IT! I’m your AI assistant. What brings you here today? You can tell me in your own words.\nYOU\nDo you install CCTV at home?\nProcessing consultation response…\nRequest follow-up · Contact page or WhatsApp\nType your question"
+    },
+    "dialogsBeforeFirstAction": [],
+    "firstActionAt": 6042,
+    "ttsRequests": 0,
+    "exceptions": []
+  }
+}

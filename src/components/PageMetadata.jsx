@@ -6,11 +6,13 @@ const useCaseMeta = Object.fromEntries(
   Object.entries(USE_CASE_PAGES).map(([path, page]) => [path, [page.title, page.description]])
 );
 
+// FEAT-007 Part B (spec section 8, P-01 to P-19b, approved at Gate A 2026-12-04): infrastructure is on-site in Tripura
+// only; software is delivered across India. index.html and public/arthos/index.html carry the same static values.
 export const PAGE_METADATA = {
   ...useCaseMeta,
   '/': [
-    'Software, Field-Team Tools & IT Services in Tripura',
-    'Based in Agartala, SAURIK IT builds field tracking software, custom applications, CCTV networks, and IT infrastructure for businesses across Tripura and Northeast India.'
+    'IT Infrastructure in Tripura, Software & AI Across India',
+    'CCTV, intercom and server installation on-site in Tripura, and custom software and AI for businesses across India. Talk to SAURIK IT in Agartala.'
   ],
   '/software': [
     'Software Development, AI & Operational Systems',
@@ -18,7 +20,7 @@ export const PAGE_METADATA = {
   ],
   '/hardware': [
     'CCTV, Computers & Server Infrastructure',
-    'Commercial and residential CCTV surveillance, business computer sales and servicing, and server installations across Tripura and Northeast India.'
+    'Commercial and residential CCTV surveillance, business computer sales and servicing, and server installation and service in Tripura.'
   ],
   '/about': [
     'About SAURIK IT',
@@ -49,28 +51,28 @@ export const PAGE_METADATA = {
     "Know who's on shift, where visits happened, and what's left in the van. Saurik Track pairs GPS attendance with live inventory for field sales and service teams. Free 30-day trial."
   ],
   '/arthos': [
-    'Arthos Invoice Studio — Offline & Cloud Invoicing',
-    'GST-aware invoicing, collections tracking, price history, and Business Health analytics for small businesses. Standalone 100% offline Desktop and Cloud editions.'
+    'Arthos Invoice Studio — Local-First GST Invoicing',
+    'GST-aware invoicing, collections tracking and price history for small businesses, with your data stored locally on your computer. Arthos Cloud is planned.'
   ],
   '/arthos/': [
-    'Arthos Invoice Studio — Offline & Cloud Invoicing',
-    'GST-aware invoicing, collections tracking, price history, and Business Health analytics for small businesses. Standalone 100% offline Desktop and Cloud editions.'
+    'Arthos Invoice Studio — Local-First GST Invoicing',
+    'GST-aware invoicing, collections tracking and price history for small businesses, with your data stored locally on your computer. Arthos Cloud is planned.'
   ],
   '/services/website-development': [
-    'Website Development & Design in Tripura',
-    'Professional, mobile-first business websites, catalogs, and portals in Agartala, Tripura & Northeast India. Fast, SEO-ready, with local support.'
+    'Website Development & Design for Businesses in India',
+    'Mobile-first business websites, catalogues and portals, designed around your requirement and delivered remotely for businesses across India.'
   ],
   '/services/cctv-installation': [
     'CCTV Installation & Maintenance in Tripura',
     'High-definition IP surveillance, NVR storage, and remote mobile viewing for commercial, retail, and residential premises across Agartala and Tripura.'
   ],
   '/services/custom-software': [
-    'Custom Software Development in Tripura',
-    'Custom web applications, operational portals, inventory tracking, and workflow automation built for businesses across Tripura and Northeast India.'
+    'Custom Software Development Company in India',
+    'Custom web applications, operational portals, inventory tracking and workflow automation, built around your workflow and delivered remotely across India.'
   ],
   '/ai-chatbot': [
-    'AI Chatbot for Business Websites in Tripura',
-    'AI assistant trained strictly on your approved business content. Answers customer questions 24/7 with verified citations, captures leads, and hands off to WhatsApp.'
+    'AI Chatbot for Business Websites in India',
+    'AI assistant trained only on your approved business content. It answers customer questions with source citations, captures leads and hands off to WhatsApp.'
   ],
 };
 
@@ -78,7 +80,8 @@ export default function PageMetadata() {
   const { pathname } = useLocation();
   useEffect(() => {
     const [title, description] = PAGE_METADATA[pathname] || ['Page not found', 'Find your way back to SAURIK IT services and contact information.'];
-    document.title = (pathname === '/track' || pathname === '/track/') ? `${title}` : `${title} | SAURIK IT`;
+    const pageTitle = (pathname === '/track' || pathname === '/track/') ? title : `${title} | SAURIK IT`;
+    document.title = pageTitle;
     const meta = (key, value, attribute = 'name') => {
       let node = document.head.querySelector(`meta[${attribute}="${key}"]`);
       if (!node) { node = document.createElement('meta'); node.setAttribute(attribute, key); document.head.append(node); }
@@ -87,6 +90,9 @@ export default function PageMetadata() {
     meta('description', description);
     meta('og:title', document.title, 'property');
     meta('og:description', description, 'property');
+    // FEAT-007 AC-20: keep the Twitter card in step with the built head after client-side navigation.
+    meta('twitter:title', document.title);
+    meta('twitter:description', description);
     meta('og:type', 'website', 'property');
     meta('robots', PAGE_METADATA[pathname] ? 'index,follow' : 'noindex,follow');
 

@@ -65,3 +65,38 @@ export const DELIVERY_PROCESS = [
     output: 'The handover items and support terms stated in the agreement.',
   },
 ];
+
+// FEAT-003 A1 (FR-16): owner-confirmed support facts. Used only by the homepage preview copy for now;
+// existing pages, the chat grounding, and the API do not read these exports.
+export const SUPPORT_COMMITMENT = {
+  active: true,
+  measure: 'resolution',
+  scope: 'all-customers',
+  hours: 48,
+  unit: 'working-hours',
+  startsFrom: 'query',
+  label: '48 working hours',
+  source: 'FEAT-003 A1 Gate A, 2026-11-25',
+};
+
+export const ON_SITE_SUPPORT = {
+  available: true,
+  regions: ['Tripura'],
+  source: 'FEAT-003 A1 Q5',
+};
+
+// FEAT-006 (Q9a): owner-approved company location. Used only by the homepage preview for now.
+export const COMPANY_LOCATION = {
+  city: 'Agartala',
+  region: 'Tripura',
+  label: 'Agartala, Tripura',
+  source: 'FEAT-006 Q9a',
+};
+
+// FEAT-006 (Q9): software and AI are delivered remotely, across India and worldwide.
+// Infrastructure geography stays in ON_SITE_SUPPORT (Tripura only).
+export const SOFTWARE_DELIVERY = {
+  mode: 'remote',
+  markets: ['India', 'worldwide'],
+  source: 'FEAT-006 Q9',
+};

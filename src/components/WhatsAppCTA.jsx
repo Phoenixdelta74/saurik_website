@@ -1,9 +1,13 @@
 import React, { useState } from 'react';
 import { X, MessageSquare } from 'lucide-react';
 import { COMPANY_INFO } from '../data/companyData';
+import { CompactWhatsAppCTA, useCompactFloatingControls } from './HomeFloatingControls';
 
 const WhatsAppCTA = () => {
+  // DEF-08: compact launcher on the homepage (/) only (FEAT-007 FR-09); every other route keeps this launcher.
+  const compactControls = useCompactFloatingControls();
   const [isOpen, setIsOpen] = useState(false);
+  if (compactControls) return <CompactWhatsAppCTA />;
 
   return (
     <aside aria-label="WhatsApp quick contact" className="fixed bottom-6 right-6 z-40 flex flex-col items-end print:hidden">

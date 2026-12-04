@@ -95,9 +95,14 @@ graph TD
 
 ### 3.2. Single Source of Truth for Content (The Data Layer)
 All business copy, contact details, capability lists, hardware specifications, and FAQ answers reside in `src/data/`:
-- `src/data/companyData.js`: Legal entity name, verified phone, verified email, working principles, 4-stage delivery process.
+- `src/data/companyData.js`: Legal entity name, verified phone, verified email, working principles, 4-stage delivery process. FEAT-003 A1 adds `SUPPORT_COMMITMENT` (resolution within 48 working hours of a query, all customers) and `ON_SITE_SUPPORT` (Tripura only) as new named exports. FEAT-006 adds `COMPANY_LOCATION` (Agartala, Tripura) and `SOFTWARE_DELIVERY` (remote, India and worldwide).
 - `src/data/softwareData.js`: 5 confirmed software capabilities in the owner-approved priority order, Agentic AI workflow stages, software FAQs.
-- `src/data/hardwareData.js`: 3 confirmed hardware categories (CCTV, Computers, Servers), Home vs Business specs, buying process, hardware FAQs.
+- `src/data/hardwareData.js`: 3 confirmed hardware categories (CCTV, Computers, Servers), Home vs Business specs, buying process, hardware FAQs. FEAT-003 A1 adds `HARDWARE_CONFIRMED_OFFERINGS` (AMC with no published terms, CCTV and intercom installation; networking intentionally absent).
+- `src/data/homepageContent.js`: FEAT-003 A1 copy for the homepage opening on `/` (hero with the FEAT-007 H1 intent line, division cards with accessible names, strip, reasons, C-11 fallback). It imports only `companyData.js` and `hardwareData.js`.
+- `src/data/navigationContent.js`: FEAT-007 header and footer copy for the Website Development service (P-16 to P-18).
+- `src/data/homepageLowerContent.js`: FEAT-006 copy for the homepage's six lower sections (S-1 to S-6), contact topics, the image register for the inline illustrations, and the FEAT-007 `CLOSING_VIDEO_ENABLED` switch with its `hasClosingVideo()` predicate. It derives software items, process steps and geography from the existing exports, and throws at import if a referenced `/hardware` category id is missing.
+
+The A1 fact exports are read only by `homepageContent.js` and `homepageLowerContent.js`; the FEAT-006 exports only by `homepageLowerContent.js`. `/hardware`, the contact topics, `chatContext.js` and `api/` do not use them, and `test/verify_homepage.cjs` enforces this until the owner asks for a wider rollout (spec O-3).
 - `src/data/trackData.js`: Saurik Track copy, 4 core pillars, problem vs solution matrix, ROI calculator formulas, security specifications, founding partner pricing plans, and FAQs.
 
 **Rule for developers & agents:** Never hardcode phone numbers, emails, or capability lists directly in JSX pages. Always import from the data layer.
@@ -275,6 +280,18 @@ For optimal search indexing and rich social previews on WhatsApp, LinkedIn, and 
 
 ---
 
+### Homepage (promoted by FEAT-007, 2026-12-04)
+
+`/` renders the reviewed homepage (ADR-008, which supersedes ADR-005). The thin `src/pages/Home.jsx` renders `Homepage`; the pre-FEAT-007 homepage is archived in `archive/homepage-v1/` and is not built. The `HOMEPAGE_PREVIEW` flag, the `/homepage-preview` route, its clean-URL `.html` aliases and its metrics exclusion are retired; the path now renders the 404 page.
+
+- **Opening (FEAT-003 A1):** one `h1` with the P-03 intent line ("IT infrastructure in Tripura." in hardware blue, "Software and AI across India." in software teal) above the display line, then the intro, two actions, two division cards, the strip and "Why businesses choose SAURIK IT", all from `src/data/homepageContent.js`. Hydration enables a one-time, transform-only card settle when motion is allowed. [FEAT-003 technical design](docs/homepage-redesign/technical-design.md)
+- **Lower sections (FEAT-006):** `HomepageLower` renders six sections from `src/data/homepageLowerContent.js`. The three audience cards use registered, lazy-loaded illustrations in `public/images/audience/`; the other sections use registered inline SVG illustrations. `useSectionRise` plays one transform-only rise per section (ADR-007). [FEAT-006 technical design](docs/homepage-lower/technical-design.md)
+- **Styles and font:** `src/components/Homepage.css` is imported by `src/main.jsx` after `index.css`, so it is part of the global CSS bundle. Every rule is scoped to `.homepage-opening`, `.pv-*` or `:root` custom properties (`--fab-*`), and `test/verify_homepage.cjs` enforces this. The Inter Variable Latin subset is served from `public/fonts/` and preloaded inside `/`'s `<main>`, so no route `<head>` changes.
+- **Logo transfer:** The shared `Logo` component selects `public/logo-mark-home.webp` on `/` for the header and footer. It is a 192-pixel lossless WebP derivative of the existing mark and uses low fetch priority. Other routes keep their existing image URL. [FEAT-007 performance retest](docs/qa/feat-007-stage6/release-readiness.md#owner-approved-remediation-and-retest)
+- **Shell (FR-09):** `HomeFloatingControls.jsx` (`isHomePath`, `useCompactFloatingControls`) gives `/` the compact WhatsApp and chat launchers, the assistant nudge and the footer end-space. Every other route keeps the legacy launchers and footer.
+- **Closing video (FEAT-006 Amendment V1):** withdrawn at launch. `CLOSING_VIDEO_ENABLED = false` in `homepageLowerContent.js` keeps VID-01 and VID-02 out of the exported image register, so S-6 renders the plain gradient band with no media DOM, and `scripts/prerender.js` copies nothing. Setting it to `true` (after the ADR-008 preconditions) adds the register entries, renders the media layer, copies the four tracked files from `media/closing-band/` to `dist/media/closing-band/`, and switches the `/privacy` storage notice to its video variant. The playback rules are unchanged: `useClosingVideo` (policy in `src/hooks/closingVideoPolicy.js`) renders the `<video>` only within one viewport of S-6, at 768 px or wider, with reduced motion, forced colours and Save-Data off. [LH-V1](docs/homepage-lower/technical-design.md), ADR-007 addendum V1, ADR-008.
+- **Local preview server:** `previewCleanUrls()` in `vite.config.js` (`vite preview` only) serves `dist/<path>/index.html` for existing routes and `dist/404.html` with HTTP 404 otherwise, mirroring Vercel `cleanUrls` with no SPA catch-all.
+
 ## 9. Accessibility & Performance Benchmarks
 
 - **Target Standard:** WCAG 2.2 AA Conformance.
@@ -408,3 +425,7 @@ sequenceDiagram
 The chat handler answers matching introductory public FAQs before contacting an LLM. English FAQ text stays in source control. Regional voice selections and context-dependent questions use the existing model path. The optional callback form sends contact details directly to the guarded callback endpoint. A successful database write confirms receipt. The contact page continues to prepare email and WhatsApp drafts.
 
 The opt-in metrics script runs on the React site and standalone product pages. It sends allowlisted page and action data through the metrics endpoint to PostHog. The random browser ID estimates distinct consenting browsers. The tab ID groups events in a browser tab. Browser storage restrictions, tracking choices and multiple devices affect counts.
+
+### FEAT-005 living homepage (2026-11-25, on `/` since FEAT-007)
+
+The homepage wraps its hero in `LivingHeroStage`, with decorative CSS fields and a remembered pause control. The compact homepage chat launcher uses `useAssistantNudge` and `AssistantNudge` to offer fixed, grounded text questions. Functional browser preferences use the identifier-free `living-background` and `assistant-nudge` localStorage keys, plus `closing-band-video` (value `paused` only) for the FEAT-006 V1 video control; storage errors are handled locally, and `/privacy` discloses the keys (FEAT-007 P-20). These modules render on `/` only, and the other routes retain their existing launchers. Release approval for FEAT-007 remains pending (Gate C).

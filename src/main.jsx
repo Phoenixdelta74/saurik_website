@@ -3,6 +3,8 @@ import ReactDOM from 'react-dom/client';
 import App from './App';
 import ErrorBoundary from './components/ErrorBoundary';
 import './index.css';
+// FEAT-007 (ADR-008, PR-D1): the homepage stylesheet joins the global bundle after Tailwind; every rule is scoped.
+import './components/Homepage.css';
 
 const rootElement = document.getElementById('root');
 

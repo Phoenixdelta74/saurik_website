@@ -1,0 +1,1986 @@
+{
+  "origin": "http://127.0.0.1:4290",
+  "date": "2026-12-04T14:33:55.432Z",
+  "results": [
+    {
+      "width": 360,
+      "height": 640,
+      "browser": "Chrome/158.0.8127.89",
+      "reset": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "viewport": "360x640@1"
+      },
+      "tabSequence": [
+        "IT Infrastructure & Support",
+        "Software & AI",
+        "IT Infrastructure: CCTV and intercom, se",
+        "Software & AI: Custom apps, automation a",
+        "Pause background animation"
+      ],
+      "tabPresses": 5,
+      "focus": {
+        "focusVisible": true,
+        "outline": "solid 3px rgb(34, 76, 136) offset 3px",
+        "rect": {
+          "x": 69.375,
+          "y": 390.015625,
+          "w": 221.25,
+          "h": 44
+        },
+        "scrollY": 542
+      },
+      "ax": {
+        "name": "Pause background animation",
+        "role": "button",
+        "pressed": "false"
+      },
+      "log": [
+        {
+          "step": "1-2 focused",
+          "presses": 5,
+          "pressed": "false",
+          "text": "Pause background animation",
+          "dataState": "running",
+          "play": [
+            "running",
+            "running",
+            "running"
+          ],
+          "stored": null,
+          "focused": true
+        },
+        {
+          "step": "3 Enter",
+          "pressed": "true",
+          "text": "Pause background animation",
+          "dataState": "paused",
+          "play": [
+            "paused",
+            "paused",
+            "paused"
+          ],
+          "stored": "paused",
+          "focused": true
+        },
+        {
+          "step": "4 reload",
+          "pressed": "true",
+          "text": "Pause background animation",
+          "dataState": "paused",
+          "play": [
+            "paused",
+            "paused",
+            "paused"
+          ],
+          "stored": "paused",
+          "focused": false
+        },
+        {
+          "step": "5 Space",
+          "presses": 5,
+          "pressed": "false",
+          "text": "Pause background animation",
+          "dataState": "running",
+          "play": [
+            "running",
+            "running",
+            "running"
+          ],
+          "stored": null,
+          "focused": true
+        },
+        {
+          "step": "5 reload",
+          "pressed": "false",
+          "text": "Pause background animation",
+          "dataState": "running",
+          "play": [
+            "running",
+            "running",
+            "running"
+          ],
+          "stored": null,
+          "focused": false
+        }
+      ],
+      "geo": [
+        {
+          "at": 0,
+          "scrollY": 0,
+          "docH": 9440,
+          "toggle": {
+            "x": 69.375,
+            "y": 932.015625,
+            "w": 221.25,
+            "h": 44,
+            "opacity": "1",
+            "visibility": "visible",
+            "display": "flex"
+          },
+          "others": {
+            "actionHw": {
+              "x": 16,
+              "y": 425.453125,
+              "w": 328,
+              "h": 46,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "actionSw": {
+              "x": 16,
+              "y": 481.453125,
+              "w": 328,
+              "h": 46,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "cardHw": {
+              "x": 31,
+              "y": 567.453125,
+              "w": 298,
+              "h": 123.5,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "cardSw": {
+              "x": 31,
+              "y": 700.953125,
+              "w": 298,
+              "h": 123.5,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "waLauncher": {
+              "x": 292,
+              "y": 580,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "chatLauncher": {
+              "x": 16,
+              "y": 580,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "nudge": {
+              "x": 16,
+              "y": 580,
+              "w": 1,
+              "h": 1,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "block"
+            }
+          },
+          "intersectPx": {
+            "actionHw": 0,
+            "actionSw": 0,
+            "cardHw": 0,
+            "cardSw": 0,
+            "waLauncher": 0,
+            "chatLauncher": 0
+          },
+          "intersects": false
+        },
+        {
+          "at": 200,
+          "scrollY": 200,
+          "docH": 9440,
+          "toggle": {
+            "x": 69.375,
+            "y": 732.015625,
+            "w": 221.25,
+            "h": 44,
+            "opacity": "1",
+            "visibility": "visible",
+            "display": "flex"
+          },
+          "others": {
+            "actionHw": {
+              "x": 16,
+              "y": 225.453125,
+              "w": 328,
+              "h": 46,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "actionSw": {
+              "x": 16,
+              "y": 281.453125,
+              "w": 328,
+              "h": 46,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "cardHw": {
+              "x": 31,
+              "y": 367.453125,
+              "w": 298,
+              "h": 123.5,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "cardSw": {
+              "x": 31,
+              "y": 500.953125,
+              "w": 298,
+              "h": 123.5,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "waLauncher": {
+              "x": 292,
+              "y": 572,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "chatLauncher": {
+              "x": 16,
+              "y": 572,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "nudge": {
+              "x": 16,
+              "y": 572,
+              "w": 1,
+              "h": 1,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "block"
+            }
+          },
+          "intersectPx": {
+            "actionHw": 0,
+            "actionSw": 0,
+            "cardHw": 0,
+            "cardSw": 0,
+            "waLauncher": 0,
+            "chatLauncher": 0
+          },
+          "intersects": false
+        },
+        {
+          "at": "end",
+          "scrollY": 8800,
+          "docH": 9440,
+          "toggle": {
+            "x": 69.375,
+            "y": -7867.984375,
+            "w": 221.25,
+            "h": 44,
+            "opacity": "1",
+            "visibility": "visible",
+            "display": "flex"
+          },
+          "others": {
+            "actionHw": {
+              "x": 16,
+              "y": -8374.546875,
+              "w": 328,
+              "h": 46,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "actionSw": {
+              "x": 16,
+              "y": -8318.546875,
+              "w": 328,
+              "h": 46,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "cardHw": {
+              "x": 31,
+              "y": -8232.546875,
+              "w": 298,
+              "h": 123.5,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "cardSw": {
+              "x": 31,
+              "y": -8099.046875,
+              "w": 298,
+              "h": 123.5,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "waLauncher": {
+              "x": 292,
+              "y": 572,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "chatLauncher": {
+              "x": 16,
+              "y": 572,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "nudge": {
+              "x": 16,
+              "y": 572,
+              "w": 1,
+              "h": 1,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "block"
+            }
+          },
+          "intersectPx": {
+            "actionHw": 0,
+            "actionSw": 0,
+            "cardHw": 0,
+            "cardSw": 0,
+            "waLauncher": 0,
+            "chatLauncher": 0
+          },
+          "intersects": false
+        }
+      ],
+      "checks": {
+        "reachedByTab": true,
+        "focusVisible": true,
+        "size44": true,
+        "name": true,
+        "role": true,
+        "startFalse": true,
+        "enterPauses": true,
+        "reloadPaused": true,
+        "spaceResumes": true,
+        "reloadRunning": true,
+        "noIntersections": true
+      },
+      "pass": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "browser": "Chrome/158.0.8127.89",
+      "reset": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "viewport": "390x844@1"
+      },
+      "tabSequence": [
+        "IT Infrastructure & Support",
+        "Software & AI",
+        "IT Infrastructure: CCTV and intercom, se",
+        "Software & AI: Custom apps, automation a",
+        "Pause background animation"
+      ],
+      "tabPresses": 5,
+      "focus": {
+        "focusVisible": true,
+        "outline": "solid 3px rgb(34, 76, 136) offset 3px",
+        "rect": {
+          "x": 84.375,
+          "y": 462.546875,
+          "w": 221.25,
+          "h": 44
+        },
+        "scrollY": 478
+      },
+      "ax": {
+        "name": "Pause background animation",
+        "role": "button",
+        "pressed": "false"
+      },
+      "log": [
+        {
+          "step": "1-2 focused",
+          "presses": 5,
+          "pressed": "false",
+          "text": "Pause background animation",
+          "dataState": "running",
+          "play": [
+            "running",
+            "running",
+            "running"
+          ],
+          "stored": null,
+          "focused": true
+        },
+        {
+          "step": "3 Enter",
+          "pressed": "true",
+          "text": "Pause background animation",
+          "dataState": "paused",
+          "play": [
+            "paused",
+            "paused",
+            "paused"
+          ],
+          "stored": "paused",
+          "focused": true
+        },
+        {
+          "step": "4 reload",
+          "pressed": "true",
+          "text": "Pause background animation",
+          "dataState": "paused",
+          "play": [
+            "paused",
+            "paused",
+            "paused"
+          ],
+          "stored": "paused",
+          "focused": false
+        },
+        {
+          "step": "5 Space",
+          "presses": 5,
+          "pressed": "false",
+          "text": "Pause background animation",
+          "dataState": "running",
+          "play": [
+            "running",
+            "running",
+            "running"
+          ],
+          "stored": null,
+          "focused": true
+        },
+        {
+          "step": "5 reload",
+          "pressed": "false",
+          "text": "Pause background animation",
+          "dataState": "running",
+          "play": [
+            "running",
+            "running",
+            "running"
+          ],
+          "stored": null,
+          "focused": false
+        }
+      ],
+      "geo": [
+        {
+          "at": 0,
+          "scrollY": 0,
+          "docH": 9151,
+          "toggle": {
+            "x": 84.375,
+            "y": 940.546875,
+            "w": 221.25,
+            "h": 44,
+            "opacity": "1",
+            "visibility": "visible",
+            "display": "flex"
+          },
+          "others": {
+            "actionHw": {
+              "x": 16,
+              "y": 433.984375,
+              "w": 358,
+              "h": 46,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "actionSw": {
+              "x": 16,
+              "y": 489.984375,
+              "w": 358,
+              "h": 46,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "cardHw": {
+              "x": 31,
+              "y": 575.984375,
+              "w": 328,
+              "h": 123.5,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "cardSw": {
+              "x": 31,
+              "y": 709.484375,
+              "w": 328,
+              "h": 123.5,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "waLauncher": {
+              "x": 322,
+              "y": 784,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "chatLauncher": {
+              "x": 16,
+              "y": 784,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "nudge": {
+              "x": 16,
+              "y": 784,
+              "w": 1,
+              "h": 1,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "block"
+            }
+          },
+          "intersectPx": {
+            "actionHw": 0,
+            "actionSw": 0,
+            "cardHw": 0,
+            "cardSw": 0,
+            "waLauncher": 0,
+            "chatLauncher": 0
+          },
+          "intersects": false
+        },
+        {
+          "at": 200,
+          "scrollY": 200,
+          "docH": 9151,
+          "toggle": {
+            "x": 84.375,
+            "y": 740.546875,
+            "w": 221.25,
+            "h": 44,
+            "opacity": "1",
+            "visibility": "visible",
+            "display": "flex"
+          },
+          "others": {
+            "actionHw": {
+              "x": 16,
+              "y": 233.984375,
+              "w": 358,
+              "h": 46,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "actionSw": {
+              "x": 16,
+              "y": 289.984375,
+              "w": 358,
+              "h": 46,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "cardHw": {
+              "x": 31,
+              "y": 375.984375,
+              "w": 328,
+              "h": 123.5,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "cardSw": {
+              "x": 31,
+              "y": 509.484375,
+              "w": 328,
+              "h": 123.5,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "waLauncher": {
+              "x": 322,
+              "y": 776,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "chatLauncher": {
+              "x": 16,
+              "y": 776,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "nudge": {
+              "x": 16,
+              "y": 776,
+              "w": 1,
+              "h": 1,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "block"
+            }
+          },
+          "intersectPx": {
+            "actionHw": 0,
+            "actionSw": 0,
+            "cardHw": 0,
+            "cardSw": 0,
+            "waLauncher": 0,
+            "chatLauncher": 0
+          },
+          "intersects": false
+        },
+        {
+          "at": "end",
+          "scrollY": 8307,
+          "docH": 9151,
+          "toggle": {
+            "x": 84.375,
+            "y": -7366.453125,
+            "w": 221.25,
+            "h": 44,
+            "opacity": "1",
+            "visibility": "visible",
+            "display": "flex"
+          },
+          "others": {
+            "actionHw": {
+              "x": 16,
+              "y": -7873.015625,
+              "w": 358,
+              "h": 46,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "actionSw": {
+              "x": 16,
+              "y": -7817.015625,
+              "w": 358,
+              "h": 46,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "cardHw": {
+              "x": 31,
+              "y": -7731.015625,
+              "w": 328,
+              "h": 123.5,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "cardSw": {
+              "x": 31,
+              "y": -7597.515625,
+              "w": 328,
+              "h": 123.5,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "waLauncher": {
+              "x": 322,
+              "y": 776,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "chatLauncher": {
+              "x": 16,
+              "y": 776,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "nudge": {
+              "x": 16,
+              "y": 776,
+              "w": 1,
+              "h": 1,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "block"
+            }
+          },
+          "intersectPx": {
+            "actionHw": 0,
+            "actionSw": 0,
+            "cardHw": 0,
+            "cardSw": 0,
+            "waLauncher": 0,
+            "chatLauncher": 0
+          },
+          "intersects": false
+        }
+      ],
+      "checks": {
+        "reachedByTab": true,
+        "focusVisible": true,
+        "size44": true,
+        "name": true,
+        "role": true,
+        "startFalse": true,
+        "enterPauses": true,
+        "reloadPaused": true,
+        "spaceResumes": true,
+        "reloadRunning": true,
+        "noIntersections": true
+      },
+      "pass": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "browser": "Chrome/158.0.8127.89",
+      "reset": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "viewport": "768x1024@1"
+      },
+      "tabSequence": [
+        "IT Infrastructure & Support",
+        "Software & AI",
+        "IT Infrastructure: CCTV and intercom, se",
+        "Software & AI: Custom apps, automation a",
+        "Pause background animation"
+      ],
+      "tabPresses": 5,
+      "focus": {
+        "focusVisible": true,
+        "outline": "solid 3px rgb(34, 76, 136) offset 3px",
+        "rect": {
+          "x": 273.375,
+          "y": 697.15625,
+          "w": 221.25,
+          "h": 44
+        },
+        "scrollY": 0
+      },
+      "ax": {
+        "name": "Pause background animation",
+        "role": "button",
+        "pressed": "false"
+      },
+      "log": [
+        {
+          "step": "1-2 focused",
+          "presses": 5,
+          "pressed": "false",
+          "text": "Pause background animation",
+          "dataState": "running",
+          "play": [
+            "running",
+            "running",
+            "running"
+          ],
+          "stored": null,
+          "focused": true
+        },
+        {
+          "step": "3 Enter",
+          "pressed": "true",
+          "text": "Pause background animation",
+          "dataState": "paused",
+          "play": [
+            "paused",
+            "paused",
+            "paused"
+          ],
+          "stored": "paused",
+          "focused": true
+        },
+        {
+          "step": "4 reload",
+          "pressed": "true",
+          "text": "Pause background animation",
+          "dataState": "paused",
+          "play": [
+            "paused",
+            "paused",
+            "paused"
+          ],
+          "stored": "paused",
+          "focused": false
+        },
+        {
+          "step": "5 Space",
+          "presses": 5,
+          "pressed": "false",
+          "text": "Pause background animation",
+          "dataState": "running",
+          "play": [
+            "running",
+            "running",
+            "running"
+          ],
+          "stored": null,
+          "focused": true
+        },
+        {
+          "step": "5 reload",
+          "pressed": "false",
+          "text": "Pause background animation",
+          "dataState": "running",
+          "play": [
+            "running",
+            "running",
+            "running"
+          ],
+          "stored": null,
+          "focused": false
+        }
+      ],
+      "geo": [
+        {
+          "at": 0,
+          "scrollY": 0,
+          "docH": 7560,
+          "toggle": {
+            "x": 273.375,
+            "y": 697.15625,
+            "w": 221.25,
+            "h": 44,
+            "opacity": "1",
+            "visibility": "visible",
+            "display": "flex"
+          },
+          "others": {
+            "actionHw": {
+              "x": 24,
+              "y": 568.15625,
+              "w": 316.9375,
+              "h": 50,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "actionSw": {
+              "x": 24,
+              "y": 628.15625,
+              "w": 316.9375,
+              "h": 50,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "cardHw": {
+              "x": 388.9375,
+              "y": 251.203125,
+              "w": 338.0625,
+              "h": 120.59375,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "cardSw": {
+              "x": 388.9375,
+              "y": 383.796875,
+              "w": 338.0625,
+              "h": 120.59375,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "waLauncher": {
+              "x": 692,
+              "y": 956,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "chatLauncher": {
+              "x": 24,
+              "y": 956,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "nudge": {
+              "x": 24,
+              "y": 956,
+              "w": 1,
+              "h": 1,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "block"
+            }
+          },
+          "intersectPx": {
+            "actionHw": 0,
+            "actionSw": 0,
+            "cardHw": 0,
+            "cardSw": 0,
+            "waLauncher": 0,
+            "chatLauncher": 0
+          },
+          "intersects": false
+        },
+        {
+          "at": 200,
+          "scrollY": 200,
+          "docH": 7560,
+          "toggle": {
+            "x": 273.375,
+            "y": 497.15625,
+            "w": 221.25,
+            "h": 44,
+            "opacity": "1",
+            "visibility": "visible",
+            "display": "flex"
+          },
+          "others": {
+            "actionHw": {
+              "x": 24,
+              "y": 368.15625,
+              "w": 316.9375,
+              "h": 50,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "actionSw": {
+              "x": 24,
+              "y": 428.15625,
+              "w": 316.9375,
+              "h": 50,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "cardHw": {
+              "x": 388.9375,
+              "y": 51.203125,
+              "w": 338.0625,
+              "h": 120.59375,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "cardSw": {
+              "x": 388.9375,
+              "y": 183.796875,
+              "w": 338.0625,
+              "h": 120.59375,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "waLauncher": {
+              "x": 692,
+              "y": 948,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "chatLauncher": {
+              "x": 24,
+              "y": 948,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "nudge": {
+              "x": 24,
+              "y": 948,
+              "w": 1,
+              "h": 1,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "block"
+            }
+          },
+          "intersectPx": {
+            "actionHw": 0,
+            "actionSw": 0,
+            "cardHw": 0,
+            "cardSw": 0,
+            "waLauncher": 0,
+            "chatLauncher": 0
+          },
+          "intersects": false
+        },
+        {
+          "at": "end",
+          "scrollY": 6536,
+          "docH": 7560,
+          "toggle": {
+            "x": 273.375,
+            "y": -5838.84375,
+            "w": 221.25,
+            "h": 44,
+            "opacity": "1",
+            "visibility": "visible",
+            "display": "flex"
+          },
+          "others": {
+            "actionHw": {
+              "x": 24,
+              "y": -5967.84375,
+              "w": 316.9375,
+              "h": 50,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "actionSw": {
+              "x": 24,
+              "y": -5907.84375,
+              "w": 316.9375,
+              "h": 50,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "cardHw": {
+              "x": 388.9375,
+              "y": -6284.796875,
+              "w": 338.0625,
+              "h": 120.59375,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "cardSw": {
+              "x": 388.9375,
+              "y": -6152.203125,
+              "w": 338.0625,
+              "h": 120.59375,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "waLauncher": {
+              "x": 692,
+              "y": 948,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "chatLauncher": {
+              "x": 24,
+              "y": 948,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "nudge": {
+              "x": 24,
+              "y": 948,
+              "w": 1,
+              "h": 1,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "block"
+            }
+          },
+          "intersectPx": {
+            "actionHw": 0,
+            "actionSw": 0,
+            "cardHw": 0,
+            "cardSw": 0,
+            "waLauncher": 0,
+            "chatLauncher": 0
+          },
+          "intersects": false
+        }
+      ],
+      "checks": {
+        "reachedByTab": true,
+        "focusVisible": true,
+        "size44": true,
+        "name": true,
+        "role": true,
+        "startFalse": true,
+        "enterPauses": true,
+        "reloadPaused": true,
+        "spaceResumes": true,
+        "reloadRunning": true,
+        "noIntersections": true
+      },
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "browser": "Chrome/158.0.8127.89",
+      "reset": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "viewport": "1024x768@1"
+      },
+      "tabSequence": [
+        "IT Infrastructure & Support",
+        "Software & AI",
+        "IT Infrastructure: CCTV and intercom, se",
+        "Software & AI: Custom apps, automation a",
+        "Pause background animation"
+      ],
+      "tabPresses": 5,
+      "focus": {
+        "focusVisible": true,
+        "outline": "solid 3px rgb(34, 76, 136) offset 3px",
+        "rect": {
+          "x": 401.375,
+          "y": 656.59375,
+          "w": 221.25,
+          "h": 44
+        },
+        "scrollY": 0
+      },
+      "ax": {
+        "name": "Pause background animation",
+        "role": "button",
+        "pressed": "false"
+      },
+      "log": [
+        {
+          "step": "1-2 focused",
+          "presses": 5,
+          "pressed": "false",
+          "text": "Pause background animation",
+          "dataState": "running",
+          "play": [
+            "running",
+            "running",
+            "running"
+          ],
+          "stored": null,
+          "focused": true
+        },
+        {
+          "step": "3 Enter",
+          "pressed": "true",
+          "text": "Pause background animation",
+          "dataState": "paused",
+          "play": [
+            "paused",
+            "paused",
+            "paused"
+          ],
+          "stored": "paused",
+          "focused": true
+        },
+        {
+          "step": "4 reload",
+          "pressed": "true",
+          "text": "Pause background animation",
+          "dataState": "paused",
+          "play": [
+            "paused",
+            "paused",
+            "paused"
+          ],
+          "stored": "paused",
+          "focused": false
+        },
+        {
+          "step": "5 Space",
+          "presses": 5,
+          "pressed": "false",
+          "text": "Pause background animation",
+          "dataState": "running",
+          "play": [
+            "running",
+            "running",
+            "running"
+          ],
+          "stored": null,
+          "focused": true
+        },
+        {
+          "step": "5 reload",
+          "pressed": "false",
+          "text": "Pause background animation",
+          "dataState": "running",
+          "play": [
+            "running",
+            "running",
+            "running"
+          ],
+          "stored": null,
+          "focused": false
+        }
+      ],
+      "geo": [
+        {
+          "at": 0,
+          "scrollY": 0,
+          "docH": 5938,
+          "toggle": {
+            "x": 401.375,
+            "y": 656.59375,
+            "w": 221.25,
+            "h": 44,
+            "opacity": "1",
+            "visibility": "visible",
+            "display": "flex"
+          },
+          "others": {
+            "actionHw": {
+              "x": 32,
+              "y": 527.59375,
+              "w": 413.328125,
+              "h": 50,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "actionSw": {
+              "x": 32,
+              "y": 587.59375,
+              "w": 413.328125,
+              "h": 50,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "cardHw": {
+              "x": 523.765625,
+              "y": 261,
+              "w": 451.234375,
+              "h": 112,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "cardSw": {
+              "x": 523.765625,
+              "y": 385,
+              "w": 451.234375,
+              "h": 112,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "waLauncher": {
+              "x": 948,
+              "y": 700,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "chatLauncher": {
+              "x": 24,
+              "y": 700,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "nudge": {
+              "x": 24,
+              "y": 700,
+              "w": 1,
+              "h": 1,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "block"
+            }
+          },
+          "intersectPx": {
+            "actionHw": 0,
+            "actionSw": 0,
+            "cardHw": 0,
+            "cardSw": 0,
+            "waLauncher": 0,
+            "chatLauncher": 0
+          },
+          "intersects": false
+        },
+        {
+          "at": 200,
+          "scrollY": 200,
+          "docH": 5938,
+          "toggle": {
+            "x": 401.375,
+            "y": 456.59375,
+            "w": 221.25,
+            "h": 44,
+            "opacity": "1",
+            "visibility": "visible",
+            "display": "flex"
+          },
+          "others": {
+            "actionHw": {
+              "x": 32,
+              "y": 327.59375,
+              "w": 413.328125,
+              "h": 50,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "actionSw": {
+              "x": 32,
+              "y": 387.59375,
+              "w": 413.328125,
+              "h": 50,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "cardHw": {
+              "x": 523.765625,
+              "y": 61,
+              "w": 451.234375,
+              "h": 112,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "cardSw": {
+              "x": 523.765625,
+              "y": 185,
+              "w": 451.234375,
+              "h": 112,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "waLauncher": {
+              "x": 948,
+              "y": 692,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "chatLauncher": {
+              "x": 24,
+              "y": 692,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "nudge": {
+              "x": 24,
+              "y": 692,
+              "w": 1,
+              "h": 1,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "block"
+            }
+          },
+          "intersectPx": {
+            "actionHw": 0,
+            "actionSw": 0,
+            "cardHw": 0,
+            "cardSw": 0,
+            "waLauncher": 0,
+            "chatLauncher": 0
+          },
+          "intersects": false
+        },
+        {
+          "at": "end",
+          "scrollY": 5170,
+          "docH": 5938,
+          "toggle": {
+            "x": 401.375,
+            "y": -4513.40625,
+            "w": 221.25,
+            "h": 44,
+            "opacity": "1",
+            "visibility": "visible",
+            "display": "flex"
+          },
+          "others": {
+            "actionHw": {
+              "x": 32,
+              "y": -4642.40625,
+              "w": 413.328125,
+              "h": 50,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "actionSw": {
+              "x": 32,
+              "y": -4582.40625,
+              "w": 413.328125,
+              "h": 50,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "cardHw": {
+              "x": 523.765625,
+              "y": -4909,
+              "w": 451.234375,
+              "h": 112,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "cardSw": {
+              "x": 523.765625,
+              "y": -4785,
+              "w": 451.234375,
+              "h": 112,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "waLauncher": {
+              "x": 948,
+              "y": 692,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "chatLauncher": {
+              "x": 24,
+              "y": 692,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "nudge": {
+              "x": 24,
+              "y": 692,
+              "w": 1,
+              "h": 1,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "block"
+            }
+          },
+          "intersectPx": {
+            "actionHw": 0,
+            "actionSw": 0,
+            "cardHw": 0,
+            "cardSw": 0,
+            "waLauncher": 0,
+            "chatLauncher": 0
+          },
+          "intersects": false
+        }
+      ],
+      "checks": {
+        "reachedByTab": true,
+        "focusVisible": true,
+        "size44": true,
+        "name": true,
+        "role": true,
+        "startFalse": true,
+        "enterPauses": true,
+        "reloadPaused": true,
+        "spaceResumes": true,
+        "reloadRunning": true,
+        "noIntersections": true
+      },
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "browser": "Chrome/158.0.8127.89",
+      "reset": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "viewport": "1440x900@1"
+      },
+      "tabSequence": [
+        "IT Infrastructure & Support",
+        "Software & AI",
+        "IT Infrastructure: CCTV and intercom, se",
+        "Software & AI: Custom apps, automation a",
+        "Pause background animation"
+      ],
+      "tabPresses": 5,
+      "focus": {
+        "focusVisible": true,
+        "outline": "solid 3px rgb(34, 76, 136) offset 3px",
+        "rect": {
+          "x": 609.375,
+          "y": 682.1875,
+          "w": 221.25,
+          "h": 44
+        },
+        "scrollY": 0
+      },
+      "ax": {
+        "name": "Pause background animation",
+        "role": "button",
+        "pressed": "false"
+      },
+      "log": [
+        {
+          "step": "1-2 focused",
+          "presses": 5,
+          "pressed": "false",
+          "text": "Pause background animation",
+          "dataState": "running",
+          "play": [
+            "running",
+            "running",
+            "running"
+          ],
+          "stored": null,
+          "focused": true
+        },
+        {
+          "step": "3 Enter",
+          "pressed": "true",
+          "text": "Pause background animation",
+          "dataState": "paused",
+          "play": [
+            "paused",
+            "paused",
+            "paused"
+          ],
+          "stored": "paused",
+          "focused": true
+        },
+        {
+          "step": "4 reload",
+          "pressed": "true",
+          "text": "Pause background animation",
+          "dataState": "paused",
+          "play": [
+            "paused",
+            "paused",
+            "paused"
+          ],
+          "stored": "paused",
+          "focused": false
+        },
+        {
+          "step": "5 Space",
+          "presses": 5,
+          "pressed": "false",
+          "text": "Pause background animation",
+          "dataState": "running",
+          "play": [
+            "running",
+            "running",
+            "running"
+          ],
+          "stored": null,
+          "focused": true
+        },
+        {
+          "step": "5 reload",
+          "pressed": "false",
+          "text": "Pause background animation",
+          "dataState": "running",
+          "play": [
+            "running",
+            "running",
+            "running"
+          ],
+          "stored": null,
+          "focused": false
+        }
+      ],
+      "geo": [
+        {
+          "at": 0,
+          "scrollY": 0,
+          "docH": 5868,
+          "toggle": {
+            "x": 609.375,
+            "y": 682.1875,
+            "w": 221.25,
+            "h": 44,
+            "opacity": "1",
+            "visibility": "visible",
+            "display": "flex"
+          },
+          "others": {
+            "actionHw": {
+              "x": 112,
+              "y": 613.1875,
+              "w": 245,
+              "h": 50,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "actionSw": {
+              "x": 367,
+              "y": 613.1875,
+              "w": 245,
+              "h": 50,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "cardHw": {
+              "x": 747,
+              "y": 273.796875,
+              "w": 552,
+              "h": 112,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "cardSw": {
+              "x": 747,
+              "y": 397.796875,
+              "w": 552,
+              "h": 112,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "waLauncher": {
+              "x": 1364,
+              "y": 832,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "chatLauncher": {
+              "x": 24,
+              "y": 832,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "nudge": {
+              "x": 24,
+              "y": 832,
+              "w": 1,
+              "h": 1,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "block"
+            }
+          },
+          "intersectPx": {
+            "actionHw": 0,
+            "actionSw": 0,
+            "cardHw": 0,
+            "cardSw": 0,
+            "waLauncher": 0,
+            "chatLauncher": 0
+          },
+          "intersects": false
+        },
+        {
+          "at": 200,
+          "scrollY": 200,
+          "docH": 5868,
+          "toggle": {
+            "x": 609.375,
+            "y": 482.1875,
+            "w": 221.25,
+            "h": 44,
+            "opacity": "1",
+            "visibility": "visible",
+            "display": "flex"
+          },
+          "others": {
+            "actionHw": {
+              "x": 112,
+              "y": 413.1875,
+              "w": 245,
+              "h": 50,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "actionSw": {
+              "x": 367,
+              "y": 413.1875,
+              "w": 245,
+              "h": 50,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "cardHw": {
+              "x": 747,
+              "y": 73.796875,
+              "w": 552,
+              "h": 112,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "cardSw": {
+              "x": 747,
+              "y": 197.796875,
+              "w": 552,
+              "h": 112,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "waLauncher": {
+              "x": 1364,
+              "y": 824,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "chatLauncher": {
+              "x": 24,
+              "y": 824,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "nudge": {
+              "x": 24,
+              "y": 824,
+              "w": 1,
+              "h": 1,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "block"
+            }
+          },
+          "intersectPx": {
+            "actionHw": 0,
+            "actionSw": 0,
+            "cardHw": 0,
+            "cardSw": 0,
+            "waLauncher": 0,
+            "chatLauncher": 0
+          },
+          "intersects": false
+        },
+        {
+          "at": "end",
+          "scrollY": 4968,
+          "docH": 5868,
+          "toggle": {
+            "x": 609.375,
+            "y": -4285.8125,
+            "w": 221.25,
+            "h": 44,
+            "opacity": "1",
+            "visibility": "visible",
+            "display": "flex"
+          },
+          "others": {
+            "actionHw": {
+              "x": 112,
+              "y": -4354.8125,
+              "w": 245,
+              "h": 50,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "actionSw": {
+              "x": 367,
+              "y": -4354.8125,
+              "w": 245,
+              "h": 50,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "cardHw": {
+              "x": 747,
+              "y": -4694.203125,
+              "w": 552,
+              "h": 112,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "cardSw": {
+              "x": 747,
+              "y": -4570.203125,
+              "w": 552,
+              "h": 112,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "grid"
+            },
+            "waLauncher": {
+              "x": 1364,
+              "y": 824,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "chatLauncher": {
+              "x": 24,
+              "y": 824,
+              "w": 52,
+              "h": 52,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "flex"
+            },
+            "nudge": {
+              "x": 24,
+              "y": 824,
+              "w": 1,
+              "h": 1,
+              "opacity": "1",
+              "visibility": "visible",
+              "display": "block"
+            }
+          },
+          "intersectPx": {
+            "actionHw": 0,
+            "actionSw": 0,
+            "cardHw": 0,
+            "cardSw": 0,
+            "waLauncher": 0,
+            "chatLauncher": 0
+          },
+          "intersects": false
+        }
+      ],
+      "checks": {
+        "reachedByTab": true,
+        "focusVisible": true,
+        "size44": true,
+        "name": true,
+        "role": true,
+        "startFalse": true,
+        "enterPauses": true,
+        "reloadPaused": true,
+        "spaceResumes": true,
+        "reloadRunning": true,
+        "noIntersections": true
+      },
+      "pass": true
+    }
+  ]
+}

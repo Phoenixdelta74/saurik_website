@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,follow">
+  <title>SAURIK IT — Refined homepage concept</title>
+  <style>
+    @font-face {
+      font-family: "Inter Variable";
+      src: url("InterVariable.woff2") format("woff2");
+      font-style: normal;
+      font-weight: 100 900;
+      font-display: swap;
+    }
+
+    :root {
+      color-scheme: light;
+      --canvas: #fcfcf9;
+      --surface: #fff;
+      --ink: #12283e;
+      --muted: #4d6071;
+      --line: #dce4e9;
+      --blue: #224c88;
+      --teal: #00655c;
+      font: 400 1rem/1.55 "Inter Variable", "Segoe UI", system-ui, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--canvas); color: var(--ink); }
+    a { color: inherit; }
+    figure, h1, h2, h3, p { margin: 0; }
+    ol { margin: 0; padding: 0; list-style: none; }
+    :focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
+    .wrap { width: min(100% - 96px, 1280px); margin-inline: auto; }
+
+    .header { border-bottom: 1px solid #eaeeed; }
+    .header .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      min-height: 76px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      min-height: 44px;
+      font-size: 16px;
+      font-weight: 720;
+      letter-spacing: -.025em;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .brand img { display: block; width: 35px; height: 35px; object-fit: contain; }
+    .header nav { display: flex; align-items: center; gap: 28px; }
+    .header nav a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 580;
+      text-decoration: none;
+    }
+    .header nav a:hover { color: var(--ink); text-decoration: underline; }
+    .header .contact { padding-inline: 13px; border: 1px solid var(--line); border-radius: 8px; }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
+      align-items: center;
+      gap: clamp(36px, 6vw, 88px);
+      padding-block: 77px 81px;
+    }
+    h1 {
+      max-width: 11.5em;
+      font-size: clamp(46px, 4.72vw, 70px);
+      font-weight: 480;
+      line-height: 1.04;
+      letter-spacing: -.046em;
+      text-wrap: balance;
+    }
+    .intro p {
+      max-width: 32ch;
+      margin-top: 23px;
+      color: var(--muted);
+      font-size: clamp(17px, 1.45vw, 20px);
+      line-height: 1.56;
+      text-wrap: pretty;
+    }
+    .actions {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      max-width: 500px;
+      margin-top: 29px;
+    }
+    .action {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      min-height: 50px;
+      padding: 9px 13px;
+      border: 1px solid var(--button-border);
+      border-radius: 8px;
+      background: var(--button-fill);
+      color: var(--button-ink);
+      font-size: 13px;
+      font-weight: 650;
+      line-height: 1.25;
+      text-decoration: none;
+    }
+    .action:hover { background: var(--button-hover); }
+    .hardware { --button-fill: #edf3fd; --button-border: #c5d5ed; --button-hover: #e0ebfc; --button-ink: var(--blue); }
+    .software { --button-fill: #ecf6f3; --button-border: #c0dcd5; --button-hover: #dcefe9; --button-ink: var(--teal); }
+    .arrow {
+      position: relative;
+      flex: 0 0 13px;
+      width: 13px;
+      height: 13px;
+    }
+    .arrow::before {
+      content: "";
+      position: absolute;
+      top: 6px;
+      right: 1px;
+      left: 0;
+      border-top: 1.5px solid currentColor;
+    }
+    .arrow::after {
+      content: "";
+      position: absolute;
+      top: 3px;
+      right: 1px;
+      width: 7px;
+      height: 7px;
+      transform: rotate(45deg);
+      border-top: 1.5px solid currentColor;
+      border-right: 1.5px solid currentColor;
+    }
+
+    .hero-scene {
+      position: relative;
+      isolation: isolate;
+      width: 100%;
+      aspect-ratio: 1.41;
+      min-height: 320px;
+      overflow: hidden;
+      border: 1px solid #d7e4e5;
+      border-radius: 20px;
+      background:
+        radial-gradient(ellipse at 65% 109%, #60a9a0 0, transparent 64%),
+        radial-gradient(ellipse at 5% 3%, #a7bff3 0, transparent 65%),
+        linear-gradient(133deg, #ecf1fc, #cce8e3 70%, #b3cbe7);
+      box-shadow: 0 19px 43px #263b5414;
+    }
+    .hero-scene::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background-image:
+        linear-gradient(#18385312 1px, transparent 1px),
+        linear-gradient(90deg, #18385312 1px, transparent 1px);
+      background-size: 24px 24px;
+      mask-image: linear-gradient(140deg, #000 5%, transparent 85%);
+    }
+    .scene-label {
+      position: absolute;
+      top: 7%;
+      left: 6%;
+      color: #213e61;
+      font-size: clamp(12px, 1.15vw, 15px);
+      font-weight: 630;
+    }
+    .route {
+      position: absolute;
+      top: 26%;
+      left: 13%;
+      width: 73%;
+      height: 50%;
+      border: 1.5px dashed #557fa4;
+      border-radius: 30px;
+    }
+    .route-glow {
+      position: absolute;
+      z-index: 1;
+      top: -3px;
+      left: 31%;
+      width: 26%;
+      height: 4px;
+      border-radius: 99px;
+      background: linear-gradient(90deg, transparent, #fff 38%, #fff 65%, transparent);
+      opacity: 0;
+    }
+    .station {
+      position: absolute;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 9px;
+      border: 1px solid #bdcee1;
+      border-radius: 5px;
+      background: #f7faff;
+      color: #37516b;
+      font-size: clamp(10px, 1.06vw, 13px);
+      font-weight: 610;
+      line-height: 1.25;
+      white-space: nowrap;
+    }
+    .station::before, .status::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      flex: 0 0 6px;
+      border-radius: 50%;
+      background: var(--station-dot, #35659a);
+    }
+    .office { top: 22%; left: 11%; }
+    .site { --station-dot: #007c70; top: 22%; right: 9%; }
+    .dashboard {
+      position: absolute;
+      top: 38%;
+      right: 8%;
+      left: 13%;
+      z-index: 2;
+      overflow: hidden;
+      border: 1px solid #d8e4e8;
+      border-radius: 12px;
+      background: var(--surface);
+      box-shadow: 0 14px 27px #16385927, 0 2px 5px #16385913;
+    }
+    .dashboard header, .visit {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: clamp(8px, 1.1vw, 15px);
+    }
+    .dashboard header { border-bottom: 1px solid #e6edf1; }
+    .window-name { font-size: clamp(12px, 1.15vw, 15px); font-weight: 670; letter-spacing: -.02em; }
+    .window-section { color: var(--muted); font-size: clamp(9px, .93vw, 12px); }
+    .visit-icon {
+      display: grid;
+      flex: 0 0 30px;
+      width: 30px;
+      height: 30px;
+      place-items: center;
+      border-radius: 7px;
+      background: #edf6f2;
+    }
+    .visit-icon::before {
+      content: "";
+      width: 8px;
+      height: 6px;
+      transform: translateY(-1px) rotate(-45deg);
+      border-bottom: 1.6px solid var(--teal);
+      border-left: 1.6px solid var(--teal);
+    }
+    .visit-text { flex: 1; min-width: 0; }
+    .visit-text strong, .visit-text small { display: block; }
+    .visit-text strong { font-size: clamp(10px, 1.08vw, 14px); font-weight: 650; }
+    .visit-text small { color: var(--muted); font-size: clamp(9px, .9vw, 11px); }
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 7px;
+      border-radius: 4px;
+      background: #e7f4ed;
+      color: #225f4d;
+      font-size: clamp(9px, .9vw, 11px);
+      font-weight: 650;
+      white-space: nowrap;
+    }
+    .status::before { --station-dot: #33745d; }
+    .dashboard-glow {
+      position: absolute;
+      inset: 0;
+      border: 2px solid #65ada2;
+      border-radius: inherit;
+      opacity: 0;
+      pointer-events: none;
+    }
+    .check-in {
+      position: absolute;
+      right: 12%;
+      bottom: 8%;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 9px;
+      border: 1px solid #f2f9f8;
+      border-radius: 5px;
+      background: #ecf8f3;
+      color: #215849;
+      font-size: 11px;
+      font-weight: 650;
+    }
+    .check-in::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #33745d;
+    }
+    figcaption { margin-top: 10px; color: var(--muted); font-size: 11px; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .hero-scene[data-motion="ready"] .route-glow { animation: connect 280ms ease-out; }
+      .hero-scene[data-motion="ready"] .check-in { animation: check-in 260ms 320ms ease-out; }
+      .hero-scene[data-motion="ready"] .dashboard-glow { animation: record 290ms 620ms ease-out; }
+      @keyframes connect {
+        0% { opacity: 0; transform: translateX(-110%); }
+        42% { opacity: 1; }
+        100% { opacity: 0; transform: translateX(120%); }
+      }
+      @keyframes check-in {
+        0% { transform: translateY(0); }
+        45% { transform: translateY(-5px); }
+        100% { transform: translateY(0); }
+      }
+      @keyframes record { 45% { opacity: 1; } }
+    }
+
+    .story { padding-block: 57px 63px; border-top: 1px solid var(--line); }
+    .story h2, .storyboard h2 {
+      font-size: clamp(27px, 3vw, 37px);
+      font-weight: 595;
+      line-height: 1.16;
+      letter-spacing: -.038em;
+      text-wrap: balance;
+    }
+    .story-grid, .storyboard-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(15px, 3vw, 33px);
+      margin-block: 21px 18px;
+    }
+    .story-grid li { border-top: 1px solid var(--line); padding-top: 12px; }
+    .story h3, .storyboard h3 { font-size: 16px; font-weight: 670; letter-spacing: -.018em; }
+    .story p, .storyboard p { margin-top: 4px; color: var(--muted); font-size: 14px; }
+    .product-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      min-height: 44px;
+      color: var(--teal);
+      font-size: 14px;
+      font-weight: 650;
+      text-underline-offset: 4px;
+    }
+    .storyboard { border-top: 1px solid var(--line); padding-block: 49px; background: #f5f7f4; }
+    .storyboard-grid li { padding: 15px; border: 1px solid #dce5e7; border-radius: 10px; background: #fff; }
+    .storyboard-grid .frame {
+      display: grid;
+      min-height: 66px;
+      align-items: center;
+      margin-bottom: 12px;
+      padding: 9px;
+      border-radius: 6px;
+      background: linear-gradient(120deg, #e5edfc, #deefeb);
+      color: #28506a;
+      font-size: 12px;
+      font-weight: 650;
+    }
+
+    @media (max-width: 980px) {
+      .wrap { width: min(100% - 56px, 1280px); }
+      .hero { gap: 31px; }
+      .actions { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 760px) {
+      .wrap { width: min(100% - 40px, 540px); }
+      .header .wrap { min-height: 62px; }
+      .header nav a:not(.contact) { display: none; }
+      .brand img { width: 31px; height: 31px; }
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 25px;
+        padding-block: 38px 39px;
+      }
+      h1 { font-size: clamp(39px, 10.7vw, 54px); }
+      .intro p { margin-top: 13px; font-size: 16px; }
+      .actions { margin-top: 18px; }
+      .action { min-height: 46px; }
+      .hero-scene { min-height: 216px; border-radius: 14px; }
+      .story, .storyboard { padding-block: 38px; }
+      .story-grid, .storyboard-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="wrap">
+      <a class="brand" href="https://www.saurikit.in/">
+        <img src="../../public/logo-mark.png" alt="" width="35" height="35">
+        SAURIK IT
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="https://www.saurikit.in/hardware">Infrastructure</a>
+        <a href="https://www.saurikit.in/software">Software &amp; AI</a>
+        <a class="contact" href="https://www.saurikit.in/contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="intro">
+        <h1 id="hero-title">Build what’s next for your business.</h1>
+        <p>Custom software, practical AI, and the IT infrastructure to run it.</p>
+        <div class="actions">
+          <a class="action hardware" href="https://www.saurikit.in/hardware">Explore IT Infrastructure<span class="arrow" aria-hidden="true"></span></a>
+          <a class="action software" href="https://www.saurikit.in/software">Explore Software &amp; AI<span class="arrow" aria-hidden="true"></span></a>
+        </div>
+      </div>
+
+      <figure>
+        <div class="hero-scene" aria-hidden="true">
+          <span class="scene-label">From customer site to office</span>
+          <div class="route"><span class="route-glow"></span></div>
+          <span class="station office">Office</span>
+          <span class="station site">Customer site</span>
+          <div class="dashboard">
+            <header>
+              <span class="window-name">Saurik Track</span>
+              <span class="window-section">Visit activity</span>
+            </header>
+            <div class="visit">
+              <span class="visit-icon"></span>
+              <span class="visit-text"><strong>Customer site</strong><small>Field team check-in</small></span>
+              <span class="status">Recorded</span>
+            </div>
+            <span class="dashboard-glow"></span>
+          </div>
+          <span class="check-in">Field check-in</span>
+        </div>
+        <figcaption>Illustrative Saurik Track workflow.</figcaption>
+      </figure>
+    </section>
+
+    <section class="story wrap" aria-labelledby="story-title">
+      <h2 id="story-title">Follow a field visit from check-in to review.</h2>
+      <ol class="story-grid">
+        <li><h3>Check in</h3><p>A team member checks in at the customer site.</p></li>
+        <li><h3>See the update</h3><p>The office sees the visit in Saurik Track.</p></li>
+        <li><h3>Review the visit</h3><p>A manager reviews the recorded activity.</p></li>
+      </ol>
+      <a class="product-link" href="https://www.saurikit.in/track/">Explore Saurik Track<span class="arrow" aria-hidden="true"></span></a>
+    </section>
+
+    <section class="storyboard" id="storyboard" aria-labelledby="storyboard-title">
+      <div class="wrap">
+        <h2 id="storyboard-title">Motion storyboard</h2>
+        <ol class="storyboard-grid">
+          <li>
+            <div class="frame" aria-hidden="true">Office ───── Customer site</div>
+            <h3>Connect</h3><p>A line briefly highlights the route between the office and the site.</p>
+          </li>
+          <li>
+            <div class="frame" aria-hidden="true">Customer site · Field check-in</div>
+            <h3>Check in</h3><p>The check-in chip moves up slightly to draw attention to the event.</p>
+          </li>
+          <li>
+            <div class="frame" aria-hidden="true">Saurik Track · Visit recorded</div>
+            <h3>Record</h3><p>The activity panel highlights the recorded visit, then stays still.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    document.querySelector(".hero-scene").dataset.motion = "ready";
+  </script>
+</body>
+</html>

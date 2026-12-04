@@ -1,0 +1,4772 @@
+{
+  "origin": "http://127.0.0.1:4290",
+  "date": "2026-12-04T14:30:00.709Z",
+  "tc04": [
+    {
+      "width": 390,
+      "height": 844,
+      "browser": "Chrome/158.0.8127.89",
+      "headed": true,
+      "reset": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "viewport": "390x844@1"
+      },
+      "pre": {
+        "vis": "visible",
+        "visEvents": 0,
+        "scrollY": 0,
+        "stageBottom": 999,
+        "heroBottom": 999,
+        "dataState": "running",
+        "pressed": "false",
+        "play": [
+          "running",
+          "running",
+          "running"
+        ]
+      },
+      "stageBottomAbs": 999,
+      "heroBottomAbs": 999,
+      "a": {
+        "allPausedWithinMs": 104,
+        "staysPaused": true,
+        "pass": true
+      },
+      "b": {
+        "allRunningAtMs": 7,
+        "pass": true
+      },
+      "c": {
+        "hiddenAsserted": true,
+        "visibilityValues": [
+          "hidden"
+        ],
+        "pausedWhileHidden": true,
+        "firstPausedMs": 3,
+        "runningAfterShownMs": 4,
+        "pass": true
+      },
+      "d": {
+        "heroBottom10": {
+          "rows": 14,
+          "stageBottom": 10,
+          "heroBottom": 10,
+          "allRunning": true
+        },
+        "stageBottom10": {
+          "stageBottom": 10,
+          "allRunning": true
+        },
+        "pass": true
+      },
+      "log": [
+        {
+          "label": "a offscreen",
+          "rows": [
+            {
+              "t": 1,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 104,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 212,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 320,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 433,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 542,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 648,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 755,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 864,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 973,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1086,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1196,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1301,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1415,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "b top",
+          "rows": [
+            {
+              "t": 7,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 123,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 232,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 341,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 449,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 559,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 669,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 778,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 887,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 994,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1103,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1211,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1323,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1432,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "c hidden",
+          "rows": [
+            {
+              "t": 3,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 115,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 221,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 329,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 438,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 548,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 656,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 762,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 870,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 980,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1088,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1198,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1304,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1415,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "c shown",
+          "rows": [
+            {
+              "t": 4,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 112,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 221,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 329,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 438,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 546,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 655,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 765,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 873,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 981,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1091,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1207,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1320,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1427,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "d hero bottom at 10px",
+          "rows": [
+            {
+              "t": 32,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 139,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 246,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 359,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 464,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 572,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 683,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 796,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 902,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1014,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1126,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1233,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1344,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1458,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "d stage bottom at 10px",
+          "rows": [
+            {
+              "t": 11,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 121,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 229,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 342,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 452,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 559,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 666,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 774,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 880,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 988,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1100,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1209,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1320,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1428,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 989,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            }
+          ]
+        }
+      ],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "browser": "Chrome/158.0.8127.89",
+      "headed": true,
+      "reset": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "viewport": "1440x900@1"
+      },
+      "pre": {
+        "vis": "visible",
+        "visEvents": 0,
+        "scrollY": 0,
+        "stageBottom": 744,
+        "heroBottom": 744,
+        "dataState": "running",
+        "pressed": "false",
+        "play": [
+          "running",
+          "running",
+          "running"
+        ]
+      },
+      "stageBottomAbs": 744,
+      "heroBottomAbs": 744,
+      "a": {
+        "allPausedWithinMs": 114,
+        "staysPaused": true,
+        "pass": true
+      },
+      "b": {
+        "allRunningAtMs": 110,
+        "pass": true
+      },
+      "c": {
+        "hiddenAsserted": true,
+        "visibilityValues": [
+          "hidden"
+        ],
+        "pausedWhileHidden": true,
+        "firstPausedMs": 2,
+        "runningAfterShownMs": 1,
+        "pass": true
+      },
+      "d": {
+        "heroBottom10": {
+          "rows": 14,
+          "stageBottom": 10,
+          "heroBottom": 10,
+          "allRunning": true
+        },
+        "stageBottom10": {
+          "stageBottom": 10,
+          "allRunning": true
+        },
+        "pass": true
+      },
+      "log": [
+        {
+          "label": "a offscreen",
+          "rows": [
+            {
+              "t": 2,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 114,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 226,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 331,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 441,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 550,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 662,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 768,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 878,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 987,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1096,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1205,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1314,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1423,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "b top",
+          "rows": [
+            {
+              "t": 2,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 110,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 222,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 328,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 434,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 543,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 651,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 758,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 867,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 977,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1087,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1194,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1303,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1413,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "c hidden",
+          "rows": [
+            {
+              "t": 2,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 112,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 221,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 328,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 438,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 547,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 657,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 766,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 876,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 985,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1095,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1203,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1314,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1426,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "false",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "c shown",
+          "rows": [
+            {
+              "t": 1,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 112,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 221,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 330,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 438,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 547,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 657,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 766,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 876,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 985,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1092,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1202,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1311,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1416,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "d hero bottom at 10px",
+          "rows": [
+            {
+              "t": 3,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 114,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 227,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 333,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 444,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 552,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 660,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 770,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 880,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 987,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1097,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1206,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1314,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1423,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "d stage bottom at 10px",
+          "rows": [
+            {
+              "t": 11,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 126,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 233,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 340,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 452,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 559,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 668,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 775,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 885,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 990,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1098,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1208,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1317,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "t": 1427,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 734,
+              "stageBottom": 10,
+              "heroBottom": 10,
+              "dataState": "running",
+              "pressed": "false",
+              "play": [
+                "running",
+                "running",
+                "running"
+              ]
+            }
+          ]
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "tc29": [
+    {
+      "width": 390,
+      "height": 844,
+      "browser": "Chrome/158.0.8127.89",
+      "headed": true,
+      "reset": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "viewport": "390x844@1"
+      },
+      "pressed": "true",
+      "hiddenAsserted": true,
+      "samples": 64,
+      "nonPaused": 0,
+      "storage": "paused",
+      "log": [
+        {
+          "label": "1 paused at top",
+          "rows": [
+            {
+              "t": 1,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 111,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 216,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 325,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 437,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 544,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 653,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 763,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "2 offscreen",
+          "rows": [
+            {
+              "t": 5,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 124,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 230,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 338,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 447,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 555,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 668,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 778,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 882,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 993,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1098,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1208,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1318,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1427,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 1000,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "2 back at top",
+          "rows": [
+            {
+              "t": 4,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 106,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 214,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 323,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 432,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 541,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 651,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 759,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 869,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 976,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1091,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1196,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1306,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1416,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "3 hidden",
+          "rows": [
+            {
+              "t": 2,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 109,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 219,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 329,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 439,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 547,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 655,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 764,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 873,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 983,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1090,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1198,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1308,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1416,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "3 shown",
+          "rows": [
+            {
+              "t": 3,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 119,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 227,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 336,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 444,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 555,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 665,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 776,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 881,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 986,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1095,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1205,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1313,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1436,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 999,
+              "heroBottom": 999,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            }
+          ]
+        }
+      ],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "browser": "Chrome/158.0.8127.89",
+      "headed": true,
+      "reset": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "viewport": "1440x900@1"
+      },
+      "pressed": "true",
+      "hiddenAsserted": true,
+      "samples": 64,
+      "nonPaused": 0,
+      "storage": "paused",
+      "log": [
+        {
+          "label": "1 paused at top",
+          "rows": [
+            {
+              "t": 2,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 111,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 220,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 329,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 437,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 545,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 653,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 763,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "2 offscreen",
+          "rows": [
+            {
+              "t": 3,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 106,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 215,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 324,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 433,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 541,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 650,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 760,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 869,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 979,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1085,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1194,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1302,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1412,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 745,
+              "stageBottom": -1,
+              "heroBottom": -1,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "2 back at top",
+          "rows": [
+            {
+              "t": 1,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 111,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 218,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 328,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 435,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 543,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 651,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 761,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 871,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 976,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1086,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1194,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1303,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1412,
+              "vis": "visible",
+              "visEvents": 0,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "3 hidden",
+          "rows": [
+            {
+              "t": 2,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 112,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 222,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 331,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 439,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 548,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 658,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 767,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 874,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 985,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1095,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1204,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1314,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1421,
+              "vis": "hidden",
+              "visEvents": 1,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "3 shown",
+          "rows": [
+            {
+              "t": 3,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 111,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 219,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 328,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 437,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 547,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 655,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 763,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 872,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 981,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1089,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1197,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1307,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            },
+            {
+              "t": 1415,
+              "vis": "visible",
+              "visEvents": 2,
+              "scrollY": 0,
+              "stageBottom": 744,
+              "heroBottom": 744,
+              "dataState": "paused",
+              "pressed": "true",
+              "play": [
+                "paused",
+                "paused",
+                "paused"
+              ]
+            }
+          ]
+        }
+      ],
+      "pass": true
+    }
+  ]
+}

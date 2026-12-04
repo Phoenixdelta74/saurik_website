@@ -1,0 +1,652 @@
+{
+  "360": [
+    {
+      "href": "/hardware#cctv",
+      "text": "CCTV and intercom installati",
+      "boxH": 49.6,
+      "boxW": 252,
+      "effectiveH": 51,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact?topic=cctv_residential",
+      "text": "For my home",
+      "boxH": 44,
+      "boxW": 139,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact?topic=cctv_commercial",
+      "text": "For my business",
+      "boxH": 44,
+      "boxW": 161,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/hardware#computers",
+      "text": "Computer sales and service",
+      "boxH": 44,
+      "boxW": 231,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/hardware#servers",
+      "text": "Server installation and serv",
+      "boxH": 44,
+      "boxW": 249,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact?topic=hardware_quote",
+      "text": "AMC (annual maintenance cont",
+      "boxH": 49.6,
+      "boxW": 252,
+      "effectiveH": 51,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact?topic=hardware_quote",
+      "text": "Request a hardware quote",
+      "boxH": 48,
+      "boxW": 238,
+      "effectiveH": 49,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#data-analytics",
+      "text": "Data Analytics as a Service",
+      "boxH": 44,
+      "boxW": 226,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#generative-ai",
+      "text": "Generative AI Systems",
+      "boxH": 44,
+      "boxW": 192,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#agentic-ai",
+      "text": "Agentic AI & Workflow Automa",
+      "boxH": 49.6,
+      "boxW": 252,
+      "effectiveH": 50,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#custom-apps",
+      "text": "Custom Web Applications",
+      "boxH": 44,
+      "boxW": 216,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#web-design",
+      "text": "Website Design & Support",
+      "boxH": 44,
+      "boxW": 218,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#mobile-apps",
+      "text": "Mobile App Development",
+      "boxH": 44,
+      "boxW": 211,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact?topic=custom_apps",
+      "text": "Discuss a software project",
+      "boxH": 48,
+      "boxW": 240,
+      "effectiveH": 49,
+      "coveredBy": []
+    },
+    {
+      "href": "/about",
+      "text": "About SAURIK IT",
+      "boxH": 44,
+      "boxW": 155,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact",
+      "text": "Discuss your requirement",
+      "boxH": 52,
+      "boxW": 328,
+      "effectiveH": 53,
+      "coveredBy": []
+    }
+  ],
+  "390": [
+    {
+      "href": "/hardware#cctv",
+      "text": "CCTV and intercom installati",
+      "boxH": 44,
+      "boxW": 255,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact?topic=cctv_residential",
+      "text": "For my home",
+      "boxH": 44,
+      "boxW": 139,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact?topic=cctv_commercial",
+      "text": "For my business",
+      "boxH": 44,
+      "boxW": 161,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/hardware#computers",
+      "text": "Computer sales and service",
+      "boxH": 44,
+      "boxW": 231,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/hardware#servers",
+      "text": "Server installation and serv",
+      "boxH": 44,
+      "boxW": 249,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact?topic=hardware_quote",
+      "text": "AMC (annual maintenance cont",
+      "boxH": 49.6,
+      "boxW": 282,
+      "effectiveH": 51,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact?topic=hardware_quote",
+      "text": "Request a hardware quote",
+      "boxH": 48,
+      "boxW": 238,
+      "effectiveH": 49,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#data-analytics",
+      "text": "Data Analytics as a Service",
+      "boxH": 44,
+      "boxW": 226,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#generative-ai",
+      "text": "Generative AI Systems",
+      "boxH": 44,
+      "boxW": 192,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#agentic-ai",
+      "text": "Agentic AI & Workflow Automa",
+      "boxH": 44,
+      "boxW": 281,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#custom-apps",
+      "text": "Custom Web Applications",
+      "boxH": 44,
+      "boxW": 216,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#web-design",
+      "text": "Website Design & Support",
+      "boxH": 44,
+      "boxW": 218,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#mobile-apps",
+      "text": "Mobile App Development",
+      "boxH": 44,
+      "boxW": 211,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact?topic=custom_apps",
+      "text": "Discuss a software project",
+      "boxH": 48,
+      "boxW": 240,
+      "effectiveH": 49,
+      "coveredBy": []
+    },
+    {
+      "href": "/about",
+      "text": "About SAURIK IT",
+      "boxH": 44,
+      "boxW": 155,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact",
+      "text": "Discuss your requirement",
+      "boxH": 52,
+      "boxW": 358,
+      "effectiveH": 53,
+      "coveredBy": []
+    }
+  ],
+  "768": [
+    {
+      "href": "/hardware#cctv",
+      "text": "CCTV and intercom installati",
+      "boxH": 44,
+      "boxW": 255,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact?topic=cctv_residential",
+      "text": "For my home",
+      "boxH": 44,
+      "boxW": 139,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact?topic=cctv_commercial",
+      "text": "For my business",
+      "boxH": 44,
+      "boxW": 161,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/hardware#computers",
+      "text": "Computer sales and service",
+      "boxH": 44,
+      "boxW": 231,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/hardware#servers",
+      "text": "Server installation and serv",
+      "boxH": 44,
+      "boxW": 249,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact?topic=hardware_quote",
+      "text": "AMC (annual maintenance cont",
+      "boxH": 44,
+      "boxW": 293,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact?topic=hardware_quote",
+      "text": "Request a hardware quote",
+      "boxH": 48,
+      "boxW": 238,
+      "effectiveH": 49,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#data-analytics",
+      "text": "Data Analytics as a Service",
+      "boxH": 44,
+      "boxW": 226,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#generative-ai",
+      "text": "Generative AI Systems",
+      "boxH": 44,
+      "boxW": 192,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#agentic-ai",
+      "text": "Agentic AI & Workflow Automa",
+      "boxH": 44,
+      "boxW": 281,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#custom-apps",
+      "text": "Custom Web Applications",
+      "boxH": 44,
+      "boxW": 216,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#web-design",
+      "text": "Website Design & Support",
+      "boxH": 44,
+      "boxW": 218,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#mobile-apps",
+      "text": "Mobile App Development",
+      "boxH": 44,
+      "boxW": 211,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact?topic=custom_apps",
+      "text": "Discuss a software project",
+      "boxH": 48,
+      "boxW": 240,
+      "effectiveH": 49,
+      "coveredBy": []
+    },
+    {
+      "href": "/about",
+      "text": "About SAURIK IT",
+      "boxH": 44,
+      "boxW": 155,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact",
+      "text": "Discuss your requirement",
+      "boxH": 52,
+      "boxW": 259,
+      "effectiveH": 53,
+      "coveredBy": []
+    }
+  ],
+  "1024": [
+    {
+      "href": "/hardware#cctv",
+      "text": "CCTV and intercom installati",
+      "boxH": 44,
+      "boxW": 255,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact?topic=cctv_residential",
+      "text": "For my home",
+      "boxH": 44,
+      "boxW": 139,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact?topic=cctv_commercial",
+      "text": "For my business",
+      "boxH": 44,
+      "boxW": 161,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/hardware#computers",
+      "text": "Computer sales and service",
+      "boxH": 44,
+      "boxW": 231,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/hardware#servers",
+      "text": "Server installation and serv",
+      "boxH": 44,
+      "boxW": 249,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact?topic=hardware_quote",
+      "text": "AMC (annual maintenance cont",
+      "boxH": 44,
+      "boxW": 293,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact?topic=hardware_quote",
+      "text": "Request a hardware quote",
+      "boxH": 48,
+      "boxW": 238,
+      "effectiveH": 49,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#data-analytics",
+      "text": "Data Analytics as a Service",
+      "boxH": 44,
+      "boxW": 226,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#generative-ai",
+      "text": "Generative AI Systems",
+      "boxH": 44,
+      "boxW": 192,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#agentic-ai",
+      "text": "Agentic AI & Workflow Automa",
+      "boxH": 44,
+      "boxW": 281,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#custom-apps",
+      "text": "Custom Web Applications",
+      "boxH": 44,
+      "boxW": 216,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#web-design",
+      "text": "Website Design & Support",
+      "boxH": 44,
+      "boxW": 218,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#mobile-apps",
+      "text": "Mobile App Development",
+      "boxH": 44,
+      "boxW": 211,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact?topic=custom_apps",
+      "text": "Discuss a software project",
+      "boxH": 48,
+      "boxW": 240,
+      "effectiveH": 49,
+      "coveredBy": []
+    },
+    {
+      "href": "/about",
+      "text": "About SAURIK IT",
+      "boxH": 44,
+      "boxW": 155,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact",
+      "text": "Discuss your requirement",
+      "boxH": 52,
+      "boxW": 259,
+      "effectiveH": 53,
+      "coveredBy": []
+    }
+  ],
+  "1440": [
+    {
+      "href": "/hardware#cctv",
+      "text": "CCTV and intercom installati",
+      "boxH": 44,
+      "boxW": 255,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact?topic=cctv_residential",
+      "text": "For my home",
+      "boxH": 44,
+      "boxW": 139,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact?topic=cctv_commercial",
+      "text": "For my business",
+      "boxH": 44,
+      "boxW": 161,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/hardware#computers",
+      "text": "Computer sales and service",
+      "boxH": 44,
+      "boxW": 231,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/hardware#servers",
+      "text": "Server installation and serv",
+      "boxH": 44,
+      "boxW": 249,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact?topic=hardware_quote",
+      "text": "AMC (annual maintenance cont",
+      "boxH": 44,
+      "boxW": 293,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact?topic=hardware_quote",
+      "text": "Request a hardware quote",
+      "boxH": 48,
+      "boxW": 238,
+      "effectiveH": 49,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#data-analytics",
+      "text": "Data Analytics as a Service",
+      "boxH": 44,
+      "boxW": 226,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#generative-ai",
+      "text": "Generative AI Systems",
+      "boxH": 44,
+      "boxW": 192,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#agentic-ai",
+      "text": "Agentic AI & Workflow Automa",
+      "boxH": 44,
+      "boxW": 281,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#custom-apps",
+      "text": "Custom Web Applications",
+      "boxH": 44,
+      "boxW": 216,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#web-design",
+      "text": "Website Design & Support",
+      "boxH": 44,
+      "boxW": 218,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/software#mobile-apps",
+      "text": "Mobile App Development",
+      "boxH": 44,
+      "boxW": 211,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact?topic=custom_apps",
+      "text": "Discuss a software project",
+      "boxH": 48,
+      "boxW": 240,
+      "effectiveH": 49,
+      "coveredBy": []
+    },
+    {
+      "href": "/about",
+      "text": "About SAURIK IT",
+      "boxH": 44,
+      "boxW": 155,
+      "effectiveH": 45,
+      "coveredBy": []
+    },
+    {
+      "href": "/contact",
+      "text": "Discuss your requirement",
+      "boxH": 52,
+      "boxW": 259,
+      "effectiveH": 53,
+      "coveredBy": []
+    }
+  ]
+}

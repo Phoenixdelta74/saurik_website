@@ -1,0 +1,68 @@
+{
+  "origin": "http://127.0.0.1:4290",
+  "date": "2026-12-04T14:56:00.245Z",
+  "label": "automated P-09 proxy; chat via local harness",
+  "results": [
+    {
+      "viewport": "390x844",
+      "variant": "L localStorage blocked",
+      "browser": "Chrome/158.0.8127.89",
+      "storageThrows": {
+        "localStorage": "SecurityError"
+      },
+      "shownLoad1": true,
+      "autoHiddenAfterMs": 20074,
+      "appearLoad1": 1,
+      "chat": [
+        "SAURIK IT AI Welcome to SAURIK IT! I’m your AI assistant. What brings you here today? You can tell me in your own words.",
+        "YOU Do you build websites?",
+        "Processing consultation response…",
+        "Consulting SAURIK IT knowledge base…"
+      ],
+      "chatRequests": [],
+      "shownAfterReload": true,
+      "appearLoad2": 1,
+      "exceptions": [],
+      "consoleErrors": [],
+      "checks": {
+        "storageThrows": true,
+        "atMostOnceLoad1": true,
+        "atMostOnceLoad2": true,
+        "noUncaught": true,
+        "chatWorks": false
+      },
+      "pass": false
+    },
+    {
+      "viewport": "390x844",
+      "variant": "LS local+session blocked",
+      "browser": "Chrome/158.0.8127.89",
+      "storageThrows": {
+        "localStorage": "SecurityError",
+        "sessionStorage": "SecurityError"
+      },
+      "shownLoad1": true,
+      "autoHiddenAfterMs": 20078,
+      "appearLoad1": 1,
+      "chat": [
+        "SAURIK IT AI Welcome to SAURIK IT! I’m your AI assistant. What brings you here today? You can tell me in your own words.",
+        "YOU Do you build websites?",
+        "Processing consultation response…",
+        "Consulting SAURIK IT knowledge base…"
+      ],
+      "chatRequests": [],
+      "shownAfterReload": true,
+      "appearLoad2": 1,
+      "exceptions": [],
+      "consoleErrors": [],
+      "checks": {
+        "storageThrows": true,
+        "atMostOnceLoad1": true,
+        "atMostOnceLoad2": true,
+        "noUncaught": true,
+        "chatWorks": false
+      },
+      "pass": false
+    }
+  ]
+}

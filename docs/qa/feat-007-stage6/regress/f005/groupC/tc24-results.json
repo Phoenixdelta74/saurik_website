@@ -1,0 +1,142 @@
+{
+  "origin": "http://127.0.0.1:4290",
+  "date": "2026-12-04T14:56:49.166Z",
+  "label": "mocked (P-06): HTTP 500 via CDP Fetch.fulfillRequest; offline via Network.emulateNetworkConditions",
+  "results": [
+    {
+      "run": "A-500",
+      "label": "mocked",
+      "browser": "Chrome/158.0.8127.89",
+      "suggestion": "Do you install CCTV at home?",
+      "shown": true,
+      "chatRequests": 1,
+      "mockLog": [
+        {
+          "req": "{\"messages\":[{\"role\":\"assistant\",\"content\":\"Welcome to SAURIK IT! I’m your AI assistant. What brings you here today? You can tell me in your own words.\"},{\"role\":\"user\",\"content\":\"Do you install CCTV at home?\"}],\"source\":\"text\"}",
+          "status": 500,
+          "mocked": true
+        }
+      ],
+      "dialog": {
+        "msgs": [
+          {
+            "who": "SAURIK IT AI",
+            "text": "Welcome to SAURIK IT! I’m your AI assistant. What brings you here today? You can tell me in your own words."
+          },
+          {
+            "who": "YOU",
+            "text": "Do you install CCTV at home?"
+          },
+          {
+            "who": "SAURIK IT AI",
+            "text": "I'm temporarily unable to connect to the knowledge base. Please reach us directly on WhatsApp or our contact page."
+          }
+        ],
+        "links": [
+          {
+            "text": "Contact page",
+            "href": "/contact",
+            "target": "",
+            "rel": ""
+          },
+          {
+            "text": "WhatsApp",
+            "href": "https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%20I%20would%20like%20to%20discuss%20a%20requirement.",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "text": "Saurik AI Advisor\nChat\nVoice\nSAURIK IT AI\nWelcome to SAURIK IT! I’m your AI assistant. What brings you here today? You can tell me in your own words.\nYOU\nDo you install CCTV at home?\nSAURIK IT AI\nI'm temporarily unable to connect to the knowledge base. Please reach us directly on WhatsApp or our contact page.\nRequest follow-up · Contact page or WhatsApp\nType your question",
+        "input": ""
+      },
+      "failMsg": "I'm temporarily unable to connect to the knowledge base. Please reach us directly on WhatsApp or our contact page.",
+      "dialogClosed": true,
+      "heroHref": "/hardware",
+      "afterNav": {
+        "path": "/hardware",
+        "title": "CCTV, Computers & Server Infrastructure | SAURIK IT",
+        "h1": "Computer and CCTV sales. Server installation and service."
+      },
+      "exceptions": [],
+      "consoleErrors": [
+        "error: Chat error: Error: Request failed\n    at http://127.0.0.1:4290/assets/index-DMltQR5J.js:421:80050"
+      ],
+      "screenshot": "tc24-A-500-390x844.png",
+      "checks": {
+        "dialogOpen": true,
+        "failureMessageShown": true,
+        "failMsgLinksWhatsApp": true,
+        "contactLink": true,
+        "noClaims": true,
+        "suggestionVisibleAsVisitorMsg": true,
+        "noUncaught": true,
+        "pageUsable": true
+      },
+      "pass": true
+    },
+    {
+      "run": "B-offline",
+      "label": "mocked",
+      "browser": "Chrome/158.0.8127.89",
+      "suggestion": "Do you build custom software?",
+      "shown": true,
+      "chatRequests": 1,
+      "dialog": {
+        "msgs": [
+          {
+            "who": "SAURIK IT AI",
+            "text": "Welcome to SAURIK IT! I’m your AI assistant. What brings you here today? You can tell me in your own words."
+          },
+          {
+            "who": "YOU",
+            "text": "Do you build custom software?"
+          },
+          {
+            "who": "SAURIK IT AI",
+            "text": "I'm temporarily unable to connect to the knowledge base. Please reach us directly on WhatsApp or our contact page."
+          }
+        ],
+        "links": [
+          {
+            "text": "Contact page",
+            "href": "/contact",
+            "target": "",
+            "rel": ""
+          },
+          {
+            "text": "WhatsApp",
+            "href": "https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%20I%20would%20like%20to%20discuss%20a%20requirement.",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "text": "Saurik AI Advisor\nChat\nVoice\nSAURIK IT AI\nWelcome to SAURIK IT! I’m your AI assistant. What brings you here today? You can tell me in your own words.\nYOU\nDo you build custom software?\nSAURIK IT AI\nI'm temporarily unable to connect to the knowledge base. Please reach us directly on WhatsApp or our contact page.\nRequest follow-up · Contact page or WhatsApp\nType your question",
+        "input": ""
+      },
+      "failMsg": "I'm temporarily unable to connect to the knowledge base. Please reach us directly on WhatsApp or our contact page.",
+      "dialogClosed": true,
+      "heroHref": "/hardware",
+      "afterNav": {
+        "path": "/hardware",
+        "title": "CCTV, Computers & Server Infrastructure | SAURIK IT",
+        "h1": "Computer and CCTV sales. Server installation and service."
+      },
+      "exceptions": [],
+      "consoleErrors": [
+        "error: Chat error: TypeError: Failed to fetch\n    at http://127.0.0.1:4290/assets/index-DMltQR5J.js:421:79865\n    at http://127.0.0.1:4290/assets/index-DMltQR5J.js:421:82203"
+      ],
+      "screenshot": "tc24-B-offline-390x844.png",
+      "checks": {
+        "dialogOpen": true,
+        "failureMessageShown": true,
+        "failMsgLinksWhatsApp": true,
+        "contactLink": true,
+        "noClaims": true,
+        "suggestionVisibleAsVisitorMsg": true,
+        "noUncaught": true,
+        "pageUsable": true
+      },
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,2997 @@
+{
+  "browser": "Chrome/158.0.8127.89",
+  "origin": "http://127.0.0.1:4290",
+  "tc07": [
+    {
+      "w": 390,
+      "href": "/hardware#cctv",
+      "mouse": {
+        "path": "/hardware",
+        "search": "",
+        "hash": "#cctv",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 171,
+        "headingText": "Choose Your CCTV Requirement",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 844,
+        "h1": "Computer and CCTV sales. Server installation and service."
+      },
+      "focusedBeforeEnter": "/hardware#cctv",
+      "enter": {
+        "path": "/hardware",
+        "search": "",
+        "hash": "#cctv",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 171,
+        "headingText": "Choose Your CCTV Requirement",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 844,
+        "h1": "Computer and CCTV sales. Server installation and service."
+      },
+      "topDelta": 0,
+      "headerCoversHeading": false
+    },
+    {
+      "w": 390,
+      "href": "/hardware#computers",
+      "mouse": {
+        "path": "/hardware",
+        "search": "",
+        "hash": "#computers",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 189,
+        "headingText": "Computer Sales & Upgrades",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 844,
+        "h1": "Computer and CCTV sales. Server installation and service."
+      },
+      "focusedBeforeEnter": "/hardware#computers",
+      "enter": {
+        "path": "/hardware",
+        "search": "",
+        "hash": "#computers",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 189,
+        "headingText": "Computer Sales & Upgrades",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 844,
+        "h1": "Computer and CCTV sales. Server installation and service."
+      },
+      "topDelta": 0,
+      "headerCoversHeading": false
+    },
+    {
+      "w": 390,
+      "href": "/hardware#servers",
+      "mouse": {
+        "path": "/hardware",
+        "search": "",
+        "hash": "#servers",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 189,
+        "headingText": "Server Installation & Service",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 844,
+        "h1": "Computer and CCTV sales. Server installation and service."
+      },
+      "focusedBeforeEnter": "/hardware#servers",
+      "enter": {
+        "path": "/hardware",
+        "search": "",
+        "hash": "#servers",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 189,
+        "headingText": "Server Installation & Service",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 844,
+        "h1": "Computer and CCTV sales. Server installation and service."
+      },
+      "topDelta": 0,
+      "headerCoversHeading": false
+    },
+    {
+      "w": 390,
+      "href": "/software#data-analytics",
+      "mouse": {
+        "path": "/software",
+        "search": "",
+        "hash": "#data-analytics",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 189,
+        "headingText": "Data Analytics as a Service",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 844,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "focusedBeforeEnter": "/software#data-analytics",
+      "enter": {
+        "path": "/software",
+        "search": "",
+        "hash": "#data-analytics",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 189,
+        "headingText": "Data Analytics as a Service",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 844,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "topDelta": 0,
+      "headerCoversHeading": false
+    },
+    {
+      "w": 390,
+      "href": "/software#generative-ai",
+      "mouse": {
+        "path": "/software",
+        "search": "",
+        "hash": "#generative-ai",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 189,
+        "headingText": "Generative AI Systems",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 844,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "focusedBeforeEnter": "/software#generative-ai",
+      "enter": {
+        "path": "/software",
+        "search": "",
+        "hash": "#generative-ai",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 189,
+        "headingText": "Generative AI Systems",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 844,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "topDelta": 0,
+      "headerCoversHeading": false
+    },
+    {
+      "w": 390,
+      "href": "/software#agentic-ai",
+      "mouse": {
+        "path": "/software",
+        "search": "",
+        "hash": "#agentic-ai",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 189,
+        "headingText": "Agentic AI & Workflow Automation",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 844,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "focusedBeforeEnter": "/software#agentic-ai",
+      "enter": {
+        "path": "/software",
+        "search": "",
+        "hash": "#agentic-ai",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 189,
+        "headingText": "Agentic AI & Workflow Automation",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 844,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "topDelta": 0,
+      "headerCoversHeading": false
+    },
+    {
+      "w": 390,
+      "href": "/software#custom-apps",
+      "mouse": {
+        "path": "/software",
+        "search": "",
+        "hash": "#custom-apps",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 189,
+        "headingText": "Custom Web Applications",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 844,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "focusedBeforeEnter": "/software#custom-apps",
+      "enter": {
+        "path": "/software",
+        "search": "",
+        "hash": "#custom-apps",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 189,
+        "headingText": "Custom Web Applications",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 844,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "topDelta": 0,
+      "headerCoversHeading": false
+    },
+    {
+      "w": 390,
+      "href": "/software#web-design",
+      "mouse": {
+        "path": "/software",
+        "search": "",
+        "hash": "#web-design",
+        "targetExists": true,
+        "targetTop": 130,
+        "targetHeadingTop": 207,
+        "headingText": "Website Design & Support",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 844,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "focusedBeforeEnter": "/software#web-design",
+      "enter": {
+        "path": "/software",
+        "search": "",
+        "hash": "#web-design",
+        "targetExists": true,
+        "targetTop": 128,
+        "targetHeadingTop": 205,
+        "headingText": "Website Design & Support",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 844,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "topDelta": 2,
+      "headerCoversHeading": false
+    },
+    {
+      "w": 390,
+      "href": "/software#mobile-apps",
+      "mouse": {
+        "path": "/software",
+        "search": "",
+        "hash": "#mobile-apps",
+        "targetExists": true,
+        "targetTop": 190,
+        "targetHeadingTop": 267,
+        "headingText": "Mobile App Development",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 844,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "focusedBeforeEnter": "/software#mobile-apps",
+      "enter": {
+        "path": "/software",
+        "search": "",
+        "hash": "#mobile-apps",
+        "targetExists": true,
+        "targetTop": 194,
+        "targetHeadingTop": 271,
+        "headingText": "Mobile App Development",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 844,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "topDelta": 4,
+      "headerCoversHeading": false
+    },
+    {
+      "w": 1440,
+      "href": "/hardware#cctv",
+      "mouse": {
+        "path": "/hardware",
+        "search": "",
+        "hash": "#cctv",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 179,
+        "headingText": "Choose Your CCTV Requirement",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 900,
+        "h1": "Computer and CCTV sales. Server installation and service."
+      },
+      "focusedBeforeEnter": "/hardware#cctv",
+      "enter": {
+        "path": "/hardware",
+        "search": "",
+        "hash": "#cctv",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 179,
+        "headingText": "Choose Your CCTV Requirement",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 900,
+        "h1": "Computer and CCTV sales. Server installation and service."
+      },
+      "topDelta": 0,
+      "headerCoversHeading": false
+    },
+    {
+      "w": 1440,
+      "href": "/hardware#computers",
+      "mouse": {
+        "path": "/hardware",
+        "search": "",
+        "hash": "#computers",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Computer Sales & Upgrades",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 900,
+        "h1": "Computer and CCTV sales. Server installation and service."
+      },
+      "focusedBeforeEnter": "/hardware#computers",
+      "enter": {
+        "path": "/hardware",
+        "search": "",
+        "hash": "#computers",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Computer Sales & Upgrades",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 900,
+        "h1": "Computer and CCTV sales. Server installation and service."
+      },
+      "topDelta": 0,
+      "headerCoversHeading": false
+    },
+    {
+      "w": 1440,
+      "href": "/hardware#servers",
+      "mouse": {
+        "path": "/hardware",
+        "search": "",
+        "hash": "#servers",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Server Installation & Service",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 900,
+        "h1": "Computer and CCTV sales. Server installation and service."
+      },
+      "focusedBeforeEnter": "/hardware#servers",
+      "enter": {
+        "path": "/hardware",
+        "search": "",
+        "hash": "#servers",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Server Installation & Service",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 900,
+        "h1": "Computer and CCTV sales. Server installation and service."
+      },
+      "topDelta": 0,
+      "headerCoversHeading": false
+    },
+    {
+      "w": 1440,
+      "href": "/software#data-analytics",
+      "mouse": {
+        "path": "/software",
+        "search": "",
+        "hash": "#data-analytics",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Data Analytics as a Service",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 900,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "focusedBeforeEnter": "/software#data-analytics",
+      "enter": {
+        "path": "/software",
+        "search": "",
+        "hash": "#data-analytics",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Data Analytics as a Service",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 900,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "topDelta": 0,
+      "headerCoversHeading": false
+    },
+    {
+      "w": 1440,
+      "href": "/software#generative-ai",
+      "mouse": {
+        "path": "/software",
+        "search": "",
+        "hash": "#generative-ai",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Generative AI Systems",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 900,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "focusedBeforeEnter": "/software#generative-ai",
+      "enter": {
+        "path": "/software",
+        "search": "",
+        "hash": "#generative-ai",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Generative AI Systems",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 900,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "topDelta": 0,
+      "headerCoversHeading": false
+    },
+    {
+      "w": 1440,
+      "href": "/software#agentic-ai",
+      "mouse": {
+        "path": "/software",
+        "search": "",
+        "hash": "#agentic-ai",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Agentic AI & Workflow Automation",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 900,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "focusedBeforeEnter": "/software#agentic-ai",
+      "enter": {
+        "path": "/software",
+        "search": "",
+        "hash": "#agentic-ai",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Agentic AI & Workflow Automation",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 900,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "topDelta": 0,
+      "headerCoversHeading": false
+    },
+    {
+      "w": 1440,
+      "href": "/software#custom-apps",
+      "mouse": {
+        "path": "/software",
+        "search": "",
+        "hash": "#custom-apps",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Custom Web Applications",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 900,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "focusedBeforeEnter": "/software#custom-apps",
+      "enter": {
+        "path": "/software",
+        "search": "",
+        "hash": "#custom-apps",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Custom Web Applications",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 900,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "topDelta": 0,
+      "headerCoversHeading": false
+    },
+    {
+      "w": 1440,
+      "href": "/software#web-design",
+      "mouse": {
+        "path": "/software",
+        "search": "",
+        "hash": "#web-design",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Website Design & Support",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 900,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "focusedBeforeEnter": "/software#web-design",
+      "enter": {
+        "path": "/software",
+        "search": "",
+        "hash": "#web-design",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Website Design & Support",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 900,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "topDelta": 0,
+      "headerCoversHeading": false
+    },
+    {
+      "w": 1440,
+      "href": "/software#mobile-apps",
+      "mouse": {
+        "path": "/software",
+        "search": "",
+        "hash": "#mobile-apps",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Mobile App Development",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 900,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "focusedBeforeEnter": "/software#mobile-apps",
+      "enter": {
+        "path": "/software",
+        "search": "",
+        "hash": "#mobile-apps",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Mobile App Development",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 900,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "topDelta": 0,
+      "headerCoversHeading": false
+    },
+    {
+      "w": 1024,
+      "href": "/hardware#cctv",
+      "mouse": {
+        "path": "/hardware",
+        "search": "",
+        "hash": "#cctv",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 179,
+        "headingText": "Choose Your CCTV Requirement",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 768,
+        "h1": "Computer and CCTV sales. Server installation and service."
+      },
+      "focusedBeforeEnter": "/hardware#cctv",
+      "enter": {
+        "path": "/hardware",
+        "search": "",
+        "hash": "#cctv",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 179,
+        "headingText": "Choose Your CCTV Requirement",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 768,
+        "h1": "Computer and CCTV sales. Server installation and service."
+      },
+      "topDelta": 0,
+      "headerCoversHeading": false
+    },
+    {
+      "w": 1024,
+      "href": "/hardware#computers",
+      "mouse": {
+        "path": "/hardware",
+        "search": "",
+        "hash": "#computers",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Computer Sales & Upgrades",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 768,
+        "h1": "Computer and CCTV sales. Server installation and service."
+      },
+      "focusedBeforeEnter": "/hardware#computers",
+      "enter": {
+        "path": "/hardware",
+        "search": "",
+        "hash": "#computers",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Computer Sales & Upgrades",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 768,
+        "h1": "Computer and CCTV sales. Server installation and service."
+      },
+      "topDelta": 0,
+      "headerCoversHeading": false
+    },
+    {
+      "w": 1024,
+      "href": "/hardware#servers",
+      "mouse": {
+        "path": "/hardware",
+        "search": "",
+        "hash": "#servers",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Server Installation & Service",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 768,
+        "h1": "Computer and CCTV sales. Server installation and service."
+      },
+      "focusedBeforeEnter": "/hardware#servers",
+      "enter": {
+        "path": "/hardware",
+        "search": "",
+        "hash": "#servers",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Server Installation & Service",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 768,
+        "h1": "Computer and CCTV sales. Server installation and service."
+      },
+      "topDelta": 0,
+      "headerCoversHeading": false
+    },
+    {
+      "w": 1024,
+      "href": "/software#data-analytics",
+      "mouse": {
+        "path": "/software",
+        "search": "",
+        "hash": "#data-analytics",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Data Analytics as a Service",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 768,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "focusedBeforeEnter": "/software#data-analytics",
+      "enter": {
+        "path": "/software",
+        "search": "",
+        "hash": "#data-analytics",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Data Analytics as a Service",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 768,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "topDelta": 0,
+      "headerCoversHeading": false
+    },
+    {
+      "w": 1024,
+      "href": "/software#generative-ai",
+      "mouse": {
+        "path": "/software",
+        "search": "",
+        "hash": "#generative-ai",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Generative AI Systems",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 768,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "focusedBeforeEnter": "/software#generative-ai",
+      "enter": {
+        "path": "/software",
+        "search": "",
+        "hash": "#generative-ai",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Generative AI Systems",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 768,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "topDelta": 0,
+      "headerCoversHeading": false
+    },
+    {
+      "w": 1024,
+      "href": "/software#agentic-ai",
+      "mouse": {
+        "path": "/software",
+        "search": "",
+        "hash": "#agentic-ai",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Agentic AI & Workflow Automation",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 768,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "focusedBeforeEnter": "/software#agentic-ai",
+      "enter": {
+        "path": "/software",
+        "search": "",
+        "hash": "#agentic-ai",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Agentic AI & Workflow Automation",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 768,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "topDelta": 0,
+      "headerCoversHeading": false
+    },
+    {
+      "w": 1024,
+      "href": "/software#custom-apps",
+      "mouse": {
+        "path": "/software",
+        "search": "",
+        "hash": "#custom-apps",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Custom Web Applications",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 768,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "focusedBeforeEnter": "/software#custom-apps",
+      "enter": {
+        "path": "/software",
+        "search": "",
+        "hash": "#custom-apps",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Custom Web Applications",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 768,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "topDelta": 0,
+      "headerCoversHeading": false
+    },
+    {
+      "w": 1024,
+      "href": "/software#web-design",
+      "mouse": {
+        "path": "/software",
+        "search": "",
+        "hash": "#web-design",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Website Design & Support",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 768,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "focusedBeforeEnter": "/software#web-design",
+      "enter": {
+        "path": "/software",
+        "search": "",
+        "hash": "#web-design",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Website Design & Support",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 768,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "topDelta": 0,
+      "headerCoversHeading": false
+    },
+    {
+      "w": 1024,
+      "href": "/software#mobile-apps",
+      "mouse": {
+        "path": "/software",
+        "search": "",
+        "hash": "#mobile-apps",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Mobile App Development",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 768,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "focusedBeforeEnter": "/software#mobile-apps",
+      "enter": {
+        "path": "/software",
+        "search": "",
+        "hash": "#mobile-apps",
+        "targetExists": true,
+        "targetTop": 112,
+        "targetHeadingTop": 197,
+        "headingText": "Mobile App Development",
+        "headerBottom": 81,
+        "headerPos": "sticky",
+        "innerH": 768,
+        "h1": "Data analytics, AI, and custom applications for web and mobi"
+      },
+      "topDelta": 0,
+      "headerCoversHeading": false
+    }
+  ],
+  "contact": [
+    {
+      "w": 390,
+      "how": "mouse",
+      "href": "/contact?topic=cctv_residential",
+      "text": "For my home",
+      "st": {
+        "path": "/contact",
+        "search": "?topic=cctv_residential",
+        "topic": "hardware_cctv",
+        "cctv": "residential",
+        "h1": "Discuss your requirement."
+      }
+    },
+    {
+      "w": 390,
+      "draft": {
+        "after": {
+          "path": "/contact",
+          "status": "Continue in your email app.\n\nIf your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.\n\nPrefer WhatsApp? You can also send this directly via WhatsApp.",
+          "companyErr": false,
+          "errors": [],
+          "values": {
+            "name": "QA Test",
+            "email": "qa-test@example.invalid",
+            "company": "",
+            "desc": "QA stage 6 test text only. Do not send.",
+            "topic": "hardware_cctv",
+            "cctv": "residential"
+          }
+        },
+        "navs": [
+          {
+            "m": "Page.frameScheduledNavigation",
+            "url": "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2C%0A%0AHere%20are%20the%20details%20of%2"
+          },
+          {
+            "m": "Page.frameRequestedNavigation",
+            "url": "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2C%0A%0AHere%20are%20the%20details%20of%2"
+          },
+          {
+            "m": "Page.frameStartedNavigating",
+            "url": "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2C%0A%0AHere%20are%20the%20details%20of%2"
+          }
+        ],
+        "opened": [
+          "https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%0AMy%20name%20is%20QA%20Test.%0AI%20am%20inquiring%20about%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home).%0ARequirement%3A%20QA%20stage%206%20test%20text%20only.%20Do%20not%20send."
+        ]
+      }
+    },
+    {
+      "w": 390,
+      "how": "enter",
+      "href": "/contact?topic=cctv_residential",
+      "text": "For my home",
+      "st": {
+        "path": "/contact",
+        "search": "?topic=cctv_residential",
+        "topic": "hardware_cctv",
+        "cctv": "residential",
+        "h1": "Discuss your requirement."
+      }
+    },
+    {
+      "w": 390,
+      "how": "mouse",
+      "href": "/contact?topic=cctv_commercial",
+      "text": "For my business",
+      "st": {
+        "path": "/contact",
+        "search": "?topic=cctv_commercial",
+        "topic": "hardware_cctv",
+        "cctv": "commercial",
+        "h1": "Discuss your requirement."
+      }
+    },
+    {
+      "w": 390,
+      "how": "enter",
+      "href": "/contact?topic=cctv_commercial",
+      "text": "For my business",
+      "st": {
+        "path": "/contact",
+        "search": "?topic=cctv_commercial",
+        "topic": "hardware_cctv",
+        "cctv": "commercial",
+        "h1": "Discuss your requirement."
+      }
+    },
+    {
+      "w": 390,
+      "how": "mouse",
+      "href": "/contact?topic=hardware_quote",
+      "text": "Request a hardware quote",
+      "st": {
+        "path": "/contact",
+        "search": "?topic=hardware_quote",
+        "topic": "hardware_quote",
+        "cctv": null,
+        "h1": "Discuss your requirement."
+      }
+    },
+    {
+      "w": 390,
+      "how": "enter",
+      "href": "/contact?topic=hardware_quote",
+      "text": "Request a hardware quote",
+      "st": {
+        "path": "/contact",
+        "search": "?topic=hardware_quote",
+        "topic": "hardware_quote",
+        "cctv": null,
+        "h1": "Discuss your requirement."
+      }
+    },
+    {
+      "w": 390,
+      "how": "mouse",
+      "href": "/contact?topic=hardware_quote",
+      "text": "AMC (annual maintenance contract)",
+      "st": {
+        "path": "/contact",
+        "search": "?topic=hardware_quote",
+        "topic": "hardware_quote",
+        "cctv": null,
+        "h1": "Discuss your requirement."
+      }
+    },
+    {
+      "w": 390,
+      "how": "enter",
+      "href": "/contact?topic=hardware_quote",
+      "text": "AMC (annual maintenance contract)",
+      "st": {
+        "path": "/contact",
+        "search": "?topic=hardware_quote",
+        "topic": "hardware_quote",
+        "cctv": null,
+        "h1": "Discuss your requirement."
+      }
+    },
+    {
+      "w": 390,
+      "how": "mouse",
+      "href": "/contact?topic=custom_apps",
+      "text": "Discuss a software project",
+      "st": {
+        "path": "/contact",
+        "search": "?topic=custom_apps",
+        "topic": "custom_apps",
+        "cctv": null,
+        "h1": "Discuss your requirement."
+      }
+    },
+    {
+      "w": 390,
+      "how": "enter",
+      "href": "/contact?topic=custom_apps",
+      "text": "Discuss a software project",
+      "st": {
+        "path": "/contact",
+        "search": "?topic=custom_apps",
+        "topic": "custom_apps",
+        "cctv": null,
+        "h1": "Discuss your requirement."
+      }
+    },
+    {
+      "w": 1440,
+      "how": "mouse",
+      "href": "/contact?topic=cctv_residential",
+      "text": "For my home",
+      "st": {
+        "path": "/contact",
+        "search": "?topic=cctv_residential",
+        "topic": "hardware_cctv",
+        "cctv": "residential",
+        "h1": "Discuss your requirement."
+      }
+    },
+    {
+      "w": 1440,
+      "draft": {
+        "after": {
+          "path": "/contact",
+          "status": "Continue in your email app.\n\nIf your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.\n\nPrefer WhatsApp? You can also send this directly via WhatsApp.",
+          "companyErr": false,
+          "errors": [],
+          "values": {
+            "name": "QA Test",
+            "email": "qa-test@example.invalid",
+            "company": "",
+            "desc": "QA stage 6 test text only. Do not send.",
+            "topic": "hardware_cctv",
+            "cctv": "residential"
+          }
+        },
+        "navs": [
+          {
+            "m": "Page.frameScheduledNavigation",
+            "url": "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2C%0A%0AHere%20are%20the%20details%20of%2"
+          },
+          {
+            "m": "Page.frameRequestedNavigation",
+            "url": "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2C%0A%0AHere%20are%20the%20details%20of%2"
+          },
+          {
+            "m": "Page.frameStartedNavigating",
+            "url": "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2C%0A%0AHere%20are%20the%20details%20of%2"
+          }
+        ],
+        "opened": [
+          "https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%0AMy%20name%20is%20QA%20Test.%0AI%20am%20inquiring%20about%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home).%0ARequirement%3A%20QA%20stage%206%20test%20text%20only.%20Do%20not%20send."
+        ]
+      }
+    },
+    {
+      "w": 1440,
+      "how": "enter",
+      "href": "/contact?topic=cctv_residential",
+      "text": "For my home",
+      "st": {
+        "path": "/contact",
+        "search": "?topic=cctv_residential",
+        "topic": "hardware_cctv",
+        "cctv": "residential",
+        "h1": "Discuss your requirement."
+      }
+    },
+    {
+      "w": 1440,
+      "how": "mouse",
+      "href": "/contact?topic=cctv_commercial",
+      "text": "For my business",
+      "st": {
+        "path": "/contact",
+        "search": "?topic=cctv_commercial",
+        "topic": "hardware_cctv",
+        "cctv": "commercial",
+        "h1": "Discuss your requirement."
+      }
+    },
+    {
+      "w": 1440,
+      "how": "enter",
+      "href": "/contact?topic=cctv_commercial",
+      "text": "For my business",
+      "st": {
+        "path": "/contact",
+        "search": "?topic=cctv_commercial",
+        "topic": "hardware_cctv",
+        "cctv": "commercial",
+        "h1": "Discuss your requirement."
+      }
+    },
+    {
+      "w": 1440,
+      "how": "mouse",
+      "href": "/contact?topic=hardware_quote",
+      "text": "Request a hardware quote",
+      "st": {
+        "path": "/contact",
+        "search": "?topic=hardware_quote",
+        "topic": "hardware_quote",
+        "cctv": null,
+        "h1": "Discuss your requirement."
+      }
+    },
+    {
+      "w": 1440,
+      "how": "enter",
+      "href": "/contact?topic=hardware_quote",
+      "text": "Request a hardware quote",
+      "st": {
+        "path": "/contact",
+        "search": "?topic=hardware_quote",
+        "topic": "hardware_quote",
+        "cctv": null,
+        "h1": "Discuss your requirement."
+      }
+    },
+    {
+      "w": 1440,
+      "how": "mouse",
+      "href": "/contact?topic=hardware_quote",
+      "text": "AMC (annual maintenance contract)",
+      "st": {
+        "path": "/contact",
+        "search": "?topic=hardware_quote",
+        "topic": "hardware_quote",
+        "cctv": null,
+        "h1": "Discuss your requirement."
+      }
+    },
+    {
+      "w": 1440,
+      "how": "enter",
+      "href": "/contact?topic=hardware_quote",
+      "text": "AMC (annual maintenance contract)",
+      "st": {
+        "path": "/contact",
+        "search": "?topic=hardware_quote",
+        "topic": "hardware_quote",
+        "cctv": null,
+        "h1": "Discuss your requirement."
+      }
+    },
+    {
+      "w": 1440,
+      "how": "mouse",
+      "href": "/contact?topic=custom_apps",
+      "text": "Discuss a software project",
+      "st": {
+        "path": "/contact",
+        "search": "?topic=custom_apps",
+        "topic": "custom_apps",
+        "cctv": null,
+        "h1": "Discuss your requirement."
+      }
+    },
+    {
+      "w": 1440,
+      "how": "enter",
+      "href": "/contact?topic=custom_apps",
+      "text": "Discuss a software project",
+      "st": {
+        "path": "/contact",
+        "search": "?topic=custom_apps",
+        "topic": "custom_apps",
+        "cctv": null,
+        "h1": "Discuss your requirement."
+      }
+    }
+  ],
+  "exceptions": [],
+  "console": [],
+  "R": {
+    "TC-07": [
+      {
+        "ok": true,
+        "what": "390 /hardware#cctv: path, hash, target exists and in viewport; mouse == Enter",
+        "detail": {
+          "w": 390,
+          "href": "/hardware#cctv",
+          "mouse": {
+            "path": "/hardware",
+            "search": "",
+            "hash": "#cctv",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 171,
+            "headingText": "Choose Your CCTV Requirement",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 844,
+            "h1": "Computer and CCTV sales. Server installation and service."
+          },
+          "focusedBeforeEnter": "/hardware#cctv",
+          "enter": {
+            "path": "/hardware",
+            "search": "",
+            "hash": "#cctv",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 171,
+            "headingText": "Choose Your CCTV Requirement",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 844,
+            "h1": "Computer and CCTV sales. Server installation and service."
+          },
+          "topDelta": 0,
+          "headerCoversHeading": false
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 /hardware#computers: path, hash, target exists and in viewport; mouse == Enter",
+        "detail": {
+          "w": 390,
+          "href": "/hardware#computers",
+          "mouse": {
+            "path": "/hardware",
+            "search": "",
+            "hash": "#computers",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 189,
+            "headingText": "Computer Sales & Upgrades",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 844,
+            "h1": "Computer and CCTV sales. Server installation and service."
+          },
+          "focusedBeforeEnter": "/hardware#computers",
+          "enter": {
+            "path": "/hardware",
+            "search": "",
+            "hash": "#computers",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 189,
+            "headingText": "Computer Sales & Upgrades",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 844,
+            "h1": "Computer and CCTV sales. Server installation and service."
+          },
+          "topDelta": 0,
+          "headerCoversHeading": false
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 /hardware#servers: path, hash, target exists and in viewport; mouse == Enter",
+        "detail": {
+          "w": 390,
+          "href": "/hardware#servers",
+          "mouse": {
+            "path": "/hardware",
+            "search": "",
+            "hash": "#servers",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 189,
+            "headingText": "Server Installation & Service",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 844,
+            "h1": "Computer and CCTV sales. Server installation and service."
+          },
+          "focusedBeforeEnter": "/hardware#servers",
+          "enter": {
+            "path": "/hardware",
+            "search": "",
+            "hash": "#servers",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 189,
+            "headingText": "Server Installation & Service",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 844,
+            "h1": "Computer and CCTV sales. Server installation and service."
+          },
+          "topDelta": 0,
+          "headerCoversHeading": false
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 /software#data-analytics: path, hash, target exists and in viewport; mouse == Enter",
+        "detail": {
+          "w": 390,
+          "href": "/software#data-analytics",
+          "mouse": {
+            "path": "/software",
+            "search": "",
+            "hash": "#data-analytics",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 189,
+            "headingText": "Data Analytics as a Service",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 844,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "focusedBeforeEnter": "/software#data-analytics",
+          "enter": {
+            "path": "/software",
+            "search": "",
+            "hash": "#data-analytics",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 189,
+            "headingText": "Data Analytics as a Service",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 844,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "topDelta": 0,
+          "headerCoversHeading": false
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 /software#generative-ai: path, hash, target exists and in viewport; mouse == Enter",
+        "detail": {
+          "w": 390,
+          "href": "/software#generative-ai",
+          "mouse": {
+            "path": "/software",
+            "search": "",
+            "hash": "#generative-ai",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 189,
+            "headingText": "Generative AI Systems",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 844,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "focusedBeforeEnter": "/software#generative-ai",
+          "enter": {
+            "path": "/software",
+            "search": "",
+            "hash": "#generative-ai",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 189,
+            "headingText": "Generative AI Systems",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 844,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "topDelta": 0,
+          "headerCoversHeading": false
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 /software#agentic-ai: path, hash, target exists and in viewport; mouse == Enter",
+        "detail": {
+          "w": 390,
+          "href": "/software#agentic-ai",
+          "mouse": {
+            "path": "/software",
+            "search": "",
+            "hash": "#agentic-ai",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 189,
+            "headingText": "Agentic AI & Workflow Automation",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 844,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "focusedBeforeEnter": "/software#agentic-ai",
+          "enter": {
+            "path": "/software",
+            "search": "",
+            "hash": "#agentic-ai",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 189,
+            "headingText": "Agentic AI & Workflow Automation",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 844,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "topDelta": 0,
+          "headerCoversHeading": false
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 /software#custom-apps: path, hash, target exists and in viewport; mouse == Enter",
+        "detail": {
+          "w": 390,
+          "href": "/software#custom-apps",
+          "mouse": {
+            "path": "/software",
+            "search": "",
+            "hash": "#custom-apps",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 189,
+            "headingText": "Custom Web Applications",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 844,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "focusedBeforeEnter": "/software#custom-apps",
+          "enter": {
+            "path": "/software",
+            "search": "",
+            "hash": "#custom-apps",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 189,
+            "headingText": "Custom Web Applications",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 844,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "topDelta": 0,
+          "headerCoversHeading": false
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 /software#web-design: path, hash, target exists and in viewport; mouse == Enter",
+        "detail": {
+          "w": 390,
+          "href": "/software#web-design",
+          "mouse": {
+            "path": "/software",
+            "search": "",
+            "hash": "#web-design",
+            "targetExists": true,
+            "targetTop": 130,
+            "targetHeadingTop": 207,
+            "headingText": "Website Design & Support",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 844,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "focusedBeforeEnter": "/software#web-design",
+          "enter": {
+            "path": "/software",
+            "search": "",
+            "hash": "#web-design",
+            "targetExists": true,
+            "targetTop": 128,
+            "targetHeadingTop": 205,
+            "headingText": "Website Design & Support",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 844,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "topDelta": 2,
+          "headerCoversHeading": false
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 /software#mobile-apps: path, hash, target exists and in viewport; mouse == Enter",
+        "detail": {
+          "w": 390,
+          "href": "/software#mobile-apps",
+          "mouse": {
+            "path": "/software",
+            "search": "",
+            "hash": "#mobile-apps",
+            "targetExists": true,
+            "targetTop": 190,
+            "targetHeadingTop": 267,
+            "headingText": "Mobile App Development",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 844,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "focusedBeforeEnter": "/software#mobile-apps",
+          "enter": {
+            "path": "/software",
+            "search": "",
+            "hash": "#mobile-apps",
+            "targetExists": true,
+            "targetTop": 194,
+            "targetHeadingTop": 271,
+            "headingText": "Mobile App Development",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 844,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "topDelta": 4,
+          "headerCoversHeading": false
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 /hardware#cctv: path, hash, target exists and in viewport; mouse == Enter",
+        "detail": {
+          "w": 1440,
+          "href": "/hardware#cctv",
+          "mouse": {
+            "path": "/hardware",
+            "search": "",
+            "hash": "#cctv",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 179,
+            "headingText": "Choose Your CCTV Requirement",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 900,
+            "h1": "Computer and CCTV sales. Server installation and service."
+          },
+          "focusedBeforeEnter": "/hardware#cctv",
+          "enter": {
+            "path": "/hardware",
+            "search": "",
+            "hash": "#cctv",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 179,
+            "headingText": "Choose Your CCTV Requirement",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 900,
+            "h1": "Computer and CCTV sales. Server installation and service."
+          },
+          "topDelta": 0,
+          "headerCoversHeading": false
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 /hardware#computers: path, hash, target exists and in viewport; mouse == Enter",
+        "detail": {
+          "w": 1440,
+          "href": "/hardware#computers",
+          "mouse": {
+            "path": "/hardware",
+            "search": "",
+            "hash": "#computers",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Computer Sales & Upgrades",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 900,
+            "h1": "Computer and CCTV sales. Server installation and service."
+          },
+          "focusedBeforeEnter": "/hardware#computers",
+          "enter": {
+            "path": "/hardware",
+            "search": "",
+            "hash": "#computers",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Computer Sales & Upgrades",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 900,
+            "h1": "Computer and CCTV sales. Server installation and service."
+          },
+          "topDelta": 0,
+          "headerCoversHeading": false
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 /hardware#servers: path, hash, target exists and in viewport; mouse == Enter",
+        "detail": {
+          "w": 1440,
+          "href": "/hardware#servers",
+          "mouse": {
+            "path": "/hardware",
+            "search": "",
+            "hash": "#servers",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Server Installation & Service",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 900,
+            "h1": "Computer and CCTV sales. Server installation and service."
+          },
+          "focusedBeforeEnter": "/hardware#servers",
+          "enter": {
+            "path": "/hardware",
+            "search": "",
+            "hash": "#servers",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Server Installation & Service",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 900,
+            "h1": "Computer and CCTV sales. Server installation and service."
+          },
+          "topDelta": 0,
+          "headerCoversHeading": false
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 /software#data-analytics: path, hash, target exists and in viewport; mouse == Enter",
+        "detail": {
+          "w": 1440,
+          "href": "/software#data-analytics",
+          "mouse": {
+            "path": "/software",
+            "search": "",
+            "hash": "#data-analytics",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Data Analytics as a Service",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 900,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "focusedBeforeEnter": "/software#data-analytics",
+          "enter": {
+            "path": "/software",
+            "search": "",
+            "hash": "#data-analytics",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Data Analytics as a Service",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 900,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "topDelta": 0,
+          "headerCoversHeading": false
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 /software#generative-ai: path, hash, target exists and in viewport; mouse == Enter",
+        "detail": {
+          "w": 1440,
+          "href": "/software#generative-ai",
+          "mouse": {
+            "path": "/software",
+            "search": "",
+            "hash": "#generative-ai",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Generative AI Systems",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 900,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "focusedBeforeEnter": "/software#generative-ai",
+          "enter": {
+            "path": "/software",
+            "search": "",
+            "hash": "#generative-ai",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Generative AI Systems",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 900,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "topDelta": 0,
+          "headerCoversHeading": false
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 /software#agentic-ai: path, hash, target exists and in viewport; mouse == Enter",
+        "detail": {
+          "w": 1440,
+          "href": "/software#agentic-ai",
+          "mouse": {
+            "path": "/software",
+            "search": "",
+            "hash": "#agentic-ai",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Agentic AI & Workflow Automation",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 900,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "focusedBeforeEnter": "/software#agentic-ai",
+          "enter": {
+            "path": "/software",
+            "search": "",
+            "hash": "#agentic-ai",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Agentic AI & Workflow Automation",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 900,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "topDelta": 0,
+          "headerCoversHeading": false
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 /software#custom-apps: path, hash, target exists and in viewport; mouse == Enter",
+        "detail": {
+          "w": 1440,
+          "href": "/software#custom-apps",
+          "mouse": {
+            "path": "/software",
+            "search": "",
+            "hash": "#custom-apps",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Custom Web Applications",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 900,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "focusedBeforeEnter": "/software#custom-apps",
+          "enter": {
+            "path": "/software",
+            "search": "",
+            "hash": "#custom-apps",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Custom Web Applications",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 900,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "topDelta": 0,
+          "headerCoversHeading": false
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 /software#web-design: path, hash, target exists and in viewport; mouse == Enter",
+        "detail": {
+          "w": 1440,
+          "href": "/software#web-design",
+          "mouse": {
+            "path": "/software",
+            "search": "",
+            "hash": "#web-design",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Website Design & Support",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 900,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "focusedBeforeEnter": "/software#web-design",
+          "enter": {
+            "path": "/software",
+            "search": "",
+            "hash": "#web-design",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Website Design & Support",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 900,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "topDelta": 0,
+          "headerCoversHeading": false
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 /software#mobile-apps: path, hash, target exists and in viewport; mouse == Enter",
+        "detail": {
+          "w": 1440,
+          "href": "/software#mobile-apps",
+          "mouse": {
+            "path": "/software",
+            "search": "",
+            "hash": "#mobile-apps",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Mobile App Development",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 900,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "focusedBeforeEnter": "/software#mobile-apps",
+          "enter": {
+            "path": "/software",
+            "search": "",
+            "hash": "#mobile-apps",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Mobile App Development",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 900,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "topDelta": 0,
+          "headerCoversHeading": false
+        }
+      },
+      {
+        "ok": true,
+        "what": "1024 /hardware#cctv: path, hash, target exists and in viewport; mouse == Enter",
+        "detail": {
+          "w": 1024,
+          "href": "/hardware#cctv",
+          "mouse": {
+            "path": "/hardware",
+            "search": "",
+            "hash": "#cctv",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 179,
+            "headingText": "Choose Your CCTV Requirement",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 768,
+            "h1": "Computer and CCTV sales. Server installation and service."
+          },
+          "focusedBeforeEnter": "/hardware#cctv",
+          "enter": {
+            "path": "/hardware",
+            "search": "",
+            "hash": "#cctv",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 179,
+            "headingText": "Choose Your CCTV Requirement",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 768,
+            "h1": "Computer and CCTV sales. Server installation and service."
+          },
+          "topDelta": 0,
+          "headerCoversHeading": false
+        }
+      },
+      {
+        "ok": true,
+        "what": "1024 /hardware#computers: path, hash, target exists and in viewport; mouse == Enter",
+        "detail": {
+          "w": 1024,
+          "href": "/hardware#computers",
+          "mouse": {
+            "path": "/hardware",
+            "search": "",
+            "hash": "#computers",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Computer Sales & Upgrades",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 768,
+            "h1": "Computer and CCTV sales. Server installation and service."
+          },
+          "focusedBeforeEnter": "/hardware#computers",
+          "enter": {
+            "path": "/hardware",
+            "search": "",
+            "hash": "#computers",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Computer Sales & Upgrades",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 768,
+            "h1": "Computer and CCTV sales. Server installation and service."
+          },
+          "topDelta": 0,
+          "headerCoversHeading": false
+        }
+      },
+      {
+        "ok": true,
+        "what": "1024 /hardware#servers: path, hash, target exists and in viewport; mouse == Enter",
+        "detail": {
+          "w": 1024,
+          "href": "/hardware#servers",
+          "mouse": {
+            "path": "/hardware",
+            "search": "",
+            "hash": "#servers",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Server Installation & Service",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 768,
+            "h1": "Computer and CCTV sales. Server installation and service."
+          },
+          "focusedBeforeEnter": "/hardware#servers",
+          "enter": {
+            "path": "/hardware",
+            "search": "",
+            "hash": "#servers",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Server Installation & Service",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 768,
+            "h1": "Computer and CCTV sales. Server installation and service."
+          },
+          "topDelta": 0,
+          "headerCoversHeading": false
+        }
+      },
+      {
+        "ok": true,
+        "what": "1024 /software#data-analytics: path, hash, target exists and in viewport; mouse == Enter",
+        "detail": {
+          "w": 1024,
+          "href": "/software#data-analytics",
+          "mouse": {
+            "path": "/software",
+            "search": "",
+            "hash": "#data-analytics",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Data Analytics as a Service",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 768,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "focusedBeforeEnter": "/software#data-analytics",
+          "enter": {
+            "path": "/software",
+            "search": "",
+            "hash": "#data-analytics",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Data Analytics as a Service",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 768,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "topDelta": 0,
+          "headerCoversHeading": false
+        }
+      },
+      {
+        "ok": true,
+        "what": "1024 /software#generative-ai: path, hash, target exists and in viewport; mouse == Enter",
+        "detail": {
+          "w": 1024,
+          "href": "/software#generative-ai",
+          "mouse": {
+            "path": "/software",
+            "search": "",
+            "hash": "#generative-ai",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Generative AI Systems",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 768,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "focusedBeforeEnter": "/software#generative-ai",
+          "enter": {
+            "path": "/software",
+            "search": "",
+            "hash": "#generative-ai",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Generative AI Systems",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 768,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "topDelta": 0,
+          "headerCoversHeading": false
+        }
+      },
+      {
+        "ok": true,
+        "what": "1024 /software#agentic-ai: path, hash, target exists and in viewport; mouse == Enter",
+        "detail": {
+          "w": 1024,
+          "href": "/software#agentic-ai",
+          "mouse": {
+            "path": "/software",
+            "search": "",
+            "hash": "#agentic-ai",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Agentic AI & Workflow Automation",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 768,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "focusedBeforeEnter": "/software#agentic-ai",
+          "enter": {
+            "path": "/software",
+            "search": "",
+            "hash": "#agentic-ai",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Agentic AI & Workflow Automation",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 768,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "topDelta": 0,
+          "headerCoversHeading": false
+        }
+      },
+      {
+        "ok": true,
+        "what": "1024 /software#custom-apps: path, hash, target exists and in viewport; mouse == Enter",
+        "detail": {
+          "w": 1024,
+          "href": "/software#custom-apps",
+          "mouse": {
+            "path": "/software",
+            "search": "",
+            "hash": "#custom-apps",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Custom Web Applications",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 768,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "focusedBeforeEnter": "/software#custom-apps",
+          "enter": {
+            "path": "/software",
+            "search": "",
+            "hash": "#custom-apps",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Custom Web Applications",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 768,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "topDelta": 0,
+          "headerCoversHeading": false
+        }
+      },
+      {
+        "ok": true,
+        "what": "1024 /software#web-design: path, hash, target exists and in viewport; mouse == Enter",
+        "detail": {
+          "w": 1024,
+          "href": "/software#web-design",
+          "mouse": {
+            "path": "/software",
+            "search": "",
+            "hash": "#web-design",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Website Design & Support",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 768,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "focusedBeforeEnter": "/software#web-design",
+          "enter": {
+            "path": "/software",
+            "search": "",
+            "hash": "#web-design",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Website Design & Support",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 768,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "topDelta": 0,
+          "headerCoversHeading": false
+        }
+      },
+      {
+        "ok": true,
+        "what": "1024 /software#mobile-apps: path, hash, target exists and in viewport; mouse == Enter",
+        "detail": {
+          "w": 1024,
+          "href": "/software#mobile-apps",
+          "mouse": {
+            "path": "/software",
+            "search": "",
+            "hash": "#mobile-apps",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Mobile App Development",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 768,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "focusedBeforeEnter": "/software#mobile-apps",
+          "enter": {
+            "path": "/software",
+            "search": "",
+            "hash": "#mobile-apps",
+            "targetExists": true,
+            "targetTop": 112,
+            "targetHeadingTop": 197,
+            "headingText": "Mobile App Development",
+            "headerBottom": 81,
+            "headerPos": "sticky",
+            "innerH": 768,
+            "h1": "Data analytics, AI, and custom applications for web and mobi"
+          },
+          "topDelta": 0,
+          "headerCoversHeading": false
+        }
+      }
+    ],
+    "TC-08": [
+      {
+        "ok": true,
+        "what": "390 mouse \"For my home\" -> /contact?topic=cctv_residential: topic hardware_cctv/residential selected",
+        "detail": {
+          "path": "/contact",
+          "search": "?topic=cctv_residential",
+          "topic": "hardware_cctv",
+          "cctv": "residential",
+          "h1": "Discuss your requirement."
+        }
+      },
+      {
+        "ok": true,
+        "what": "390: company empty accepted; status says draft (no sent/received claim); values kept; WhatsApp URL prepared (blocked)",
+        "detail": {
+          "after": {
+            "path": "/contact",
+            "status": "Continue in your email app.\n\nIf your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.\n\nPrefer WhatsApp? You can also send this directly via WhatsApp.",
+            "companyErr": false,
+            "errors": [],
+            "values": {
+              "name": "QA Test",
+              "email": "qa-test@example.invalid",
+              "company": "",
+              "desc": "QA stage 6 test text only. Do not send.",
+              "topic": "hardware_cctv",
+              "cctv": "residential"
+            }
+          },
+          "navs": [
+            {
+              "m": "Page.frameScheduledNavigation",
+              "url": "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2C%0A%0AHere%20are%20the%20details%20of%20my%20enquiry%3A%0A%0AFull%20Name%3A%20QA%20Test%0AEmail%20Address%3A%20qa-test%40example.invalid%0APhone%3A%20Not%20provided%0ACompany%20%2F%20Entity%3A%20Residential%20Client%0AService%20Topic%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%0AEstimated%20Timeframe%3A%20flexible%0A%0ARequirement%20Description%3A%0AQA%20stage%206%20test%20text%20only.%20Do%20not%20send.%0A%0ASent%20via%20Saurik%20IT%20Website%20Contact%20Form."
+            },
+            {
+              "m": "Page.frameRequestedNavigation",
+              "url": "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2C%0A%0AHere%20are%20the%20details%20of%20my%20enquiry%3A%0A%0AFull%20Name%3A%20QA%20Test%0AEmail%20Address%3A%20qa-test%40example.invalid%0APhone%3A%20Not%20provided%0ACompany%20%2F%20Entity%3A%20Residential%20Client%0AService%20Topic%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%0AEstimated%20Timeframe%3A%20flexible%0A%0ARequirement%20Description%3A%0AQA%20stage%206%20test%20text%20only.%20Do%20not%20send.%0A%0ASent%20via%20Saurik%20IT%20Website%20Contact%20Form."
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2C%0A%0AHere%20are%20the%20details%20of%20my%20enquiry%3A%0A%0AFull%20Name%3A%20QA%20Test%0AEmail%20Address%3A%20qa-test%40example.invalid%0APhone%3A%20Not%20provided%0ACompany%20%2F%20Entity%3A%20Residential%20Client%0AService%20Topic%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%0AEstimated%20Timeframe%3A%20flexible%0A%0ARequirement%20Description%3A%0AQA%20stage%206%20test%20text%20only.%20Do%20not%20send.%0A%0ASent%20via%20Saurik%20IT%20Website%20Contact%20Form."
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/contact/?topic=not_a_topic"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameScheduledNavigation",
+              "url": "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2C%0A%0AHere%20are%20the%20details%20of%20my%20enquiry%3A%0A%0AFull%20Name%3A%20QA%20Test%0AEmail%20Address%3A%20qa-test%40example.invalid%0APhone%3A%20Not%20provided%0ACompany%20%2F%20Entity%3A%20Residential%20Client%0AService%20Topic%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%0AEstimated%20Timeframe%3A%20flexible%0A%0ARequirement%20Description%3A%0AQA%20stage%206%20test%20text%20only.%20Do%20not%20send.%0A%0ASent%20via%20Saurik%20IT%20Website%20Contact%20Form."
+            },
+            {
+              "m": "Page.frameRequestedNavigation",
+              "url": "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2C%0A%0AHere%20are%20the%20details%20of%20my%20enquiry%3A%0A%0AFull%20Name%3A%20QA%20Test%0AEmail%20Address%3A%20qa-test%40example.invalid%0APhone%3A%20Not%20provided%0ACompany%20%2F%20Entity%3A%20Residential%20Client%0AService%20Topic%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%0AEstimated%20Timeframe%3A%20flexible%0A%0ARequirement%20Description%3A%0AQA%20stage%206%20test%20text%20only.%20Do%20not%20send.%0A%0ASent%20via%20Saurik%20IT%20Website%20Contact%20Form."
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2C%0A%0AHere%20are%20the%20details%20of%20my%20enquiry%3A%0A%0AFull%20Name%3A%20QA%20Test%0AEmail%20Address%3A%20qa-test%40example.invalid%0APhone%3A%20Not%20provided%0ACompany%20%2F%20Entity%3A%20Residential%20Client%0AService%20Topic%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%0AEstimated%20Timeframe%3A%20flexible%0A%0ARequirement%20Description%3A%0AQA%20stage%206%20test%20text%20only.%20Do%20not%20send.%0A%0ASent%20via%20Saurik%20IT%20Website%20Contact%20Form."
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/contact/?topic=not_a_topic"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/contact/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            }
+          ],
+          "mailtoCaptured": "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2…",
+          "whatsappButtons": 2,
+          "opened": [
+            "https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%0AMy%20name%20is%20QA%20Test.%0AI%20am%20inquiring%20about%3A%20CCTV%20Sales%20%26%20Services%20(Resident…"
+          ]
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 enter \"For my home\" -> /contact?topic=cctv_residential: topic hardware_cctv/residential selected",
+        "detail": {
+          "path": "/contact",
+          "search": "?topic=cctv_residential",
+          "topic": "hardware_cctv",
+          "cctv": "residential",
+          "h1": "Discuss your requirement."
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 mouse \"For my home\" -> /contact?topic=cctv_residential: topic hardware_cctv/residential selected",
+        "detail": {
+          "path": "/contact",
+          "search": "?topic=cctv_residential",
+          "topic": "hardware_cctv",
+          "cctv": "residential",
+          "h1": "Discuss your requirement."
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440: company empty accepted; status says draft (no sent/received claim); values kept; WhatsApp URL prepared (blocked)",
+        "detail": {
+          "after": {
+            "path": "/contact",
+            "status": "Continue in your email app.\n\nIf your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.\n\nPrefer WhatsApp? You can also send this directly via WhatsApp.",
+            "companyErr": false,
+            "errors": [],
+            "values": {
+              "name": "QA Test",
+              "email": "qa-test@example.invalid",
+              "company": "",
+              "desc": "QA stage 6 test text only. Do not send.",
+              "topic": "hardware_cctv",
+              "cctv": "residential"
+            }
+          },
+          "navs": [
+            {
+              "m": "Page.frameScheduledNavigation",
+              "url": "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2C%0A%0AHere%20are%20the%20details%20of%20my%20enquiry%3A%0A%0AFull%20Name%3A%20QA%20Test%0AEmail%20Address%3A%20qa-test%40example.invalid%0APhone%3A%20Not%20provided%0ACompany%20%2F%20Entity%3A%20Residential%20Client%0AService%20Topic%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%0AEstimated%20Timeframe%3A%20flexible%0A%0ARequirement%20Description%3A%0AQA%20stage%206%20test%20text%20only.%20Do%20not%20send.%0A%0ASent%20via%20Saurik%20IT%20Website%20Contact%20Form."
+            },
+            {
+              "m": "Page.frameRequestedNavigation",
+              "url": "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2C%0A%0AHere%20are%20the%20details%20of%20my%20enquiry%3A%0A%0AFull%20Name%3A%20QA%20Test%0AEmail%20Address%3A%20qa-test%40example.invalid%0APhone%3A%20Not%20provided%0ACompany%20%2F%20Entity%3A%20Residential%20Client%0AService%20Topic%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%0AEstimated%20Timeframe%3A%20flexible%0A%0ARequirement%20Description%3A%0AQA%20stage%206%20test%20text%20only.%20Do%20not%20send.%0A%0ASent%20via%20Saurik%20IT%20Website%20Contact%20Form."
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2C%0A%0AHere%20are%20the%20details%20of%20my%20enquiry%3A%0A%0AFull%20Name%3A%20QA%20Test%0AEmail%20Address%3A%20qa-test%40example.invalid%0APhone%3A%20Not%20provided%0ACompany%20%2F%20Entity%3A%20Residential%20Client%0AService%20Topic%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%0AEstimated%20Timeframe%3A%20flexible%0A%0ARequirement%20Description%3A%0AQA%20stage%206%20test%20text%20only.%20Do%20not%20send.%0A%0ASent%20via%20Saurik%20IT%20Website%20Contact%20Form."
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/contact/?topic=not_a_topic"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            },
+            {
+              "m": "Page.frameStartedNavigating",
+              "url": "http://127.0.0.1:4290/contact/"
+            },
+            {
+              "m": "Page.frameNavigated"
+            }
+          ],
+          "mailtoCaptured": "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2…",
+          "whatsappButtons": 2,
+          "opened": [
+            "https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%0AMy%20name%20is%20QA%20Test.%0AI%20am%20inquiring%20about%3A%20CCTV%20Sales%20%26%20Services%20(Resident…"
+          ]
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 enter \"For my home\" -> /contact?topic=cctv_residential: topic hardware_cctv/residential selected",
+        "detail": {
+          "path": "/contact",
+          "search": "?topic=cctv_residential",
+          "topic": "hardware_cctv",
+          "cctv": "residential",
+          "h1": "Discuss your requirement."
+        }
+      }
+    ],
+    "TC-09": [
+      {
+        "ok": true,
+        "what": "390 mouse \"For my business\" -> /contact?topic=cctv_commercial: topic hardware_cctv/commercial selected",
+        "detail": {
+          "path": "/contact",
+          "search": "?topic=cctv_commercial",
+          "topic": "hardware_cctv",
+          "cctv": "commercial",
+          "h1": "Discuss your requirement."
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 enter \"For my business\" -> /contact?topic=cctv_commercial: topic hardware_cctv/commercial selected",
+        "detail": {
+          "path": "/contact",
+          "search": "?topic=cctv_commercial",
+          "topic": "hardware_cctv",
+          "cctv": "commercial",
+          "h1": "Discuss your requirement."
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 mouse \"For my business\" -> /contact?topic=cctv_commercial: topic hardware_cctv/commercial selected",
+        "detail": {
+          "path": "/contact",
+          "search": "?topic=cctv_commercial",
+          "topic": "hardware_cctv",
+          "cctv": "commercial",
+          "h1": "Discuss your requirement."
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 enter \"For my business\" -> /contact?topic=cctv_commercial: topic hardware_cctv/commercial selected",
+        "detail": {
+          "path": "/contact",
+          "search": "?topic=cctv_commercial",
+          "topic": "hardware_cctv",
+          "cctv": "commercial",
+          "h1": "Discuss your requirement."
+        }
+      }
+    ],
+    "TC-10": [
+      {
+        "ok": true,
+        "what": "390 mouse \"Request a hardware quote\" -> /contact?topic=hardware_quote: topic hardware_quote selected",
+        "detail": {
+          "path": "/contact",
+          "search": "?topic=hardware_quote",
+          "topic": "hardware_quote",
+          "cctv": null,
+          "h1": "Discuss your requirement."
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 enter \"Request a hardware quote\" -> /contact?topic=hardware_quote: topic hardware_quote selected",
+        "detail": {
+          "path": "/contact",
+          "search": "?topic=hardware_quote",
+          "topic": "hardware_quote",
+          "cctv": null,
+          "h1": "Discuss your requirement."
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 mouse \"AMC (annual maintenance contract)\" -> /contact?topic=hardware_quote: topic hardware_quote selected",
+        "detail": {
+          "path": "/contact",
+          "search": "?topic=hardware_quote",
+          "topic": "hardware_quote",
+          "cctv": null,
+          "h1": "Discuss your requirement."
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 enter \"AMC (annual maintenance contract)\" -> /contact?topic=hardware_quote: topic hardware_quote selected",
+        "detail": {
+          "path": "/contact",
+          "search": "?topic=hardware_quote",
+          "topic": "hardware_quote",
+          "cctv": null,
+          "h1": "Discuss your requirement."
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 mouse \"Discuss a software project\" -> /contact?topic=custom_apps: topic custom_apps selected",
+        "detail": {
+          "path": "/contact",
+          "search": "?topic=custom_apps",
+          "topic": "custom_apps",
+          "cctv": null,
+          "h1": "Discuss your requirement."
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 enter \"Discuss a software project\" -> /contact?topic=custom_apps: topic custom_apps selected",
+        "detail": {
+          "path": "/contact",
+          "search": "?topic=custom_apps",
+          "topic": "custom_apps",
+          "cctv": null,
+          "h1": "Discuss your requirement."
+        }
+      },
+      {
+        "ok": true,
+        "what": "390: negative control /contact/?topic=not_a_topic (observation)",
+        "detail": {
+          "neg": {
+            "topic": "not_sure",
+            "h1": "Discuss your requirement.",
+            "exceptions": 0
+          },
+          "exceptions": []
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 mouse \"Request a hardware quote\" -> /contact?topic=hardware_quote: topic hardware_quote selected",
+        "detail": {
+          "path": "/contact",
+          "search": "?topic=hardware_quote",
+          "topic": "hardware_quote",
+          "cctv": null,
+          "h1": "Discuss your requirement."
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 enter \"Request a hardware quote\" -> /contact?topic=hardware_quote: topic hardware_quote selected",
+        "detail": {
+          "path": "/contact",
+          "search": "?topic=hardware_quote",
+          "topic": "hardware_quote",
+          "cctv": null,
+          "h1": "Discuss your requirement."
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 mouse \"AMC (annual maintenance contract)\" -> /contact?topic=hardware_quote: topic hardware_quote selected",
+        "detail": {
+          "path": "/contact",
+          "search": "?topic=hardware_quote",
+          "topic": "hardware_quote",
+          "cctv": null,
+          "h1": "Discuss your requirement."
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 enter \"AMC (annual maintenance contract)\" -> /contact?topic=hardware_quote: topic hardware_quote selected",
+        "detail": {
+          "path": "/contact",
+          "search": "?topic=hardware_quote",
+          "topic": "hardware_quote",
+          "cctv": null,
+          "h1": "Discuss your requirement."
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 mouse \"Discuss a software project\" -> /contact?topic=custom_apps: topic custom_apps selected",
+        "detail": {
+          "path": "/contact",
+          "search": "?topic=custom_apps",
+          "topic": "custom_apps",
+          "cctv": null,
+          "h1": "Discuss your requirement."
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 enter \"Discuss a software project\" -> /contact?topic=custom_apps: topic custom_apps selected",
+        "detail": {
+          "path": "/contact",
+          "search": "?topic=custom_apps",
+          "topic": "custom_apps",
+          "cctv": null,
+          "h1": "Discuss your requirement."
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440: negative control /contact/?topic=not_a_topic (observation)",
+        "detail": {
+          "neg": {
+            "topic": "not_sure",
+            "h1": "Discuss your requirement.",
+            "exceptions": 0
+          },
+          "exceptions": []
+        }
+      },
+      {
+        "ok": true,
+        "what": "every lower topic is an accepted Contact topic",
+        "detail": {
+          "accepted": [
+            "not_sure",
+            "ai_chatbot",
+            "saurik_track",
+            "arthos_early_access",
+            "web_design",
+            "custom_apps",
+            "data_analytics",
+            "generative_ai",
+            "agentic_ai",
+            "mobile_apps",
+            "hardware_cctv",
+            "hardware_computers",
+            "hardware_servers",
+            "hardware_quote",
+            "cctv_residential",
+            "cctv_commercial"
+          ],
+          "used": [
+            "cctv_residential",
+            "cctv_commercial",
+            "hardware_quote",
+            "custom_apps"
+          ]
+        }
+      }
+    ],
+    "TC-11": [
+      {
+        "ok": true,
+        "what": "390 mouse \"Discuss your requirement\" opens /contact with h1",
+        "detail": {
+          "path": "/contact",
+          "search": "",
+          "h1": "Discuss your requirement."
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 enter \"Discuss your requirement\" opens /contact with h1",
+        "detail": {
+          "path": "/contact",
+          "search": "",
+          "h1": "Discuss your requirement."
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 mouse \"Discuss your requirement\" opens /contact with h1",
+        "detail": {
+          "path": "/contact",
+          "search": "",
+          "h1": "Discuss your requirement."
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 enter \"Discuss your requirement\" opens /contact with h1",
+        "detail": {
+          "path": "/contact",
+          "search": "",
+          "h1": "Discuss your requirement."
+        }
+      }
+    ],
+    "TC-14": [
+      {
+        "ok": true,
+        "what": "390 mouse \"About SAURIK IT\" opens /about with h1",
+        "detail": {
+          "path": "/about",
+          "search": "",
+          "h1": "Technology, Deliberately."
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 enter \"About SAURIK IT\" opens /about with h1",
+        "detail": {
+          "path": "/about",
+          "search": "",
+          "h1": "Technology, Deliberately."
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 mouse \"About SAURIK IT\" opens /about with h1",
+        "detail": {
+          "path": "/about",
+          "search": "",
+          "h1": "Technology, Deliberately."
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 enter \"About SAURIK IT\" opens /about with h1",
+        "detail": {
+          "path": "/about",
+          "search": "",
+          "h1": "Technology, Deliberately."
+        }
+      }
+    ]
+  }
+}

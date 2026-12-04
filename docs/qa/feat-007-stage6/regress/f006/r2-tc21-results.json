@@ -1,0 +1,3877 @@
+{
+  "origin": "http://127.0.0.1:4290",
+  "browser": "Chrome/158.0.8127.89",
+  "at": "2026-12-04T14:20:40.074Z",
+  "runs": [
+    {
+      "font": "inter",
+      "w": 360,
+      "fontStatus": "unloaded,unloaded,unloaded,unloaded,unloaded,unloaded,loaded,unloaded,unloaded,unloaded,unloaded,unloaded,unloaded,loaded,unloaded,unloaded,unloaded,unloaded,unloaded,unloaded,loaded,unloaded,unloaded,unloaded,unloaded,unloaded,unloaded,loaded,loaded",
+      "state": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "cache": "disabled",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "noScript": false,
+        "viewport": "360x640@1"
+      },
+      "overflow": 0,
+      "tabStops": [
+        {
+          "inLower": true,
+          "href": "/hardware#cctv",
+          "name": "CCTV and intercom installation",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 49.59,
+          "top": 2773.2,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringTopVsItemTop": -7,
+          "itemH": 198.09,
+          "titleLines": 3,
+          "iconCenterMinusFirstLineCenter": -6.8,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=cctv_residential",
+          "name": "CCTV and intercom for my home: start an enquiry",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2857.6,
+          "left": 73,
+          "ringToOwnDesc": -82.5,
+          "ringTopVsItemTop": 81.09,
+          "itemH": 198.09,
+          "titleLines": 3,
+          "iconCenterMinusFirstLineCenter": -6.8,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=cctv_commercial",
+          "name": "CCTV and intercom for my business: start an enquiry",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2909.6,
+          "left": 73,
+          "ringToOwnDesc": -134.5,
+          "ringTopVsItemTop": 133.09,
+          "itemH": 198.09,
+          "titleLines": 3,
+          "iconCenterMinusFirstLineCenter": -6.8,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/hardware#computers",
+          "name": "Computer sales and service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2968.6,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 116.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/hardware#servers",
+          "name": "Server installation and service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 3078.6,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=hardware_quote",
+          "name": "AMC (annual maintenance contract)",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 49.59,
+          "top": 3188.6,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 138.09,
+          "titleLines": 3,
+          "iconCenterMinusFirstLineCenter": -6.8,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=hardware_quote",
+          "name": "Request a hardware quote",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 48,
+          "top": 3347.7,
+          "left": 35,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#data-analytics",
+          "name": "Data Analytics as a Service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 3715.3,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringTopVsItemTop": -7,
+          "itemH": 109,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#generative-ai",
+          "name": "Generative AI Systems",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 3825.3,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#agentic-ai",
+          "name": "Agentic AI & Workflow Automation",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 49.59,
+          "top": 3935.3,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 115.59,
+          "titleLines": 3,
+          "iconCenterMinusFirstLineCenter": -6.8,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#custom-apps",
+          "name": "Custom Web Applications",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 4050.9,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#web-design",
+          "name": "Website Design & Support",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 4160.9,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#mobile-apps",
+          "name": "Mobile App Development",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 4270.9,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=custom_apps",
+          "name": "Discuss a software project",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 48,
+          "top": 4401.9,
+          "left": 35,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/about",
+          "name": "About SAURIK IT",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 7455.3,
+          "left": 16,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact",
+          "name": "Discuss your requirement",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(159, 217, 207)",
+          "offset": "4px",
+          "boxH": 52,
+          "top": 7839.2,
+          "left": 16,
+          "changed": true
+        }
+      ],
+      "hits": [
+        {
+          "href": "/hardware#cctv",
+          "boxH": 49.59,
+          "effectiveH": 51,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=cctv_residential",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=cctv_commercial",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/hardware#computers",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/hardware#servers",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=hardware_quote",
+          "boxH": 49.59,
+          "effectiveH": 51,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=hardware_quote",
+          "boxH": 48,
+          "effectiveH": 49,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#data-analytics",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#generative-ai",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#agentic-ai",
+          "boxH": 49.59,
+          "effectiveH": 50,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#custom-apps",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#web-design",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#mobile-apps",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=custom_apps",
+          "boxH": 48,
+          "effectiveH": 49,
+          "coveredBy": []
+        },
+        {
+          "href": "/about",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact",
+          "boxH": 52,
+          "effectiveH": 53,
+          "coveredBy": []
+        }
+      ]
+    },
+    {
+      "font": "inter",
+      "w": 390,
+      "fontStatus": "unloaded,unloaded,unloaded,unloaded,unloaded,unloaded,loaded,unloaded,unloaded,unloaded,unloaded,unloaded,unloaded,loaded,unloaded,unloaded,unloaded,unloaded,unloaded,unloaded,loaded,unloaded,unloaded,unloaded,unloaded,unloaded,unloaded,loaded,loaded",
+      "state": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "cache": "disabled",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "noScript": false,
+        "viewport": "390x844@2"
+      },
+      "overflow": 0,
+      "tabStops": [
+        {
+          "inLower": true,
+          "href": "/hardware#cctv",
+          "name": "CCTV and intercom installation",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2720.4,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringTopVsItemTop": -7,
+          "itemH": 192.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=cctv_residential",
+          "name": "CCTV and intercom for my home: start an enquiry",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2800.8,
+          "left": 73,
+          "ringToOwnDesc": -82.5,
+          "ringTopVsItemTop": 75.5,
+          "itemH": 192.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=cctv_commercial",
+          "name": "CCTV and intercom for my business: start an enquiry",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2852.8,
+          "left": 73,
+          "ringToOwnDesc": -134.5,
+          "ringTopVsItemTop": 127.5,
+          "itemH": 192.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/hardware#computers",
+          "name": "Computer sales and service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2911.8,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 116.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/hardware#servers",
+          "name": "Server installation and service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 3021.8,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=hardware_quote",
+          "name": "AMC (annual maintenance contract)",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 49.59,
+          "top": 3131.8,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 115.59,
+          "titleLines": 3,
+          "iconCenterMinusFirstLineCenter": -6.8,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=hardware_quote",
+          "name": "Request a hardware quote",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 48,
+          "top": 3268.4,
+          "left": 35,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#data-analytics",
+          "name": "Data Analytics as a Service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 3628.3,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringTopVsItemTop": -7,
+          "itemH": 109,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#generative-ai",
+          "name": "Generative AI Systems",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 3738.3,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#agentic-ai",
+          "name": "Agentic AI & Workflow Automation",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 3848.3,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#custom-apps",
+          "name": "Custom Web Applications",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 3958.3,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#web-design",
+          "name": "Website Design & Support",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 4068.3,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#mobile-apps",
+          "name": "Mobile App Development",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 4178.3,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=custom_apps",
+          "name": "Discuss a software project",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 48,
+          "top": 4309.3,
+          "left": 35,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/about",
+          "name": "About SAURIK IT",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 7182.3,
+          "left": 16,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact",
+          "name": "Discuss your requirement",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(159, 217, 207)",
+          "offset": "4px",
+          "boxH": 52,
+          "top": 7550.7,
+          "left": 16,
+          "changed": true
+        }
+      ],
+      "hits": [
+        {
+          "href": "/hardware#cctv",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=cctv_residential",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=cctv_commercial",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/hardware#computers",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/hardware#servers",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=hardware_quote",
+          "boxH": 49.59,
+          "effectiveH": 51,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=hardware_quote",
+          "boxH": 48,
+          "effectiveH": 49,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#data-analytics",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#generative-ai",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#agentic-ai",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#custom-apps",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#web-design",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#mobile-apps",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=custom_apps",
+          "boxH": 48,
+          "effectiveH": 49,
+          "coveredBy": []
+        },
+        {
+          "href": "/about",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact",
+          "boxH": 52,
+          "effectiveH": 53,
+          "coveredBy": []
+        }
+      ]
+    },
+    {
+      "font": "inter",
+      "w": 768,
+      "fontStatus": "unloaded,unloaded,unloaded,unloaded,unloaded,unloaded,loaded,unloaded,unloaded,unloaded,unloaded,unloaded,unloaded,loaded,unloaded,unloaded,unloaded,unloaded,unloaded,unloaded,loaded,unloaded,unloaded,unloaded,unloaded,unloaded,unloaded,loaded,loaded",
+      "state": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "cache": "disabled",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "noScript": false,
+        "viewport": "768x1024@1"
+      },
+      "overflow": 0,
+      "tabStops": [
+        {
+          "inLower": true,
+          "href": "/hardware#cctv",
+          "name": "CCTV and intercom installation",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2420.1,
+          "left": 87,
+          "ringToOwnDesc": 0,
+          "ringTopVsItemTop": -7,
+          "itemH": 140.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=cctv_residential",
+          "name": "CCTV and intercom for my home: start an enquiry",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2502.4,
+          "left": 87,
+          "ringToOwnDesc": -82.5,
+          "ringTopVsItemTop": 75.5,
+          "itemH": 140.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=cctv_commercial",
+          "name": "CCTV and intercom for my business: start an enquiry",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2502.4,
+          "left": 233.5,
+          "ringToOwnDesc": -82.5,
+          "ringTopVsItemTop": 75.5,
+          "itemH": 140.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/hardware#computers",
+          "name": "Computer sales and service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2561.4,
+          "left": 87,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 64.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/hardware#servers",
+          "name": "Server installation and service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2648.9,
+          "left": 87,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=hardware_quote",
+          "name": "AMC (annual maintenance contract)",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2736.4,
+          "left": 87,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=hardware_quote",
+          "name": "Request a hardware quote",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 48,
+          "top": 2844.9,
+          "left": 49,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#data-analytics",
+          "name": "Data Analytics as a Service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 3338.6,
+          "left": 87,
+          "ringToOwnDesc": 0,
+          "ringTopVsItemTop": -7,
+          "itemH": 86.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#generative-ai",
+          "name": "Generative AI Systems",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 3426.1,
+          "left": 87,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#agentic-ai",
+          "name": "Agentic AI & Workflow Automation",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 3513.6,
+          "left": 87,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#custom-apps",
+          "name": "Custom Web Applications",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 3601.1,
+          "left": 87,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#web-design",
+          "name": "Website Design & Support",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 3688.6,
+          "left": 87,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#mobile-apps",
+          "name": "Mobile App Development",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 3776.1,
+          "left": 87,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=custom_apps",
+          "name": "Discuss a software project",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 48,
+          "top": 3884.6,
+          "left": 49,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/about",
+          "name": "About SAURIK IT",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 6171.6,
+          "left": 24,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact",
+          "name": "Discuss your requirement",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(159, 217, 207)",
+          "offset": "4px",
+          "boxH": 52,
+          "top": 6512,
+          "left": 24,
+          "changed": true
+        }
+      ],
+      "hits": [
+        {
+          "href": "/hardware#cctv",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=cctv_residential",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=cctv_commercial",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/hardware#computers",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/hardware#servers",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=hardware_quote",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=hardware_quote",
+          "boxH": 48,
+          "effectiveH": 49,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#data-analytics",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#generative-ai",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#agentic-ai",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#custom-apps",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#web-design",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#mobile-apps",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=custom_apps",
+          "boxH": 48,
+          "effectiveH": 49,
+          "coveredBy": []
+        },
+        {
+          "href": "/about",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact",
+          "boxH": 52,
+          "effectiveH": 53,
+          "coveredBy": []
+        }
+      ]
+    },
+    {
+      "font": "inter",
+      "w": 1024,
+      "fontStatus": "unloaded,unloaded,unloaded,unloaded,unloaded,unloaded,loaded,unloaded,unloaded,unloaded,unloaded,unloaded,unloaded,loaded,unloaded,unloaded,unloaded,unloaded,unloaded,unloaded,loaded,unloaded,unloaded,unloaded,unloaded,unloaded,unloaded,loaded,loaded",
+      "state": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "cache": "disabled",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "noScript": false,
+        "viewport": "1024x768@1"
+      },
+      "overflow": 0,
+      "tabStops": [
+        {
+          "inLower": true,
+          "href": "/hardware#cctv",
+          "name": "CCTV and intercom installation",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2249.3,
+          "left": 95,
+          "ringToOwnDesc": 0,
+          "ringTopVsItemTop": -7,
+          "itemH": 140.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=cctv_residential",
+          "name": "CCTV and intercom for my home: start an enquiry",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2330.9,
+          "left": 95,
+          "ringToOwnDesc": -82.5,
+          "ringTopVsItemTop": 75.5,
+          "itemH": 140.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=cctv_commercial",
+          "name": "CCTV and intercom for my business: start an enquiry",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2330.9,
+          "left": 241.5,
+          "ringToOwnDesc": -82.5,
+          "ringTopVsItemTop": 75.5,
+          "itemH": 140.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/hardware#computers",
+          "name": "Computer sales and service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2389.9,
+          "left": 95,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 64.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/hardware#servers",
+          "name": "Server installation and service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2477.4,
+          "left": 95,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=hardware_quote",
+          "name": "AMC (annual maintenance contract)",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2564.9,
+          "left": 95,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=hardware_quote",
+          "name": "Request a hardware quote",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 48,
+          "top": 2975.2,
+          "left": 57,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#data-analytics",
+          "name": "Data Analytics as a Service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2294.2,
+          "left": 587,
+          "ringToOwnDesc": 0,
+          "ringTopVsItemTop": -7,
+          "itemH": 109,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#generative-ai",
+          "name": "Generative AI Systems",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2404.2,
+          "left": 587,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#agentic-ai",
+          "name": "Agentic AI & Workflow Automation",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2514.2,
+          "left": 587,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#custom-apps",
+          "name": "Custom Web Applications",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2624.2,
+          "left": 587,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#web-design",
+          "name": "Website Design & Support",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2734.2,
+          "left": 587,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#mobile-apps",
+          "name": "Mobile App Development",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2844.2,
+          "left": 587,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=custom_apps",
+          "name": "Discuss a software project",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 48,
+          "top": 2975.2,
+          "left": 549,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/about",
+          "name": "About SAURIK IT",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 4689.5,
+          "left": 469.3,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact",
+          "name": "Discuss your requirement",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(159, 217, 207)",
+          "offset": "4px",
+          "boxH": 52,
+          "top": 5029.9,
+          "left": 733.4,
+          "changed": true
+        }
+      ],
+      "hits": [
+        {
+          "href": "/hardware#cctv",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=cctv_residential",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=cctv_commercial",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/hardware#computers",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/hardware#servers",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=hardware_quote",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=hardware_quote",
+          "boxH": 48,
+          "effectiveH": 49,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#data-analytics",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#generative-ai",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#agentic-ai",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#custom-apps",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#web-design",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#mobile-apps",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=custom_apps",
+          "boxH": 48,
+          "effectiveH": 49,
+          "coveredBy": []
+        },
+        {
+          "href": "/about",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact",
+          "boxH": 52,
+          "effectiveH": 53,
+          "coveredBy": []
+        }
+      ]
+    },
+    {
+      "font": "inter",
+      "w": 1440,
+      "fontStatus": "unloaded,unloaded,unloaded,unloaded,unloaded,unloaded,loaded,unloaded,unloaded,unloaded,unloaded,unloaded,unloaded,loaded,unloaded,unloaded,unloaded,unloaded,unloaded,unloaded,loaded,unloaded,unloaded,unloaded,unloaded,unloaded,unloaded,loaded,loaded",
+      "state": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "cache": "disabled",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "noScript": false,
+        "viewport": "1440x900@1"
+      },
+      "overflow": 0,
+      "tabStops": [
+        {
+          "inLower": true,
+          "href": "/hardware#cctv",
+          "name": "CCTV and intercom installation",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2363.4,
+          "left": 179,
+          "ringToOwnDesc": 0,
+          "ringTopVsItemTop": -7,
+          "itemH": 140.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=cctv_residential",
+          "name": "CCTV and intercom for my home: start an enquiry",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2445.3,
+          "left": 179,
+          "ringToOwnDesc": -82.5,
+          "ringTopVsItemTop": 75.5,
+          "itemH": 140.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=cctv_commercial",
+          "name": "CCTV and intercom for my business: start an enquiry",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2445.3,
+          "left": 325.5,
+          "ringToOwnDesc": -82.5,
+          "ringTopVsItemTop": 75.5,
+          "itemH": 140.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/hardware#computers",
+          "name": "Computer sales and service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2504.3,
+          "left": 179,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 64.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/hardware#servers",
+          "name": "Server installation and service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2591.8,
+          "left": 179,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=hardware_quote",
+          "name": "AMC (annual maintenance contract)",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2679.3,
+          "left": 179,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=hardware_quote",
+          "name": "Request a hardware quote",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 48,
+          "top": 2935,
+          "left": 141,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#data-analytics",
+          "name": "Data Analytics as a Service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2389,
+          "left": 803,
+          "ringToOwnDesc": 0,
+          "ringTopVsItemTop": -7,
+          "itemH": 86.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#generative-ai",
+          "name": "Generative AI Systems",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2476.5,
+          "left": 803,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#agentic-ai",
+          "name": "Agentic AI & Workflow Automation",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2564,
+          "left": 803,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#custom-apps",
+          "name": "Custom Web Applications",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2651.5,
+          "left": 803,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#web-design",
+          "name": "Website Design & Support",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2739,
+          "left": 803,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#mobile-apps",
+          "name": "Mobile App Development",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2826.5,
+          "left": 803,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 10.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=custom_apps",
+          "name": "Discuss a software project",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 48,
+          "top": 2935,
+          "left": 765,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/about",
+          "name": "About SAURIK IT",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 4668.2,
+          "left": 656,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact",
+          "name": "Discuss your requirement",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(159, 217, 207)",
+          "offset": "4px",
+          "boxH": 52,
+          "top": 5038.2,
+          "left": 1069.4,
+          "changed": true
+        }
+      ],
+      "hits": [
+        {
+          "href": "/hardware#cctv",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=cctv_residential",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=cctv_commercial",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/hardware#computers",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/hardware#servers",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=hardware_quote",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=hardware_quote",
+          "boxH": 48,
+          "effectiveH": 49,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#data-analytics",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#generative-ai",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#agentic-ai",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#custom-apps",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#web-design",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#mobile-apps",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=custom_apps",
+          "boxH": 48,
+          "effectiveH": 49,
+          "coveredBy": []
+        },
+        {
+          "href": "/about",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact",
+          "boxH": 52,
+          "effectiveH": 53,
+          "coveredBy": []
+        }
+      ]
+    },
+    {
+      "font": "fallback",
+      "w": 360,
+      "fontStatus": "error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error",
+      "state": {
+        "blockedURLs": [
+          "*.woff2"
+        ],
+        "network": "no throttling",
+        "cache": "disabled",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "noScript": false,
+        "viewport": "360x640@1"
+      },
+      "overflow": 0,
+      "tabStops": [
+        {
+          "inLower": true,
+          "href": "/hardware#cctv",
+          "name": "CCTV and intercom installation",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2725.6,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringTopVsItemTop": -7,
+          "itemH": 192.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=cctv_residential",
+          "name": "CCTV and intercom for my home: start an enquiry",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2803.8,
+          "left": 73,
+          "ringToOwnDesc": -82.5,
+          "ringTopVsItemTop": 75.5,
+          "itemH": 192.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=cctv_commercial",
+          "name": "CCTV and intercom for my business: start an enquiry",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2855.8,
+          "left": 73,
+          "ringToOwnDesc": -134.5,
+          "ringTopVsItemTop": 127.5,
+          "itemH": 192.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/hardware#computers",
+          "name": "Computer sales and service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2914.8,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 115.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/hardware#servers",
+          "name": "Server installation and service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 3024.8,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=hardware_quote",
+          "name": "AMC (annual maintenance contract)",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 49.59,
+          "top": 3134.8,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 115.59,
+          "titleLines": 3,
+          "iconCenterMinusFirstLineCenter": -6.8,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=hardware_quote",
+          "name": "Request a hardware quote",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 48,
+          "top": 3271.4,
+          "left": 35,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#data-analytics",
+          "name": "Data Analytics as a Service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 3619.4,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringTopVsItemTop": -7,
+          "itemH": 109,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#generative-ai",
+          "name": "Generative AI Systems",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 3729.4,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#agentic-ai",
+          "name": "Agentic AI & Workflow Automation",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 49.59,
+          "top": 3839.4,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 115.59,
+          "titleLines": 3,
+          "iconCenterMinusFirstLineCenter": -6.8,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#custom-apps",
+          "name": "Custom Web Applications",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 3955,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#web-design",
+          "name": "Website Design & Support",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 4065,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#mobile-apps",
+          "name": "Mobile App Development",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 4175,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=custom_apps",
+          "name": "Discuss a software project",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 48,
+          "top": 4306,
+          "left": 35,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/about",
+          "name": "About SAURIK IT",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 7228.4,
+          "left": 16,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact",
+          "name": "Discuss your requirement",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(159, 217, 207)",
+          "offset": "4px",
+          "boxH": 52,
+          "top": 7612,
+          "left": 16,
+          "changed": true
+        }
+      ],
+      "hits": [
+        {
+          "href": "/hardware#cctv",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=cctv_residential",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=cctv_commercial",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/hardware#computers",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/hardware#servers",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=hardware_quote",
+          "boxH": 49.59,
+          "effectiveH": 51,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=hardware_quote",
+          "boxH": 48,
+          "effectiveH": 49,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#data-analytics",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#generative-ai",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#agentic-ai",
+          "boxH": 49.59,
+          "effectiveH": 50,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#custom-apps",
+          "boxH": 44,
+          "effectiveH": 44,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#web-design",
+          "boxH": 44,
+          "effectiveH": 44,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#mobile-apps",
+          "boxH": 44,
+          "effectiveH": 44,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=custom_apps",
+          "boxH": 48,
+          "effectiveH": 48,
+          "coveredBy": []
+        },
+        {
+          "href": "/about",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact",
+          "boxH": 52,
+          "effectiveH": 53,
+          "coveredBy": []
+        }
+      ]
+    },
+    {
+      "font": "fallback",
+      "w": 390,
+      "fontStatus": "error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error",
+      "state": {
+        "blockedURLs": [
+          "*.woff2"
+        ],
+        "network": "no throttling",
+        "cache": "disabled",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "noScript": false,
+        "viewport": "390x844@2"
+      },
+      "overflow": 0,
+      "tabStops": [
+        {
+          "inLower": true,
+          "href": "/hardware#cctv",
+          "name": "CCTV and intercom installation",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2677.6,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringTopVsItemTop": -7,
+          "itemH": 192.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=cctv_residential",
+          "name": "CCTV and intercom for my home: start an enquiry",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2758,
+          "left": 73,
+          "ringToOwnDesc": -82.5,
+          "ringTopVsItemTop": 75.5,
+          "itemH": 192.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=cctv_commercial",
+          "name": "CCTV and intercom for my business: start an enquiry",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2810,
+          "left": 73,
+          "ringToOwnDesc": -134.5,
+          "ringTopVsItemTop": 127.5,
+          "itemH": 192.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/hardware#computers",
+          "name": "Computer sales and service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2869,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 115.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/hardware#servers",
+          "name": "Server installation and service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2979,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=hardware_quote",
+          "name": "AMC (annual maintenance contract)",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 49.59,
+          "top": 3089,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 115.59,
+          "titleLines": 3,
+          "iconCenterMinusFirstLineCenter": -6.8,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=hardware_quote",
+          "name": "Request a hardware quote",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 48,
+          "top": 3225.6,
+          "left": 35,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#data-analytics",
+          "name": "Data Analytics as a Service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 3585.4,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringTopVsItemTop": -7,
+          "itemH": 109,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#generative-ai",
+          "name": "Generative AI Systems",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 3695.4,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#agentic-ai",
+          "name": "Agentic AI & Workflow Automation",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 49.59,
+          "top": 3805.4,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 115.59,
+          "titleLines": 3,
+          "iconCenterMinusFirstLineCenter": -6.8,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#custom-apps",
+          "name": "Custom Web Applications",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 3921,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#web-design",
+          "name": "Website Design & Support",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 4031,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#mobile-apps",
+          "name": "Mobile App Development",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 4141,
+          "left": 73,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=custom_apps",
+          "name": "Discuss a software project",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 48,
+          "top": 4272,
+          "left": 35,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/about",
+          "name": "About SAURIK IT",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 7120.6,
+          "left": 16,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact",
+          "name": "Discuss your requirement",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(159, 217, 207)",
+          "offset": "4px",
+          "boxH": 52,
+          "top": 7465.2,
+          "left": 16,
+          "changed": true
+        }
+      ],
+      "hits": [
+        {
+          "href": "/hardware#cctv",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=cctv_residential",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=cctv_commercial",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/hardware#computers",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/hardware#servers",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=hardware_quote",
+          "boxH": 49.59,
+          "effectiveH": 51,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=hardware_quote",
+          "boxH": 48,
+          "effectiveH": 49,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#data-analytics",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#generative-ai",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#agentic-ai",
+          "boxH": 49.59,
+          "effectiveH": 50,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#custom-apps",
+          "boxH": 44,
+          "effectiveH": 44,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#web-design",
+          "boxH": 44,
+          "effectiveH": 44,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#mobile-apps",
+          "boxH": 44,
+          "effectiveH": 44,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=custom_apps",
+          "boxH": 48,
+          "effectiveH": 48,
+          "coveredBy": []
+        },
+        {
+          "href": "/about",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact",
+          "boxH": 52,
+          "effectiveH": 53,
+          "coveredBy": []
+        }
+      ]
+    },
+    {
+      "font": "fallback",
+      "w": 768,
+      "fontStatus": "error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error",
+      "state": {
+        "blockedURLs": [
+          "*.woff2"
+        ],
+        "network": "no throttling",
+        "cache": "disabled",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "noScript": false,
+        "viewport": "768x1024@1"
+      },
+      "overflow": 0,
+      "tabStops": [
+        {
+          "inLower": true,
+          "href": "/hardware#cctv",
+          "name": "CCTV and intercom installation",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2445,
+          "left": 87,
+          "ringToOwnDesc": 0,
+          "ringTopVsItemTop": -7,
+          "itemH": 140.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=cctv_residential",
+          "name": "CCTV and intercom for my home: start an enquiry",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2527.3,
+          "left": 87,
+          "ringToOwnDesc": -82.5,
+          "ringTopVsItemTop": 75.5,
+          "itemH": 140.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=cctv_commercial",
+          "name": "CCTV and intercom for my business: start an enquiry",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2527.3,
+          "left": 230.1,
+          "ringToOwnDesc": -82.5,
+          "ringTopVsItemTop": 75.5,
+          "itemH": 140.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/hardware#computers",
+          "name": "Computer sales and service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2586.3,
+          "left": 87,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 63.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/hardware#servers",
+          "name": "Server installation and service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2673.8,
+          "left": 87,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=hardware_quote",
+          "name": "AMC (annual maintenance contract)",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2761.3,
+          "left": 87,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=hardware_quote",
+          "name": "Request a hardware quote",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 48,
+          "top": 2869.8,
+          "left": 49,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#data-analytics",
+          "name": "Data Analytics as a Service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 3363.6,
+          "left": 87,
+          "ringToOwnDesc": 0,
+          "ringTopVsItemTop": -7,
+          "itemH": 86.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#generative-ai",
+          "name": "Generative AI Systems",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 3451.1,
+          "left": 87,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#agentic-ai",
+          "name": "Agentic AI & Workflow Automation",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 3538.6,
+          "left": 87,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#custom-apps",
+          "name": "Custom Web Applications",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 3626.1,
+          "left": 87,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#web-design",
+          "name": "Website Design & Support",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 3713.6,
+          "left": 87,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#mobile-apps",
+          "name": "Mobile App Development",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 3801.1,
+          "left": 87,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=custom_apps",
+          "name": "Discuss a software project",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 48,
+          "top": 3909.6,
+          "left": 49,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/about",
+          "name": "About SAURIK IT",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 6225.8,
+          "left": 24,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact",
+          "name": "Discuss your requirement",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(159, 217, 207)",
+          "offset": "4px",
+          "boxH": 52,
+          "top": 6565.9,
+          "left": 24,
+          "changed": true
+        }
+      ],
+      "hits": [
+        {
+          "href": "/hardware#cctv",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=cctv_residential",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=cctv_commercial",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/hardware#computers",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/hardware#servers",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=hardware_quote",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=hardware_quote",
+          "boxH": 48,
+          "effectiveH": 49,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#data-analytics",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#generative-ai",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#agentic-ai",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#custom-apps",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#web-design",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#mobile-apps",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=custom_apps",
+          "boxH": 48,
+          "effectiveH": 49,
+          "coveredBy": []
+        },
+        {
+          "href": "/about",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact",
+          "boxH": 52,
+          "effectiveH": 53,
+          "coveredBy": []
+        }
+      ]
+    },
+    {
+      "font": "fallback",
+      "w": 1024,
+      "fontStatus": "error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error",
+      "state": {
+        "blockedURLs": [
+          "*.woff2"
+        ],
+        "network": "no throttling",
+        "cache": "disabled",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "noScript": false,
+        "viewport": "1024x768@1"
+      },
+      "overflow": 0,
+      "tabStops": [
+        {
+          "inLower": true,
+          "href": "/hardware#cctv",
+          "name": "CCTV and intercom installation",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2252.4,
+          "left": 95,
+          "ringToOwnDesc": 0,
+          "ringTopVsItemTop": -7,
+          "itemH": 140.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=cctv_residential",
+          "name": "CCTV and intercom for my home: start an enquiry",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2334.2,
+          "left": 95,
+          "ringToOwnDesc": -82.5,
+          "ringTopVsItemTop": 75.5,
+          "itemH": 140.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=cctv_commercial",
+          "name": "CCTV and intercom for my business: start an enquiry",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2334.2,
+          "left": 238.1,
+          "ringToOwnDesc": -82.5,
+          "ringTopVsItemTop": 75.5,
+          "itemH": 140.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/hardware#computers",
+          "name": "Computer sales and service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2393.2,
+          "left": 95,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 63.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/hardware#servers",
+          "name": "Server installation and service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2480.7,
+          "left": 95,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=hardware_quote",
+          "name": "AMC (annual maintenance contract)",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2568.2,
+          "left": 95,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=hardware_quote",
+          "name": "Request a hardware quote",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 48,
+          "top": 2978.4,
+          "left": 57,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#data-analytics",
+          "name": "Data Analytics as a Service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2297.4,
+          "left": 587,
+          "ringToOwnDesc": 0,
+          "ringTopVsItemTop": -7,
+          "itemH": 109,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#generative-ai",
+          "name": "Generative AI Systems",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2407.4,
+          "left": 587,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#agentic-ai",
+          "name": "Agentic AI & Workflow Automation",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2517.4,
+          "left": 587,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#custom-apps",
+          "name": "Custom Web Applications",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2627.4,
+          "left": 587,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#web-design",
+          "name": "Website Design & Support",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2737.4,
+          "left": 587,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#mobile-apps",
+          "name": "Mobile App Development",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2847.4,
+          "left": 587,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 110,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=custom_apps",
+          "name": "Discuss a software project",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 48,
+          "top": 2978.4,
+          "left": 549,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/about",
+          "name": "About SAURIK IT",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 4692.8,
+          "left": 469.3,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact",
+          "name": "Discuss your requirement",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(159, 217, 207)",
+          "offset": "4px",
+          "boxH": 52,
+          "top": 5033.2,
+          "left": 740.7,
+          "changed": true
+        }
+      ],
+      "hits": [
+        {
+          "href": "/hardware#cctv",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=cctv_residential",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=cctv_commercial",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/hardware#computers",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/hardware#servers",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=hardware_quote",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=hardware_quote",
+          "boxH": 48,
+          "effectiveH": 49,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#data-analytics",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#generative-ai",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#agentic-ai",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#custom-apps",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#web-design",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#mobile-apps",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=custom_apps",
+          "boxH": 48,
+          "effectiveH": 49,
+          "coveredBy": []
+        },
+        {
+          "href": "/about",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact",
+          "boxH": 52,
+          "effectiveH": 53,
+          "coveredBy": []
+        }
+      ]
+    },
+    {
+      "font": "fallback",
+      "w": 1440,
+      "fontStatus": "error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error,error",
+      "state": {
+        "blockedURLs": [
+          "*.woff2"
+        ],
+        "network": "no throttling",
+        "cache": "disabled",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "noScript": false,
+        "viewport": "1440x900@1"
+      },
+      "overflow": 0,
+      "tabStops": [
+        {
+          "inLower": true,
+          "href": "/hardware#cctv",
+          "name": "CCTV and intercom installation",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2367.9,
+          "left": 179,
+          "ringToOwnDesc": 0,
+          "ringTopVsItemTop": -7,
+          "itemH": 140.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=cctv_residential",
+          "name": "CCTV and intercom for my home: start an enquiry",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2450.2,
+          "left": 179,
+          "ringToOwnDesc": -82.5,
+          "ringTopVsItemTop": 75.5,
+          "itemH": 140.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=cctv_commercial",
+          "name": "CCTV and intercom for my business: start an enquiry",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2450.2,
+          "left": 322.1,
+          "ringToOwnDesc": -82.5,
+          "ringTopVsItemTop": 75.5,
+          "itemH": 140.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/hardware#computers",
+          "name": "Computer sales and service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2509.2,
+          "left": 179,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 63.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/hardware#servers",
+          "name": "Server installation and service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2596.7,
+          "left": 179,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=hardware_quote",
+          "name": "AMC (annual maintenance contract)",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2684.2,
+          "left": 179,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=hardware_quote",
+          "name": "Request a hardware quote",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 48,
+          "top": 2939.8,
+          "left": 141,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#data-analytics",
+          "name": "Data Analytics as a Service",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2393.8,
+          "left": 803,
+          "ringToOwnDesc": 0,
+          "ringTopVsItemTop": -7,
+          "itemH": 86.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#generative-ai",
+          "name": "Generative AI Systems",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2481.3,
+          "left": 803,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#agentic-ai",
+          "name": "Agentic AI & Workflow Automation",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2568.8,
+          "left": 803,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#custom-apps",
+          "name": "Custom Web Applications",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2656.3,
+          "left": 803,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#web-design",
+          "name": "Website Design & Support",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2743.8,
+          "left": 803,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/software#mobile-apps",
+          "name": "Mobile App Development",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 2831.3,
+          "left": 803,
+          "ringToOwnDesc": 0,
+          "ringToPrevDesc": 9.5,
+          "ringTopVsItemTop": -6,
+          "itemH": 87.5,
+          "titleLines": 2,
+          "iconCenterMinusFirstLineCenter": 11.2,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact?topic=custom_apps",
+          "name": "Discuss a software project",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 48,
+          "top": 2939.8,
+          "left": 765,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/about",
+          "name": "About SAURIK IT",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(34, 76, 136)",
+          "offset": "4px",
+          "boxH": 44,
+          "top": 4673.2,
+          "left": 656,
+          "changed": true
+        },
+        {
+          "inLower": true,
+          "href": "/contact",
+          "name": "Discuss your requirement",
+          "focusVisible": true,
+          "outline": "solid 3px rgb(159, 217, 207)",
+          "offset": "4px",
+          "boxH": 52,
+          "top": 5043,
+          "left": 1076.7,
+          "changed": true
+        }
+      ],
+      "hits": [
+        {
+          "href": "/hardware#cctv",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=cctv_residential",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=cctv_commercial",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/hardware#computers",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/hardware#servers",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=hardware_quote",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=hardware_quote",
+          "boxH": 48,
+          "effectiveH": 49,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#data-analytics",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#generative-ai",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#agentic-ai",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#custom-apps",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#web-design",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/software#mobile-apps",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact?topic=custom_apps",
+          "boxH": 48,
+          "effectiveH": 49,
+          "coveredBy": []
+        },
+        {
+          "href": "/about",
+          "boxH": 44,
+          "effectiveH": 45,
+          "coveredBy": []
+        },
+        {
+          "href": "/contact",
+          "boxH": 52,
+          "effectiveH": 53,
+          "coveredBy": []
+        }
+      ]
+    }
+  ]
+}

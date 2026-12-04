@@ -1,0 +1,787 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>SAURIK IT — FEAT-006 Amendment V1 mockup: S-6 background video (Proposed for Gate B)</title>
+  <!--
+    Design artifact only (FEAT-006, Stage 2). Not production code. See design.md in this folder.
+    The header, the opening stub, the footer and the two floating controls approximate the shared shell
+    so left edges, rhythm and clearance can be judged (design lessons 004 and 005). Only S-1 to S-6 are in scope.
+    Inline SVGs are drafts of the self-hosted SVG files specified in design.md section 8. In production they ship
+    as <img src="….svg"> with width, height, loading="lazy" and decoding="async".
+    Review flags:  ?font=blocked (system fallback)   ?motion=off (no rise)   ?fab=off (hide floating controls)
+
+    Amendment V1 (S-6 background video), Proposed for Gate B. See design.md "Amendment V1 design".
+    Only S-6 differs from mockup.html. Extra review flags:
+      ?v1=poster    force the still-image state (as below 768 px, reduced motion, Save-Data, no JS)
+      ?v1=gradient  poster and video blocked: overlay over the gradient band (the real failure state)
+      ?v1=nomedia   media layer removed: the Gate B band, for comparison
+      ?v1=failed    video request fails (control hidden, poster stays)
+      ?v1=blocked   play() rejected (control shows the paused state)
+      ?v1=loading   source never attached (control visible, poster shows)
+      ?v1=paused    remembered pause (control pressed, no video bytes until Play)
+      ?seek=7.5     freeze the video at 7.5 s (used for contrast sampling)
+      ?src=mp4      use only the MP4 source (the browsers without VP9)
+      ?overlay=light  the lighter overlay option (Gate B question DQ-V1-2; fails AC-V1-07 margins, see design.md)
+    Media paths point at the owner's prepared files in ./assests/web/. The build uses the
+    architect's flag-gated location instead (FR-V1-12).
+  -->
+  <style>
+    @font-face {
+      font-family: "Inter Variable";
+      src: url("../homepage-redesign/InterVariable-latin.woff2") format("woff2");
+      font-style: normal;
+      font-weight: 100 900;
+      font-display: swap;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body { margin: 0; background: #f7f9f8; }
+    a { color: inherit; }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+    /* ---------- Shell approximation (out of scope) ---------- */
+    .shell-header { position: sticky; top: 0; z-index: 40; background: rgb(247 249 248 / .95); border-bottom: 1px solid #e2e8f0; font: 500 14px/1.4 "Segoe UI", system-ui, sans-serif; color: #475569; }
+    .shell-container { max-width: 1280px; margin-inline: auto; padding-inline: 16px; }
+    @media (min-width: 640px) { .shell-container { padding-inline: 24px; } }
+    @media (min-width: 1024px) { .shell-container { padding-inline: 32px; } }
+    .shell-header .shell-container { height: 80px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .shell-logo { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; color: #0f172a; font-weight: 800; font-size: 18px; text-decoration: none; }
+    .shell-logo img { width: 44px; height: 44px; object-fit: contain; }
+    .shell-nav { display: none; gap: 20px; }
+    .shell-menu { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; color: #0f172a; }
+    @media (min-width: 1280px) { .shell-nav { display: flex; } .shell-menu { display: none; } }
+    .shell-footer { margin-top: 80px; background: #fff; border-top: 1px solid #e2e8f0; padding: 64px 0 100px; font: 400 14px/1.6 "Segoe UI", system-ui, sans-serif; color: #475569; }
+    .shell-footer strong { color: #0f172a; }
+    .fab { position: fixed; bottom: 16px; z-index: 40; width: 52px; height: 52px; border-radius: 999px; box-shadow: 0 12px 24px -6px rgba(16,42,67,.1), 0 4px 8px -2px rgba(16,42,67,.06); }
+    .fab--chat { left: 16px; background: linear-gradient(to top right, #06b6d4, #14b8a6, #34d399); }
+    .fab--wa { right: 16px; background: #25d366; }
+    @media (min-width: 768px) { .fab { bottom: 24px; } .fab--chat { left: 24px; } .fab--wa { right: 24px; } }
+    .no-fab .fab { display: none; }
+
+    /* ---------- Opening (built FEAT-003 A1 values; stub only) ---------- */
+    .hp { color-scheme: light; --canvas: #f7f9f8; --surface: #fff; --ink: #12283e; --muted: #4d6071; --line: #dce4e9; --blue: #224c88; --teal: #00655c;
+      --accent-hw: #2456a6; --accent-sw: #087f72; --tint-hw: #edf3fd; --tint-sw: #ecf6f3;
+      font: 400 1rem/1.55 "Inter Variable", "Segoe UI", system-ui, sans-serif; background: var(--canvas); color: var(--ink); }
+    .font-blocked .hp, .font-blocked .hp * { font-family: "Segoe UI", system-ui, sans-serif !important; }
+    .hp :is(h1, h2, h3, p, ul, ol, figure) { margin: 0; }
+    .hp :is(h1, h2, h3) { font-family: inherit; color: inherit; }
+    .hp :is(ul, ol) { padding: 0; list-style: none; }
+    .hp :focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
+    .hp svg { flex-shrink: 0; }
+    .hp .brand-name { white-space: nowrap; }
+    .hp .wrap { width: min(100% - 32px, 1248px); margin-inline: auto; }
+    @media (min-width: 640px) { .hp .wrap { width: min(100% - 48px, 1232px); } }
+    @media (min-width: 1024px) { .hp .wrap { width: min(100% - 64px, 1216px); } }
+    .hp .stub-hero { padding-block: 77px 81px; }
+    .hp h1 { max-width: 11.5em; font-size: clamp(46px, 4.72vw, 70px); font-weight: 480; line-height: 1.04; letter-spacing: -.046em; text-wrap: balance; }
+    .hp .stub-hero p { max-width: 32ch; margin-top: 23px; color: var(--muted); font-size: clamp(17px, 1.45vw, 20px); line-height: 1.56; }
+    .hp .stub-note { margin-top: 18px; font-size: 13px; color: var(--muted); }
+    .hp .story { padding-block: 57px 63px; border-top: 1px solid var(--line); }
+    .hp .story h2 { font-size: clamp(27px, 3vw, 37px); font-weight: 595; line-height: 1.16; letter-spacing: -.038em; }
+    .hp .story-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(15px, 3vw, 33px); margin-top: 21px; }
+    .hp .story-grid li { border-top: 1px solid var(--line); padding-top: 12px; }
+    .hp .story h3 { font-size: 16px; font-weight: 670; letter-spacing: -.018em; }
+    .hp .story p { margin-top: 4px; color: var(--muted); font-size: 14px; }
+    @media (max-width: 760px) { .hp .stub-hero { padding-block: 38px 39px; } .hp h1 { font-size: clamp(39px, 10.7vw, 54px); } .hp .stub-hero p { font-size: 16px; margin-top: 13px; } .hp .story { padding-block: 38px; } .hp .story-grid { grid-template-columns: 1fr; } }
+
+    /* =====================================================================
+       FEAT-006 lower sections (S-1 to S-6). Scope: .hp-lower
+       ===================================================================== */
+    .hp-lower .lsec { padding-block: 88px; }
+    .hp-lower .lsec--rule > .wrap { border-top: 1px solid var(--line); padding-top: 88px; }
+    .hp-lower .lsec--rule { padding-top: 0; }
+    .hp-lower .lsec--band { background: var(--surface); border-block: 1px solid var(--line); }
+    .hp-lower .eyebrow { display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: 14px; font-weight: 600; line-height: 1.3; letter-spacing: .005em; }
+    .hp-lower .eyebrow::before { content: ""; width: 22px; height: 3px; border-radius: 2px; background: linear-gradient(90deg, var(--accent-hw) 50%, var(--accent-sw) 50%); }
+    .hp-lower h2 { margin-top: 12px; font-size: clamp(27px, 3vw, 37px); font-weight: 595; line-height: 1.16; letter-spacing: -.038em; text-wrap: balance; }
+    .hp-lower .intro { max-width: 62ch; margin-top: 14px; color: var(--muted); font-size: clamp(16px, 1.25vw, 18px); line-height: 1.56; text-wrap: pretty; }
+    .hp-lower .head { max-width: 760px; }
+    .hp-lower .tag { display: inline-flex; align-items: center; gap: 7px; font-size: 13px; font-weight: 650; line-height: 1.3; }
+    .hp-lower .tag::before { content: ""; width: 8px; height: 8px; border-radius: 2px; background: currentColor; }
+    .hp-lower .tag--hw { color: var(--blue); }
+    .hp-lower .tag--sw { color: var(--teal); }
+    .hp-lower figcaption, .hp-lower .caption { margin-top: 8px; color: var(--muted); font-size: 13px; line-height: 1.4; }
+
+    /* ---- S-1 Who we work with: three scenes ---- */
+    .hp-lower .audience { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin-top: 44px; }
+    .hp-lower .scene-media { display: block; width: 100%; aspect-ratio: 8 / 5; border: 1px solid #d7e4e5; border-radius: 14px; overflow: hidden; }
+    .hp-lower .scene-media svg { display: block; width: 100%; height: 100%; }
+    .hp-lower .scene--hw .scene-media { background: linear-gradient(160deg, #f1f5fd, #e6eefb); }
+    .hp-lower .scene--sw .scene-media { background: linear-gradient(160deg, #f0f8f5, #e3f1ec); }
+    .hp-lower .scene-text { margin-top: 18px; }
+    /* ≥1024: the "Example interface" caption sits as a pill inside the frame so all three scene texts align. */
+    .hp-lower .scene figure { position: relative; }
+    .hp-lower .scene .scene-cap { position: absolute; left: 10px; bottom: 10px; margin: 0; padding: 3px 9px; border: 1px solid #d7e4e5; border-radius: 999px; background: #fff; color: var(--muted); font-size: 12px; font-weight: 600; line-height: 1.3; }
+    .hp-lower .scene h3 { margin-top: 6px; font-size: 18px; font-weight: 650; line-height: 1.3; letter-spacing: -.018em; }
+    .hp-lower .scene p { margin-top: 6px; color: var(--muted); font-size: 15px; line-height: 1.55; }
+
+    /* ---- S-2 Find the service you need: two panels ---- */
+    .hp-lower .paths { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; margin-top: 44px; align-items: stretch; }
+    .hp-lower .panel { --accent: var(--accent-hw); --tint: var(--tint-hw); --ink-accent: var(--blue); --hover: #e0ebfc; --chip-border: #c5d5ed;
+      display: flex; flex-direction: column; padding: 28px; background: var(--surface); border: 1px solid #d8e4e8; border-top: 4px solid var(--accent);
+      border-radius: 16px; box-shadow: 0 6px 16px #16385912, 0 1px 3px #1638590d; }
+    .hp-lower .panel--sw { --accent: var(--accent-sw); --tint: var(--tint-sw); --ink-accent: var(--teal); --hover: #dcefe9; --chip-border: #c0dcd5; }
+    .hp-lower .panel-head { display: grid; grid-template-columns: auto 1fr; column-gap: 12px; align-items: center; }
+    .hp-lower .panel-icon { grid-row: span 2; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 10px; background: var(--tint); color: var(--accent); }
+    .hp-lower .panel-label { font-size: 19px; font-weight: 650; line-height: 1.25; letter-spacing: -.02em; }
+    .hp-lower .coverage { display: flex; align-items: center; gap: 6px; margin-top: 2px; color: var(--muted); font-size: 14px; line-height: 1.4; }
+    .hp-lower .coverage svg { color: var(--accent); }
+    .hp-lower .panel-visual { margin-top: 22px; }
+    .hp-lower .panel-visual .vis { display: block; width: 100%; aspect-ratio: 560 / 220; border: 1px solid #dfe8ec; border-radius: 10px; overflow: hidden; background: var(--tint); }
+    .hp-lower .panel-visual svg { display: block; width: 100%; height: 100%; }
+    .hp-lower .items { margin-top: 12px; }
+    .hp-lower .item { display: grid; grid-template-columns: 28px minmax(0, 1fr); column-gap: 10px; padding-block: 10px 14px; border-top: 1px solid #e3eaee; }
+    .hp-lower .item:first-child { border-top: 0; }
+    .hp-lower .item-icon { padding-top: 12px; color: var(--accent); }
+    .hp-lower .item h3 { font-size: 16px; font-weight: 650; line-height: 1.3; letter-spacing: -.015em; }
+    .hp-lower .item h3 a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; text-decoration: none; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+    .hp-lower .item h3 a .arrow { color: var(--accent); }
+    .hp-lower .item h3 span.plain { display: inline-flex; align-items: center; min-height: 44px; }
+    .hp-lower .item p { margin-top: -6px; color: var(--muted); font-size: 15px; line-height: 1.5; }
+    .hp-lower .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .hp-lower .chip { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; padding: 0 14px 0 12px; border: 1px solid var(--chip-border); border-radius: 999px; background: #fff; color: var(--ink-accent); font-size: 14px; font-weight: 600; text-decoration: none; }
+    .hp-lower .panel-action { margin-top: auto; padding-top: 22px; }
+    .hp-lower .action { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 16px; border: 1px solid var(--chip-border); border-radius: 8px; background: var(--tint); color: var(--ink-accent); font-size: 14px; font-weight: 650; line-height: 1.25; text-decoration: none; }
+    @media (hover: hover) {
+      .hp-lower .item h3 a:hover { text-decoration-line: underline; text-decoration-color: var(--accent); }
+      .hp-lower .chip:hover { background: var(--tint); }
+      .hp-lower .action:hover { background: var(--hover); }
+    }
+    .hp-lower .chip:active { background: var(--hover); }
+    .hp-lower .action:active { background: var(--hover); border-color: var(--accent); }
+    .hp-lower .item h3 a:active { color: var(--ink-accent); }
+
+    /* ---- S-3 How we work: timeline ---- */
+    .hp-lower .head-split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 48px; align-items: end; }
+    .hp-lower .head-split .intro { margin-top: 0; }
+    .hp-lower .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; margin-top: 48px; counter-reset: none; }
+    .hp-lower .step { position: relative; }
+    .hp-lower .step-num { position: relative; z-index: 1; display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid #c9d5dc; border-radius: 999px; background: var(--canvas); color: var(--ink); font-size: 14px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .hp-lower .step:not(:last-child)::before { content: ""; position: absolute; top: 22px; left: 52px; right: -20px; height: 1px; background: #c9d5dc; }
+    .hp-lower .step h3 { margin-top: 18px; font-size: 18px; font-weight: 650; letter-spacing: -.018em; }
+    .hp-lower .step .desc { margin-top: 8px; color: var(--muted); font-size: 15px; line-height: 1.55; }
+    .hp-lower .step .out { display: flex; gap: 8px; margin-top: 16px; padding-top: 14px; border-top: 1px solid #e3eaee; color: var(--ink); font-size: 14px; font-weight: 600; line-height: 1.45; }
+    .hp-lower .step .out svg { margin-top: 2px; color: var(--ink); }
+
+    /* ---- S-4 Illustrative example ---- */
+    .hp-lower .example { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 56px; align-items: center; }
+    .hp-lower .ex-label { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; min-height: 32px; padding: 4px 12px 4px 10px; border: 1px solid #c9d5dc; border-radius: 999px; background: #fff; color: var(--ink); font-size: 13px; font-weight: 600; line-height: 1.35; }
+    .hp-lower .ex-label + h2 { margin-top: 14px; }
+    .hp-lower .ex-body { max-width: 52ch; margin-top: 14px; color: var(--muted); font-size: 16px; line-height: 1.56; }
+    .hp-lower .diagram { padding: 28px; border: 1px solid #d7e4e5; border-radius: 20px;
+      background: radial-gradient(ellipse at 92% 108%, #cfe7e2 0, transparent 60%), radial-gradient(ellipse at 4% 0%, #dde6f8 0, transparent 62%), linear-gradient(133deg, #f1f5fd, #e8f3f0 70%, #e6edf7);
+      box-shadow: 0 19px 43px #263b5414; }
+    .hp-lower .nodes { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; align-items: stretch; gap: 10px; }
+    .hp-lower .node { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 16px 12px 14px; border: 1px solid #d8e4e8; border-radius: 12px; background: #fff; text-align: center; }
+    .hp-lower .node svg { width: 100%; max-width: 120px; height: auto; aspect-ratio: 3 / 2; }
+    .hp-lower .node-label { font-size: 14px; font-weight: 600; line-height: 1.3; }
+    .hp-lower .link-arrow { align-self: center; color: #4d6071; }
+    .hp-lower .ex-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 48px; }
+    .hp-lower .ex-step { padding: 18px 20px 20px; border-top: 1px solid #c9d5dc; }
+    .hp-lower .ex-step h3 { font-size: 16px; font-weight: 650; letter-spacing: -.015em; }
+    .hp-lower .ex-step p { margin-top: 6px; color: var(--muted); font-size: 15px; line-height: 1.55; }
+    .hp-lower .ex-step--out { position: relative; border: 1px solid #d8e4e8; border-radius: 12px; background: #fff; box-shadow: 0 6px 16px #16385912; overflow: hidden; }
+    .hp-lower .ex-step--out::before { content: ""; position: absolute; inset: 0 0 auto; height: 3px; background: linear-gradient(90deg, var(--accent-hw), var(--accent-sw)); }
+    .hp-lower .ex-step--out p { color: var(--ink); }
+
+    /* ---- S-5 About: editorial ---- */
+    .hp-lower .about { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 64px; align-items: start; }
+    .hp-lower .about h2 { font-size: clamp(36px, 4.3vw, 60px); font-weight: 480; line-height: 1.04; letter-spacing: -.046em; }
+    .hp-lower .location { display: flex; align-items: center; gap: 8px; margin-top: 22px; color: var(--ink); font-size: 15px; font-weight: 600; }
+    .hp-lower .location svg { color: var(--muted); }
+    .hp-lower .about-body { max-width: 58ch; padding-top: 34px; color: var(--ink); font-size: clamp(17px, 1.4vw, 20px); line-height: 1.6; text-wrap: pretty; }
+    .hp-lower .text-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-top: 18px; color: var(--blue); font-size: 16px; font-weight: 650; text-decoration: none; text-underline-offset: 4px; }
+    @media (hover: hover) { .hp-lower .text-link:hover { text-decoration: underline; } }
+    .hp-lower .text-link:active { color: #1b3d6e; }
+
+    /* ---- S-6 Closing: dark band ---- */
+    .hp-lower .lsec--dark { position: relative; overflow: hidden; background: #12283e; color: #fff;
+      background-image: radial-gradient(ellipse 60% 90% at 100% 100%, rgb(8 127 114 / .30), transparent 70%), radial-gradient(ellipse 45% 80% at 100% 0%, rgb(36 86 166 / .30), transparent 70%); }
+    .hp-lower .lsec--dark .eyebrow { color: #9fd9cf; }
+    .hp-lower .lsec--dark .eyebrow::before { background: linear-gradient(90deg, #7fb0ff 50%, #6fd1c2 50%); }
+    .hp-lower .closing { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 48px; align-items: end; }
+    .hp-lower .lsec--dark h2 { font-size: clamp(28px, 3.4vw, 44px); }
+    .hp-lower .lsec--dark .intro { color: #c9d6e2; }
+    .hp-lower .cta { display: inline-flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 52px; padding: 0 20px; border-radius: 8px; background: #fff; color: #12283e; font-size: 15px; font-weight: 650; text-decoration: none; justify-self: end; }
+    .hp-lower .lsec--dark :focus-visible { outline-color: #9fd9cf; }
+    @media (hover: hover) { .hp-lower .cta:hover { background: #e8f3f0; } }
+    .hp-lower .cta:active { background: #dcefe9; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .hp-lower .item h3 a .arrow, .hp-lower .text-link svg, .hp-lower .cta svg { transition: transform 150ms ease-out; }
+      .hp-lower .chip, .hp-lower .action, .hp-lower .cta { transition: background-color 150ms ease-out, border-color 150ms ease-out; }
+      .hp-lower .item h3 a:hover .arrow, .hp-lower .text-link:hover svg, .hp-lower .cta:hover svg { transform: translateX(3px); }
+      .hp-lower .cta:active, .hp-lower .action:active { transform: translateY(1px); }
+    } /* closing brace missing in mockup.html: without it every later rule was dropped under reduced motion */
+    /* The scroll-in rise has no CSS: it is a Web Animations call (design.md section 6). */
+    @media (forced-colors: active) { .hp-lower .scene > figure, .hp-lower .panel-visual, .hp-lower .node svg { display: none; } .hp-lower .scene { grid-template-columns: 1fr; } .hp-lower .scene-text { margin-top: 0; } }
+    @media print { .hp-lower svg[role="img"], .hp-lower .node svg { display: none; } }
+
+    /* ---- Breakpoints (built preview uses 1180 / 980 / 760; lower sections add 1023) ---- */
+    @media (max-width: 1180px) {
+      .hp-lower .paths { gap: 24px; }
+      .hp-lower .panel { padding: 24px; }
+      .hp-lower .audience { gap: 24px; }
+    }
+    @media (max-width: 1023px) {
+      .hp-lower .lsec { padding-block: 72px; }
+      .hp-lower .lsec--rule { padding-top: 0; }
+      .hp-lower .lsec--rule > .wrap { padding-top: 72px; }
+      .hp-lower .audience { grid-template-columns: 1fr; gap: 28px; margin-top: 36px; }
+      .hp-lower .scene { display: grid; grid-template-columns: 208px minmax(0, 1fr); gap: 24px; align-items: start; }
+      .hp-lower .scene-text { margin-top: 0; }
+      .hp-lower .scene .scene-cap { position: static; padding: 0; border: 0; background: none; margin-top: 6px; font-weight: 400; }
+      .hp-lower .paths { grid-template-columns: 1fr; margin-top: 36px; }
+      .hp-lower .head-split { grid-template-columns: 1fr; gap: 14px; }
+      .hp-lower .steps { grid-template-columns: 1fr; gap: 0; margin-top: 36px; }
+      .hp-lower .step { display: grid; grid-template-columns: 44px minmax(0, 1fr); column-gap: 20px; padding-bottom: 28px; }
+      .hp-lower .step:not(:last-child)::before { top: 52px; bottom: 6px; left: 22px; right: auto; width: 1px; height: auto; }
+      .hp-lower .step h3 { margin-top: 10px; }
+      .hp-lower .step-body { grid-column: 2; }
+      .hp-lower .step-num { grid-row: 1; }
+      .hp-lower .example { grid-template-columns: 1fr; gap: 32px; }
+      .hp-lower .ex-steps { margin-top: 32px; }
+      .hp-lower .about { grid-template-columns: 1fr; gap: 0; }
+      .hp-lower .about-body { padding-top: 24px; }
+      .hp-lower .closing { grid-template-columns: 1fr; gap: 28px; }
+      .hp-lower .cta { justify-self: start; }
+    }
+    @media (max-width: 760px) {
+      .hp-lower .lsec { padding-block: 52px; }
+      .hp-lower .lsec--rule > .wrap { padding-top: 52px; }
+      .hp-lower .eyebrow { font-size: 13px; }
+      .hp-lower .audience { gap: 22px; margin-top: 28px; }
+      .hp-lower .scene { grid-template-columns: 96px minmax(0, 1fr); gap: 16px; }
+      .hp-lower .scene-media { aspect-ratio: 1; border-radius: 12px; }
+      .hp-lower .scene-media svg { width: auto; height: 100%; margin-left: 50%; transform: translateX(-50%); }
+      .hp-lower .scene h3 { font-size: 17px; margin-top: 4px; }
+      .hp-lower .paths { margin-top: 28px; gap: 20px; }
+      .hp-lower .panel { padding: 20px 18px; border-radius: 14px; }
+      .hp-lower .panel-visual { margin-top: 18px; }
+      .hp-lower .steps { margin-top: 28px; }
+      .hp-lower .diagram { padding: 16px; border-radius: 14px; }
+      .hp-lower .nodes { grid-template-columns: 1fr; gap: 6px; }
+      .hp-lower .node { flex-direction: row; text-align: left; gap: 14px; padding: 10px 14px; }
+      .hp-lower .node svg { width: 72px; flex: none; }
+      .hp-lower .link-arrow { justify-self: center; transform: rotate(90deg); }
+      .hp-lower .ex-steps { grid-template-columns: 1fr; gap: 12px; margin-top: 28px; }
+      .hp-lower .ex-step { padding: 16px 0 4px; }
+      .hp-lower .ex-step--out { padding: 18px 18px 20px; }
+      .hp-lower .cta { justify-self: stretch; }
+    }
+    /* ---- Amendment V1: S-6 background video (Proposed for Gate B). Build class names follow technical-design LH-V1-4. ---- */
+    .hp-lower .lsec--dark > .wrap { position: relative; z-index: 1; }
+    .hp-lower .closing-media { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+    .hp-lower .closing-media picture { display: contents; }
+    .hp-lower .closing-media__poster, .hp-lower .closing-media__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 100% 50%; }
+    .hp-lower .closing-media__video { visibility: hidden; }
+    .hp-lower .closing-media[data-state="playing"] .closing-media__video { visibility: visible; }
+    /* Overlay: colour is ink compensated for the clip's near-black (0 5 15), so dark areas composite to exactly #12283e. */
+    .hp-lower .closing-media__overlay { position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse 60% 90% at 100% 100%, rgb(8 127 114 / .22), transparent 70%),
+        radial-gradient(ellipse 45% 80% at 100% 0%, rgb(36 86 166 / .22), transparent 70%),
+        linear-gradient(90deg, rgb(21 47 71 / .84) 0%, rgb(21 47 71 / .84) 62%, rgb(24 51 77 / .76) 74%, rgb(24 51 77 / .76) 100%); }
+    .hp-lower .closing-video-toggle { position: absolute; z-index: 2; top: 24px; right: max(32px, calc((100% - 1216px) / 2));
+      display: inline-flex; align-items: center; gap: 7px; min-height: 44px; padding: 0 15px 0 12px;
+      border: 1px solid #c9d6e2; border-radius: 999px; background: #0c1f33; color: #fff;
+      font: 600 12px/1 "Inter Variable", "Segoe UI", system-ui, sans-serif; cursor: pointer; }
+    .font-blocked .hp-lower .closing-video-toggle { font-family: "Segoe UI", system-ui, sans-serif !important; }
+    .hp-lower .closing-video-toggle[hidden] { display: none; }
+    .hp-lower .closing-video-toggle svg { flex: none; }
+    .hp-lower .closing-video-toggle:focus-visible { outline: 3px solid #9fd9cf; outline-offset: 3px; }
+    .hp-lower .closing-video-toggle:active { background: #24476b; }
+    .hp-lower .closing-video-toggle[aria-pressed="true"] { background: #15403f; border-color: #9fd9cf; }
+    .hp-lower .closing-video-toggle[aria-pressed="true"]:active { background: #1f5755; }
+    @media (hover: hover) {
+      .hp-lower .closing-video-toggle:hover { background: #1d3a57; border-color: #ffffff; }
+      .hp-lower .closing-video-toggle[aria-pressed="true"]:hover { background: #1b514f; border-color: #c4ece5; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .hp-lower .closing-video-toggle { transition: background-color 150ms ease-out, border-color 150ms ease-out; }
+    }
+    @media (max-width: 1023px) {
+      .hp-lower .closing-media__overlay { background:
+        radial-gradient(ellipse 60% 90% at 100% 100%, rgb(8 127 114 / .22), transparent 70%),
+        radial-gradient(ellipse 45% 80% at 100% 0%, rgb(36 86 166 / .22), transparent 70%),
+        linear-gradient(rgb(21 47 71 / .84), rgb(21 47 71 / .84)); }
+      .hp-lower .closing-video-toggle { top: 16px; right: max(24px, calc((100% - 1232px) / 2)); }
+    }
+    @media (max-width: 767px) { .hp-lower .closing-media__poster { object-position: 100% 50%; } .hp-lower .closing-media__video, .hp-lower .closing-video-toggle { display: none; } }
+    @media (prefers-reduced-motion: reduce) { .hp-lower .closing-media__video, .hp-lower .closing-video-toggle { display: none; } }
+    @media (forced-colors: active) { .hp-lower .closing-media, .hp-lower .closing-video-toggle { display: none; } }
+    @media print { .hp-lower .closing-media, .hp-lower .closing-video-toggle { display: none; } }
+    .overlay-light .hp-lower .closing-media__overlay { background:
+        radial-gradient(ellipse 60% 90% at 100% 100%, rgb(8 127 114 / .22), transparent 70%),
+        radial-gradient(ellipse 45% 80% at 100% 0%, rgb(36 86 166 / .22), transparent 70%),
+        linear-gradient(90deg, rgb(23 50 75 / .78) 0%, rgb(23 50 75 / .78) 62%, rgb(26 55 82 / .70) 74%, rgb(26 55 82 / .70) 100%); }
+    @media (max-width: 1023px) { .overlay-light .hp-lower .closing-media__overlay { background:
+        radial-gradient(ellipse 60% 90% at 100% 100%, rgb(8 127 114 / .22), transparent 70%),
+        radial-gradient(ellipse 45% 80% at 100% 0%, rgb(36 86 166 / .22), transparent 70%),
+        linear-gradient(rgb(23 50 75 / .78), rgb(23 50 75 / .78)); } }
+    .v1-gradient .hp-lower .closing-media__poster { display: none; }
+    .v1-noposter .hp-lower .closing-media { display: none; }
+  </style>
+</head>
+<body>
+<header class="shell-header">
+  <div class="shell-container">
+    <a class="shell-logo" href="#" aria-label="SAURIK IT home"><img src="../../public/logo-mark.png" alt="" width="44" height="44">SAURIK IT</a>
+    <nav class="shell-nav" aria-label="Main navigation (shell approximation)"><span>Products</span><span>Software</span><span>Hardware</span><span>Contact</span></nav>
+    <span class="shell-menu" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></span>
+  </div>
+</header>
+
+<main class="hp">
+  <!-- ===== Opening stub (FEAT-003 A1, built; shown for continuity only) ===== -->
+  <section class="stub-hero wrap" aria-labelledby="hero-title">
+    <h1 id="hero-title">Infrastructure that runs. Software that thinks.</h1>
+    <p>From CCTV, intercom and server installation to custom software and practical AI, <span class="brand-name">SAURIK IT</span> is one partner for your infrastructure and software.</p>
+    <p class="stub-note">Opening stub: hero actions, division panel and living background omitted in this mockup.</p>
+  </section>
+  <section class="story wrap" aria-labelledby="why-title">
+    <h2 id="why-title">Why businesses choose <span class="brand-name">SAURIK IT</span></h2>
+    <ul class="story-grid">
+      <li><h3>One partner, full stack.</h3><p>Hardware to software, with fewer handoffs between suppliers.</p></li>
+      <li><h3>Built for your business.</h3><p>We start from your workflow, not a template.</p></li>
+      <li><h3>Support that shows up.</h3><p>Issues resolved within 48 working hours of your query, and on-site in Tripura when needed.</p></li>
+    </ul>
+  </section>
+
+  <!-- =================== FEAT-006 lower sections =================== -->
+  <div class="hp-lower">
+
+    <!-- S-1 Who we work with -->
+    <section class="lsec lsec--rule" id="who-we-work-with" aria-labelledby="who-we-work-with-heading">
+      <div class="wrap" data-rise>
+        <div class="head">
+          <p class="eyebrow">Who it's for</p>
+          <h2 id="who-we-work-with-heading">Who we work with.</h2>
+          <p class="intro">Whether you are protecting a home, running a shop or office, or building software for a growing business, here is where <span class="brand-name">SAURIK IT</span> fits.</p>
+        </div>
+        <ul class="audience">
+          <li class="scene scene--hw">
+            <figure class="scene-media">
+              <!-- LW-01 home entrance (draft of lower-s1-home-entrance.svg) -->
+              <svg viewBox="0 0 320 200" role="img" aria-label="Illustration of a home entrance with a CCTV camera on the wall and an intercom panel beside the door" fill="none" stroke="#12283e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M24 176h272" stroke="#9fb2c2"/>
+                <path d="M78 176V70h164v106" fill="#fff"/>
+                <path d="M64 74 160 22l96 52" fill="#fff"/>
+                <path d="M64 74 160 22l96 52Z" fill="#dbe6f7"/>
+                <rect x="142" y="104" width="40" height="72" rx="3" fill="#dbe6f7"/>
+                <circle cx="173" cy="142" r="2" fill="#12283e"/>
+                <rect x="94" y="108" width="34" height="30" rx="2" fill="#f7f9f8"/>
+                <path d="M111 108v30M94 123h34" stroke-width="1.5"/>
+                <rect x="194" y="122" width="16" height="26" rx="3" fill="#fff"/>
+                <circle cx="202" cy="130" r="2.5" fill="#2456a6" stroke="none"/>
+                <path d="M198 138h8M198 142h8" stroke-width="1.5"/>
+                <path d="M216 80h16" />
+                <rect x="190" y="74" width="28" height="13" rx="4" fill="#fff" transform="rotate(14 204 80)"/>
+                <circle cx="191" cy="77" r="3" fill="#2456a6" stroke="none"/>
+                <path d="M188 82 150 132 128 104Z" fill="#2456a6" fill-opacity=".10" stroke="none"/>
+                <path d="M262 176v-22m0 0c-10-2-12-14-6-20 6 4 8 12 6 20Zm0 0c10-4 12-14 6-20-6 4-8 12-6 20Z" stroke="#087f72" stroke-width="1.6"/>
+              </svg>
+            </figure>
+            <div class="scene-text">
+              <p class="tag tag--hw">IT Infrastructure</p>
+              <h3>Homes in Tripura.</h3>
+              <p>CCTV and intercom for your home, installed on-site. You do not need a company name to enquire.</p>
+            </div>
+          </li>
+          <li class="scene scene--hw">
+            <figure class="scene-media">
+              <!-- LW-02 office desk (draft of lower-s1-business-desk.svg) -->
+              <svg viewBox="0 0 320 200" role="img" aria-label="Illustration of an office desk with a desktop computer and a CCTV camera in the ceiling corner" fill="none" stroke="#12283e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M24 176h272" stroke="#9fb2c2"/>
+                <path d="M24 18h272" stroke="#9fb2c2"/>
+                <path d="M250 18v6" /><path d="M236 24h28a0 0 0 0 1 0 0 14 14 0 0 1-28 0Z" fill="#fff"/>
+                <circle cx="250" cy="30" r="3" fill="#2456a6" stroke="none"/>
+                <path d="M244 36 196 120h100Z" fill="#2456a6" fill-opacity=".08" stroke="none"/>
+                <rect x="104" y="58" width="104" height="64" rx="5" fill="#fff"/>
+                <rect x="112" y="66" width="88" height="46" rx="2" fill="#dbe6f7" stroke="none"/>
+                <path d="M120 78h40M120 88h56M120 98h30" stroke="#2456a6" stroke-width="3" stroke-opacity=".55"/>
+                <path d="M156 122v10M140 132h32"/>
+                <path d="M40 136h236" stroke-width="2.5"/>
+                <path d="M52 136v40M264 136v40"/>
+                <rect x="118" y="126" width="52" height="6" rx="2" fill="#fff" stroke-width="1.5"/>
+                <rect x="222" y="142" width="28" height="34" rx="3" fill="#fff"/>
+                <path d="M228 150h16M228 156h16" stroke-width="1.5"/><circle cx="236" cy="168" r="2" fill="#2456a6" stroke="none"/>
+                <path d="M66 136v-16h22v16" fill="#fff"/>
+                <path d="M77 120v-12m0 0c-8-2-9-11-4-16 5 3 6 10 4 16Zm0 0c8-3 9-11 4-16-5 3-6 10-4 16Z" stroke="#087f72" stroke-width="1.6"/>
+              </svg>
+            </figure>
+            <div class="scene-text">
+              <p class="tag tag--hw">IT Infrastructure</p>
+              <h3>Shops, offices and businesses in Tripura.</h3>
+              <p>CCTV and intercom installation, computer sales and service, server installation and service, and AMC, on-site.</p>
+            </div>
+          </li>
+          <li class="scene scene--sw">
+            <figure>
+              <div class="scene-media">
+                <!-- LW-03 browser and phone (draft of lower-s1-software-window.svg) -->
+                <svg viewBox="0 0 320 200" role="img" aria-label="Illustration of a browser window and a phone showing a generic app layout" fill="none" stroke="#12283e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="38" y="26" width="206" height="142" rx="9" fill="#fff"/>
+                  <path d="M38 46h206"/>
+                  <circle cx="52" cy="36" r="2.5" fill="#9fb2c2" stroke="none"/><circle cx="61" cy="36" r="2.5" fill="#9fb2c2" stroke="none"/><circle cx="70" cy="36" r="2.5" fill="#9fb2c2" stroke="none"/>
+                  <rect x="48" y="56" width="42" height="102" rx="4" fill="#ecf6f3" stroke="none"/>
+                  <path d="M56 68h26M56 80h20M56 92h24M56 104h18" stroke="#087f72" stroke-width="3" stroke-opacity=".5"/>
+                  <rect x="100" y="56" width="134" height="58" rx="4" fill="#f7f9f8" stroke-width="1.5"/>
+                  <path d="M110 102l22-14 18 8 24-22 22 10 24-16" stroke="#087f72" stroke-width="2.5"/>
+                  <rect x="100" y="122" width="62" height="36" rx="4" fill="#f7f9f8" stroke-width="1.5"/>
+                  <rect x="172" y="122" width="62" height="36" rx="4" fill="#f7f9f8" stroke-width="1.5"/>
+                  <path d="M110 134h34M110 144h22M182 134h34M182 144h22" stroke="#9fb2c2" stroke-width="3"/>
+                  <rect x="222" y="74" width="62" height="108" rx="11" fill="#fff"/>
+                  <path d="M246 82h14"/>
+                  <rect x="230" y="92" width="46" height="24" rx="4" fill="#ecf6f3" stroke="none"/>
+                  <path d="M236 128h34M236 138h26M236 148h30" stroke="#9fb2c2" stroke-width="3"/>
+                  <rect x="232" y="158" width="42" height="12" rx="6" fill="#087f72" stroke="none"/>
+                </svg>
+              </div>
+              <figcaption class="scene-cap">Example interface</figcaption>
+            </figure>
+            <div class="scene-text">
+              <p class="tag tag--sw">Software &amp; AI</p>
+              <h3>Businesses across India and worldwide.</h3>
+              <p>Software and AI, from data analytics and workflow automation to web and mobile apps, delivered remotely.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- S-2 Find the service you need -->
+    <section class="lsec" id="service-paths" aria-labelledby="service-paths-heading">
+      <div class="wrap" data-rise>
+        <div class="head">
+          <p class="eyebrow">What we do</p>
+          <h2 id="service-paths-heading">Find the service you need.</h2>
+          <p class="intro">Choose a service to see how it works, or start an enquiry with your topic already selected. Scope, pricing and support terms are confirmed in your quotation.</p>
+        </div>
+        <div class="paths">
+          <!-- Infrastructure panel -->
+          <div class="panel panel--hw">
+            <div class="panel-head">
+              <span class="panel-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span>
+              <p class="panel-label" id="panel-hw-label">IT Infrastructure</p>
+              <p class="coverage"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Installed and serviced on-site in Tripura.</p>
+            </div>
+            <figure class="panel-visual">
+              <div class="vis">
+                <!-- LW-04 equipment (draft of lower-s2-infrastructure.svg) -->
+                <svg viewBox="0 0 560 220" role="img" aria-label="Line illustration of a CCTV camera, an intercom unit and a tower server" fill="none" stroke="#12283e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M40 190h480" stroke="#9fb2c2"/>
+                  <circle cx="120" cy="112" r="62" fill="#dbe6f7" stroke="none"/>
+                  <circle cx="280" cy="112" r="62" fill="#dbe6f7" stroke="none"/>
+                  <circle cx="440" cy="112" r="62" fill="#dbe6f7" stroke="none"/>
+                  <path d="M76 70v52M76 96h22" stroke-width="2.5"/>
+                  <rect x="94" y="82" width="74" height="30" rx="8" fill="#fff" transform="rotate(12 131 97)"/>
+                  <rect x="158" y="92" width="12" height="22" rx="3" fill="#fff" transform="rotate(12 164 103)"/>
+                  <circle cx="171" cy="108" r="5" fill="#2456a6" stroke="none"/>
+                  <path d="M104 84h44" transform="rotate(12 126 84)" stroke-width="1.5"/>
+                  <rect x="252" y="58" width="56" height="104" rx="8" fill="#fff"/>
+                  <circle cx="280" cy="78" r="7" fill="#dbe6f7"/><circle cx="280" cy="78" r="2.5" fill="#12283e" stroke="none"/>
+                  <path d="M266 100h28M266 108h28M266 116h28" stroke-width="1.5"/>
+                  <circle cx="280" cy="140" r="8" fill="#2456a6" stroke="none"/>
+                  <rect x="412" y="50" width="56" height="128" rx="6" fill="#fff"/>
+                  <path d="M422 66h36M422 78h36M422 90h36" stroke-width="1.5"/>
+                  <circle cx="426" cy="160" r="3" fill="#2456a6" stroke="none"/><circle cx="438" cy="160" r="3" fill="#087f72" stroke="none"/>
+                  <path d="M420 178v8M460 178v8"/>
+                </svg>
+              </div>
+            </figure>
+            <ul class="items">
+              <li class="item">
+                <span class="item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.75 12h3.632a1 1 0 0 1 .894 1.447l-2.034 4.069a1 1 0 0 1-1.708.134l-2.124-2.97"/><path d="M17.106 9.053a1 1 0 0 1 .447 1.341l-3.106 6.211a1 1 0 0 1-1.342.447L3.61 12.3a2.92 2.92 0 0 1-1.3-3.91L3.69 5.6a2.92 2.92 0 0 1 3.92-1.3z"/><path d="M2 19h3.76a2 2 0 0 0 1.8-1.1L9 15M2 21v-4M7 9h.01"/></svg></span>
+                <div>
+                  <h3><a href="/hardware#cctv">CCTV and intercom installation <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a></h3>
+                  <p>For homes and businesses.</p>
+                  <div class="chips">
+                    <a class="chip" href="/contact?topic=cctv_residential" aria-label="CCTV and intercom for my home: start an enquiry"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>For my home</a>
+                    <a class="chip" href="/contact?topic=cctv_commercial" aria-label="CCTV and intercom for my business: start an enquiry"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2M10 6h4M10 10h4M10 14h4M10 18h4"/></svg>For my business</a>
+                  </div>
+                </div>
+              </li>
+              <li class="item">
+                <span class="item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span>
+                <div><h3><a href="/hardware#computers">Computer sales and service <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a></h3><p>Requirements, upgrades, diagnostics and setup.</p></div>
+              </li>
+              <li class="item">
+                <span class="item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="8" x="2" y="2" rx="2"/><rect width="20" height="8" x="2" y="14" rx="2"/><path d="M6 6h.01M6 18h.01"/></svg></span>
+                <div><h3><a href="/hardware#servers">Server installation and service <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a></h3><p>On-premise installation, configuration and servicing.</p></div>
+              </li>
+              <li class="item">
+                <span class="item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+                <div><h3><a href="/contact?topic=hardware_quote">AMC (annual maintenance contract) <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a></h3><p>Maintenance for your equipment, with terms agreed in your quotation.</p></div>
+              </li>
+            </ul>
+            <div class="panel-action"><a class="action" href="/contact?topic=hardware_quote">Request a hardware quote <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a></div>
+          </div>
+
+          <!-- Software panel -->
+          <div class="panel panel--sw">
+            <div class="panel-head">
+              <span class="panel-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 16 4-4-4-4M6 8l-4 4 4 4M14.5 4l-5 16"/></svg></span>
+              <p class="panel-label" id="panel-sw-label">Software &amp; AI</p>
+              <p class="coverage"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20"/></svg>Delivered remotely for businesses across India and worldwide.</p>
+            </div>
+            <figure class="panel-visual">
+              <div class="vis">
+                <!-- LW-05 example interface (draft of lower-s2-example-interface.svg) -->
+                <svg viewBox="0 0 560 220" role="img" aria-label="Generic dashboard with a trend chart and a workflow that pauses at a human review step" fill="none" stroke="#12283e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="28" y="18" width="504" height="186" rx="10" fill="#fff"/>
+                  <path d="M28 40h504"/>
+                  <circle cx="44" cy="29" r="3" fill="#9fb2c2" stroke="none"/><circle cx="55" cy="29" r="3" fill="#9fb2c2" stroke="none"/><circle cx="66" cy="29" r="3" fill="#9fb2c2" stroke="none"/>
+                  <rect x="40" y="52" width="84" height="140" rx="6" fill="#ecf6f3" stroke="none"/>
+                  <path d="M52 68h52M52 84h40M52 100h48M52 116h36" stroke="#087f72" stroke-width="4" stroke-opacity=".45"/>
+                  <rect x="138" y="52" width="230" height="140" rx="6" fill="#f7f9f8" stroke-width="1.5"/>
+                  <path d="M152 70h70" stroke="#9fb2c2" stroke-width="4"/>
+                  <path d="M152 176h200" stroke="#c9d5dc" stroke-width="1.5"/>
+                  <path d="M156 160l34-22 30 10 36-34 34 14 44-34" stroke="#087f72" stroke-width="3"/>
+                  <path d="M156 160l34-22 30 10 36-34 34 14 44-34V176H156Z" fill="#087f72" fill-opacity=".08" stroke="none"/>
+                  <rect x="382" y="52" width="138" height="140" rx="6" fill="#f7f9f8" stroke-width="1.5"/>
+                  <rect x="398" y="64" width="106" height="28" rx="6" fill="#fff" stroke-width="1.5"/><path d="M410 78h50" stroke="#9fb2c2" stroke-width="4"/>
+                  <path d="M451 92v12"/>
+                  <rect x="398" y="104" width="106" height="32" rx="6" fill="#ecf6f3" stroke="#087f72" stroke-width="1.8"/>
+                  <circle cx="416" cy="116" r="4" stroke="#087f72" stroke-width="1.8"/><path d="M409 128c1.5-4 12.5-4 14 0" stroke="#087f72" stroke-width="1.8"/>
+                  <path d="M432 120h40" stroke="#087f72" stroke-width="4" stroke-opacity=".6"/>
+                  <path d="M484 116l4 4 8-8" stroke="#087f72" stroke-width="2.2"/>
+                  <path d="M451 136v12"/>
+                  <rect x="398" y="148" width="106" height="28" rx="6" fill="#fff" stroke-width="1.5"/><path d="M410 162h60" stroke="#9fb2c2" stroke-width="4"/>
+                </svg>
+              </div>
+              <figcaption>Example interface</figcaption>
+            </figure>
+            <ul class="items">
+              <li class="item"><span class="item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="m19 9-5 5-4-4-3 3"/></svg></span>
+                <div><h3><a href="/software#data-analytics">Data Analytics as a Service <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a></h3><p>Data review, predictive modelling, forecasting, and reporting</p></div></li>
+              <li class="item"><span class="item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg></span>
+                <div><h3><a href="/software#generative-ai">Generative AI Systems <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a></h3><p>Knowledge assistance and content workflows with review controls</p></div></li>
+              <li class="item"><span class="item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></svg></span>
+                <div><h3><a href="/software#agentic-ai">Agentic AI &amp; Workflow Automation <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a></h3><p>Multi-step workflows with scoped permissions and human review</p></div></li>
+              <li class="item"><span class="item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M10 4v4M2 8h20M6 4v4"/></svg></span>
+                <div><h3><a href="/software#custom-apps">Custom Web Applications <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a></h3><p>Operational portals, internal tools, and customer-facing workflows</p></div></li>
+              <li class="item"><span class="item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20"/></svg></span>
+                <div><h3><a href="/software#web-design">Website Design &amp; Support <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a></h3><p>Business websites with an agreed launch and support scope</p></div></li>
+              <li class="item"><span class="item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2"/><path d="M12 18h.01"/></svg></span>
+                <div><h3><a href="/software#mobile-apps">Mobile App Development <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a></h3><p>Mobile experiences with an agreed platform and release scope</p></div></li>
+            </ul>
+            <div class="panel-action"><a class="action" href="/contact?topic=custom_apps">Discuss a software project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- S-3 How we work -->
+    <section class="lsec lsec--band" id="how-we-work" aria-labelledby="how-we-work-heading">
+      <div class="wrap" data-rise>
+        <div class="head-split">
+          <div>
+            <p class="eyebrow">How it goes</p>
+            <h2 id="how-we-work-heading">From requirement to agreed handover.</h2>
+          </div>
+          <p class="intro">The detail varies by engagement, but every conversation follows four stages, so responsibilities and outputs are clear.</p>
+        </div>
+        <ol class="steps">
+          <li class="step"><span class="step-num" aria-hidden="true">01</span><div class="step-body"><h3><span class="sr-only">Step 01: </span>Understand</h3><p class="desc">Review the workflow, users, information, equipment, or site context relevant to the enquiry.</p><p class="out"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>A requirement summary for the customer to review.</p></div></li>
+          <li class="step"><span class="step-num" aria-hidden="true">02</span><div class="step-body"><h3><span class="sr-only">Step 02: </span>Plan</h3><p class="desc">Define the proposed solution, responsibilities, assumptions, commercial terms, and delivery stages.</p><p class="out"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>A proposal or quotation with scope-specific terms.</p></div></li>
+          <li class="step"><span class="step-num" aria-hidden="true">03</span><div class="step-body"><h3><span class="sr-only">Step 03: </span>Deliver</h3><p class="desc">Carry out the software work, configuration, supply, installation, or service included in the accepted scope.</p><p class="out"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>The agreed implementation and its verification evidence.</p></div></li>
+          <li class="step"><span class="step-num" aria-hidden="true">04</span><div class="step-body"><h3><span class="sr-only">Step 04: </span>Support</h3><p class="desc">Complete the agreed handover and identify any maintenance or support arrangements included in the engagement.</p><p class="out"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>The handover items and support terms stated in the agreement.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- S-4 Illustrative example (D-42 wording, owner accepted 2026-11-26) -->
+    <section class="lsec" id="example" aria-labelledby="example-heading">
+      <div class="wrap" data-rise>
+        <div class="example">
+          <div>
+            <p class="eyebrow">What you end up with</p>
+            <p class="ex-label"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>Illustrative example — not a client case study</p>
+            <h2 id="example-heading">One requirement can involve both infrastructure and software.</h2>
+            <p class="ex-body">This hypothetical example shows the kind of scope we could discuss. It does not describe completed work or measured outcomes.</p>
+          </div>
+          <figure class="diagram">
+            <div class="nodes">
+              <div class="node">
+                <!-- LW-06a cameras (draft of lower-s4-node-cameras.svg), decorative: label is text -->
+                <svg viewBox="0 0 120 80" aria-hidden="true" fill="none" stroke="#12283e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 22v20M18 32h10"/><rect x="26" y="24" width="34" height="14" rx="4" fill="#fff" transform="rotate(12 43 31)"/><circle cx="60" cy="36" r="3" fill="#2456a6" stroke="none"/>
+                  <path d="M62 50v20M62 60h10"/><rect x="70" y="52" width="34" height="14" rx="4" fill="#fff" transform="rotate(12 87 59)"/><circle cx="104" cy="64" r="3" fill="#2456a6" stroke="none"/>
+                </svg>
+                <span class="node-label">Cameras</span>
+              </div>
+              <svg class="link-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+              <div class="node">
+                <!-- LW-06b recorder or server -->
+                <svg viewBox="0 0 120 80" aria-hidden="true" fill="none" stroke="#12283e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="22" y="22" width="76" height="22" rx="4" fill="#fff"/><path d="M32 33h28" stroke-width="1.5"/><circle cx="86" cy="33" r="3" fill="#2456a6" stroke="none"/>
+                  <rect x="22" y="48" width="76" height="22" rx="4" fill="#fff"/><path d="M32 59h28" stroke-width="1.5"/><circle cx="86" cy="59" r="3" fill="#087f72" stroke="none"/>
+                </svg>
+                <span class="node-label">Recorder or server</span>
+              </div>
+              <svg class="link-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+              <div class="node">
+                <!-- LW-06c permission-aware dashboard -->
+                <svg viewBox="0 0 120 80" aria-hidden="true" fill="none" stroke="#12283e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="14" y="12" width="84" height="56" rx="5" fill="#fff"/><path d="M14 24h84"/>
+                  <path d="M24 56l14-10 12 5 14-14 12 6" stroke="#087f72" stroke-width="2.2"/>
+                  <rect x="84" y="44" width="24" height="20" rx="4" fill="#ecf6f3" stroke="#087f72"/><path d="M90 44v-4a6 6 0 0 1 12 0v4" stroke="#087f72"/>
+                </svg>
+                <span class="node-label">Permission-aware dashboard</span>
+              </div>
+            </div>
+          </figure>
+        </div>
+        <ol class="ex-steps">
+          <li class="ex-step"><h3>Requirement</h3><p>A business with several premises in Tripura wants to review security incidents and equipment status in one place.</p></li>
+          <li class="ex-step"><h3>Possible scope</h3><p>Review the existing cameras and recording equipment, then define a permission-aware dashboard for event records and follow-up tasks.</p></li>
+          <li class="ex-step ex-step--out"><h3>Agreed output</h3><p>The quotation would identify selected equipment, software functions, access roles, delivery stages, and support terms.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- S-5 About -->
+    <section class="lsec lsec--rule" id="about-saurik-it" aria-labelledby="about-saurik-it-heading">
+      <div class="wrap" data-rise>
+        <div class="about">
+          <div>
+            <p class="eyebrow">Who we are</p>
+            <h2 id="about-saurik-it-heading">Technology, Deliberately.</h2>
+            <p class="location"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Based in Agartala, Tripura.</p>
+          </div>
+          <div class="about-body">
+            <p><span class="brand-name">SAURIK IT</span> Private Limited works across IT infrastructure and software. We start with your requirement, then agree the scope and terms with you before work begins. On-site support is available in Tripura. Software and AI projects are delivered remotely for businesses across India and worldwide.</p>
+            <a class="text-link" href="/about"><span>About <span class="brand-name">SAURIK IT</span></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- S-6 Closing -->
+    <section class="lsec lsec--dark" id="start-enquiry" aria-labelledby="start-enquiry-heading">
+      <!-- V1 media layer: decorative, hidden from assistive technology, never focusable. Pre-rendered HTML holds only the poster. -->
+      <div class="closing-media" aria-hidden="true" data-closing-media data-state="poster">
+        <picture>
+          <source type="image/webp" srcset="assests/web/closing-band-poster-1280x400.webp">
+          <img class="closing-media__poster" src="assests/web/closing-band-poster-1280x400.jpg" alt="" width="1280" height="400" loading="lazy" decoding="async">
+        </picture>
+        <span class="closing-media__overlay"></span>
+      </div>
+      <div class="wrap" data-rise>
+        <div class="closing">
+          <div>
+            <p class="eyebrow">Talk to us</p>
+            <h2 id="start-enquiry-heading">Tell us what you need to install, build or service.</h2>
+            <p class="intro">Describe your requirement on the contact page. It prepares an email draft or a WhatsApp message with your topic included, and you send it yourself.</p>
+          </div>
+          <a class="cta" href="/contact" data-nudge-avoid>Discuss your requirement <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a>
+        </div>
+      </div>
+      <!-- V1 control: after the S-6 button in DOM and Tab order; shown only when the video is present. -->
+      <button type="button" class="closing-video-toggle" aria-pressed="false" data-nudge-avoid hidden><svg class="i-pause" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="14" y="4" width="4" height="16" rx="1"/><rect x="6" y="4" width="4" height="16" rx="1"/></svg><svg class="i-play" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none"><polygon points="6 3 20 12 6 21 6 3"/></svg>Pause background video</button>
+    </section>
+  </div>
+</main>
+
+<footer class="shell-footer">
+  <div class="shell-container"><strong>Footer (shell approximation).</strong> Built footer with DEF-08 clearance (padding-bottom ≥ launcher size + offset + 16 px). Built top margin of 80 px kept (shell out of scope); see design.md section 4.6.</div>
+</footer>
+<span class="fab fab--chat" aria-hidden="true"></span>
+<span class="fab fab--wa" aria-hidden="true"></span>
+
+<script>
+  (function () {
+    // Amendment V1 loader: mockup behaviour only. The architect owns the build logic (technical-design.md).
+    var q = new URLSearchParams(location.search), mode = q.get('v1') || '', seek = q.get('seek');
+    var KEY = 'closing-band-video'; // placeholder key name; the architect names the real one (VQ-4 A)
+    var band = document.getElementById('start-enquiry'), media = band.querySelector('.closing-media'), btn = band.querySelector('.closing-video-toggle');
+    if (mode === 'gradient') { document.documentElement.classList.add('v1-gradient'); return; }
+    if (mode === 'nomedia') { document.documentElement.classList.add('v1-noposter'); return; }
+    function read(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+    function write(v) { try { if (v) localStorage.setItem(KEY, v); else localStorage.removeItem(KEY); } catch (e) {} }
+    if (mode === 'paused') write('paused');
+    var mm = function (x) { return matchMedia(x).matches; };
+    var saveData = !!(navigator.connection && navigator.connection.saveData);
+    if (mode === 'poster' || innerWidth < 768 || mm('(prefers-reduced-motion: reduce)') || mm('(forced-colors: active)') || saveData || !('IntersectionObserver' in window)) return;
+    var userPaused = read(KEY) === 'paused' || read('living-background') === 'paused';
+    var video = null, inView = false, failed = false, base = 'assests/web/closing-band-1280x400';
+    function setPressed(p) { btn.setAttribute('aria-pressed', String(p)); btn.querySelector('.i-pause').style.display = p ? 'none' : ''; btn.querySelector('.i-play').style.display = p ? '' : 'none'; }
+    function state(s) { media.setAttribute('data-state', s); }
+    function fail() { failed = true; state('poster'); btn.hidden = true; }
+    function load() {
+      if (!video || video.dataset.loaded) return;
+      video.dataset.loaded = '1';
+      if (mode === 'failed') { video.src = base + '-missing.webm'; return; }
+      if (mode === 'loading') return;
+      var w = document.createElement('source'); w.src = base + '.webm'; w.type = 'video/webm';
+      var m = document.createElement('source'); m.src = base + '.mp4'; m.type = 'video/mp4';
+      m.addEventListener('error', fail);
+      if (q.get('src') === 'mp4') video.append(m); else video.append(w, m);
+      video.load();
+    }
+    function attach() {
+      if (video) return;
+      video = document.createElement('video');
+      video.muted = true; video.loop = true; video.playsInline = true; video.preload = 'auto';
+      video.setAttribute('muted', ''); video.setAttribute('playsinline', ''); video.setAttribute('aria-hidden', 'true'); video.tabIndex = -1;
+      video.disablePictureInPicture = true;
+      video.addEventListener('playing', function () { state('playing'); });
+      video.addEventListener('error', fail);
+      video.className = 'closing-media__video'; media.insertBefore(video, media.querySelector('.closing-media__overlay'));
+      btn.hidden = false; setPressed(userPaused); state(userPaused ? 'poster' : 'loading');
+      if (seek !== null) { load(); video.addEventListener('loadeddata', function () { video.pause(); video.currentTime = +seek; state('playing'); }, { once: true }); return; }
+      if (!userPaused) load(); // remembered pause: no video bytes until the visitor presses Play
+      sync();
+    }
+    function sync() {
+      if (!video || failed || seek !== null || mode === 'loading') return;
+      var run = inView && !userPaused && document.visibilityState === 'visible';
+      if (run) {
+        load();
+        var p = mode === 'blocked' ? Promise.reject(new Error('blocked')) : video.play();
+        p.catch(function () { if (failed) return; userPaused = true; setPressed(true); state(video.currentTime > 0 ? 'playing' : 'poster'); });
+      } else if (!video.paused) { video.pause(); }
+    }
+    btn.addEventListener('click', function () {
+      userPaused = !userPaused; write(userPaused ? 'paused' : null); setPressed(userPaused);
+      if (userPaused) { if (video) video.pause(); }
+      else { if (mode === 'blocked') mode = ''; sync(); }
+    });
+    document.addEventListener('visibilitychange', sync);
+    matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change', function (e) { if (e.matches && video) { video.pause(); video.remove(); video = null; state('poster'); btn.hidden = true; } });
+    new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) attach(); }); }, { rootMargin: '0px 0px 100% 0px' }).observe(band);
+    new IntersectionObserver(function (es) { es.forEach(function (e) { inView = e.isIntersecting; sync(); }); }, { threshold: 0 }).observe(band);
+  })();
+  (function () {
+    var q = new URLSearchParams(location.search);
+    if (q.get('font') === 'blocked') document.documentElement.classList.add('font-blocked');
+    if (q.get('fab') === 'off') document.documentElement.classList.add('no-fab');
+    if (q.get('overlay') === 'light') document.documentElement.classList.add('overlay-light');
+    // Scroll-in rise (design.md section 6; technical-design LH-7). No start state exists in HTML or CSS:
+    // the offset lives only inside a Web Animations call that starts when a section's first pixel enters.
+    if (q.get('motion') === 'off') return;
+    if (!('IntersectionObserver' in window) || typeof Element.prototype.animate !== 'function') return;
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var armed = new WeakSet();
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        var el = e.target;
+        if (!armed.has(el)) {            // first callback = state at load
+          if (e.isIntersecting) { io.unobserve(el); return; } // in view at load: never animates
+          armed.add(el); return;
+        }
+        if (!e.isIntersecting) return;
+        io.unobserve(el);
+        if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        el.animate([{ transform: 'translateY(16px)' }, { transform: 'none' }], { duration: 200, easing: 'cubic-bezier(0.2, 0, 0, 1)' });
+      });
+    }, { threshold: 0 });
+    document.querySelectorAll('.hp-lower [data-rise]').forEach(function (el) { io.observe(el); });
+  })();
+</script>
+</body>
+</html>

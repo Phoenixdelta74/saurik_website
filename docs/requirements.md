@@ -15,7 +15,7 @@ SAURIK IT Private Limited operates across two primary domains:
    - **Demand Planning & Predictive Analytics:** AI forecasting for FMCG, manufacturing, and retail inventory.
 2. **Hardware & Infrastructure Solutions:**
    - **Commercial & Enterprise CCTV Systems:** IP camera installation, NVR setup, remote monitoring, and maintenance.
-   - **Local Networking & Structured Cabling:** Office LAN/WAN setups and wireless infrastructure.
+   - **Local Networking & Structured Cabling:** Office LAN/WAN setups and wireless infrastructure. *Status (owner, 2026-11-25): capable, not yet delivered — do not advertise on the homepage until a networking project is delivered.*
    - **On-Premise Server Installation & Maintenance:** Physical rack mounting, local server deployment, and hardware servicing (explicitly excluding public cloud hosting or VPS rental).
 
 ---

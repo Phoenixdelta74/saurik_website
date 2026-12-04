@@ -1,0 +1,59 @@
+{
+  "browser": "Edg/158.0.4370.61",
+  "runs": {
+    "390": {
+      "head": {
+        "title": "IT Infrastructure in Tripura, Software & AI Across India | SAURIK IT",
+        "desc": "CCTV, intercom and server installation on-site in Tripura, and custom software and AI for businesses across India. Talk to SAURIK IT in Agartala.",
+        "robots": "index,follow",
+        "canonical": "https://www.saurikit.in/",
+        "h1": [
+          "IT infra tructure in Tripura. Software and AI acro  India. Infra tructure that run . Software that think ."
+        ],
+        "ld": 1
+      },
+      "pf": [
+        "Inter Variable:InterVariable-Display-Medium"
+      ],
+      "stops": [
+        "IT Infrastructure & Support | fv=true | solid 3px | h=46",
+        "Software & AI | fv=true | solid 3px | h=46",
+        "IT Infrastructure: CCTV and intercom, se | fv=true | solid 3px | h=124",
+        "Software & AI: Custom apps, automation a | fv=true | solid 3px | h=124",
+        "Pause background animation | fv=true | solid 3px | h=44",
+        "CCTV and intercom installation | fv=true | solid 3px | h=44",
+        "CCTV and intercom for my home: start an  | fv=true | solid 3px | h=44",
+        "CCTV and intercom for my business: start | fv=true | solid 3px | h=44"
+      ],
+      "console": [],
+      "exceptions": []
+    },
+    "1440": {
+      "head": {
+        "title": "IT Infrastructure in Tripura, Software & AI Across India | SAURIK IT",
+        "desc": "CCTV, intercom and server installation on-site in Tripura, and custom software and AI for businesses across India. Talk to SAURIK IT in Agartala.",
+        "robots": "index,follow",
+        "canonical": "https://www.saurikit.in/",
+        "h1": [
+          "IT infra tructure in Tripura. Software and AI acro  India. Infra tructure that run . Software that think ."
+        ],
+        "ld": 1
+      },
+      "pf": [
+        "Inter Variable:InterVariable-Display-Medium"
+      ],
+      "stops": [
+        "IT Infrastructure & Support | fv=true | solid 3px | h=50",
+        "Software & AI | fv=true | solid 3px | h=50",
+        "IT Infrastructure: CCTV and intercom, se | fv=true | solid 3px | h=112",
+        "Software & AI: Custom apps, automation a | fv=true | solid 3px | h=112",
+        "Pause background animation | fv=true | solid 3px | h=44",
+        "CCTV and intercom installation | fv=true | solid 3px | h=44",
+        "CCTV and intercom for my home: start an  | fv=true | solid 3px | h=44",
+        "CCTV and intercom for my business: start | fv=true | solid 3px | h=44"
+      ],
+      "console": [],
+      "exceptions": []
+    }
+  }
+}

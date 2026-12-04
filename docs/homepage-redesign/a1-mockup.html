@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>SAURIK IT — FEAT-003 Amendment A1 mockup (company-first opening)</title>
+  <!--
+    Design artifact only (FEAT-003 A1, Stage 2). Not production code.
+    Reuses the built preview styling (src/components/HomepagePreview.css) and refined.html.
+    The header and the #service-paths stub approximate the shared shell (max-w-7xl px-4 sm:px-6 lg:px-8, h-20)
+    so left edges can be compared (design lesson 004).
+    Query flags for review:  ?font=blocked  (system fallback)   ?motion=off  (static resting state)
+  -->
+  <style>
+    @font-face {
+      font-family: "Inter Variable";
+      src: url("InterVariable-latin.woff2") format("woff2");
+      font-style: normal;
+      font-weight: 100 900;
+      font-display: swap;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body { margin: 0; background: #f7f9f8; }
+    a { color: inherit; }
+
+    /* ---- Shell approximation (not part of A1 scope) ---- */
+    .shell-header { position: sticky; top: 0; z-index: 40; background: rgb(247 249 248 / .95); border-bottom: 1px solid #e2e8f0; font: 500 14px/1.4 "Segoe UI", system-ui, sans-serif; color: #475569; }
+    .shell-container { max-width: 1280px; margin-inline: auto; padding-inline: 16px; }
+    @media (min-width: 640px) { .shell-container { padding-inline: 24px; } }
+    @media (min-width: 1024px) { .shell-container { padding-inline: 32px; } }
+    .shell-header .shell-container { height: 80px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .shell-logo { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; color: #0f172a; font-weight: 800; font-size: 18px; text-decoration: none; }
+    .shell-logo img { width: 44px; height: 44px; object-fit: contain; }
+    .shell-nav { display: none; gap: 20px; }
+    .shell-menu { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; color: #0f172a; }
+    @media (min-width: 1280px) { .shell-nav { display: flex; } .shell-menu { display: none; } }
+    .shell-next { background: #fff; padding-block: 64px; font-family: "Segoe UI", system-ui, sans-serif; }
+    .shell-next h2 { margin: 0; color: #0f172a; font-size: 30px; font-weight: 800; }
+    .shell-next p { margin: 8px 0 0; color: #475569; }
+
+    /* ---- Preview opening: values copied from the built HomepagePreview.css ---- */
+    .homepage-preview-opening {
+      color-scheme: light;
+      --canvas: #f7f9f8;
+      --surface: #fff;
+      --ink: #12283e;
+      --muted: #4d6071;
+      --line: #dce4e9;
+      --blue: #224c88;
+      --teal: #00655c;
+      /* A1: division accents from tailwind.config.js (accent.blue, accent.teal) */
+      --accent-hw: #2456a6;
+      --accent-sw: #087f72;
+      font: 400 1rem/1.55 "Inter Variable", "Segoe UI", system-ui, sans-serif;
+      background: var(--canvas);
+      color: var(--ink);
+    }
+    .font-blocked .homepage-preview-opening { font-family: "Segoe UI", system-ui, sans-serif; }
+    .homepage-preview-opening :is(h1, h2, h3, p, ul) { margin: 0; }
+    .homepage-preview-opening :is(h1, h2, h3) { font-family: inherit; color: inherit; }
+    .homepage-preview-opening ul { padding: 0; list-style: none; }
+    .homepage-preview-opening :focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
+    .homepage-preview-opening .wrap { width: min(100% - 32px, 1248px); margin-inline: auto; }
+    @media (min-width: 640px) { .homepage-preview-opening .wrap { width: min(100% - 48px, 1232px); } }
+    @media (min-width: 1024px) { .homepage-preview-opening .wrap { width: min(100% - 64px, 1216px); } }
+
+    .homepage-preview-opening .hero {
+      display: grid;
+      grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
+      align-items: center;
+      gap: clamp(36px, 6vw, 88px);
+      padding-block: 77px 81px;
+    }
+    .homepage-preview-opening h1 {
+      max-width: 11.5em;
+      font-size: clamp(46px, 4.72vw, 70px);
+      font-weight: 480;
+      line-height: 1.04;
+      letter-spacing: -.046em;
+      text-wrap: balance;
+    }
+    .homepage-preview-opening .intro p {
+      max-width: 32ch;
+      margin-top: 23px;
+      color: var(--muted);
+      font-size: clamp(17px, 1.45vw, 20px);
+      line-height: 1.56;
+      text-wrap: pretty;
+    }
+    .homepage-preview-opening .actions {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      max-width: 500px;
+      margin-top: 29px;
+    }
+    .homepage-preview-opening .action {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      min-height: 50px;
+      padding: 9px 13px;
+      border: 1px solid var(--button-border);
+      border-radius: 8px;
+      background: var(--button-fill);
+      color: var(--button-ink);
+      font-size: 13px;
+      font-weight: 650;
+      line-height: 1.25;
+      text-decoration: none;
+    }
+    .homepage-preview-opening svg { flex-shrink: 0; }
+    .homepage-preview-opening .action:hover { background: var(--button-hover); }
+    .homepage-preview-opening .brand-name { white-space: nowrap; } /* A1: never split SAURIK / IT across lines */
+    .homepage-preview-opening .hardware { --button-fill: #edf3fd; --button-border: #c5d5ed; --button-hover: #e0ebfc; --button-ink: var(--blue); }
+    .homepage-preview-opening .software { --button-fill: #ecf6f3; --button-border: #c0dcd5; --button-hover: #dcefe9; --button-ink: var(--teal); }
+
+    /* ---- A1: division panel (replaces .hero-scene) ---- */
+    .homepage-preview-opening .divisions {
+      position: relative;
+      isolation: isolate;
+      display: grid;
+      gap: 12px;
+      padding: 28px;
+      overflow: hidden;
+      border: 1px solid #d7e4e5;
+      border-radius: 20px;
+      background:
+        radial-gradient(ellipse at 92% 108%, #cfe7e2 0, transparent 60%),
+        radial-gradient(ellipse at 4% 0%, #dde6f8 0, transparent 62%),
+        linear-gradient(133deg, #f1f5fd, #e8f3f0 70%, #e6edf7);
+      box-shadow: 0 19px 43px #263b5414;
+    }
+    .homepage-preview-opening .divisions::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background-image:
+        linear-gradient(#1838530d 1px, transparent 1px),
+        linear-gradient(90deg, #1838530d 1px, transparent 1px);
+      background-size: 24px 24px;
+      mask-image: linear-gradient(140deg, #000 5%, transparent 85%);
+    }
+    .homepage-preview-opening .division-card {
+      --accent: var(--accent-hw);
+      --tint: #edf3fd;
+      --hover-border: #87a4ca; /* 45% accent over #d8e4e8, precomputed (no color-mix) */
+      position: relative;
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr) auto;
+      grid-template-areas: "icon label arrow" "line line line";
+      align-items: center;
+      column-gap: 12px;
+      row-gap: 10px;
+      min-height: 112px;
+      padding: 20px 22px 20px 25px;
+      overflow: hidden;
+      border: 1px solid #d8e4e8;
+      border-radius: 12px;
+      background: var(--surface);
+      box-shadow: 0 6px 16px #16385912, 0 1px 3px #1638590d;
+      text-decoration: none;
+      transition: border-color 150ms ease-out, box-shadow 150ms ease-out, transform 150ms ease-out;
+    }
+    .homepage-preview-opening .division-card.sw { --accent: var(--accent-sw); --tint: #ecf6f3; --hover-border: #7ab7b3; }
+    .homepage-preview-opening .division-card::before { /* accent bar: 3px, division colour */
+      content: "";
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: 3px;
+      background: var(--accent);
+      transform-origin: top;
+    }
+    .homepage-preview-opening .card-icon {
+      grid-area: icon;
+      display: grid;
+      width: 36px;
+      height: 36px;
+      place-items: center;
+      border-radius: 8px;
+      background: var(--tint);
+      color: var(--accent);
+    }
+    .homepage-preview-opening .card-label {
+      grid-area: label;
+      font-size: 18px;
+      font-weight: 650;
+      line-height: 1.25;
+      letter-spacing: -.02em;
+    }
+    .homepage-preview-opening .card-arrow { grid-area: arrow; color: var(--accent); transition: transform 150ms ease-out; }
+    .homepage-preview-opening .card-line {
+      grid-area: line;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.45;
+    }
+    .homepage-preview-opening .division-card:hover { border-color: var(--hover-border); box-shadow: 0 10px 22px #1638591c, 0 2px 4px #16385912; }
+    .homepage-preview-opening .division-card:hover .card-arrow { transform: translateX(3px); }
+    .homepage-preview-opening .division-card:active { background: var(--tint); transform: translateY(1px); }
+    .homepage-preview-opening .division-card:focus-visible { outline-offset: 3px; }
+
+    .homepage-preview-opening .strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 6px 0;
+      margin-top: 6px;
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+    .homepage-preview-opening .strip li { display: inline-flex; align-items: center; white-space: nowrap; }
+    .homepage-preview-opening .strip li + li::before {
+      content: "";
+      width: 4px;
+      height: 4px;
+      margin-inline: 12px;
+      border-radius: 50%;
+      background: #5b7184;
+    }
+
+    /* ---- A1: "Why businesses choose SAURIK IT" (reuses .story layout) ---- */
+    .homepage-preview-opening .story { padding-block: 57px 63px; border-top: 1px solid var(--line); }
+    .homepage-preview-opening .story h2 {
+      font-size: clamp(27px, 3vw, 37px);
+      font-weight: 595;
+      line-height: 1.16;
+      letter-spacing: -.038em;
+      text-wrap: balance;
+    }
+    .homepage-preview-opening .story-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(15px, 3vw, 33px);
+      margin-top: 21px;
+    }
+    .homepage-preview-opening .story-grid li { border-top: 1px solid var(--line); padding-top: 12px; }
+    .homepage-preview-opening .story h3 { font-size: 16px; font-weight: 670; letter-spacing: -.018em; }
+    .homepage-preview-opening .story p { margin-top: 4px; color: var(--muted); font-size: 14px; }
+
+    /* ---- Motion: one-time card settle after "hydration"; content never hidden ---- */
+    @media (prefers-reduced-motion: no-preference) {
+      .homepage-preview-opening .divisions[data-motion="ready"] .division-card { animation: a1-settle 240ms ease-out both; }
+      .homepage-preview-opening .divisions[data-motion="ready"] .division-card.sw { animation-delay: 70ms; }
+      .homepage-preview-opening .divisions[data-motion="ready"] .division-card::before { animation: a1-bar 320ms 120ms ease-out both; }
+      .homepage-preview-opening .divisions[data-motion="ready"] .division-card.sw::before { animation-delay: 190ms; }
+      @keyframes a1-settle { from { transform: translateY(6px); } to { transform: none; } }
+      @keyframes a1-bar { from { transform: scaleY(.35); } to { transform: none; } }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .homepage-preview-opening .division-card,
+      .homepage-preview-opening .card-arrow { transition: none; }
+      .homepage-preview-opening .division-card:hover .card-arrow,
+      .homepage-preview-opening .division-card:active { transform: none; }
+    }
+
+    /* ---- Breakpoints (unchanged from build) ---- */
+    @media (max-width: 1180px) {
+      .homepage-preview-opening .actions { grid-template-columns: 1fr; }
+      /* Keeps the C-05 line on one line at 1024-1180 (needs about 397 px at 14 px Inter; 418 px available at 1024). */
+      .homepage-preview-opening .divisions { padding: 16px; }
+      .homepage-preview-opening .division-card { padding: 18px 16px 18px 19px; }
+      .homepage-preview-opening .card-line { font-size: 14px; }
+    }
+    @media (max-width: 980px) {
+      .homepage-preview-opening .hero { gap: 31px; }
+      .homepage-preview-opening .division-card { min-height: 104px; padding: 16px 16px 16px 19px; }
+      .homepage-preview-opening .card-label { font-size: 17px; }
+      .homepage-preview-opening .strip { font-size: 13px; }
+      .homepage-preview-opening .strip li + li::before { margin-inline: 9px; }
+    }
+    @media (max-width: 760px) {
+      .homepage-preview-opening .hero {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 25px;
+        padding-block: 38px 39px;
+      }
+      .homepage-preview-opening h1 { font-size: clamp(39px, 10.7vw, 54px); }
+      .homepage-preview-opening .intro p { margin-top: 13px; font-size: 16px; }
+      .homepage-preview-opening .actions { margin-top: 18px; }
+      .homepage-preview-opening .action { min-height: 46px; }
+      .homepage-preview-opening .divisions { padding: 14px; border-radius: 14px; gap: 10px; }
+      .homepage-preview-opening .division-card { min-height: 0; }
+      .homepage-preview-opening .card-line { font-size: 15px; }
+      .homepage-preview-opening .story { padding-block: 38px; }
+      .homepage-preview-opening .story-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 980px) {
+      /* Below 981 px the three items do not fit on one line in the panel: stack them, separators become leading dots. */
+      .homepage-preview-opening .strip { flex-direction: column; align-items: flex-start; gap: 4px; padding-inline: 6px; }
+      .homepage-preview-opening .strip li::before,
+      .homepage-preview-opening .strip li + li::before {
+        content: "";
+        width: 4px;
+        height: 4px;
+        margin: 0 10px 0 0;
+        border-radius: 50%;
+        background: #5b7184;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="shell-header">
+    <div class="shell-container">
+      <a class="shell-logo" href="#" aria-label="SAURIK IT home"><img src="../../public/logo-mark.png" alt="" width="44" height="44">SAURIK IT</a>
+      <nav class="shell-nav" aria-label="Main navigation (shell approximation)"><span>Products</span><span>Software</span><span>Hardware</span><span>Contact</span></nav>
+      <span class="shell-menu" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </span>
+    </div>
+  </header>
+
+  <main>
+    <div class="homepage-preview-opening" data-homepage-preview>
+      <section class="hero wrap" aria-labelledby="preview-hero-title">
+        <div class="intro">
+          <h1 id="preview-hero-title">Infrastructure that runs. Software that thinks.</h1>
+          <p>From CCTV, intercom and server installation to custom software and practical AI, <span class="brand-name">SAURIK IT</span> is one partner for your infrastructure and software.</p>
+          <div class="actions">
+            <a href="https://www.saurikit.in/hardware" class="action hardware" data-placement="hero">IT Infrastructure &amp; Support<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            <a href="https://www.saurikit.in/software" class="action software" data-placement="hero">Software &amp; AI<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+
+        <div class="divisions" data-preview-divisions>
+          <a href="https://www.saurikit.in/hardware" class="division-card hw" data-placement="hero-card"
+             aria-label="IT Infrastructure: CCTV and intercom, server installation, computers and AMC">
+            <span class="card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></span>
+            <span class="card-label">IT Infrastructure</span>
+            <svg class="card-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            <span class="card-line">CCTV and intercom, server installation, computers and AMC</span>
+          </a>
+          <a href="https://www.saurikit.in/software" class="division-card sw" data-placement="hero-card"
+             aria-label="Software &amp; AI: Custom apps, automation and AI that fits how you work">
+            <span class="card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg></span>
+            <span class="card-label">Software &amp; AI</span>
+            <svg class="card-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            <span class="card-line">Custom apps, automation and AI that fits how you work</span>
+          </a>
+          <ul class="strip">
+            <li>One team</li>
+            <li>One point of contact</li>
+            <li>End-to-end support</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story wrap" aria-labelledby="preview-why-title">
+        <h2 id="preview-why-title">Why businesses choose <span class="brand-name">SAURIK IT</span></h2>
+        <ul class="story-grid">
+          <li><h3>One partner, full stack.</h3><p>Hardware to software, with fewer handoffs between suppliers.</p></li>
+          <li><h3>Built for your business.</h3><p>We start from your workflow, not a template.</p></li>
+          <li><h3>Support that shows up.</h3><p>Issues resolved within 48 working hours of your query, and on-site in Tripura when needed.</p></li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="shell-next" id="service-paths" aria-labelledby="service-paths-heading">
+      <div class="shell-container">
+        <h2 id="service-paths-heading">Service paths (existing section, out of scope)</h2>
+        <p>Stub so the left edge and the hand-off into the white band can be compared.</p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var q = new URLSearchParams(location.search);
+      if (q.get('font') === 'blocked') document.documentElement.classList.add('font-blocked');
+      if (q.get('motion') !== 'off') {
+        var panel = document.querySelector('[data-preview-divisions]');
+        requestAnimationFrame(function () { panel.dataset.motion = 'ready'; });
+      }
+    })();
+  </script>
+</body>
+</html>

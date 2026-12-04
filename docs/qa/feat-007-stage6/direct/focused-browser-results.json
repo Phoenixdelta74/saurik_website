@@ -1,0 +1,239 @@
+{
+  "browser": "Chrome/158.0.8127.89",
+  "widths": {
+    "390": {
+      "consent": "yes",
+      "viaLink": [
+        {
+          "event": "cta_clicked",
+          "page": "/privacy",
+          "keys": [
+            "event",
+            "page",
+            "placement",
+            "session",
+            "target",
+            "visitor"
+          ]
+        },
+        {
+          "event": "page_view",
+          "page": "/",
+          "keys": [
+            "event",
+            "page",
+            "session",
+            "visitor"
+          ]
+        }
+      ],
+      "direct": [
+        {
+          "event": "page_view",
+          "page": "/",
+          "keys": [
+            "event",
+            "page",
+            "session",
+            "visitor"
+          ]
+        }
+      ],
+      "metricFailureNudge": {
+        "shownAt": 7765.299999952316,
+        "y": 520
+      },
+      "metricFailureChat": true,
+      "metricFailureRequests": [
+        {
+          "event": "page_view",
+          "page": "/",
+          "keys": [
+            "event",
+            "page",
+            "session",
+            "visitor"
+          ]
+        },
+        {
+          "event": "chat_opened",
+          "page": "/",
+          "keys": [
+            "event",
+            "page",
+            "session",
+            "visitor"
+          ]
+        }
+      ],
+      "networkFailureNudge": {
+        "shownAt": 7835.5,
+        "y": 520
+      },
+      "networkFailureChat": true,
+      "networkFailureRequests": [
+        {
+          "event": "page_view",
+          "page": "/",
+          "keys": [
+            "event",
+            "page",
+            "session",
+            "visitor"
+          ]
+        },
+        {
+          "event": "chat_opened",
+          "page": "/",
+          "keys": [
+            "event",
+            "page",
+            "session",
+            "visitor"
+          ]
+        }
+      ],
+      "nudge": {
+        "shownAt": 7693.200000047684,
+        "y": 520
+      },
+      "nudgeClearance": true,
+      "storage": {
+        "local": {
+          "assistant-nudge": "{\"v\":1,\"at\":1796397271250,\"outcome\":\"dismissed\"}",
+          "living-background": "paused"
+        },
+        "session": [],
+        "cookies": "",
+        "paused": "true",
+        "background": "paused"
+      },
+      "pausedAnimations": 0,
+      "pausedAnimationsAfter10s": 0,
+      "functionalValuesSent": false,
+      "unpaused": "running",
+      "software": {
+        "path": "/software",
+        "homeControls": 0
+      },
+      "exceptions": []
+    },
+    "1440": {
+      "consent": "yes",
+      "viaLink": [
+        {
+          "event": "cta_clicked",
+          "page": "/privacy",
+          "keys": [
+            "event",
+            "page",
+            "placement",
+            "session",
+            "target",
+            "visitor"
+          ]
+        },
+        {
+          "event": "page_view",
+          "page": "/",
+          "keys": [
+            "event",
+            "page",
+            "session",
+            "visitor"
+          ]
+        }
+      ],
+      "direct": [
+        {
+          "event": "page_view",
+          "page": "/",
+          "keys": [
+            "event",
+            "page",
+            "session",
+            "visitor"
+          ]
+        }
+      ],
+      "metricFailureNudge": {
+        "shownAt": 6053.700000047684,
+        "y": 200
+      },
+      "metricFailureChat": true,
+      "metricFailureRequests": [
+        {
+          "event": "page_view",
+          "page": "/",
+          "keys": [
+            "event",
+            "page",
+            "session",
+            "visitor"
+          ]
+        },
+        {
+          "event": "chat_opened",
+          "page": "/",
+          "keys": [
+            "event",
+            "page",
+            "session",
+            "visitor"
+          ]
+        }
+      ],
+      "networkFailureNudge": {
+        "shownAt": 6076.399999856949,
+        "y": 200
+      },
+      "networkFailureChat": true,
+      "networkFailureRequests": [
+        {
+          "event": "page_view",
+          "page": "/",
+          "keys": [
+            "event",
+            "page",
+            "session",
+            "visitor"
+          ]
+        },
+        {
+          "event": "chat_opened",
+          "page": "/",
+          "keys": [
+            "event",
+            "page",
+            "session",
+            "visitor"
+          ]
+        }
+      ],
+      "nudge": {
+        "shownAt": 6032.200000047684,
+        "y": 200
+      },
+      "nudgeClearance": true,
+      "storage": {
+        "local": {
+          "assistant-nudge": "{\"v\":1,\"at\":1796397308361,\"outcome\":\"dismissed\"}",
+          "living-background": "paused"
+        },
+        "session": [],
+        "cookies": "",
+        "paused": "true",
+        "background": "paused"
+      },
+      "pausedAnimations": 0,
+      "pausedAnimationsAfter10s": 0,
+      "functionalValuesSent": false,
+      "unpaused": "running",
+      "software": {
+        "path": "/software",
+        "homeControls": 0
+      },
+      "exceptions": []
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "origin": "http://127.0.0.1:4290",
+  "browser": "Chrome/158.0.8127.89",
+  "ok": true,
+  "sections": [
+    [
+      "who-we-work-with",
+      "1",
+      "none",
+      "block",
+      494,
+      "block"
+    ],
+    [
+      "service-paths",
+      "1",
+      "none",
+      "block",
+      1076,
+      "block"
+    ],
+    [
+      "how-we-work",
+      "1",
+      "none",
+      "block",
+      604,
+      "-"
+    ],
+    [
+      "example",
+      "1",
+      "none",
+      "block",
+      662,
+      "none"
+    ],
+    [
+      "about-saurik-it",
+      "1",
+      "none",
+      "block",
+      433,
+      "-"
+    ],
+    [
+      "start-enquiry",
+      "1",
+      "none",
+      "block",
+      378,
+      "-"
+    ]
+  ]
+}

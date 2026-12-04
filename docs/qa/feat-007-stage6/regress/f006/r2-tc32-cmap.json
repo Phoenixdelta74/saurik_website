@@ -1,0 +1,384 @@
+{
+  "font": "homepage-preview/InterVariable-latin.woff2",
+  "fontBytes": 64356,
+  "numTables": 19,
+  "cmapSubtables": [
+    {
+      "p": 0,
+      "e": 3,
+      "fmt": 4
+    },
+    {
+      "p": 3,
+      "e": 1,
+      "fmt": 4
+    }
+  ],
+  "fontCodePoints": 240,
+  "lowerFragmentBytes": 34709,
+  "lowerTextChars": 5036,
+  "distinctCodePoints": 60,
+  "missing": [],
+  "table": [
+    {
+      "cp": "U+0026",
+      "ch": "&",
+      "count": 4,
+      "inFont": true
+    },
+    {
+      "cp": "U+0027",
+      "ch": "'",
+      "count": 1,
+      "inFont": true
+    },
+    {
+      "cp": "U+0028",
+      "ch": "(",
+      "count": 1,
+      "inFont": true
+    },
+    {
+      "cp": "U+0029",
+      "ch": ")",
+      "count": 1,
+      "inFont": true
+    },
+    {
+      "cp": "U+002C",
+      "ch": ",",
+      "count": 47,
+      "inFont": true
+    },
+    {
+      "cp": "U+002D",
+      "ch": "-",
+      "count": 11,
+      "inFont": true
+    },
+    {
+      "cp": "U+002E",
+      "ch": ".",
+      "count": 43,
+      "inFont": true
+    },
+    {
+      "cp": "U+0030",
+      "ch": "0",
+      "count": 4,
+      "inFont": true
+    },
+    {
+      "cp": "U+0031",
+      "ch": "1",
+      "count": 1,
+      "inFont": true
+    },
+    {
+      "cp": "U+0032",
+      "ch": "2",
+      "count": 1,
+      "inFont": true
+    },
+    {
+      "cp": "U+0033",
+      "ch": "3",
+      "count": 1,
+      "inFont": true
+    },
+    {
+      "cp": "U+0034",
+      "ch": "4",
+      "count": 1,
+      "inFont": true
+    },
+    {
+      "cp": "U+003A",
+      "ch": ":",
+      "count": 2,
+      "inFont": true
+    },
+    {
+      "cp": "U+0041",
+      "ch": "A",
+      "count": 23,
+      "inFont": true
+    },
+    {
+      "cp": "U+0042",
+      "ch": "B",
+      "count": 3,
+      "inFont": true
+    },
+    {
+      "cp": "U+0043",
+      "ch": "C",
+      "count": 24,
+      "inFont": true
+    },
+    {
+      "cp": "U+0044",
+      "ch": "D",
+      "count": 11,
+      "inFont": true
+    },
+    {
+      "cp": "U+0045",
+      "ch": "E",
+      "count": 2,
+      "inFont": true
+    },
+    {
+      "cp": "U+0046",
+      "ch": "F",
+      "count": 5,
+      "inFont": true
+    },
+    {
+      "cp": "U+0047",
+      "ch": "G",
+      "count": 2,
+      "inFont": true
+    },
+    {
+      "cp": "U+0048",
+      "ch": "H",
+      "count": 2,
+      "inFont": true
+    },
+    {
+      "cp": "U+0049",
+      "ch": "I",
+      "count": 29,
+      "inFont": true
+    },
+    {
+      "cp": "U+004B",
+      "ch": "K",
+      "count": 4,
+      "inFont": true
+    },
+    {
+      "cp": "U+004C",
+      "ch": "L",
+      "count": 2,
+      "inFont": true
+    },
+    {
+      "cp": "U+004D",
+      "ch": "M",
+      "count": 6,
+      "inFont": true
+    },
+    {
+      "cp": "U+004F",
+      "ch": "O",
+      "count": 4,
+      "inFont": true
+    },
+    {
+      "cp": "U+0050",
+      "ch": "P",
+      "count": 4,
+      "inFont": true
+    },
+    {
+      "cp": "U+0052",
+      "ch": "R",
+      "count": 9,
+      "inFont": true
+    },
+    {
+      "cp": "U+0053",
+      "ch": "S",
+      "count": 14,
+      "inFont": true
+    },
+    {
+      "cp": "U+0054",
+      "ch": "T",
+      "count": 29,
+      "inFont": true
+    },
+    {
+      "cp": "U+0055",
+      "ch": "U",
+      "count": 4,
+      "inFont": true
+    },
+    {
+      "cp": "U+0056",
+      "ch": "V",
+      "count": 8,
+      "inFont": true
+    },
+    {
+      "cp": "U+0057",
+      "ch": "W",
+      "count": 11,
+      "inFont": true
+    },
+    {
+      "cp": "U+0059",
+      "ch": "Y",
+      "count": 1,
+      "inFont": true
+    },
+    {
+      "cp": "U+0061",
+      "ch": "a",
+      "count": 291,
+      "inFont": true
+    },
+    {
+      "cp": "U+0062",
+      "ch": "b",
+      "count": 35,
+      "inFont": true
+    },
+    {
+      "cp": "U+0063",
+      "ch": "c",
+      "count": 123,
+      "inFont": true
+    },
+    {
+      "cp": "U+0064",
+      "ch": "d",
+      "count": 142,
+      "inFont": true
+    },
+    {
+      "cp": "U+0065",
+      "ch": "e",
+      "count": 465,
+      "inFont": true
+    },
+    {
+      "cp": "U+0066",
+      "ch": "f",
+      "count": 67,
+      "inFont": true
+    },
+    {
+      "cp": "U+0067",
+      "ch": "g",
+      "count": 46,
+      "inFont": true
+    },
+    {
+      "cp": "U+0068",
+      "ch": "h",
+      "count": 80,
+      "inFont": true
+    },
+    {
+      "cp": "U+0069",
+      "ch": "i",
+      "count": 268,
+      "inFont": true
+    },
+    {
+      "cp": "U+006A",
+      "ch": "j",
+      "count": 2,
+      "inFont": true
+    },
+    {
+      "cp": "U+006B",
+      "ch": "k",
+      "count": 18,
+      "inFont": true
+    },
+    {
+      "cp": "U+006C",
+      "ch": "l",
+      "count": 123,
+      "inFont": true
+    },
+    {
+      "cp": "U+006D",
+      "ch": "m",
+      "count": 97,
+      "inFont": true
+    },
+    {
+      "cp": "U+006E",
+      "ch": "n",
+      "count": 276,
+      "inFont": true
+    },
+    {
+      "cp": "U+006F",
+      "ch": "o",
+      "count": 279,
+      "inFont": true
+    },
+    {
+      "cp": "U+0070",
+      "ch": "p",
+      "count": 104,
+      "inFont": true
+    },
+    {
+      "cp": "U+0071",
+      "ch": "q",
+      "count": 24,
+      "inFont": true
+    },
+    {
+      "cp": "U+0072",
+      "ch": "r",
+      "count": 295,
+      "inFont": true
+    },
+    {
+      "cp": "U+0073",
+      "ch": "s",
+      "count": 266,
+      "inFont": true
+    },
+    {
+      "cp": "U+0074",
+      "ch": "t",
+      "count": 290,
+      "inFont": true
+    },
+    {
+      "cp": "U+0075",
+      "ch": "u",
+      "count": 134,
+      "inFont": true
+    },
+    {
+      "cp": "U+0076",
+      "ch": "v",
+      "count": 48,
+      "inFont": true
+    },
+    {
+      "cp": "U+0077",
+      "ch": "w",
+      "count": 85,
+      "inFont": true
+    },
+    {
+      "cp": "U+0078",
+      "ch": "x",
+      "count": 7,
+      "inFont": true
+    },
+    {
+      "cp": "U+0079",
+      "ch": "y",
+      "count": 48,
+      "inFont": true
+    },
+    {
+      "cp": "U+2014",
+      "ch": "—",
+      "count": 1,
+      "inFont": true
+    }
+  ]
+}

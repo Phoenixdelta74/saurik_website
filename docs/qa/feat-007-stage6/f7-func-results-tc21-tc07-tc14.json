@@ -1,0 +1,2174 @@
+{
+  "browser": "Chrome/158.0.8127.89",
+  "origin": "http://127.0.0.1:4290",
+  "pre": "http://127.0.0.1:4291",
+  "at": "2026-12-04T14:20:19.261Z",
+  "tc07": {
+    "390": {
+      "a": [],
+      "b": {
+        "cb": {
+          "disabled": false,
+          "checked": false
+        },
+        "consent": null,
+        "viaLink": [],
+        "direct": []
+      },
+      "c1 GPC": {
+        "flag": {
+          "gpc": true,
+          "dnt": null,
+          "consent": "yes",
+          "enabled": false
+        },
+        "seen": []
+      },
+      "c2 DNT": {
+        "flag": {
+          "dnt": "1",
+          "consent": "yes",
+          "enabled": false
+        },
+        "seen": []
+      },
+      "d-500": {
+        "requests": 3,
+        "nudge": false,
+        "chat": false,
+        "exceptions": []
+      },
+      "d-fail": {
+        "requests": 3,
+        "nudge": false,
+        "chat": false,
+        "exceptions": []
+      }
+    },
+    "1440": {
+      "a": [],
+      "b": {
+        "cb": {
+          "disabled": false,
+          "checked": false
+        },
+        "consent": null,
+        "viaLink": [],
+        "direct": []
+      },
+      "c1 GPC": {
+        "flag": {
+          "gpc": true,
+          "dnt": null,
+          "consent": "yes",
+          "enabled": false
+        },
+        "seen": []
+      },
+      "c2 DNT": {
+        "flag": {
+          "dnt": "1",
+          "consent": "yes",
+          "enabled": false
+        },
+        "seen": []
+      },
+      "d-500": {
+        "requests": 1,
+        "nudge": false,
+        "chat": false,
+        "exceptions": []
+      },
+      "d-fail": {
+        "requests": 1,
+        "nudge": false,
+        "chat": false,
+        "exceptions": []
+      }
+    }
+  },
+  "tc14": {
+    "390/software": {
+      "pre": {
+        "livingBg": false,
+        "nudge": false,
+        "pvFab": 0,
+        "pvFooter": false,
+        "fixed": [
+          {
+            "tag": "ASIDE",
+            "label": "WhatsApp quick contact",
+            "w": 52,
+            "h": 52,
+            "text": ""
+          },
+          {
+            "tag": "ASIDE",
+            "label": "SAURIK IT Voice and Chat Advisor",
+            "w": 56,
+            "h": 56,
+            "text": ""
+          }
+        ],
+        "anims": [
+          "animate-ping absolute -inset-1:ping",
+          "animate-pulse absolute -inset-:pulse",
+          "[object SVGAnimatedString]:spin"
+        ],
+        "footerPad": "48px",
+        "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+        "footerChildPad": "0px"
+      },
+      "post": {
+        "livingBg": false,
+        "nudge": false,
+        "pvFab": 0,
+        "pvFooter": false,
+        "fixed": [
+          {
+            "tag": "ASIDE",
+            "label": "WhatsApp quick contact",
+            "w": 52,
+            "h": 52,
+            "text": ""
+          },
+          {
+            "tag": "ASIDE",
+            "label": "SAURIK IT Voice and Chat Advisor",
+            "w": 56,
+            "h": 56,
+            "text": ""
+          }
+        ],
+        "anims": [
+          "animate-ping absolute -inset-1:ping",
+          "animate-pulse absolute -inset-:pulse",
+          "[object SVGAnimatedString]:spin"
+        ],
+        "footerPad": "48px",
+        "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+        "footerChildPad": "0px"
+      }
+    },
+    "390/hardware": {
+      "pre": {
+        "livingBg": false,
+        "nudge": false,
+        "pvFab": 0,
+        "pvFooter": false,
+        "fixed": [
+          {
+            "tag": "ASIDE",
+            "label": "WhatsApp quick contact",
+            "w": 52,
+            "h": 52,
+            "text": ""
+          },
+          {
+            "tag": "ASIDE",
+            "label": "SAURIK IT Voice and Chat Advisor",
+            "w": 56,
+            "h": 56,
+            "text": ""
+          }
+        ],
+        "anims": [
+          "animate-ping absolute -inset-1:ping",
+          "animate-pulse absolute -inset-:pulse",
+          "[object SVGAnimatedString]:spin"
+        ],
+        "footerPad": "48px",
+        "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+        "footerChildPad": "0px"
+      },
+      "post": {
+        "livingBg": false,
+        "nudge": false,
+        "pvFab": 0,
+        "pvFooter": false,
+        "fixed": [
+          {
+            "tag": "ASIDE",
+            "label": "WhatsApp quick contact",
+            "w": 52,
+            "h": 52,
+            "text": ""
+          },
+          {
+            "tag": "ASIDE",
+            "label": "SAURIK IT Voice and Chat Advisor",
+            "w": 56,
+            "h": 56,
+            "text": ""
+          }
+        ],
+        "anims": [
+          "animate-ping absolute -inset-1:ping",
+          "animate-pulse absolute -inset-:pulse",
+          "[object SVGAnimatedString]:spin"
+        ],
+        "footerPad": "48px",
+        "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+        "footerChildPad": "0px"
+      }
+    },
+    "390/contact": {
+      "pre": {
+        "livingBg": false,
+        "nudge": false,
+        "pvFab": 0,
+        "pvFooter": false,
+        "fixed": [
+          {
+            "tag": "ASIDE",
+            "label": "WhatsApp quick contact",
+            "w": 52,
+            "h": 52,
+            "text": ""
+          },
+          {
+            "tag": "ASIDE",
+            "label": "SAURIK IT Voice and Chat Advisor",
+            "w": 56,
+            "h": 56,
+            "text": ""
+          }
+        ],
+        "anims": [
+          "animate-ping absolute -inset-1:ping",
+          "animate-pulse absolute -inset-:pulse",
+          "[object SVGAnimatedString]:spin"
+        ],
+        "footerPad": "48px",
+        "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+        "footerChildPad": "0px"
+      },
+      "post": {
+        "livingBg": false,
+        "nudge": false,
+        "pvFab": 0,
+        "pvFooter": false,
+        "fixed": [
+          {
+            "tag": "ASIDE",
+            "label": "WhatsApp quick contact",
+            "w": 52,
+            "h": 52,
+            "text": ""
+          },
+          {
+            "tag": "ASIDE",
+            "label": "SAURIK IT Voice and Chat Advisor",
+            "w": 56,
+            "h": 56,
+            "text": ""
+          }
+        ],
+        "anims": [
+          "animate-ping absolute -inset-1:ping",
+          "animate-pulse absolute -inset-:pulse",
+          "[object SVGAnimatedString]:spin"
+        ],
+        "footerPad": "48px",
+        "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+        "footerChildPad": "0px"
+      }
+    },
+    "390/privacy": {
+      "pre": {
+        "livingBg": false,
+        "nudge": false,
+        "pvFab": 0,
+        "pvFooter": false,
+        "fixed": [
+          {
+            "tag": "ASIDE",
+            "label": "WhatsApp quick contact",
+            "w": 52,
+            "h": 52,
+            "text": ""
+          },
+          {
+            "tag": "ASIDE",
+            "label": "SAURIK IT Voice and Chat Advisor",
+            "w": 56,
+            "h": 56,
+            "text": ""
+          }
+        ],
+        "anims": [
+          "animate-ping absolute -inset-1:ping",
+          "animate-pulse absolute -inset-:pulse",
+          "[object SVGAnimatedString]:spin"
+        ],
+        "footerPad": "48px",
+        "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+        "footerChildPad": "0px"
+      },
+      "post": {
+        "livingBg": false,
+        "nudge": false,
+        "pvFab": 0,
+        "pvFooter": false,
+        "fixed": [
+          {
+            "tag": "ASIDE",
+            "label": "WhatsApp quick contact",
+            "w": 52,
+            "h": 52,
+            "text": ""
+          },
+          {
+            "tag": "ASIDE",
+            "label": "SAURIK IT Voice and Chat Advisor",
+            "w": 56,
+            "h": 56,
+            "text": ""
+          }
+        ],
+        "anims": [
+          "animate-ping absolute -inset-1:ping",
+          "animate-pulse absolute -inset-:pulse",
+          "[object SVGAnimatedString]:spin"
+        ],
+        "footerPad": "48px",
+        "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+        "footerChildPad": "0px"
+      }
+    },
+    "390/no-such-page": {
+      "pre": {
+        "livingBg": false,
+        "nudge": false,
+        "pvFab": 0,
+        "pvFooter": false,
+        "fixed": [
+          {
+            "tag": "ASIDE",
+            "label": "WhatsApp quick contact",
+            "w": 52,
+            "h": 52,
+            "text": ""
+          },
+          {
+            "tag": "ASIDE",
+            "label": "SAURIK IT Voice and Chat Advisor",
+            "w": 56,
+            "h": 56,
+            "text": ""
+          }
+        ],
+        "anims": [
+          "animate-ping absolute -inset-1:ping",
+          "animate-pulse absolute -inset-:pulse",
+          "[object SVGAnimatedString]:spin"
+        ],
+        "footerPad": "48px",
+        "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+        "footerChildPad": "0px"
+      },
+      "post": {
+        "livingBg": false,
+        "nudge": false,
+        "pvFab": 0,
+        "pvFooter": false,
+        "fixed": [
+          {
+            "tag": "ASIDE",
+            "label": "WhatsApp quick contact",
+            "w": 52,
+            "h": 52,
+            "text": ""
+          },
+          {
+            "tag": "ASIDE",
+            "label": "SAURIK IT Voice and Chat Advisor",
+            "w": 56,
+            "h": 56,
+            "text": ""
+          }
+        ],
+        "anims": [
+          "animate-ping absolute -inset-1:ping",
+          "animate-pulse absolute -inset-:pulse",
+          "[object SVGAnimatedString]:spin"
+        ],
+        "footerPad": "48px",
+        "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+        "footerChildPad": "0px"
+      }
+    },
+    "1440/software": {
+      "pre": {
+        "livingBg": false,
+        "nudge": false,
+        "pvFab": 0,
+        "pvFooter": false,
+        "fixed": [
+          {
+            "tag": "ASIDE",
+            "label": "WhatsApp quick contact",
+            "w": 209,
+            "h": 52,
+            "text": "WhatsApp Enquiry"
+          },
+          {
+            "tag": "ASIDE",
+            "label": "SAURIK IT Voice and Chat Advisor",
+            "w": 56,
+            "h": 56,
+            "text": "AI Voice & Chat • Talk or Ask"
+          }
+        ],
+        "anims": [
+          "w-2 h-2 rounded-full bg-emeral:ping",
+          "[object SVGAnimatedString]:bounce",
+          "animate-ping absolute -inset-1:ping",
+          "animate-pulse absolute -inset-:pulse",
+          "[object SVGAnimatedString]:spin"
+        ],
+        "footerPad": "48px",
+        "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+        "footerChildPad": "0px"
+      },
+      "post": {
+        "livingBg": false,
+        "nudge": false,
+        "pvFab": 0,
+        "pvFooter": false,
+        "fixed": [
+          {
+            "tag": "ASIDE",
+            "label": "WhatsApp quick contact",
+            "w": 209,
+            "h": 52,
+            "text": "WhatsApp Enquiry"
+          },
+          {
+            "tag": "ASIDE",
+            "label": "SAURIK IT Voice and Chat Advisor",
+            "w": 56,
+            "h": 56,
+            "text": "AI Voice & Chat • Talk or Ask"
+          }
+        ],
+        "anims": [
+          "w-2 h-2 rounded-full bg-emeral:ping",
+          "[object SVGAnimatedString]:bounce",
+          "animate-ping absolute -inset-1:ping",
+          "animate-pulse absolute -inset-:pulse",
+          "[object SVGAnimatedString]:spin"
+        ],
+        "footerPad": "48px",
+        "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+        "footerChildPad": "0px"
+      }
+    },
+    "1440/hardware": {
+      "pre": {
+        "livingBg": false,
+        "nudge": false,
+        "pvFab": 0,
+        "pvFooter": false,
+        "fixed": [
+          {
+            "tag": "ASIDE",
+            "label": "WhatsApp quick contact",
+            "w": 209,
+            "h": 52,
+            "text": "WhatsApp Enquiry"
+          },
+          {
+            "tag": "ASIDE",
+            "label": "SAURIK IT Voice and Chat Advisor",
+            "w": 56,
+            "h": 56,
+            "text": "AI Voice & Chat • Talk or Ask"
+          }
+        ],
+        "anims": [
+          "w-2 h-2 rounded-full bg-emeral:ping",
+          "[object SVGAnimatedString]:bounce",
+          "animate-ping absolute -inset-1:ping",
+          "animate-pulse absolute -inset-:pulse",
+          "[object SVGAnimatedString]:spin"
+        ],
+        "footerPad": "48px",
+        "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+        "footerChildPad": "0px"
+      },
+      "post": {
+        "livingBg": false,
+        "nudge": false,
+        "pvFab": 0,
+        "pvFooter": false,
+        "fixed": [
+          {
+            "tag": "ASIDE",
+            "label": "WhatsApp quick contact",
+            "w": 209,
+            "h": 52,
+            "text": "WhatsApp Enquiry"
+          },
+          {
+            "tag": "ASIDE",
+            "label": "SAURIK IT Voice and Chat Advisor",
+            "w": 56,
+            "h": 56,
+            "text": "AI Voice & Chat • Talk or Ask"
+          }
+        ],
+        "anims": [
+          "w-2 h-2 rounded-full bg-emeral:ping",
+          "[object SVGAnimatedString]:bounce",
+          "animate-ping absolute -inset-1:ping",
+          "animate-pulse absolute -inset-:pulse",
+          "[object SVGAnimatedString]:spin"
+        ],
+        "footerPad": "48px",
+        "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+        "footerChildPad": "0px"
+      }
+    },
+    "1440/contact": {
+      "pre": {
+        "livingBg": false,
+        "nudge": false,
+        "pvFab": 0,
+        "pvFooter": false,
+        "fixed": [
+          {
+            "tag": "ASIDE",
+            "label": "WhatsApp quick contact",
+            "w": 209,
+            "h": 52,
+            "text": "WhatsApp Enquiry"
+          },
+          {
+            "tag": "ASIDE",
+            "label": "SAURIK IT Voice and Chat Advisor",
+            "w": 56,
+            "h": 56,
+            "text": "AI Voice & Chat • Talk or Ask"
+          }
+        ],
+        "anims": [
+          "w-2 h-2 rounded-full bg-emeral:ping",
+          "[object SVGAnimatedString]:bounce",
+          "animate-ping absolute -inset-1:ping",
+          "animate-pulse absolute -inset-:pulse",
+          "[object SVGAnimatedString]:spin"
+        ],
+        "footerPad": "48px",
+        "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+        "footerChildPad": "0px"
+      },
+      "post": {
+        "livingBg": false,
+        "nudge": false,
+        "pvFab": 0,
+        "pvFooter": false,
+        "fixed": [
+          {
+            "tag": "ASIDE",
+            "label": "WhatsApp quick contact",
+            "w": 209,
+            "h": 52,
+            "text": "WhatsApp Enquiry"
+          },
+          {
+            "tag": "ASIDE",
+            "label": "SAURIK IT Voice and Chat Advisor",
+            "w": 56,
+            "h": 56,
+            "text": "AI Voice & Chat • Talk or Ask"
+          }
+        ],
+        "anims": [
+          "w-2 h-2 rounded-full bg-emeral:ping",
+          "[object SVGAnimatedString]:bounce",
+          "animate-ping absolute -inset-1:ping",
+          "animate-pulse absolute -inset-:pulse",
+          "[object SVGAnimatedString]:spin"
+        ],
+        "footerPad": "48px",
+        "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+        "footerChildPad": "0px"
+      }
+    },
+    "1440/privacy": {
+      "pre": {
+        "livingBg": false,
+        "nudge": false,
+        "pvFab": 0,
+        "pvFooter": false,
+        "fixed": [
+          {
+            "tag": "ASIDE",
+            "label": "WhatsApp quick contact",
+            "w": 209,
+            "h": 52,
+            "text": "WhatsApp Enquiry"
+          },
+          {
+            "tag": "ASIDE",
+            "label": "SAURIK IT Voice and Chat Advisor",
+            "w": 56,
+            "h": 56,
+            "text": "AI Voice & Chat • Talk or Ask"
+          }
+        ],
+        "anims": [
+          "w-2 h-2 rounded-full bg-emeral:ping",
+          "[object SVGAnimatedString]:bounce",
+          "animate-ping absolute -inset-1:ping",
+          "animate-pulse absolute -inset-:pulse",
+          "[object SVGAnimatedString]:spin"
+        ],
+        "footerPad": "48px",
+        "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+        "footerChildPad": "0px"
+      },
+      "post": {
+        "livingBg": false,
+        "nudge": false,
+        "pvFab": 0,
+        "pvFooter": false,
+        "fixed": [
+          {
+            "tag": "ASIDE",
+            "label": "WhatsApp quick contact",
+            "w": 209,
+            "h": 52,
+            "text": "WhatsApp Enquiry"
+          },
+          {
+            "tag": "ASIDE",
+            "label": "SAURIK IT Voice and Chat Advisor",
+            "w": 56,
+            "h": 56,
+            "text": "AI Voice & Chat • Talk or Ask"
+          }
+        ],
+        "anims": [
+          "w-2 h-2 rounded-full bg-emeral:ping",
+          "[object SVGAnimatedString]:bounce",
+          "animate-ping absolute -inset-1:ping",
+          "animate-pulse absolute -inset-:pulse",
+          "[object SVGAnimatedString]:spin"
+        ],
+        "footerPad": "48px",
+        "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+        "footerChildPad": "0px"
+      }
+    },
+    "1440/no-such-page": {
+      "pre": {
+        "livingBg": false,
+        "nudge": false,
+        "pvFab": 0,
+        "pvFooter": false,
+        "fixed": [
+          {
+            "tag": "ASIDE",
+            "label": "WhatsApp quick contact",
+            "w": 209,
+            "h": 52,
+            "text": "WhatsApp Enquiry"
+          },
+          {
+            "tag": "ASIDE",
+            "label": "SAURIK IT Voice and Chat Advisor",
+            "w": 56,
+            "h": 56,
+            "text": "AI Voice & Chat • Talk or Ask"
+          }
+        ],
+        "anims": [
+          "w-2 h-2 rounded-full bg-emeral:ping",
+          "[object SVGAnimatedString]:bounce",
+          "animate-ping absolute -inset-1:ping",
+          "animate-pulse absolute -inset-:pulse",
+          "[object SVGAnimatedString]:spin"
+        ],
+        "footerPad": "48px",
+        "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+        "footerChildPad": "0px"
+      },
+      "post": {
+        "livingBg": false,
+        "nudge": false,
+        "pvFab": 0,
+        "pvFooter": false,
+        "fixed": [
+          {
+            "tag": "ASIDE",
+            "label": "WhatsApp quick contact",
+            "w": 209,
+            "h": 52,
+            "text": "WhatsApp Enquiry"
+          },
+          {
+            "tag": "ASIDE",
+            "label": "SAURIK IT Voice and Chat Advisor",
+            "w": 56,
+            "h": 56,
+            "text": "AI Voice & Chat • Talk or Ask"
+          }
+        ],
+        "anims": [
+          "w-2 h-2 rounded-full bg-emeral:ping",
+          "[object SVGAnimatedString]:bounce",
+          "animate-ping absolute -inset-1:ping",
+          "animate-pulse absolute -inset-:pulse",
+          "[object SVGAnimatedString]:spin"
+        ],
+        "footerPad": "48px",
+        "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+        "footerChildPad": "0px"
+      }
+    },
+    "390-home": {
+      "home": {
+        "livingBg": true,
+        "nudge": true,
+        "pvFab": 2,
+        "pvFooter": true,
+        "fixed": [
+          {
+            "tag": "ASIDE",
+            "label": "WhatsApp quick contact",
+            "w": 52,
+            "h": 52,
+            "text": ""
+          },
+          {
+            "tag": "ASIDE",
+            "label": "SAURIK IT Voice and Chat Advisor",
+            "w": 52,
+            "h": 52,
+            "text": ""
+          }
+        ],
+        "anims": [
+          "living-bg__field living-bg__fi:living-drift-a",
+          "living-bg__field living-bg__fi:living-drift-b",
+          "living-bg__field living-bg__fi:living-drift-c"
+        ],
+        "footerPad": "84px",
+        "footerClass": "bg-surface border-t border-border-subtle pt-16 mt-20 text-ink-secondary pv-fab-footer",
+        "footerChildPad": "0px"
+      },
+      "sw": {
+        "livingBg": false,
+        "nudge": false,
+        "pvFab": 0,
+        "pvFooter": false,
+        "fixed": [
+          {
+            "tag": "ASIDE",
+            "label": "WhatsApp quick contact",
+            "w": 52,
+            "h": 52,
+            "text": ""
+          },
+          {
+            "tag": "ASIDE",
+            "label": "SAURIK IT Voice and Chat Advisor",
+            "w": 56,
+            "h": 56,
+            "text": ""
+          }
+        ],
+        "anims": [
+          "animate-ping absolute -inset-1:ping",
+          "animate-pulse absolute -inset-:pulse",
+          "[object SVGAnimatedString]:spin"
+        ],
+        "footerPad": "48px",
+        "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+        "footerChildPad": "0px"
+      },
+      "back": {
+        "livingBg": true,
+        "nudge": true,
+        "pvFab": 2,
+        "pvFooter": true,
+        "fixed": [
+          {
+            "tag": "ASIDE",
+            "label": "WhatsApp quick contact",
+            "w": 52,
+            "h": 52,
+            "text": ""
+          },
+          {
+            "tag": "ASIDE",
+            "label": "SAURIK IT Voice and Chat Advisor",
+            "w": 52,
+            "h": 52,
+            "text": ""
+          }
+        ],
+        "anims": [
+          "living-bg__field living-bg__fi:living-drift-a",
+          "living-bg__field living-bg__fi:living-drift-b",
+          "living-bg__field living-bg__fi:living-drift-c"
+        ],
+        "footerPad": "84px",
+        "footerClass": "bg-surface border-t border-border-subtle pt-16 mt-20 text-ink-secondary pv-fab-footer",
+        "footerChildPad": "0px"
+      }
+    },
+    "1440-home": {
+      "home": {
+        "livingBg": true,
+        "nudge": true,
+        "pvFab": 2,
+        "pvFooter": true,
+        "fixed": [
+          {
+            "tag": "ASIDE",
+            "label": "WhatsApp quick contact",
+            "w": 52,
+            "h": 52,
+            "text": ""
+          },
+          {
+            "tag": "ASIDE",
+            "label": "SAURIK IT Voice and Chat Advisor",
+            "w": 52,
+            "h": 52,
+            "text": ""
+          }
+        ],
+        "anims": [
+          "living-bg__field living-bg__fi:living-drift-a",
+          "living-bg__field living-bg__fi:living-drift-b",
+          "living-bg__field living-bg__fi:living-drift-c"
+        ],
+        "footerPad": "92px",
+        "footerClass": "bg-surface border-t border-border-subtle pt-16 mt-20 text-ink-secondary pv-fab-footer",
+        "footerChildPad": "0px"
+      },
+      "sw": {
+        "livingBg": false,
+        "nudge": false,
+        "pvFab": 0,
+        "pvFooter": false,
+        "fixed": [
+          {
+            "tag": "ASIDE",
+            "label": "WhatsApp quick contact",
+            "w": 209,
+            "h": 52,
+            "text": "WhatsApp Enquiry"
+          },
+          {
+            "tag": "ASIDE",
+            "label": "SAURIK IT Voice and Chat Advisor",
+            "w": 56,
+            "h": 56,
+            "text": "AI Voice & Chat • Talk or Ask"
+          }
+        ],
+        "anims": [
+          "w-2 h-2 rounded-full bg-emeral:ping",
+          "[object SVGAnimatedString]:bounce",
+          "animate-ping absolute -inset-1:ping",
+          "animate-pulse absolute -inset-:pulse",
+          "[object SVGAnimatedString]:spin"
+        ],
+        "footerPad": "48px",
+        "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+        "footerChildPad": "0px"
+      },
+      "back": {
+        "livingBg": true,
+        "nudge": true,
+        "pvFab": 2,
+        "pvFooter": true,
+        "fixed": [
+          {
+            "tag": "ASIDE",
+            "label": "WhatsApp quick contact",
+            "w": 52,
+            "h": 52,
+            "text": ""
+          },
+          {
+            "tag": "ASIDE",
+            "label": "SAURIK IT Voice and Chat Advisor",
+            "w": 52,
+            "h": 52,
+            "text": ""
+          }
+        ],
+        "anims": [
+          "living-bg__field living-bg__fi:living-drift-a",
+          "living-bg__field living-bg__fi:living-drift-b",
+          "living-bg__field living-bg__fi:living-drift-c"
+        ],
+        "footerPad": "92px",
+        "footerClass": "bg-surface border-t border-border-subtle pt-16 mt-20 text-ink-secondary pv-fab-footer",
+        "footerChildPad": "0px"
+      }
+    }
+  },
+  "tc21": {
+    "390": {
+      "tScroll": 2009,
+      "shownAt": null,
+      "hiddenAt": null,
+      "visibleFor": null,
+      "bg": {
+        "state": "running",
+        "n": 3,
+        "play": [
+          "running"
+        ],
+        "t": [
+          31843,
+          31843,
+          31843
+        ],
+        "pressed": "false"
+      },
+      "paused": {
+        "stored": null,
+        "p1": {
+          "state": "running",
+          "n": 3,
+          "play": [
+            "running"
+          ],
+          "t": [
+            1516,
+            1516,
+            1516
+          ],
+          "pressed": "false"
+        },
+        "p2": {
+          "state": "running",
+          "n": 3,
+          "play": [
+            "running"
+          ],
+          "t": [
+            11527,
+            11527,
+            11527
+          ],
+          "pressed": "false"
+        }
+      },
+      "resumed": {
+        "stored": null,
+        "p3": {
+          "state": "running",
+          "n": 3,
+          "play": [
+            "running"
+          ],
+          "t": [
+            2994,
+            2994,
+            2994
+          ],
+          "pressed": "false"
+        }
+      }
+    },
+    "1440": {
+      "tScroll": 2052,
+      "shownAt": 6046,
+      "hiddenAt": 26087,
+      "visibleFor": 20041,
+      "bg": {
+        "state": "running",
+        "n": 3,
+        "play": [
+          "running"
+        ],
+        "t": [
+          31743,
+          31743,
+          31743
+        ],
+        "pressed": "false"
+      },
+      "paused": {
+        "stored": null,
+        "p1": {
+          "state": "running",
+          "n": 3,
+          "play": [
+            "running"
+          ],
+          "t": [
+            1554,
+            1554,
+            1554
+          ],
+          "pressed": "false"
+        },
+        "p2": {
+          "state": "running",
+          "n": 3,
+          "play": [
+            "running"
+          ],
+          "t": [
+            11557,
+            11557,
+            11557
+          ],
+          "pressed": "false"
+        }
+      },
+      "resumed": {
+        "stored": null,
+        "p3": {
+          "state": "running",
+          "n": 3,
+          "play": [
+            "running"
+          ],
+          "t": [
+            2977,
+            2977,
+            2977
+          ],
+          "pressed": "false"
+        }
+      }
+    }
+  },
+  "results": {
+    "TC-07": [
+      {
+        "ok": true,
+        "what": "1440 (a) no opt-in: no /api/metrics request",
+        "detail": []
+      },
+      {
+        "ok": false,
+        "what": "1440 (b) opted in via /privacy UI; link to /: one page_view for \"/\"",
+        "detail": {
+          "consent": null,
+          "cb": {
+            "disabled": false,
+            "checked": false
+          },
+          "viaLink": []
+        }
+      },
+      {
+        "ok": false,
+        "what": "1440 (b) direct load of /: one page_view for \"/\"",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "1440 (b) every payload uses only event/visitor/session/page(/target/placement) and allow-listed events (visitor/session are the pre-existing random UUIDs)",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "1440 (c1 GPC) consent stored but GPC set: no /api/metrics request",
+        "detail": {
+          "flag": {
+            "gpc": true,
+            "dnt": null,
+            "consent": "yes",
+            "enabled": false
+          },
+          "seen": []
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 (c2 DNT) consent stored but DNT set: no /api/metrics request",
+        "detail": {
+          "flag": {
+            "dnt": "1",
+            "consent": "yes",
+            "enabled": false
+          },
+          "seen": []
+        }
+      },
+      {
+        "ok": false,
+        "what": "1440 (d) /api/metrics HTTP 500: nudge and chat still work, no uncaught error",
+        "detail": {
+          "requests": 1,
+          "nudge": false,
+          "chat": false,
+          "exceptions": []
+        }
+      },
+      {
+        "ok": false,
+        "what": "1440 (d) /api/metrics network failure: nudge and chat still work, no uncaught error",
+        "detail": {
+          "requests": 1,
+          "nudge": false,
+          "chat": false,
+          "exceptions": []
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 (a) no opt-in: no /api/metrics request",
+        "detail": []
+      },
+      {
+        "ok": false,
+        "what": "390 (b) opted in via /privacy UI; link to /: one page_view for \"/\"",
+        "detail": {
+          "consent": null,
+          "cb": {
+            "disabled": false,
+            "checked": false
+          },
+          "viaLink": []
+        }
+      },
+      {
+        "ok": false,
+        "what": "390 (b) direct load of /: one page_view for \"/\"",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "390 (b) every payload uses only event/visitor/session/page(/target/placement) and allow-listed events (visitor/session are the pre-existing random UUIDs)",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "390 (c1 GPC) consent stored but GPC set: no /api/metrics request",
+        "detail": {
+          "flag": {
+            "gpc": true,
+            "dnt": null,
+            "consent": "yes",
+            "enabled": false
+          },
+          "seen": []
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 (c2 DNT) consent stored but DNT set: no /api/metrics request",
+        "detail": {
+          "flag": {
+            "dnt": "1",
+            "consent": "yes",
+            "enabled": false
+          },
+          "seen": []
+        }
+      },
+      {
+        "ok": false,
+        "what": "390 (d) /api/metrics HTTP 500: nudge and chat still work, no uncaught error",
+        "detail": {
+          "requests": 3,
+          "nudge": false,
+          "chat": false,
+          "exceptions": []
+        }
+      },
+      {
+        "ok": false,
+        "what": "390 (d) /api/metrics network failure: nudge and chat still work, no uncaught error",
+        "detail": {
+          "requests": 3,
+          "nudge": false,
+          "chat": false,
+          "exceptions": []
+        }
+      }
+    ],
+    "TC-14": [
+      {
+        "ok": true,
+        "what": "390 /software: post shell equals pre (no background, nudge or compact controls; same fixed controls, animations, footer padding)",
+        "detail": {
+          "livingBg": false,
+          "nudge": false,
+          "pvFab": 0,
+          "pvFooter": false,
+          "fixed": [
+            {
+              "tag": "ASIDE",
+              "label": "WhatsApp quick contact",
+              "w": 52,
+              "h": 52,
+              "text": ""
+            },
+            {
+              "tag": "ASIDE",
+              "label": "SAURIK IT Voice and Chat Advisor",
+              "w": 56,
+              "h": 56,
+              "text": ""
+            }
+          ],
+          "anims": [
+            "animate-ping absolute -inset-1:ping",
+            "animate-pulse absolute -inset-:pulse",
+            "[object SVGAnimatedString]:spin"
+          ],
+          "footerPad": "48px",
+          "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+          "footerChildPad": "0px"
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 /hardware: post shell equals pre (no background, nudge or compact controls; same fixed controls, animations, footer padding)",
+        "detail": {
+          "livingBg": false,
+          "nudge": false,
+          "pvFab": 0,
+          "pvFooter": false,
+          "fixed": [
+            {
+              "tag": "ASIDE",
+              "label": "WhatsApp quick contact",
+              "w": 52,
+              "h": 52,
+              "text": ""
+            },
+            {
+              "tag": "ASIDE",
+              "label": "SAURIK IT Voice and Chat Advisor",
+              "w": 56,
+              "h": 56,
+              "text": ""
+            }
+          ],
+          "anims": [
+            "animate-ping absolute -inset-1:ping",
+            "animate-pulse absolute -inset-:pulse",
+            "[object SVGAnimatedString]:spin"
+          ],
+          "footerPad": "48px",
+          "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+          "footerChildPad": "0px"
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 /contact: post shell equals pre (no background, nudge or compact controls; same fixed controls, animations, footer padding)",
+        "detail": {
+          "livingBg": false,
+          "nudge": false,
+          "pvFab": 0,
+          "pvFooter": false,
+          "fixed": [
+            {
+              "tag": "ASIDE",
+              "label": "WhatsApp quick contact",
+              "w": 52,
+              "h": 52,
+              "text": ""
+            },
+            {
+              "tag": "ASIDE",
+              "label": "SAURIK IT Voice and Chat Advisor",
+              "w": 56,
+              "h": 56,
+              "text": ""
+            }
+          ],
+          "anims": [
+            "animate-ping absolute -inset-1:ping",
+            "animate-pulse absolute -inset-:pulse",
+            "[object SVGAnimatedString]:spin"
+          ],
+          "footerPad": "48px",
+          "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+          "footerChildPad": "0px"
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 /privacy: post shell equals pre (no background, nudge or compact controls; same fixed controls, animations, footer padding)",
+        "detail": {
+          "livingBg": false,
+          "nudge": false,
+          "pvFab": 0,
+          "pvFooter": false,
+          "fixed": [
+            {
+              "tag": "ASIDE",
+              "label": "WhatsApp quick contact",
+              "w": 52,
+              "h": 52,
+              "text": ""
+            },
+            {
+              "tag": "ASIDE",
+              "label": "SAURIK IT Voice and Chat Advisor",
+              "w": 56,
+              "h": 56,
+              "text": ""
+            }
+          ],
+          "anims": [
+            "animate-ping absolute -inset-1:ping",
+            "animate-pulse absolute -inset-:pulse",
+            "[object SVGAnimatedString]:spin"
+          ],
+          "footerPad": "48px",
+          "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+          "footerChildPad": "0px"
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 /no-such-page: post shell equals pre (no background, nudge or compact controls; same fixed controls, animations, footer padding)",
+        "detail": {
+          "livingBg": false,
+          "nudge": false,
+          "pvFab": 0,
+          "pvFooter": false,
+          "fixed": [
+            {
+              "tag": "ASIDE",
+              "label": "WhatsApp quick contact",
+              "w": 52,
+              "h": 52,
+              "text": ""
+            },
+            {
+              "tag": "ASIDE",
+              "label": "SAURIK IT Voice and Chat Advisor",
+              "w": 56,
+              "h": 56,
+              "text": ""
+            }
+          ],
+          "anims": [
+            "animate-ping absolute -inset-1:ping",
+            "animate-pulse absolute -inset-:pulse",
+            "[object SVGAnimatedString]:spin"
+          ],
+          "footerPad": "48px",
+          "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+          "footerChildPad": "0px"
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 /software: post shell equals pre (no background, nudge or compact controls; same fixed controls, animations, footer padding)",
+        "detail": {
+          "livingBg": false,
+          "nudge": false,
+          "pvFab": 0,
+          "pvFooter": false,
+          "fixed": [
+            {
+              "tag": "ASIDE",
+              "label": "WhatsApp quick contact",
+              "w": 209,
+              "h": 52,
+              "text": "WhatsApp Enquiry"
+            },
+            {
+              "tag": "ASIDE",
+              "label": "SAURIK IT Voice and Chat Advisor",
+              "w": 56,
+              "h": 56,
+              "text": "AI Voice & Chat • Talk or Ask"
+            }
+          ],
+          "anims": [
+            "w-2 h-2 rounded-full bg-emeral:ping",
+            "[object SVGAnimatedString]:bounce",
+            "animate-ping absolute -inset-1:ping",
+            "animate-pulse absolute -inset-:pulse",
+            "[object SVGAnimatedString]:spin"
+          ],
+          "footerPad": "48px",
+          "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+          "footerChildPad": "0px"
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 /hardware: post shell equals pre (no background, nudge or compact controls; same fixed controls, animations, footer padding)",
+        "detail": {
+          "livingBg": false,
+          "nudge": false,
+          "pvFab": 0,
+          "pvFooter": false,
+          "fixed": [
+            {
+              "tag": "ASIDE",
+              "label": "WhatsApp quick contact",
+              "w": 209,
+              "h": 52,
+              "text": "WhatsApp Enquiry"
+            },
+            {
+              "tag": "ASIDE",
+              "label": "SAURIK IT Voice and Chat Advisor",
+              "w": 56,
+              "h": 56,
+              "text": "AI Voice & Chat • Talk or Ask"
+            }
+          ],
+          "anims": [
+            "w-2 h-2 rounded-full bg-emeral:ping",
+            "[object SVGAnimatedString]:bounce",
+            "animate-ping absolute -inset-1:ping",
+            "animate-pulse absolute -inset-:pulse",
+            "[object SVGAnimatedString]:spin"
+          ],
+          "footerPad": "48px",
+          "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+          "footerChildPad": "0px"
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 /contact: post shell equals pre (no background, nudge or compact controls; same fixed controls, animations, footer padding)",
+        "detail": {
+          "livingBg": false,
+          "nudge": false,
+          "pvFab": 0,
+          "pvFooter": false,
+          "fixed": [
+            {
+              "tag": "ASIDE",
+              "label": "WhatsApp quick contact",
+              "w": 209,
+              "h": 52,
+              "text": "WhatsApp Enquiry"
+            },
+            {
+              "tag": "ASIDE",
+              "label": "SAURIK IT Voice and Chat Advisor",
+              "w": 56,
+              "h": 56,
+              "text": "AI Voice & Chat • Talk or Ask"
+            }
+          ],
+          "anims": [
+            "w-2 h-2 rounded-full bg-emeral:ping",
+            "[object SVGAnimatedString]:bounce",
+            "animate-ping absolute -inset-1:ping",
+            "animate-pulse absolute -inset-:pulse",
+            "[object SVGAnimatedString]:spin"
+          ],
+          "footerPad": "48px",
+          "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+          "footerChildPad": "0px"
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 /privacy: post shell equals pre (no background, nudge or compact controls; same fixed controls, animations, footer padding)",
+        "detail": {
+          "livingBg": false,
+          "nudge": false,
+          "pvFab": 0,
+          "pvFooter": false,
+          "fixed": [
+            {
+              "tag": "ASIDE",
+              "label": "WhatsApp quick contact",
+              "w": 209,
+              "h": 52,
+              "text": "WhatsApp Enquiry"
+            },
+            {
+              "tag": "ASIDE",
+              "label": "SAURIK IT Voice and Chat Advisor",
+              "w": 56,
+              "h": 56,
+              "text": "AI Voice & Chat • Talk or Ask"
+            }
+          ],
+          "anims": [
+            "w-2 h-2 rounded-full bg-emeral:ping",
+            "[object SVGAnimatedString]:bounce",
+            "animate-ping absolute -inset-1:ping",
+            "animate-pulse absolute -inset-:pulse",
+            "[object SVGAnimatedString]:spin"
+          ],
+          "footerPad": "48px",
+          "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+          "footerChildPad": "0px"
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 /no-such-page: post shell equals pre (no background, nudge or compact controls; same fixed controls, animations, footer padding)",
+        "detail": {
+          "livingBg": false,
+          "nudge": false,
+          "pvFab": 0,
+          "pvFooter": false,
+          "fixed": [
+            {
+              "tag": "ASIDE",
+              "label": "WhatsApp quick contact",
+              "w": 209,
+              "h": 52,
+              "text": "WhatsApp Enquiry"
+            },
+            {
+              "tag": "ASIDE",
+              "label": "SAURIK IT Voice and Chat Advisor",
+              "w": 56,
+              "h": 56,
+              "text": "AI Voice & Chat • Talk or Ask"
+            }
+          ],
+          "anims": [
+            "w-2 h-2 rounded-full bg-emeral:ping",
+            "[object SVGAnimatedString]:bounce",
+            "animate-ping absolute -inset-1:ping",
+            "animate-pulse absolute -inset-:pulse",
+            "[object SVGAnimatedString]:spin"
+          ],
+          "footerPad": "48px",
+          "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+          "footerChildPad": "0px"
+        }
+      },
+      {
+        "ok": false,
+        "what": "390 /: compact controls (2), nudge shown, footer end-space class, living background present",
+        "detail": {
+          "home": {
+            "livingBg": true,
+            "nudge": true,
+            "pvFab": 2,
+            "pvFooter": true,
+            "fixed": [
+              {
+                "tag": "ASIDE",
+                "label": "WhatsApp quick contact",
+                "w": 52,
+                "h": 52,
+                "text": ""
+              },
+              {
+                "tag": "ASIDE",
+                "label": "SAURIK IT Voice and Chat Advisor",
+                "w": 52,
+                "h": 52,
+                "text": ""
+              }
+            ],
+            "anims": [
+              "living-bg__field living-bg__fi:living-drift-a",
+              "living-bg__field living-bg__fi:living-drift-b",
+              "living-bg__field living-bg__fi:living-drift-c"
+            ],
+            "footerPad": "84px",
+            "footerClass": "bg-surface border-t border-border-subtle pt-16 mt-20 text-ink-secondary pv-fab-footer",
+            "footerChildPad": "0px"
+          },
+          "nudge": false
+        }
+      },
+      {
+        "ok": false,
+        "what": "390 client nav / -> /software: no homepage-only element or bubble remains",
+        "detail": {
+          "livingBg": false,
+          "nudge": false,
+          "pvFab": 0,
+          "pvFooter": false,
+          "fixed": [
+            {
+              "tag": "ASIDE",
+              "label": "WhatsApp quick contact",
+              "w": 52,
+              "h": 52,
+              "text": ""
+            },
+            {
+              "tag": "ASIDE",
+              "label": "SAURIK IT Voice and Chat Advisor",
+              "w": 56,
+              "h": 56,
+              "text": ""
+            }
+          ],
+          "anims": [
+            "animate-ping absolute -inset-1:ping",
+            "animate-pulse absolute -inset-:pulse",
+            "[object SVGAnimatedString]:spin"
+          ],
+          "footerPad": "48px",
+          "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+          "footerChildPad": "0px"
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 back to /: homepage shell restored",
+        "detail": {
+          "livingBg": true,
+          "nudge": true,
+          "pvFab": 2,
+          "pvFooter": true,
+          "fixed": [
+            {
+              "tag": "ASIDE",
+              "label": "WhatsApp quick contact",
+              "w": 52,
+              "h": 52,
+              "text": ""
+            },
+            {
+              "tag": "ASIDE",
+              "label": "SAURIK IT Voice and Chat Advisor",
+              "w": 52,
+              "h": 52,
+              "text": ""
+            }
+          ],
+          "anims": [
+            "living-bg__field living-bg__fi:living-drift-a",
+            "living-bg__field living-bg__fi:living-drift-b",
+            "living-bg__field living-bg__fi:living-drift-c"
+          ],
+          "footerPad": "84px",
+          "footerClass": "bg-surface border-t border-border-subtle pt-16 mt-20 text-ink-secondary pv-fab-footer",
+          "footerChildPad": "0px"
+        }
+      },
+      {
+        "ok": false,
+        "what": "1440 /: compact controls (2), nudge shown, footer end-space class, living background present",
+        "detail": {
+          "home": {
+            "livingBg": true,
+            "nudge": true,
+            "pvFab": 2,
+            "pvFooter": true,
+            "fixed": [
+              {
+                "tag": "ASIDE",
+                "label": "WhatsApp quick contact",
+                "w": 52,
+                "h": 52,
+                "text": ""
+              },
+              {
+                "tag": "ASIDE",
+                "label": "SAURIK IT Voice and Chat Advisor",
+                "w": 52,
+                "h": 52,
+                "text": ""
+              }
+            ],
+            "anims": [
+              "living-bg__field living-bg__fi:living-drift-a",
+              "living-bg__field living-bg__fi:living-drift-b",
+              "living-bg__field living-bg__fi:living-drift-c"
+            ],
+            "footerPad": "92px",
+            "footerClass": "bg-surface border-t border-border-subtle pt-16 mt-20 text-ink-secondary pv-fab-footer",
+            "footerChildPad": "0px"
+          },
+          "nudge": false
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 client nav / -> /software: no homepage-only element or bubble remains",
+        "detail": {
+          "livingBg": false,
+          "nudge": false,
+          "pvFab": 0,
+          "pvFooter": false,
+          "fixed": [
+            {
+              "tag": "ASIDE",
+              "label": "WhatsApp quick contact",
+              "w": 209,
+              "h": 52,
+              "text": "WhatsApp Enquiry"
+            },
+            {
+              "tag": "ASIDE",
+              "label": "SAURIK IT Voice and Chat Advisor",
+              "w": 56,
+              "h": 56,
+              "text": "AI Voice & Chat • Talk or Ask"
+            }
+          ],
+          "anims": [
+            "w-2 h-2 rounded-full bg-emeral:ping",
+            "[object SVGAnimatedString]:bounce",
+            "animate-ping absolute -inset-1:ping",
+            "animate-pulse absolute -inset-:pulse",
+            "[object SVGAnimatedString]:spin"
+          ],
+          "footerPad": "48px",
+          "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+          "footerChildPad": "0px"
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 back to /: homepage shell restored",
+        "detail": {
+          "livingBg": true,
+          "nudge": true,
+          "pvFab": 2,
+          "pvFooter": true,
+          "fixed": [
+            {
+              "tag": "ASIDE",
+              "label": "WhatsApp quick contact",
+              "w": 52,
+              "h": 52,
+              "text": ""
+            },
+            {
+              "tag": "ASIDE",
+              "label": "SAURIK IT Voice and Chat Advisor",
+              "w": 52,
+              "h": 52,
+              "text": ""
+            }
+          ],
+          "anims": [
+            "living-bg__field living-bg__fi:living-drift-a",
+            "living-bg__field living-bg__fi:living-drift-b",
+            "living-bg__field living-bg__fi:living-drift-c"
+          ],
+          "footerPad": "92px",
+          "footerClass": "bg-surface border-t border-border-subtle pt-16 mt-20 text-ink-secondary pv-fab-footer",
+          "footerChildPad": "0px"
+        }
+      }
+    ],
+    "TC-21": [
+      {
+        "ok": true,
+        "what": "1440: living background animations running with motion allowed",
+        "detail": {
+          "state": "running",
+          "n": 3,
+          "play": [
+            "running"
+          ],
+          "t": [
+            31743,
+            31743,
+            31743
+          ],
+          "pressed": "false"
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440: nudge appears no earlier than 6 s and after the scroll (shown at 6046 ms)",
+        "detail": {
+          "tScroll": 2052,
+          "shownAt": 6046,
+          "hiddenAt": 26087,
+          "visibleFor": 20041,
+          "bg": {
+            "state": "running",
+            "n": 3,
+            "play": [
+              "running"
+            ],
+            "t": [
+              31743,
+              31743,
+              31743
+            ],
+            "pressed": "false"
+          },
+          "paused": {
+            "stored": null,
+            "p1": {
+              "state": "running",
+              "n": 3,
+              "play": [
+                "running"
+              ],
+              "t": [
+                1554,
+                1554,
+                1554
+              ],
+              "pressed": "false"
+            },
+            "p2": {
+              "state": "running",
+              "n": 3,
+              "play": [
+                "running"
+              ],
+              "t": [
+                11557,
+                11557,
+                11557
+              ],
+              "pressed": "false"
+            }
+          },
+          "resumed": {
+            "stored": null,
+            "p3": {
+              "state": "running",
+              "n": 3,
+              "play": [
+                "running"
+              ],
+              "t": [
+                2977,
+                2977,
+                2977
+              ],
+              "pressed": "false"
+            }
+          }
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440: nudge auto-hides at 20 s +/- 1 s (visible 20041 ms)",
+        "detail": {
+          "tScroll": 2052,
+          "shownAt": 6046,
+          "hiddenAt": 26087,
+          "visibleFor": 20041,
+          "bg": {
+            "state": "running",
+            "n": 3,
+            "play": [
+              "running"
+            ],
+            "t": [
+              31743,
+              31743,
+              31743
+            ],
+            "pressed": "false"
+          },
+          "paused": {
+            "stored": null,
+            "p1": {
+              "state": "running",
+              "n": 3,
+              "play": [
+                "running"
+              ],
+              "t": [
+                1554,
+                1554,
+                1554
+              ],
+              "pressed": "false"
+            },
+            "p2": {
+              "state": "running",
+              "n": 3,
+              "play": [
+                "running"
+              ],
+              "t": [
+                11557,
+                11557,
+                11557
+              ],
+              "pressed": "false"
+            }
+          },
+          "resumed": {
+            "stored": null,
+            "p3": {
+              "state": "running",
+              "n": 3,
+              "play": [
+                "running"
+              ],
+              "t": [
+                2977,
+                2977,
+                2977
+              ],
+              "pressed": "false"
+            }
+          }
+        }
+      },
+      {
+        "ok": false,
+        "what": "1440: paused persists after reload, no animation advances over 10 s",
+        "detail": {
+          "stored": null,
+          "p1": {
+            "state": "running",
+            "n": 3,
+            "play": [
+              "running"
+            ],
+            "t": [
+              1554,
+              1554,
+              1554
+            ],
+            "pressed": "false"
+          },
+          "p2": {
+            "state": "running",
+            "n": 3,
+            "play": [
+              "running"
+            ],
+            "t": [
+              11557,
+              11557,
+              11557
+            ],
+            "pressed": "false"
+          }
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440: unpaused, reload, animations run",
+        "detail": {
+          "stored": null,
+          "p3": {
+            "state": "running",
+            "n": 3,
+            "play": [
+              "running"
+            ],
+            "t": [
+              2977,
+              2977,
+              2977
+            ],
+            "pressed": "false"
+          }
+        }
+      },
+      {
+        "ok": true,
+        "what": "390: living background animations running with motion allowed",
+        "detail": {
+          "state": "running",
+          "n": 3,
+          "play": [
+            "running"
+          ],
+          "t": [
+            31843,
+            31843,
+            31843
+          ],
+          "pressed": "false"
+        }
+      },
+      {
+        "ok": false,
+        "what": "390: nudge appears no earlier than 6 s and after the scroll (shown at null ms)",
+        "detail": {
+          "tScroll": 2009,
+          "shownAt": null,
+          "hiddenAt": null,
+          "visibleFor": null,
+          "bg": {
+            "state": "running",
+            "n": 3,
+            "play": [
+              "running"
+            ],
+            "t": [
+              31843,
+              31843,
+              31843
+            ],
+            "pressed": "false"
+          },
+          "paused": {
+            "stored": null,
+            "p1": {
+              "state": "running",
+              "n": 3,
+              "play": [
+                "running"
+              ],
+              "t": [
+                1516,
+                1516,
+                1516
+              ],
+              "pressed": "false"
+            },
+            "p2": {
+              "state": "running",
+              "n": 3,
+              "play": [
+                "running"
+              ],
+              "t": [
+                11527,
+                11527,
+                11527
+              ],
+              "pressed": "false"
+            }
+          },
+          "resumed": {
+            "stored": null,
+            "p3": {
+              "state": "running",
+              "n": 3,
+              "play": [
+                "running"
+              ],
+              "t": [
+                2994,
+                2994,
+                2994
+              ],
+              "pressed": "false"
+            }
+          }
+        }
+      },
+      {
+        "ok": false,
+        "what": "390: nudge auto-hides at 20 s +/- 1 s (visible null ms)",
+        "detail": {
+          "tScroll": 2009,
+          "shownAt": null,
+          "hiddenAt": null,
+          "visibleFor": null,
+          "bg": {
+            "state": "running",
+            "n": 3,
+            "play": [
+              "running"
+            ],
+            "t": [
+              31843,
+              31843,
+              31843
+            ],
+            "pressed": "false"
+          },
+          "paused": {
+            "stored": null,
+            "p1": {
+              "state": "running",
+              "n": 3,
+              "play": [
+                "running"
+              ],
+              "t": [
+                1516,
+                1516,
+                1516
+              ],
+              "pressed": "false"
+            },
+            "p2": {
+              "state": "running",
+              "n": 3,
+              "play": [
+                "running"
+              ],
+              "t": [
+                11527,
+                11527,
+                11527
+              ],
+              "pressed": "false"
+            }
+          },
+          "resumed": {
+            "stored": null,
+            "p3": {
+              "state": "running",
+              "n": 3,
+              "play": [
+                "running"
+              ],
+              "t": [
+                2994,
+                2994,
+                2994
+              ],
+              "pressed": "false"
+            }
+          }
+        }
+      },
+      {
+        "ok": false,
+        "what": "390: paused persists after reload, no animation advances over 10 s",
+        "detail": {
+          "stored": null,
+          "p1": {
+            "state": "running",
+            "n": 3,
+            "play": [
+              "running"
+            ],
+            "t": [
+              1516,
+              1516,
+              1516
+            ],
+            "pressed": "false"
+          },
+          "p2": {
+            "state": "running",
+            "n": 3,
+            "play": [
+              "running"
+            ],
+            "t": [
+              11527,
+              11527,
+              11527
+            ],
+            "pressed": "false"
+          }
+        }
+      },
+      {
+        "ok": true,
+        "what": "390: unpaused, reload, animations run",
+        "detail": {
+          "stored": null,
+          "p3": {
+            "state": "running",
+            "n": 3,
+            "play": [
+              "running"
+            ],
+            "t": [
+              2994,
+              2994,
+              2994
+            ],
+            "pressed": "false"
+          }
+        }
+      }
+    ]
+  }
+}

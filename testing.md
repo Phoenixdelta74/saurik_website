@@ -24,6 +24,24 @@ npm run build
 ```
 **Pass Criteria:** Exit code `0`. Zero compilation warnings. Bundles and static assets generated in `dist/`.
 
+### Homepage regression suite (`test/verify_homepage.cjs`)
+
+FEAT-007 renamed `test/verify_homepage_preview.cjs` to `test/verify_homepage.cjs` and retired the `HOMEPAGE_PREVIEW` flag, so there is one build state. Run `npm.cmd run build` before `npm.cmd test`. The suite checks the promoted homepage in `dist/index.html`:
+
+- the approved copy oracles for `src/data/homepageContent.js` (FEAT-003 A1 plus the FEAT-007 P-03 intent line) and `src/data/homepageLowerContent.js` (FEAT-006), and that no approved string is a literal in the components;
+- one `h1` whose text is P-03 then the display line, in the design.md 2.1 markup, and that it is the first heading in the document;
+- the font in `public/fonts/` (subset, size budget, licence), its single preload inside `<main>`, `Homepage.css` bundled from `main.jsx`, and a CSS scoping guard (every selector starts with `.homepage-opening`, `.pv-` or `:root`, and `:root` declares only `--fab-*`);
+- the compact launchers, nudge, living background and lower sections on `/` only, and the legacy launchers and footer on the other 16 prerendered routes;
+- retirement: no `homepage-preview` reference in `src/`, `scripts/`, `public/`, `index.html` or `vite.config.js`, no preview output or aliases in `dist/`, the archive README, no `src/` import from `archive/`, the retired homepage's unique strings absent from every `dist/` HTML, JS and CSS file, and no `docs/` path in the build scripts;
+- consent metrics on `/` (none without consent or under GPC or DNT; `page_view` and `cta_clicked` with consent);
+- the closing-video switch: `CLOSING_VIDEO_ENABLED` is a boolean literal, the register entries have `termsConfirmed: true`, the tracked `media/closing-band/` files match the pinned SHA-256 values, and the switch state decides the register, the `dist/media/closing-band/` output, the S-6 markup and the `/privacy` notice (P-20 or its OD-3 variant).
+
+`test/verify_seo_prerender.cjs` checks the FEAT-007 Part B heads (`/`, source `index.html`, `/hardware`, the two service pages, `/ai-chatbot`, `/arthos/`), banned head wording on every built page, the header and footer strings, no heading before `<main>`, the JSON-LD against `companyData.js` on every templated route, the unchanged sitemap and robots, and the 17-route count.
+
+`<main>` hash comparisons and browser checks are not automated. Use the A1-8 script (`docs/homepage-redesign/technical-design.md`) and the FEAT-007 QA cases in [docs/homepage-promotion/task.md](docs/homepage-promotion/task.md).
+
+The homepage suite also checks that both S-1 hardware audience sentences name Tripura where they say “on-site.” For TC-15, use the five-pair Chrome run in [the Stage 6 report](docs/qa/feat-007-stage6/release-readiness.md#mobile-performance). The request-blocking mode is for diagnosis. Use the normal mode on the actual build for release results, and set `TC15_OUT` to preserve earlier run evidence.
+
 ### 2.2. Saurik Track v3 Spec Verification Suite
 ```bash
 npm test
@@ -214,3 +232,43 @@ Run `python test/verify_maya_handler.py` with FastAPI and httpx installed. It ex
 ### Website assistant verification
 
 Run `node --test test/visitor-assistant.test.js` for FAQ scope, callback validation and consent, configured storage writes, and the analytics property allowlist with mocked provider responses. Use the local site to check a CCTV suggestion, change analytics consent on Privacy, and open the optional follow-up form on mobile and desktop. Live PostHog delivery and an actual staff-visible database row require configured test projects.
+
+### FEAT-005 preview checks (2026-11-25)
+
+`test/verify_homepage_preview.cjs` (now `test/verify_homepage.cjs`, FEAT-007) checks preview feature containment, fixed suggestion grounding, policy timing and storage error behavior, geometry intersection boundaries, static markup and animation CSS contracts. Both flag-on and flag-off builds and `npm.cmd test` passed during implementation. Built-browser acceptance, visual review, performance traces and screen-reader behavior remain pending independent verification.
+
+### FEAT-006 preview lower sections (2026-11-26)
+
+`test/verify_homepage_preview.cjs` (now `test/verify_homepage.cjs`, FEAT-007) has a FEAT-006 section (`verifyHomepageLower`). In both flag states it checks:
+
+- the `COMPANY_LOCATION` and `SOFTWARE_DELIVERY` facts;
+- that `src/data/homepageLowerContent.js` matches the Gate B copy oracle, and that none of that copy is a literal in the lower components;
+- that software items and process steps come from the existing data, and that contact topics are accepted by `Contact.jsx`;
+- the claims rules (whole-word banned terms, Tripura-only on-site wording, AMC and server wording);
+- the image register and the illustration source rules, and the rise policy values and hook source;
+- the CSS block contract (placement, bans, accents, link minimum heights);
+- that lower markers, register strings and alt text ship only in flag-on bundles.
+
+With the flag on, it also checks the static preview HTML: six sections in order with one `h2` each, the story labels, S-1 with no links or digits, link order and `href`s per panel, the D-39 names, exactly one bare `/contact` (with `data-nudge-avoid`), the S-3 to S-6 content, rendered claims, inline SVG attributes and size caps (30 KB each, 60 KB total), captions, and no start state.
+
+The HA-02/HA-03 image and `homepage-preview-media` assertions were replaced by checks that these assets are absent (Gate B G-5). On 2026-11-26 both flag states passed `npm.cmd run build` and `npm.cmd test`. `<main>` hashes are not part of `npm.cmd test`. Compare them with `docs/qa/feat-003-a1-baseline/hash-main.cjs` against `docs/qa/feat-006-baseline/`.
+
+Browser checks (fonts, focus, contrast, nudge and launcher geometry, no-JS, reduced motion, rise timing, CLS, LCP) are covered by the QA cases in `docs/homepage-lower/task.md`.
+
+### FEAT-006 Amendment V1: S-6 background video (2026-11-29)
+
+`verifyClosingVideo` in `test/verify_homepage_preview.cjs` (now `test/verify_homepage.cjs`, where FEAT-007 restructured it around the `CLOSING_VIDEO_ENABLED` switch; the `// FEAT-006 V1` section) adds these checks:
+
+- **Flag off:** no file name or HTML, JS or CSS content in `dist/` contains `closing-band`.
+- **Flag on:** `dist/homepage-preview/` holds exactly the four web files. Each is checked for size (videos at most 1,600,000 B, posters at most 30,720 B), signature, MP4 `moov` before `mdat`, and no audio track (no MP4 `soun` handler; no WebM `A_OPUS`, `A_VORBIS` or `A_AAC`). Each SHA-256 must match the reviewed file, so a re-encode fails until the watermark check (VQ-7) is repeated and the pin is updated.
+- **Static HTML:** no `<video>`, `autoplay`, video `<source>`, `poster=` or control. The `aria-hidden` media layer precedes `.wrap`. S-6 has one lazy, decorative poster `img`; S-1 to S-5 have none.
+- **Component and hook source:** `muted`, `loop`, `playsInline`, WebM before MP4, no `autoPlay`, `controls`, `<track>` or `title=`. The label comes from data. A rejection handler on `play()`, `started` set by `playing`, no pause listener, and no timers, scroll listeners, direct storage or `fetch`.
+- **Policy:** the `closingVideoPolicy.js` truth table, imported by `node`.
+- **Register:** `VID-01`/`VID-02` fields, type B, the generator, and no "network".
+- **CSS:** the V1 block's placement, its forced-colours, reduced-motion and print rules, the 44 px control, the `[data-state="started"]` visibility rule, and the FEAT-006 bans.
+
+Base FEAT-006 checks were rescoped as LH-V1-9 lists (register ids, the licence rule, the copy oracle, bundle markers, raster images).
+
+On 2026-11-29 both flag states passed `npm.cmd run build` and `npm.cmd test`. Baselines and post-change hashes and sizes are in `docs/qa/feat-006-v1-baseline/`. A Tailwind note: Tailwind scans `src/` for class names. Words in V1 source such as `!visible` or `blur` would add CSS utilities and change the flag-off CSS hash, so compare the whole `dist/` with `diff -r` after V1 edits.
+
+Playback, contrast per frame, keyboard, storage, failure paths, LCP/CLS and the watermark frame scan are QA's TC-V1-01 to TC-V1-25 in `docs/homepage-lower/task.md`, run on `%TEMP%\saurik-f006-v1-build`.

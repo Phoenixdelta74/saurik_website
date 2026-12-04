@@ -1,0 +1,480 @@
+{
+  "origin": "http://127.0.0.1:4290",
+  "date": "2026-12-04T14:34:16.705Z",
+  "results": [
+    {
+      "mode": "forced",
+      "width": 390,
+      "height": 844,
+      "browser": "Chrome/158.0.8127.89",
+      "reset": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "active"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "viewport": "390x844@1"
+      },
+      "forced": true,
+      "print": false,
+      "layer": {
+        "display": "none",
+        "visible": false
+      },
+      "fields": [
+        "block",
+        "block",
+        "block"
+      ],
+      "toggle": {
+        "display": "none",
+        "height": 0
+      },
+      "layerAnims": 0,
+      "sys": {
+        "canvasText": "rgb(255, 255, 255)",
+        "canvas": "rgb(0, 0, 0)",
+        "linkText": "rgb(255, 255, 0)"
+      },
+      "txt": [
+        {
+          "sel": ".hero h1",
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "equalsCanvasText": true,
+          "equalsSystemColour": true,
+          "ratioVsCanvas": 21
+        },
+        {
+          "sel": ".hero .intro > p",
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "equalsCanvasText": true,
+          "equalsSystemColour": true,
+          "ratioVsCanvas": 21
+        },
+        {
+          "sel": ".hero .action.hardware",
+          "color": "rgb(255, 255, 0)",
+          "bg": "rgb(0, 0, 0)",
+          "equalsCanvasText": false,
+          "equalsSystemColour": true,
+          "ratioVsCanvas": 19.56
+        },
+        {
+          "sel": ".division-card__label",
+          "color": "rgb(255, 255, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "equalsCanvasText": false,
+          "equalsSystemColour": true,
+          "ratioVsCanvas": 19.56
+        },
+        {
+          "sel": ".division-card__line",
+          "color": "rgb(255, 255, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "equalsCanvasText": false,
+          "equalsSystemColour": true,
+          "ratioVsCanvas": 19.56
+        },
+        {
+          "sel": ".hero-strip li",
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "equalsCanvasText": true,
+          "equalsSystemColour": true,
+          "ratioVsCanvas": 21
+        }
+      ],
+      "focus": [
+        {
+          "sel": ".hero .action.hardware",
+          "focusVisible": true,
+          "outline": "solid 3px",
+          "outlineColor": "rgb(26, 235, 255)",
+          "ratioVsCanvas": 14.37
+        },
+        {
+          "sel": ".hero .action.software",
+          "focusVisible": true,
+          "outline": "solid 3px",
+          "outlineColor": "rgb(26, 235, 255)",
+          "ratioVsCanvas": 14.37
+        },
+        {
+          "sel": ".division-card--hardware",
+          "focusVisible": true,
+          "outline": "solid 3px",
+          "outlineColor": "rgb(26, 235, 255)",
+          "ratioVsCanvas": 14.37
+        },
+        {
+          "sel": ".division-card--software",
+          "focusVisible": true,
+          "outline": "solid 3px",
+          "outlineColor": "rgb(26, 235, 255)",
+          "ratioVsCanvas": 14.37
+        }
+      ],
+      "pdf": null,
+      "checks": {
+        "mediaActive": true,
+        "layerHidden": true,
+        "toggleHidden": true,
+        "textSystemColours": true,
+        "focusReadable": true
+      },
+      "pass": true
+    },
+    {
+      "mode": "forced",
+      "width": 1440,
+      "height": 900,
+      "browser": "Chrome/158.0.8127.89",
+      "reset": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "active"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "viewport": "1440x900@1"
+      },
+      "forced": true,
+      "print": false,
+      "layer": {
+        "display": "none",
+        "visible": false
+      },
+      "fields": [
+        "block",
+        "block",
+        "block"
+      ],
+      "toggle": {
+        "display": "none",
+        "height": 0
+      },
+      "layerAnims": 0,
+      "sys": {
+        "canvasText": "rgb(255, 255, 255)",
+        "canvas": "rgb(0, 0, 0)",
+        "linkText": "rgb(255, 255, 0)"
+      },
+      "txt": [
+        {
+          "sel": ".hero h1",
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "equalsCanvasText": true,
+          "equalsSystemColour": true,
+          "ratioVsCanvas": 21
+        },
+        {
+          "sel": ".hero .intro > p",
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "equalsCanvasText": true,
+          "equalsSystemColour": true,
+          "ratioVsCanvas": 21
+        },
+        {
+          "sel": ".hero .action.hardware",
+          "color": "rgb(255, 255, 0)",
+          "bg": "rgb(0, 0, 0)",
+          "equalsCanvasText": false,
+          "equalsSystemColour": true,
+          "ratioVsCanvas": 19.56
+        },
+        {
+          "sel": ".division-card__label",
+          "color": "rgb(255, 255, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "equalsCanvasText": false,
+          "equalsSystemColour": true,
+          "ratioVsCanvas": 19.56
+        },
+        {
+          "sel": ".division-card__line",
+          "color": "rgb(255, 255, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "equalsCanvasText": false,
+          "equalsSystemColour": true,
+          "ratioVsCanvas": 19.56
+        },
+        {
+          "sel": ".hero-strip li",
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "equalsCanvasText": true,
+          "equalsSystemColour": true,
+          "ratioVsCanvas": 21
+        }
+      ],
+      "focus": [
+        {
+          "sel": ".hero .action.hardware",
+          "focusVisible": true,
+          "outline": "solid 3px",
+          "outlineColor": "rgb(26, 235, 255)",
+          "ratioVsCanvas": 14.37
+        },
+        {
+          "sel": ".hero .action.software",
+          "focusVisible": true,
+          "outline": "solid 3px",
+          "outlineColor": "rgb(26, 235, 255)",
+          "ratioVsCanvas": 14.37
+        },
+        {
+          "sel": ".division-card--hardware",
+          "focusVisible": true,
+          "outline": "solid 3px",
+          "outlineColor": "rgb(26, 235, 255)",
+          "ratioVsCanvas": 14.37
+        },
+        {
+          "sel": ".division-card--software",
+          "focusVisible": true,
+          "outline": "solid 3px",
+          "outlineColor": "rgb(26, 235, 255)",
+          "ratioVsCanvas": 14.37
+        }
+      ],
+      "pdf": null,
+      "checks": {
+        "mediaActive": true,
+        "layerHidden": true,
+        "toggleHidden": true,
+        "textSystemColours": true,
+        "focusReadable": true
+      },
+      "pass": true
+    },
+    {
+      "mode": "print",
+      "width": 390,
+      "height": 844,
+      "browser": "Chrome/158.0.8127.89",
+      "reset": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "media": "print",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "viewport": "390x844@1"
+      },
+      "forced": false,
+      "print": true,
+      "layer": {
+        "display": "none",
+        "visible": false
+      },
+      "fields": [
+        "block",
+        "block",
+        "block"
+      ],
+      "toggle": {
+        "display": "none",
+        "height": 0
+      },
+      "layerAnims": 0,
+      "sys": {
+        "canvasText": "rgb(0, 0, 0)",
+        "canvas": "rgb(255, 255, 255)",
+        "linkText": "rgb(0, 102, 204)"
+      },
+      "txt": [
+        {
+          "sel": ".hero h1",
+          "color": "rgb(18, 40, 62)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "equalsCanvasText": false,
+          "equalsSystemColour": false,
+          "ratioVsCanvas": 15.01
+        },
+        {
+          "sel": ".hero .intro > p",
+          "color": "rgb(77, 96, 113)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "equalsCanvasText": false,
+          "equalsSystemColour": false,
+          "ratioVsCanvas": 6.51
+        },
+        {
+          "sel": ".hero .action.hardware",
+          "color": "rgb(34, 76, 136)",
+          "bg": "rgb(237, 243, 253)",
+          "equalsCanvasText": false,
+          "equalsSystemColour": false,
+          "ratioVsCanvas": 8.55
+        },
+        {
+          "sel": ".division-card__label",
+          "color": "rgb(18, 40, 62)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "equalsCanvasText": false,
+          "equalsSystemColour": false,
+          "ratioVsCanvas": 15.01
+        },
+        {
+          "sel": ".division-card__line",
+          "color": "rgb(77, 96, 113)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "equalsCanvasText": false,
+          "equalsSystemColour": false,
+          "ratioVsCanvas": 6.51
+        },
+        {
+          "sel": ".hero-strip li",
+          "color": "rgb(18, 40, 62)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "equalsCanvasText": false,
+          "equalsSystemColour": false,
+          "ratioVsCanvas": 15.01
+        }
+      ],
+      "focus": null,
+      "pdf": null,
+      "checks": {
+        "mediaActive": true,
+        "layerHidden": true,
+        "toggleHidden": true
+      },
+      "pass": true
+    },
+    {
+      "mode": "print",
+      "width": 1440,
+      "height": 900,
+      "browser": "Chrome/158.0.8127.89",
+      "reset": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "media": "print",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "viewport": "1440x900@1"
+      },
+      "forced": false,
+      "print": true,
+      "layer": {
+        "display": "none",
+        "visible": false
+      },
+      "fields": [
+        "block",
+        "block",
+        "block"
+      ],
+      "toggle": {
+        "display": "none",
+        "height": 0
+      },
+      "layerAnims": 0,
+      "sys": {
+        "canvasText": "rgb(0, 0, 0)",
+        "canvas": "rgb(255, 255, 255)",
+        "linkText": "rgb(0, 102, 204)"
+      },
+      "txt": [
+        {
+          "sel": ".hero h1",
+          "color": "rgb(18, 40, 62)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "equalsCanvasText": false,
+          "equalsSystemColour": false,
+          "ratioVsCanvas": 15.01
+        },
+        {
+          "sel": ".hero .intro > p",
+          "color": "rgb(77, 96, 113)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "equalsCanvasText": false,
+          "equalsSystemColour": false,
+          "ratioVsCanvas": 6.51
+        },
+        {
+          "sel": ".hero .action.hardware",
+          "color": "rgb(34, 76, 136)",
+          "bg": "rgb(237, 243, 253)",
+          "equalsCanvasText": false,
+          "equalsSystemColour": false,
+          "ratioVsCanvas": 8.55
+        },
+        {
+          "sel": ".division-card__label",
+          "color": "rgb(18, 40, 62)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "equalsCanvasText": false,
+          "equalsSystemColour": false,
+          "ratioVsCanvas": 15.01
+        },
+        {
+          "sel": ".division-card__line",
+          "color": "rgb(77, 96, 113)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "equalsCanvasText": false,
+          "equalsSystemColour": false,
+          "ratioVsCanvas": 6.51
+        },
+        {
+          "sel": ".hero-strip li",
+          "color": "rgb(18, 40, 62)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "equalsCanvasText": false,
+          "equalsSystemColour": false,
+          "ratioVsCanvas": 15.01
+        }
+      ],
+      "focus": null,
+      "pdf": "tc09-print-1440.pdf",
+      "checks": {
+        "mediaActive": true,
+        "layerHidden": true,
+        "toggleHidden": true
+      },
+      "pass": true
+    }
+  ]
+}

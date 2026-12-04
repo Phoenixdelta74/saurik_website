@@ -1,0 +1,2534 @@
+{
+  "browser": "Chrome/158.0.8127.89",
+  "origin": "http://127.0.0.1:4290",
+  "pre": "http://127.0.0.1:4291",
+  "at": "2026-12-04T14:25:14.370Z",
+  "tc03": {
+    "360": {
+      "env": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "cache": "disabled",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "noScript": true,
+        "viewport": "360x640@1"
+      },
+      "vis": {
+        "h1": true,
+        "intro": true,
+        "act1": true,
+        "act2": true,
+        "card1": true,
+        "card2": true,
+        "why": true,
+        "strip0": true,
+        "strip1": true,
+        "strip2": true,
+        "who-we-work-with-heading": true,
+        "service-paths-heading": true,
+        "how-we-work-heading": true,
+        "example-heading": true,
+        "about-saurik-it-heading": true,
+        "start-enquiry-heading": true
+      },
+      "rows": [
+        {
+          "k": "hero",
+          "href": "/hardware",
+          "text": "IT Infrastructure & Support",
+          "clicked": true,
+          "final": "/hardware",
+          "hashTarget": null,
+          "pass": true
+        },
+        {
+          "k": "hero",
+          "href": "/software",
+          "text": "Software & AI",
+          "clicked": true,
+          "final": "/software",
+          "hashTarget": null,
+          "pass": true
+        },
+        {
+          "k": "card",
+          "href": "/hardware",
+          "text": "IT Infrastructure: CCTV and intercom, server installation, c",
+          "clicked": true,
+          "final": "/hardware",
+          "hashTarget": null,
+          "pass": true
+        },
+        {
+          "k": "card",
+          "href": "/software",
+          "text": "Software & AI: Custom apps, automation and AI that fits how ",
+          "clicked": true,
+          "final": "/software",
+          "hashTarget": null,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/hardware#cctv",
+          "text": "CCTV and intercom installation",
+          "clicked": true,
+          "final": "/hardware#cctv",
+          "hashTarget": true,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/contact?topic=cctv_residential",
+          "text": "CCTV and intercom for my home: start an enquiry",
+          "clicked": true,
+          "final": "/contact?topic=cctv_residential",
+          "hashTarget": null,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/contact?topic=cctv_commercial",
+          "text": "CCTV and intercom for my business: start an enquiry",
+          "clicked": true,
+          "final": "/contact?topic=cctv_commercial",
+          "hashTarget": null,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/hardware#computers",
+          "text": "Computer sales and service",
+          "clicked": true,
+          "final": "/hardware#computers",
+          "hashTarget": true,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/hardware#servers",
+          "text": "Server installation and service",
+          "clicked": true,
+          "final": "/hardware#servers",
+          "hashTarget": true,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/contact?topic=hardware_quote",
+          "text": "AMC (annual maintenance contract)",
+          "clicked": true,
+          "final": "/contact?topic=hardware_quote",
+          "hashTarget": null,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/contact?topic=hardware_quote",
+          "text": "Request a hardware quote",
+          "clicked": true,
+          "final": "/contact?topic=hardware_quote",
+          "hashTarget": null,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/software#data-analytics",
+          "text": "Data Analytics as a Service",
+          "clicked": true,
+          "final": "/software#data-analytics",
+          "hashTarget": true,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/software#generative-ai",
+          "text": "Generative AI Systems",
+          "clicked": true,
+          "final": "/software#generative-ai",
+          "hashTarget": true,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/software#agentic-ai",
+          "text": "Agentic AI & Workflow Automation",
+          "clicked": true,
+          "final": "/software#agentic-ai",
+          "hashTarget": true,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/software#custom-apps",
+          "text": "Custom Web Applications",
+          "clicked": true,
+          "final": "/software#custom-apps",
+          "hashTarget": true,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/software#web-design",
+          "text": "Website Design & Support",
+          "clicked": true,
+          "final": "/software#web-design",
+          "hashTarget": true,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/software#mobile-apps",
+          "text": "Mobile App Development",
+          "clicked": true,
+          "final": "/software#mobile-apps",
+          "hashTarget": true,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/contact?topic=custom_apps",
+          "text": "Discuss a software project",
+          "clicked": true,
+          "final": "/contact?topic=custom_apps",
+          "hashTarget": null,
+          "pass": true
+        },
+        {
+          "k": "S-6",
+          "href": "/contact",
+          "text": "Discuss your requirement",
+          "clicked": true,
+          "final": "/contact",
+          "hashTarget": null,
+          "pass": true
+        }
+      ]
+    },
+    "1440": {
+      "env": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "cache": "disabled",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "noScript": true,
+        "viewport": "1440x900@1"
+      },
+      "vis": {
+        "h1": true,
+        "intro": true,
+        "act1": true,
+        "act2": true,
+        "card1": true,
+        "card2": true,
+        "why": true,
+        "strip0": true,
+        "strip1": true,
+        "strip2": true,
+        "who-we-work-with-heading": true,
+        "service-paths-heading": true,
+        "how-we-work-heading": true,
+        "example-heading": true,
+        "about-saurik-it-heading": true,
+        "start-enquiry-heading": true
+      },
+      "rows": [
+        {
+          "k": "hero",
+          "href": "/hardware",
+          "text": "IT Infrastructure & Support",
+          "clicked": true,
+          "final": "/hardware",
+          "hashTarget": null,
+          "pass": true
+        },
+        {
+          "k": "hero",
+          "href": "/software",
+          "text": "Software & AI",
+          "clicked": true,
+          "final": "/software",
+          "hashTarget": null,
+          "pass": true
+        },
+        {
+          "k": "card",
+          "href": "/hardware",
+          "text": "IT Infrastructure: CCTV and intercom, server installation, c",
+          "clicked": true,
+          "final": "/hardware",
+          "hashTarget": null,
+          "pass": true
+        },
+        {
+          "k": "card",
+          "href": "/software",
+          "text": "Software & AI: Custom apps, automation and AI that fits how ",
+          "clicked": true,
+          "final": "/software",
+          "hashTarget": null,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/hardware#cctv",
+          "text": "CCTV and intercom installation",
+          "clicked": true,
+          "final": "/hardware#cctv",
+          "hashTarget": true,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/contact?topic=cctv_residential",
+          "text": "CCTV and intercom for my home: start an enquiry",
+          "clicked": true,
+          "final": "/contact?topic=cctv_residential",
+          "hashTarget": null,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/contact?topic=cctv_commercial",
+          "text": "CCTV and intercom for my business: start an enquiry",
+          "clicked": true,
+          "final": "/contact?topic=cctv_commercial",
+          "hashTarget": null,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/hardware#computers",
+          "text": "Computer sales and service",
+          "clicked": true,
+          "final": "/hardware#computers",
+          "hashTarget": true,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/hardware#servers",
+          "text": "Server installation and service",
+          "clicked": true,
+          "final": "/hardware#servers",
+          "hashTarget": true,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/contact?topic=hardware_quote",
+          "text": "AMC (annual maintenance contract)",
+          "clicked": true,
+          "final": "/contact?topic=hardware_quote",
+          "hashTarget": null,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/contact?topic=hardware_quote",
+          "text": "Request a hardware quote",
+          "clicked": true,
+          "final": "/contact?topic=hardware_quote",
+          "hashTarget": null,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/software#data-analytics",
+          "text": "Data Analytics as a Service",
+          "clicked": true,
+          "final": "/software#data-analytics",
+          "hashTarget": true,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/software#generative-ai",
+          "text": "Generative AI Systems",
+          "clicked": true,
+          "final": "/software#generative-ai",
+          "hashTarget": true,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/software#agentic-ai",
+          "text": "Agentic AI & Workflow Automation",
+          "clicked": true,
+          "final": "/software#agentic-ai",
+          "hashTarget": true,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/software#custom-apps",
+          "text": "Custom Web Applications",
+          "clicked": true,
+          "final": "/software#custom-apps",
+          "hashTarget": true,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/software#web-design",
+          "text": "Website Design & Support",
+          "clicked": true,
+          "final": "/software#web-design",
+          "hashTarget": true,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/software#mobile-apps",
+          "text": "Mobile App Development",
+          "clicked": true,
+          "final": "/software#mobile-apps",
+          "hashTarget": true,
+          "pass": true
+        },
+        {
+          "k": "S-2",
+          "href": "/contact?topic=custom_apps",
+          "text": "Discuss a software project",
+          "clicked": true,
+          "final": "/contact?topic=custom_apps",
+          "hashTarget": null,
+          "pass": true
+        },
+        {
+          "k": "S-6",
+          "href": "/contact",
+          "text": "Discuss your requirement",
+          "clicked": true,
+          "final": "/contact",
+          "hashTarget": null,
+          "pass": true
+        }
+      ]
+    }
+  },
+  "tc22": {
+    "1440-direct-/hardware": {
+      "title": [
+        "CCTV, Computers & Server Infrastructure | SAURIK IT"
+      ],
+      "titleTags": 1,
+      "description": [
+        "Commercial and residential CCTV surveillance, business computer sales and servicing, and server installation and service in Tripura."
+      ],
+      "robots": [
+        "index,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/hardware"
+      ],
+      "ogTitle": [
+        "CCTV, Computers & Server Infrastructure | SAURIK IT"
+      ],
+      "ogDescription": [
+        "Commercial and residential CCTV surveillance, business computer sales and servicing, and server installation and service in Tripura."
+      ],
+      "ogUrl": [
+        "https://www.saurikit.in/hardware"
+      ],
+      "ogImage": [
+        "https://www.saurikit.in/og-image.png"
+      ],
+      "twTitle": [
+        "CCTV, Computers & Server Infrastructure | SAURIK IT"
+      ],
+      "twDescription": [
+        "Commercial and residential CCTV surveillance, business computer sales and servicing, and server installation and service in Tripura."
+      ],
+      "twUrl": [
+        "https://www.saurikit.in/hardware"
+      ],
+      "ldCount": 1,
+      "ldHead": 1,
+      "path": "/hardware"
+    },
+    "1440-direct-/services/website-development": {
+      "title": [
+        "Website Development & Design for Businesses in India | SAURIK IT"
+      ],
+      "titleTags": 1,
+      "description": [
+        "Mobile-first business websites, catalogues and portals, designed around your requirement and delivered remotely for businesses across India."
+      ],
+      "robots": [
+        "index,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/services/website-development"
+      ],
+      "ogTitle": [
+        "Website Development & Design for Businesses in India | SAURIK IT"
+      ],
+      "ogDescription": [
+        "Mobile-first business websites, catalogues and portals, designed around your requirement and delivered remotely for businesses across India."
+      ],
+      "ogUrl": [
+        "https://www.saurikit.in/services/website-development"
+      ],
+      "ogImage": [
+        "https://www.saurikit.in/og-image.png"
+      ],
+      "twTitle": [
+        "Website Development & Design for Businesses in India | SAURIK IT"
+      ],
+      "twDescription": [
+        "Mobile-first business websites, catalogues and portals, designed around your requirement and delivered remotely for businesses across India."
+      ],
+      "twUrl": [
+        "https://www.saurikit.in/services/website-development"
+      ],
+      "ldCount": 1,
+      "ldHead": 1,
+      "path": "/services/website-development"
+    },
+    "1440-direct-/services/custom-software": {
+      "title": [
+        "Custom Software Development Company in India | SAURIK IT"
+      ],
+      "titleTags": 1,
+      "description": [
+        "Custom web applications, operational portals, inventory tracking and workflow automation, built around your workflow and delivered remotely across India."
+      ],
+      "robots": [
+        "index,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/services/custom-software"
+      ],
+      "ogTitle": [
+        "Custom Software Development Company in India | SAURIK IT"
+      ],
+      "ogDescription": [
+        "Custom web applications, operational portals, inventory tracking and workflow automation, built around your workflow and delivered remotely across India."
+      ],
+      "ogUrl": [
+        "https://www.saurikit.in/services/custom-software"
+      ],
+      "ogImage": [
+        "https://www.saurikit.in/og-image.png"
+      ],
+      "twTitle": [
+        "Custom Software Development Company in India | SAURIK IT"
+      ],
+      "twDescription": [
+        "Custom web applications, operational portals, inventory tracking and workflow automation, built around your workflow and delivered remotely across India."
+      ],
+      "twUrl": [
+        "https://www.saurikit.in/services/custom-software"
+      ],
+      "ldCount": 1,
+      "ldHead": 1,
+      "path": "/services/custom-software"
+    },
+    "1440-direct-/ai-chatbot": {
+      "title": [
+        "AI Chatbot for Business Websites in India | SAURIK IT"
+      ],
+      "titleTags": 1,
+      "description": [
+        "AI assistant trained only on your approved business content. It answers customer questions with source citations, captures leads and hands off to WhatsApp."
+      ],
+      "robots": [
+        "index,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/ai-chatbot"
+      ],
+      "ogTitle": [
+        "AI Chatbot for Business Websites in India | SAURIK IT"
+      ],
+      "ogDescription": [
+        "AI assistant trained only on your approved business content. It answers customer questions with source citations, captures leads and hands off to WhatsApp."
+      ],
+      "ogUrl": [
+        "https://www.saurikit.in/ai-chatbot"
+      ],
+      "ogImage": [
+        "https://www.saurikit.in/og-image.png"
+      ],
+      "twTitle": [
+        "AI Chatbot for Business Websites in India | SAURIK IT"
+      ],
+      "twDescription": [
+        "AI assistant trained only on your approved business content. It answers customer questions with source citations, captures leads and hands off to WhatsApp."
+      ],
+      "twUrl": [
+        "https://www.saurikit.in/ai-chatbot"
+      ],
+      "ldCount": 2,
+      "ldHead": 1,
+      "path": "/ai-chatbot"
+    },
+    "1440-direct-/arthos/": {
+      "title": [
+        "Arthos Invoice Studio — Local-First GST Invoicing | SAURIK IT"
+      ],
+      "titleTags": 1,
+      "description": [
+        "GST-aware invoicing, collections tracking and price history for small businesses, with your data stored locally on your computer. Arthos Cloud is planned."
+      ],
+      "robots": [
+        "index,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/arthos/"
+      ],
+      "ogTitle": [
+        "Arthos Invoice Studio — Local-First GST Invoicing | SAURIK IT"
+      ],
+      "ogDescription": [
+        "GST-aware invoicing, collections tracking and price history for small businesses, with your data stored locally on your computer. Arthos Cloud is planned."
+      ],
+      "ogUrl": [
+        "https://www.saurikit.in/arthos/"
+      ],
+      "ogImage": [
+        "https://www.saurikit.in/arthos/og-image.png"
+      ],
+      "twTitle": [
+        "Arthos Invoice Studio — Local-First GST Invoicing | SAURIK IT"
+      ],
+      "twDescription": [
+        "GST-aware invoicing, collections tracking and price history for small businesses, with your data stored locally on your computer. Arthos Cloud is planned."
+      ],
+      "twUrl": [],
+      "ldCount": 1,
+      "ldHead": 1,
+      "path": "/arthos/"
+    },
+    "1440-client-/hardware": {
+      "title": [
+        "CCTV, Computers & Server Infrastructure | SAURIK IT"
+      ],
+      "titleTags": 1,
+      "description": [
+        "Commercial and residential CCTV surveillance, business computer sales and servicing, and server installation and service in Tripura."
+      ],
+      "robots": [
+        "index,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/hardware"
+      ],
+      "ogTitle": [
+        "CCTV, Computers & Server Infrastructure | SAURIK IT"
+      ],
+      "ogDescription": [
+        "Commercial and residential CCTV surveillance, business computer sales and servicing, and server installation and service in Tripura."
+      ],
+      "ogUrl": [
+        "https://www.saurikit.in/hardware"
+      ],
+      "ogImage": [
+        "https://www.saurikit.in/og-image.png"
+      ],
+      "twTitle": [
+        "CCTV, Computers & Server Infrastructure | SAURIK IT"
+      ],
+      "twDescription": [
+        "Commercial and residential CCTV surveillance, business computer sales and servicing, and server installation and service in Tripura."
+      ],
+      "twUrl": [
+        "https://www.saurikit.in/hardware"
+      ],
+      "ldCount": 1,
+      "ldHead": 1,
+      "path": "/hardware",
+      "spa": true
+    },
+    "1440-client-/services/website-development": {
+      "title": [
+        "Website Development & Design for Businesses in India | SAURIK IT"
+      ],
+      "titleTags": 1,
+      "description": [
+        "Mobile-first business websites, catalogues and portals, designed around your requirement and delivered remotely for businesses across India."
+      ],
+      "robots": [
+        "index,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/services/website-development"
+      ],
+      "ogTitle": [
+        "Website Development & Design for Businesses in India | SAURIK IT"
+      ],
+      "ogDescription": [
+        "Mobile-first business websites, catalogues and portals, designed around your requirement and delivered remotely for businesses across India."
+      ],
+      "ogUrl": [
+        "https://www.saurikit.in/services/website-development"
+      ],
+      "ogImage": [
+        "https://www.saurikit.in/og-image.png"
+      ],
+      "twTitle": [
+        "Website Development & Design for Businesses in India | SAURIK IT"
+      ],
+      "twDescription": [
+        "Mobile-first business websites, catalogues and portals, designed around your requirement and delivered remotely for businesses across India."
+      ],
+      "twUrl": [
+        "https://www.saurikit.in/services/website-development"
+      ],
+      "ldCount": 1,
+      "ldHead": 1,
+      "path": "/services/website-development",
+      "spa": true
+    },
+    "1440-client-/services/custom-software": {
+      "title": [
+        "Custom Software Development Company in India | SAURIK IT"
+      ],
+      "titleTags": 1,
+      "description": [
+        "Custom web applications, operational portals, inventory tracking and workflow automation, built around your workflow and delivered remotely across India."
+      ],
+      "robots": [
+        "index,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/services/custom-software"
+      ],
+      "ogTitle": [
+        "Custom Software Development Company in India | SAURIK IT"
+      ],
+      "ogDescription": [
+        "Custom web applications, operational portals, inventory tracking and workflow automation, built around your workflow and delivered remotely across India."
+      ],
+      "ogUrl": [
+        "https://www.saurikit.in/services/custom-software"
+      ],
+      "ogImage": [
+        "https://www.saurikit.in/og-image.png"
+      ],
+      "twTitle": [
+        "Custom Software Development Company in India | SAURIK IT"
+      ],
+      "twDescription": [
+        "Custom web applications, operational portals, inventory tracking and workflow automation, built around your workflow and delivered remotely across India."
+      ],
+      "twUrl": [
+        "https://www.saurikit.in/services/custom-software"
+      ],
+      "ldCount": 1,
+      "ldHead": 1,
+      "path": "/services/custom-software",
+      "spa": true
+    },
+    "1440-client-/ai-chatbot": {
+      "title": [
+        "AI Chatbot for Business Websites in India | SAURIK IT"
+      ],
+      "titleTags": 1,
+      "description": [
+        "AI assistant trained only on your approved business content. It answers customer questions with source citations, captures leads and hands off to WhatsApp."
+      ],
+      "robots": [
+        "index,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/ai-chatbot"
+      ],
+      "ogTitle": [
+        "AI Chatbot for Business Websites in India | SAURIK IT"
+      ],
+      "ogDescription": [
+        "AI assistant trained only on your approved business content. It answers customer questions with source citations, captures leads and hands off to WhatsApp."
+      ],
+      "ogUrl": [
+        "https://www.saurikit.in/ai-chatbot"
+      ],
+      "ogImage": [
+        "https://www.saurikit.in/og-image.png"
+      ],
+      "twTitle": [
+        "AI Chatbot for Business Websites in India | SAURIK IT"
+      ],
+      "twDescription": [
+        "AI assistant trained only on your approved business content. It answers customer questions with source citations, captures leads and hands off to WhatsApp."
+      ],
+      "twUrl": [
+        "https://www.saurikit.in/ai-chatbot"
+      ],
+      "ldCount": 2,
+      "ldHead": 1,
+      "path": "/ai-chatbot",
+      "spa": true
+    },
+    "1440-client-/arthos/": {
+      "title": [
+        "Arthos Invoice Studio — Local-First GST Invoicing | SAURIK IT"
+      ],
+      "titleTags": 1,
+      "description": [
+        "GST-aware invoicing, collections tracking and price history for small businesses, with your data stored locally on your computer. Arthos Cloud is planned."
+      ],
+      "robots": [
+        "index,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/arthos/"
+      ],
+      "ogTitle": [
+        "Arthos Invoice Studio — Local-First GST Invoicing | SAURIK IT"
+      ],
+      "ogDescription": [
+        "GST-aware invoicing, collections tracking and price history for small businesses, with your data stored locally on your computer. Arthos Cloud is planned."
+      ],
+      "ogUrl": [
+        "https://www.saurikit.in/arthos/"
+      ],
+      "ogImage": [
+        "https://www.saurikit.in/og-image.png"
+      ],
+      "twTitle": [
+        "Arthos Invoice Studio — Local-First GST Invoicing | SAURIK IT"
+      ],
+      "twDescription": [
+        "GST-aware invoicing, collections tracking and price history for small businesses, with your data stored locally on your computer. Arthos Cloud is planned."
+      ],
+      "twUrl": [
+        "https://www.saurikit.in/arthos/"
+      ],
+      "ldCount": 1,
+      "ldHead": 1,
+      "path": "/arthos/",
+      "spa": true
+    },
+    "390-direct-/hardware": {
+      "title": [
+        "CCTV, Computers & Server Infrastructure | SAURIK IT"
+      ],
+      "titleTags": 1,
+      "description": [
+        "Commercial and residential CCTV surveillance, business computer sales and servicing, and server installation and service in Tripura."
+      ],
+      "robots": [
+        "index,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/hardware"
+      ],
+      "ogTitle": [
+        "CCTV, Computers & Server Infrastructure | SAURIK IT"
+      ],
+      "ogDescription": [
+        "Commercial and residential CCTV surveillance, business computer sales and servicing, and server installation and service in Tripura."
+      ],
+      "ogUrl": [
+        "https://www.saurikit.in/hardware"
+      ],
+      "ogImage": [
+        "https://www.saurikit.in/og-image.png"
+      ],
+      "twTitle": [
+        "CCTV, Computers & Server Infrastructure | SAURIK IT"
+      ],
+      "twDescription": [
+        "Commercial and residential CCTV surveillance, business computer sales and servicing, and server installation and service in Tripura."
+      ],
+      "twUrl": [
+        "https://www.saurikit.in/hardware"
+      ],
+      "ldCount": 1,
+      "ldHead": 1,
+      "path": "/hardware"
+    },
+    "390-direct-/services/website-development": {
+      "title": [
+        "Website Development & Design for Businesses in India | SAURIK IT"
+      ],
+      "titleTags": 1,
+      "description": [
+        "Mobile-first business websites, catalogues and portals, designed around your requirement and delivered remotely for businesses across India."
+      ],
+      "robots": [
+        "index,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/services/website-development"
+      ],
+      "ogTitle": [
+        "Website Development & Design for Businesses in India | SAURIK IT"
+      ],
+      "ogDescription": [
+        "Mobile-first business websites, catalogues and portals, designed around your requirement and delivered remotely for businesses across India."
+      ],
+      "ogUrl": [
+        "https://www.saurikit.in/services/website-development"
+      ],
+      "ogImage": [
+        "https://www.saurikit.in/og-image.png"
+      ],
+      "twTitle": [
+        "Website Development & Design for Businesses in India | SAURIK IT"
+      ],
+      "twDescription": [
+        "Mobile-first business websites, catalogues and portals, designed around your requirement and delivered remotely for businesses across India."
+      ],
+      "twUrl": [
+        "https://www.saurikit.in/services/website-development"
+      ],
+      "ldCount": 1,
+      "ldHead": 1,
+      "path": "/services/website-development"
+    },
+    "390-direct-/services/custom-software": {
+      "title": [
+        "Custom Software Development Company in India | SAURIK IT"
+      ],
+      "titleTags": 1,
+      "description": [
+        "Custom web applications, operational portals, inventory tracking and workflow automation, built around your workflow and delivered remotely across India."
+      ],
+      "robots": [
+        "index,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/services/custom-software"
+      ],
+      "ogTitle": [
+        "Custom Software Development Company in India | SAURIK IT"
+      ],
+      "ogDescription": [
+        "Custom web applications, operational portals, inventory tracking and workflow automation, built around your workflow and delivered remotely across India."
+      ],
+      "ogUrl": [
+        "https://www.saurikit.in/services/custom-software"
+      ],
+      "ogImage": [
+        "https://www.saurikit.in/og-image.png"
+      ],
+      "twTitle": [
+        "Custom Software Development Company in India | SAURIK IT"
+      ],
+      "twDescription": [
+        "Custom web applications, operational portals, inventory tracking and workflow automation, built around your workflow and delivered remotely across India."
+      ],
+      "twUrl": [
+        "https://www.saurikit.in/services/custom-software"
+      ],
+      "ldCount": 1,
+      "ldHead": 1,
+      "path": "/services/custom-software"
+    },
+    "390-direct-/ai-chatbot": {
+      "title": [
+        "AI Chatbot for Business Websites in India | SAURIK IT"
+      ],
+      "titleTags": 1,
+      "description": [
+        "AI assistant trained only on your approved business content. It answers customer questions with source citations, captures leads and hands off to WhatsApp."
+      ],
+      "robots": [
+        "index,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/ai-chatbot"
+      ],
+      "ogTitle": [
+        "AI Chatbot for Business Websites in India | SAURIK IT"
+      ],
+      "ogDescription": [
+        "AI assistant trained only on your approved business content. It answers customer questions with source citations, captures leads and hands off to WhatsApp."
+      ],
+      "ogUrl": [
+        "https://www.saurikit.in/ai-chatbot"
+      ],
+      "ogImage": [
+        "https://www.saurikit.in/og-image.png"
+      ],
+      "twTitle": [
+        "AI Chatbot for Business Websites in India | SAURIK IT"
+      ],
+      "twDescription": [
+        "AI assistant trained only on your approved business content. It answers customer questions with source citations, captures leads and hands off to WhatsApp."
+      ],
+      "twUrl": [
+        "https://www.saurikit.in/ai-chatbot"
+      ],
+      "ldCount": 2,
+      "ldHead": 1,
+      "path": "/ai-chatbot"
+    },
+    "390-direct-/arthos/": {
+      "title": [
+        "Arthos Invoice Studio — Local-First GST Invoicing | SAURIK IT"
+      ],
+      "titleTags": 1,
+      "description": [
+        "GST-aware invoicing, collections tracking and price history for small businesses, with your data stored locally on your computer. Arthos Cloud is planned."
+      ],
+      "robots": [
+        "index,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/arthos/"
+      ],
+      "ogTitle": [
+        "Arthos Invoice Studio — Local-First GST Invoicing | SAURIK IT"
+      ],
+      "ogDescription": [
+        "GST-aware invoicing, collections tracking and price history for small businesses, with your data stored locally on your computer. Arthos Cloud is planned."
+      ],
+      "ogUrl": [
+        "https://www.saurikit.in/arthos/"
+      ],
+      "ogImage": [
+        "https://www.saurikit.in/arthos/og-image.png"
+      ],
+      "twTitle": [
+        "Arthos Invoice Studio — Local-First GST Invoicing | SAURIK IT"
+      ],
+      "twDescription": [
+        "GST-aware invoicing, collections tracking and price history for small businesses, with your data stored locally on your computer. Arthos Cloud is planned."
+      ],
+      "twUrl": [],
+      "ldCount": 1,
+      "ldHead": 1,
+      "path": "/arthos/"
+    },
+    "390-client-/hardware": {
+      "title": [
+        "CCTV, Computers & Server Infrastructure | SAURIK IT"
+      ],
+      "titleTags": 1,
+      "description": [
+        "Commercial and residential CCTV surveillance, business computer sales and servicing, and server installation and service in Tripura."
+      ],
+      "robots": [
+        "index,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/hardware"
+      ],
+      "ogTitle": [
+        "CCTV, Computers & Server Infrastructure | SAURIK IT"
+      ],
+      "ogDescription": [
+        "Commercial and residential CCTV surveillance, business computer sales and servicing, and server installation and service in Tripura."
+      ],
+      "ogUrl": [
+        "https://www.saurikit.in/hardware"
+      ],
+      "ogImage": [
+        "https://www.saurikit.in/og-image.png"
+      ],
+      "twTitle": [
+        "CCTV, Computers & Server Infrastructure | SAURIK IT"
+      ],
+      "twDescription": [
+        "Commercial and residential CCTV surveillance, business computer sales and servicing, and server installation and service in Tripura."
+      ],
+      "twUrl": [
+        "https://www.saurikit.in/hardware"
+      ],
+      "ldCount": 1,
+      "ldHead": 1,
+      "path": "/hardware",
+      "spa": true
+    },
+    "390-client-/services/website-development": {
+      "title": [
+        "Website Development & Design for Businesses in India | SAURIK IT"
+      ],
+      "titleTags": 1,
+      "description": [
+        "Mobile-first business websites, catalogues and portals, designed around your requirement and delivered remotely for businesses across India."
+      ],
+      "robots": [
+        "index,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/services/website-development"
+      ],
+      "ogTitle": [
+        "Website Development & Design for Businesses in India | SAURIK IT"
+      ],
+      "ogDescription": [
+        "Mobile-first business websites, catalogues and portals, designed around your requirement and delivered remotely for businesses across India."
+      ],
+      "ogUrl": [
+        "https://www.saurikit.in/services/website-development"
+      ],
+      "ogImage": [
+        "https://www.saurikit.in/og-image.png"
+      ],
+      "twTitle": [
+        "Website Development & Design for Businesses in India | SAURIK IT"
+      ],
+      "twDescription": [
+        "Mobile-first business websites, catalogues and portals, designed around your requirement and delivered remotely for businesses across India."
+      ],
+      "twUrl": [
+        "https://www.saurikit.in/services/website-development"
+      ],
+      "ldCount": 1,
+      "ldHead": 1,
+      "path": "/services/website-development",
+      "spa": true
+    },
+    "390-client-/services/custom-software": {
+      "title": [
+        "Custom Software Development Company in India | SAURIK IT"
+      ],
+      "titleTags": 1,
+      "description": [
+        "Custom web applications, operational portals, inventory tracking and workflow automation, built around your workflow and delivered remotely across India."
+      ],
+      "robots": [
+        "index,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/services/custom-software"
+      ],
+      "ogTitle": [
+        "Custom Software Development Company in India | SAURIK IT"
+      ],
+      "ogDescription": [
+        "Custom web applications, operational portals, inventory tracking and workflow automation, built around your workflow and delivered remotely across India."
+      ],
+      "ogUrl": [
+        "https://www.saurikit.in/services/custom-software"
+      ],
+      "ogImage": [
+        "https://www.saurikit.in/og-image.png"
+      ],
+      "twTitle": [
+        "Custom Software Development Company in India | SAURIK IT"
+      ],
+      "twDescription": [
+        "Custom web applications, operational portals, inventory tracking and workflow automation, built around your workflow and delivered remotely across India."
+      ],
+      "twUrl": [
+        "https://www.saurikit.in/services/custom-software"
+      ],
+      "ldCount": 1,
+      "ldHead": 1,
+      "path": "/services/custom-software",
+      "spa": true
+    },
+    "390-client-/ai-chatbot": {
+      "title": [
+        "AI Chatbot for Business Websites in India | SAURIK IT"
+      ],
+      "titleTags": 1,
+      "description": [
+        "AI assistant trained only on your approved business content. It answers customer questions with source citations, captures leads and hands off to WhatsApp."
+      ],
+      "robots": [
+        "index,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/ai-chatbot"
+      ],
+      "ogTitle": [
+        "AI Chatbot for Business Websites in India | SAURIK IT"
+      ],
+      "ogDescription": [
+        "AI assistant trained only on your approved business content. It answers customer questions with source citations, captures leads and hands off to WhatsApp."
+      ],
+      "ogUrl": [
+        "https://www.saurikit.in/ai-chatbot"
+      ],
+      "ogImage": [
+        "https://www.saurikit.in/og-image.png"
+      ],
+      "twTitle": [
+        "AI Chatbot for Business Websites in India | SAURIK IT"
+      ],
+      "twDescription": [
+        "AI assistant trained only on your approved business content. It answers customer questions with source citations, captures leads and hands off to WhatsApp."
+      ],
+      "twUrl": [
+        "https://www.saurikit.in/ai-chatbot"
+      ],
+      "ldCount": 2,
+      "ldHead": 1,
+      "path": "/ai-chatbot",
+      "spa": true
+    },
+    "390-client-/arthos/": {
+      "title": [
+        "Arthos Invoice Studio — Local-First GST Invoicing | SAURIK IT"
+      ],
+      "titleTags": 1,
+      "description": [
+        "GST-aware invoicing, collections tracking and price history for small businesses, with your data stored locally on your computer. Arthos Cloud is planned."
+      ],
+      "robots": [
+        "index,follow"
+      ],
+      "canonical": [
+        "https://www.saurikit.in/arthos/"
+      ],
+      "ogTitle": [
+        "Arthos Invoice Studio — Local-First GST Invoicing | SAURIK IT"
+      ],
+      "ogDescription": [
+        "GST-aware invoicing, collections tracking and price history for small businesses, with your data stored locally on your computer. Arthos Cloud is planned."
+      ],
+      "ogUrl": [
+        "https://www.saurikit.in/arthos/"
+      ],
+      "ogImage": [
+        "https://www.saurikit.in/og-image.png"
+      ],
+      "twTitle": [
+        "Arthos Invoice Studio — Local-First GST Invoicing | SAURIK IT"
+      ],
+      "twDescription": [
+        "GST-aware invoicing, collections tracking and price history for small businesses, with your data stored locally on your computer. Arthos Cloud is planned."
+      ],
+      "twUrl": [
+        "https://www.saurikit.in/arthos/"
+      ],
+      "ldCount": 1,
+      "ldHead": 1,
+      "path": "/arthos/",
+      "spa": true
+    }
+  },
+  "tc26": {
+    "390/": {
+      "f": [
+        {
+          "t": "Website Development & Design",
+          "href": "/services/website-development"
+        }
+      ],
+      "p": "/services/website-development"
+    },
+    "390/software": {
+      "f": [
+        {
+          "t": "Website Development & Design",
+          "href": "/services/website-development"
+        }
+      ],
+      "p": "/services/website-development"
+    },
+    "390/privacy": {
+      "f": [
+        {
+          "t": "Website Development & Design",
+          "href": "/services/website-development"
+        }
+      ],
+      "p": "/services/website-development"
+    },
+    "390/no-such-page": {
+      "f": [
+        {
+          "t": "Website Development & Design",
+          "href": "/services/website-development"
+        }
+      ],
+      "p": "/services/website-development"
+    },
+    "1440/": {
+      "f": [
+        {
+          "t": "Website Development & Design",
+          "href": "/services/website-development"
+        }
+      ],
+      "p": "/services/website-development"
+    },
+    "1440/software": {
+      "f": [
+        {
+          "t": "Website Development & Design",
+          "href": "/services/website-development"
+        }
+      ],
+      "p": "/services/website-development"
+    },
+    "1440/privacy": {
+      "f": [
+        {
+          "t": "Website Development & Design",
+          "href": "/services/website-development"
+        }
+      ],
+      "p": "/services/website-development"
+    },
+    "1440/no-such-page": {
+      "f": [
+        {
+          "t": "Website Development & Design",
+          "href": "/services/website-development"
+        }
+      ],
+      "p": "/services/website-development"
+    }
+  },
+  "tc09": {
+    "390": [
+      {
+        "url": "http://127.0.0.1:4290/",
+        "status": 200,
+        "failed": null
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap",
+        "status": 200,
+        "failed": null
+      },
+      {
+        "url": "http://127.0.0.1:4290/site-metrics.js",
+        "status": 200,
+        "failed": null
+      },
+      {
+        "url": "http://127.0.0.1:4290/assets/index-DMltQR5J.js",
+        "status": 200,
+        "failed": null
+      },
+      {
+        "url": "http://127.0.0.1:4290/assets/index-DZ1ZG2yO.css",
+        "status": 200,
+        "failed": null
+      },
+      {
+        "url": "http://127.0.0.1:4290/logo-mark.png",
+        "status": 200,
+        "failed": null
+      },
+      {
+        "url": "http://127.0.0.1:4290/fonts/InterVariable-latin.woff2",
+        "status": 200,
+        "failed": null
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+        "status": 200,
+        "failed": null
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2",
+        "status": 200,
+        "failed": null
+      }
+    ],
+    "1440": [
+      {
+        "url": "http://127.0.0.1:4290/",
+        "status": 200,
+        "failed": null
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap",
+        "status": 200,
+        "failed": null
+      },
+      {
+        "url": "http://127.0.0.1:4290/site-metrics.js",
+        "status": 200,
+        "failed": null
+      },
+      {
+        "url": "http://127.0.0.1:4290/assets/index-DMltQR5J.js",
+        "status": 200,
+        "failed": null
+      },
+      {
+        "url": "http://127.0.0.1:4290/assets/index-DZ1ZG2yO.css",
+        "status": 200,
+        "failed": null
+      },
+      {
+        "url": "http://127.0.0.1:4290/logo-mark.png",
+        "status": 200,
+        "failed": null
+      },
+      {
+        "url": "http://127.0.0.1:4290/fonts/InterVariable-latin.woff2",
+        "status": 200,
+        "failed": null
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+        "status": 200,
+        "failed": null
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2",
+        "status": 200,
+        "failed": null
+      }
+    ],
+    "1440-origins": [
+      "http://127.0.0.1:4290",
+      "https://fonts.googleapis.com",
+      "https://fonts.gstatic.com"
+    ],
+    "390-origins": [
+      "http://127.0.0.1:4290",
+      "https://fonts.googleapis.com",
+      "https://fonts.gstatic.com"
+    ]
+  },
+  "tc12": {
+    "390": {
+      "empty": true,
+      "shown": false,
+      "dump": {
+        "ls": {
+          "living-background": "paused"
+        },
+        "ss": {},
+        "cookie": ""
+      },
+      "cookies": [],
+      "requests": 18
+    },
+    "1440": {
+      "empty": true,
+      "shown": true,
+      "dump": {
+        "ls": {
+          "assistant-nudge": "{\"v\":1,\"at\":1796394569579,\"outcome\":\"dismissed\"}",
+          "living-background": "paused"
+        },
+        "ss": {},
+        "cookie": ""
+      },
+      "cookies": [],
+      "requests": 18
+    }
+  },
+  "tc30": [
+    {
+      "w": 390,
+      "text": "For my home",
+      "href": "/contact?topic=cctv_residential",
+      "st": {
+        "path": "/contact",
+        "search": "?topic=cctv_residential",
+        "topic": "hardware_cctv",
+        "cctv": "residential",
+        "companyRequired": false,
+        "companyLabel": "Company / Organization (Optional)"
+      },
+      "after": {
+        "status": "Continue in your email app.\n\nIf your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.\n\nPrefer WhatsApp? You can also send this directly via WhatsApp.",
+        "errors": [],
+        "company": "",
+        "name": "QA Test"
+      },
+      "mailto": [
+        "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20S…",
+        "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20S…"
+      ],
+      "opened": [
+        "https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%0AMy%20name%20is%20QA%20T…"
+      ]
+    },
+    {
+      "w": 390,
+      "text": "Discuss a software project",
+      "href": "/contact?topic=custom_apps",
+      "st": {
+        "path": "/contact",
+        "search": "?topic=custom_apps",
+        "topic": "custom_apps",
+        "cctv": null,
+        "companyRequired": false,
+        "companyLabel": "Company / Organization (Optional)"
+      },
+      "after": {
+        "status": "Continue in your email app.\n\nIf your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.\n\nPrefer WhatsApp? You can also send this directly via WhatsApp.",
+        "errors": [],
+        "company": "",
+        "name": "QA Test"
+      },
+      "mailto": [
+        "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20Custom%20Web%20Applica…",
+        "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20Custom%20Web%20Applica…"
+      ],
+      "opened": [
+        "https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%0AMy%20name%20is%20QA%20T…"
+      ]
+    },
+    {
+      "w": 390,
+      "text": "Discuss your requirement",
+      "href": "/contact",
+      "st": {
+        "path": "/contact",
+        "search": "",
+        "topic": "not_sure",
+        "cctv": null,
+        "companyRequired": false,
+        "companyLabel": "Company / Organization (Optional)"
+      },
+      "after": {
+        "status": "Continue in your email app.\n\nIf your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.\n\nPrefer WhatsApp? You can also send this directly via WhatsApp.",
+        "errors": [],
+        "company": "",
+        "name": "QA Test"
+      },
+      "mailto": [
+        "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20Not%20sure%20yet%20%2F…",
+        "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20Not%20sure%20yet%20%2F…"
+      ],
+      "opened": [
+        "https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%0AMy%20name%20is%20QA%20T…"
+      ]
+    },
+    {
+      "w": 1440,
+      "text": "For my home",
+      "href": "/contact?topic=cctv_residential",
+      "st": {
+        "path": "/contact",
+        "search": "?topic=cctv_residential",
+        "topic": "hardware_cctv",
+        "cctv": "residential",
+        "companyRequired": false,
+        "companyLabel": "Company / Organization (Optional)"
+      },
+      "after": {
+        "status": "Continue in your email app.\n\nIf your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.\n\nPrefer WhatsApp? You can also send this directly via WhatsApp.",
+        "errors": [],
+        "company": "",
+        "name": "QA Test"
+      },
+      "mailto": [
+        "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20S…",
+        "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20S…"
+      ],
+      "opened": [
+        "https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%0AMy%20name%20is%20QA%20T…"
+      ]
+    },
+    {
+      "w": 1440,
+      "text": "Discuss a software project",
+      "href": "/contact?topic=custom_apps",
+      "st": {
+        "path": "/contact",
+        "search": "?topic=custom_apps",
+        "topic": "custom_apps",
+        "cctv": null,
+        "companyRequired": false,
+        "companyLabel": "Company / Organization (Optional)"
+      },
+      "after": {
+        "status": "Continue in your email app.\n\nIf your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.\n\nPrefer WhatsApp? You can also send this directly via WhatsApp.",
+        "errors": [],
+        "company": "",
+        "name": "QA Test"
+      },
+      "mailto": [
+        "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20Custom%20Web%20Applica…",
+        "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20Custom%20Web%20Applica…"
+      ],
+      "opened": [
+        "https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%0AMy%20name%20is%20QA%20T…"
+      ]
+    },
+    {
+      "w": 1440,
+      "text": "Discuss your requirement",
+      "href": "/contact",
+      "st": {
+        "path": "/contact",
+        "search": "",
+        "topic": "not_sure",
+        "cctv": null,
+        "companyRequired": false,
+        "companyLabel": "Company / Organization (Optional)"
+      },
+      "after": {
+        "status": "Continue in your email app.\n\nIf your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.\n\nPrefer WhatsApp? You can also send this directly via WhatsApp.",
+        "errors": [],
+        "company": "",
+        "name": "QA Test"
+      },
+      "mailto": [
+        "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20Not%20sure%20yet%20%2F…",
+        "mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20Not%20sure%20yet%20%2F…"
+      ],
+      "opened": [
+        "https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%0AMy%20name%20is%20QA%20T…"
+      ]
+    }
+  ],
+  "hits": [
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/hardware\")[0]",
+      "hitOk": true,
+      "hit": "A.action hardware"
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/software\")[0]",
+      "hitOk": true,
+      "hit": "A.action software"
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/hardware\")[1]",
+      "hitOk": true,
+      "hit": "A.division-card division-card--hardware"
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/software\")[1]",
+      "hitOk": true,
+      "hit": "A.division-card division-card--software"
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/hardware#cctv\")[0]",
+      "hitOk": true,
+      "hit": "A."
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/contact?topic=cctv_residential\")[0]",
+      "hitOk": true,
+      "hit": "A.lower-chip"
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/contact?topic=cctv_commercial\")[0]",
+      "hitOk": true,
+      "hit": "A.lower-chip"
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/hardware#computers\")[0]",
+      "hitOk": true,
+      "hit": "A."
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/hardware#servers\")[0]",
+      "hitOk": true,
+      "hit": "A."
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/contact?topic=hardware_quote\")[0]",
+      "hitOk": true,
+      "hit": "A."
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/contact?topic=hardware_quote\")[1]",
+      "hitOk": true,
+      "hit": "A.lower-action"
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/software#data-analytics\")[0]",
+      "hitOk": true,
+      "hit": "A."
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/software#generative-ai\")[0]",
+      "hitOk": true,
+      "hit": "A."
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/software#agentic-ai\")[0]",
+      "hitOk": true,
+      "hit": "A."
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/software#custom-apps\")[0]",
+      "hitOk": true,
+      "hit": "A."
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/software#web-design\")[0]",
+      "hitOk": true,
+      "hit": "A."
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/software#mobile-apps\")[0]",
+      "hitOk": true,
+      "hit": "A."
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/contact?topic=custom_apps\")[0]",
+      "hitOk": true,
+      "hit": "A.lower-action"
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/contact\")[0]",
+      "hitOk": true,
+      "hit": "A.lower-cta"
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/hardware\")[0]",
+      "hitOk": true,
+      "hit": "A.action hardware"
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/software\")[0]",
+      "hitOk": true,
+      "hit": "A.action software"
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/hardware\")[1]",
+      "hitOk": true,
+      "hit": "A.division-card division-card--hardware"
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/software\")[1]",
+      "hitOk": true,
+      "hit": "A.division-card division-card--software"
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/hardware#cctv\")[0]",
+      "hitOk": true,
+      "hit": "A."
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/contact?topic=cctv_residential\")[0]",
+      "hitOk": true,
+      "hit": "A.lower-chip"
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/contact?topic=cctv_commercial\")[0]",
+      "hitOk": true,
+      "hit": "A.lower-chip"
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/hardware#computers\")[0]",
+      "hitOk": true,
+      "hit": "A."
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/hardware#servers\")[0]",
+      "hitOk": true,
+      "hit": "A."
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/contact?topic=hardware_quote\")[0]",
+      "hitOk": true,
+      "hit": "A."
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/contact?topic=hardware_quote\")[1]",
+      "hitOk": true,
+      "hit": "A.lower-action"
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/software#data-analytics\")[0]",
+      "hitOk": true,
+      "hit": "A."
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/software#generative-ai\")[0]",
+      "hitOk": true,
+      "hit": "A."
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/software#agentic-ai\")[0]",
+      "hitOk": true,
+      "hit": "A."
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/software#custom-apps\")[0]",
+      "hitOk": true,
+      "hit": "A."
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/software#web-design\")[0]",
+      "hitOk": true,
+      "hit": "A."
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/software#mobile-apps\")[0]",
+      "hitOk": true,
+      "hit": "A."
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/contact?topic=custom_apps\")[0]",
+      "hitOk": true,
+      "hit": "A.lower-action"
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].filter(a=>a.getAttribute('href')===\"/contact\")[0]",
+      "hitOk": true,
+      "hit": "A.lower-cta"
+    },
+    {
+      "expr": "[...document.querySelectorAll('footer a')].find(a=>/Website Development/.test(a.textContent))",
+      "hitOk": true,
+      "hit": "A.hover:text-ink-primary hover:underline t"
+    },
+    {
+      "expr": "[...document.querySelectorAll('footer a')].find(a=>/Website Development/.test(a.textContent))",
+      "hitOk": true,
+      "hit": "A.hover:text-ink-primary hover:underline t"
+    },
+    {
+      "expr": "[...document.querySelectorAll('footer a')].find(a=>/Website Development/.test(a.textContent))",
+      "hitOk": true,
+      "hit": "A.hover:text-ink-primary hover:underline t"
+    },
+    {
+      "expr": "[...document.querySelectorAll('footer a')].find(a=>/Website Development/.test(a.textContent))",
+      "hitOk": true,
+      "hit": "A.hover:text-ink-primary hover:underline t"
+    },
+    {
+      "expr": "[...document.querySelectorAll('footer a')].find(a=>/Website Development/.test(a.textContent))",
+      "hitOk": true,
+      "hit": "A.hover:text-ink-primary hover:underline t"
+    },
+    {
+      "expr": "[...document.querySelectorAll('footer a')].find(a=>/Website Development/.test(a.textContent))",
+      "hitOk": true,
+      "hit": "A.hover:text-ink-primary hover:underline t"
+    },
+    {
+      "expr": "[...document.querySelectorAll('footer a')].find(a=>/Website Development/.test(a.textContent))",
+      "hitOk": true,
+      "hit": "A.hover:text-ink-primary hover:underline t"
+    },
+    {
+      "expr": "[...document.querySelectorAll('footer a')].find(a=>/Website Development/.test(a.textContent))",
+      "hitOk": true,
+      "hit": "A.hover:text-ink-primary hover:underline t"
+    },
+    {
+      "expr": "document.querySelector('button.living-bg-toggle')",
+      "hitOk": true,
+      "hit": "BUTTON.living-bg-toggle"
+    },
+    {
+      "expr": "document.querySelector('button.living-bg-toggle')",
+      "hitOk": true,
+      "hit": "BUTTON.living-bg-toggle"
+    },
+    {
+      "expr": "document.querySelector('.pv-nudge__close')",
+      "hitOk": true,
+      "hit": "path.[object SVGAnimatedString]"
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].find(a=>a.textContent.trim().endsWith(\"For my home\")&&a.getAttribute('href')===",
+      "hitOk": true,
+      "hit": "A.lower-chip"
+    },
+    {
+      "expr": "document.querySelector('form button[type=submit]')",
+      "hitOk": true,
+      "hit": "SPAN."
+    },
+    {
+      "expr": "[...document.querySelectorAll('button')].find(b=>/send this directly via WhatsApp/i.test(b.textContent))",
+      "hitOk": true,
+      "hit": "BUTTON.text-accent-teal font-semibold underline"
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].find(a=>a.textContent.trim().endsWith(\"Discuss a software project\")&&a.getAttri",
+      "hitOk": true,
+      "hit": "A.lower-action"
+    },
+    {
+      "expr": "document.querySelector('form button[type=submit]')",
+      "hitOk": true,
+      "hit": "SPAN."
+    },
+    {
+      "expr": "[...document.querySelectorAll('button')].find(b=>/send this directly via WhatsApp/i.test(b.textContent))",
+      "hitOk": true,
+      "hit": "BUTTON.text-accent-teal font-semibold underline"
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].find(a=>a.textContent.trim().endsWith(\"Discuss your requirement\")&&a.getAttribu",
+      "hitOk": true,
+      "hit": "A.lower-cta"
+    },
+    {
+      "expr": "document.querySelector('form button[type=submit]')",
+      "hitOk": true,
+      "hit": "SPAN."
+    },
+    {
+      "expr": "[...document.querySelectorAll('button')].find(b=>/send this directly via WhatsApp/i.test(b.textContent))",
+      "hitOk": true,
+      "hit": "BUTTON.text-accent-teal font-semibold underline"
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].find(a=>a.textContent.trim().endsWith(\"For my home\")&&a.getAttribute('href')===",
+      "hitOk": true,
+      "hit": "A.lower-chip"
+    },
+    {
+      "expr": "document.querySelector('form button[type=submit]')",
+      "hitOk": true,
+      "hit": "SPAN."
+    },
+    {
+      "expr": "[...document.querySelectorAll('button')].find(b=>/send this directly via WhatsApp/i.test(b.textContent))",
+      "hitOk": true,
+      "hit": "BUTTON.text-accent-teal font-semibold underline"
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].find(a=>a.textContent.trim().endsWith(\"Discuss a software project\")&&a.getAttri",
+      "hitOk": true,
+      "hit": "A.lower-action"
+    },
+    {
+      "expr": "document.querySelector('form button[type=submit]')",
+      "hitOk": true,
+      "hit": "SPAN."
+    },
+    {
+      "expr": "[...document.querySelectorAll('button')].find(b=>/send this directly via WhatsApp/i.test(b.textContent))",
+      "hitOk": true,
+      "hit": "BUTTON.text-accent-teal font-semibold underline"
+    },
+    {
+      "expr": "[...document.querySelectorAll('main a')].find(a=>a.textContent.trim().endsWith(\"Discuss your requirement\")&&a.getAttribu",
+      "hitOk": true,
+      "hit": "A.lower-cta"
+    },
+    {
+      "expr": "document.querySelector('form button[type=submit]')",
+      "hitOk": true,
+      "hit": "SPAN."
+    },
+    {
+      "expr": "[...document.querySelectorAll('button')].find(b=>/send this directly via WhatsApp/i.test(b.textContent))",
+      "hitOk": true,
+      "hit": "BUTTON.text-accent-teal font-semibold underline"
+    }
+  ],
+  "results": {
+    "TC-03": [
+      {
+        "ok": true,
+        "what": "360: JS off, every AC-01 item rendered visible (opacity 1, non-zero box)",
+        "detail": {
+          "h1": true,
+          "intro": true,
+          "act1": true,
+          "act2": true,
+          "card1": true,
+          "card2": true,
+          "why": true,
+          "strip0": true,
+          "strip1": true,
+          "strip2": true,
+          "who-we-work-with-heading": true,
+          "service-paths-heading": true,
+          "how-we-work-heading": true,
+          "example-heading": true,
+          "about-saurik-it-heading": true,
+          "start-enquiry-heading": true
+        }
+      },
+      {
+        "ok": true,
+        "what": "360: scripts really disabled (window.siteMetrics undefined)",
+        "detail": "undefined"
+      },
+      {
+        "ok": true,
+        "what": "360: JS off, all 19 links (2 hero, 2 cards, S-2, S-6) reach href incl. ?topic= and #hash targets",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "360: /contact?topic=cctv_residential kept",
+        "detail": [
+          "/contact?topic=cctv_residential",
+          "/contact?topic=cctv_commercial",
+          "/contact?topic=hardware_quote",
+          "/contact?topic=hardware_quote",
+          "/contact?topic=custom_apps"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "1440: JS off, every AC-01 item rendered visible (opacity 1, non-zero box)",
+        "detail": {
+          "h1": true,
+          "intro": true,
+          "act1": true,
+          "act2": true,
+          "card1": true,
+          "card2": true,
+          "why": true,
+          "strip0": true,
+          "strip1": true,
+          "strip2": true,
+          "who-we-work-with-heading": true,
+          "service-paths-heading": true,
+          "how-we-work-heading": true,
+          "example-heading": true,
+          "about-saurik-it-heading": true,
+          "start-enquiry-heading": true
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440: scripts really disabled (window.siteMetrics undefined)",
+        "detail": "undefined"
+      },
+      {
+        "ok": true,
+        "what": "1440: JS off, all 19 links (2 hero, 2 cards, S-2, S-6) reach href incl. ?topic= and #hash targets",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "1440: /contact?topic=cctv_residential kept",
+        "detail": [
+          "/contact?topic=cctv_residential",
+          "/contact?topic=cctv_commercial",
+          "/contact?topic=hardware_quote",
+          "/contact?topic=hardware_quote",
+          "/contact?topic=custom_apps"
+        ]
+      }
+    ],
+    "TC-22": [
+      {
+        "ok": true,
+        "what": "1440 direct load /hardware: hydrated head values",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "1440 direct load /services/website-development: hydrated head values",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "1440 direct load /services/custom-software: hydrated head values",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "1440 direct load /ai-chatbot: hydrated head values",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "1440 direct load /arthos/: hydrated head values",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "1440 navigation from / to /hardware (client-side): head values",
+        "detail": {
+          "bad": [],
+          "path": "/hardware"
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 navigation from / to /services/website-development (client-side): head values",
+        "detail": {
+          "bad": [],
+          "path": "/services/website-development"
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 navigation from / to /services/custom-software (client-side): head values",
+        "detail": {
+          "bad": [],
+          "path": "/services/custom-software"
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 navigation from / to /ai-chatbot (client-side): head values",
+        "detail": {
+          "bad": [],
+          "path": "/ai-chatbot"
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 navigation from / to /arthos/ (client-side): head values",
+        "detail": {
+          "bad": [],
+          "path": "/arthos/"
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 direct load /hardware: hydrated head values",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "390 direct load /services/website-development: hydrated head values",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "390 direct load /services/custom-software: hydrated head values",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "390 direct load /ai-chatbot: hydrated head values",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "390 direct load /arthos/: hydrated head values",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "390 navigation from / to /hardware (client-side): head values",
+        "detail": {
+          "bad": [],
+          "path": "/hardware"
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 navigation from / to /services/website-development (client-side): head values",
+        "detail": {
+          "bad": [],
+          "path": "/services/website-development"
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 navigation from / to /services/custom-software (client-side): head values",
+        "detail": {
+          "bad": [],
+          "path": "/services/custom-software"
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 navigation from / to /ai-chatbot (client-side): head values",
+        "detail": {
+          "bad": [],
+          "path": "/ai-chatbot"
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 navigation from / to /arthos/ (client-side): head values",
+        "detail": {
+          "bad": [],
+          "path": "/arthos/"
+        }
+      }
+    ],
+    "TC-26": [
+      {
+        "ok": true,
+        "what": "390 /: footer link text P-18, opens /services/website-development",
+        "detail": {
+          "f": [
+            {
+              "t": "Website Development & Design",
+              "href": "/services/website-development"
+            }
+          ],
+          "p": "/services/website-development"
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 /software: footer link text P-18, opens /services/website-development",
+        "detail": {
+          "f": [
+            {
+              "t": "Website Development & Design",
+              "href": "/services/website-development"
+            }
+          ],
+          "p": "/services/website-development"
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 /privacy: footer link text P-18, opens /services/website-development",
+        "detail": {
+          "f": [
+            {
+              "t": "Website Development & Design",
+              "href": "/services/website-development"
+            }
+          ],
+          "p": "/services/website-development"
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 /no-such-page: footer link text P-18, opens /services/website-development",
+        "detail": {
+          "f": [
+            {
+              "t": "Website Development & Design",
+              "href": "/services/website-development"
+            }
+          ],
+          "p": "/services/website-development"
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 /: footer link text P-18, opens /services/website-development",
+        "detail": {
+          "f": [
+            {
+              "t": "Website Development & Design",
+              "href": "/services/website-development"
+            }
+          ],
+          "p": "/services/website-development"
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 /software: footer link text P-18, opens /services/website-development",
+        "detail": {
+          "f": [
+            {
+              "t": "Website Development & Design",
+              "href": "/services/website-development"
+            }
+          ],
+          "p": "/services/website-development"
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 /privacy: footer link text P-18, opens /services/website-development",
+        "detail": {
+          "f": [
+            {
+              "t": "Website Development & Design",
+              "href": "/services/website-development"
+            }
+          ],
+          "p": "/services/website-development"
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 /no-such-page: footer link text P-18, opens /services/website-development",
+        "detail": {
+          "f": [
+            {
+              "t": "Website Development & Design",
+              "href": "/services/website-development"
+            }
+          ],
+          "p": "/services/website-development"
+        }
+      }
+    ],
+    "TC-09": [
+      {
+        "ok": true,
+        "what": "1440: every request from / returned 200 (9 requests)",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "1440: no request contains /homepage-preview/",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "390: every request from / returned 200 (9 requests)",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "390: no request contains /homepage-preview/",
+        "detail": []
+      }
+    ],
+    "TC-12": [
+      {
+        "ok": true,
+        "what": "390: storage empty at fresh load",
+        "detail": true
+      },
+      {
+        "ok": false,
+        "what": "390: nudge shown after scroll (so its key is exercised)",
+        "detail": false
+      },
+      {
+        "ok": false,
+        "what": "390: only living-background and assistant-nudge stored; no session keys or cookies",
+        "detail": {
+          "keys": [
+            "living-background"
+          ],
+          "ss": {},
+          "cookies": []
+        }
+      },
+      {
+        "ok": false,
+        "what": "390: values allowed by ADR-006 D2 (paused; {v,at,outcome})",
+        "detail": {
+          "living-background": "paused"
+        }
+      },
+      {
+        "ok": true,
+        "what": "390: no stored value appears in any request URL or body",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "1440: storage empty at fresh load",
+        "detail": true
+      },
+      {
+        "ok": true,
+        "what": "1440: nudge shown after scroll (so its key is exercised)",
+        "detail": true
+      },
+      {
+        "ok": true,
+        "what": "1440: only living-background and assistant-nudge stored; no session keys or cookies",
+        "detail": {
+          "keys": [
+            "assistant-nudge",
+            "living-background"
+          ],
+          "ss": {},
+          "cookies": []
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440: values allowed by ADR-006 D2 (paused; {v,at,outcome})",
+        "detail": {
+          "assistant-nudge": "{\"v\":1,\"at\":1796394569579,\"outcome\":\"dismissed\"}",
+          "living-background": "paused"
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440: no stored value appears in any request URL or body",
+        "detail": []
+      }
+    ],
+    "TC-30": [
+      {
+        "ok": true,
+        "what": "390 \"For my home\" -> /contact?topic=cctv_residential: topic preselected (hardware_cctv/residential)",
+        "detail": {
+          "path": "/contact",
+          "search": "?topic=cctv_residential",
+          "topic": "hardware_cctv",
+          "cctv": "residential",
+          "companyRequired": false,
+          "companyLabel": "Company / Organization (Optional)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 \"For my home\": email-draft status says draft/email app, no sent/received claim, values kept",
+        "detail": {
+          "status": "Continue in your email app.\n\nIf your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.\n\nPrefer WhatsApp? You can also send this directly via WhatsApp.",
+          "errors": []
+        }
+      },
+      {
+        "ok": true,
+        "what": "390: company empty accepted for residential CCTV",
+        "detail": {
+          "path": "/contact",
+          "search": "?topic=cctv_residential",
+          "topic": "hardware_cctv",
+          "cctv": "residential",
+          "companyRequired": false,
+          "companyLabel": "Company / Organization (Optional)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 \"For my home\": WhatsApp message prepared (window.open hooked, wa.me blocked, nothing sent)",
+        "detail": [
+          "https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%0AMy%20name%20is%20QA%20Test.%0AI%20am%20inquiring%20about%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home).%0ARequirement%3A%20QA%20stage%206%20test%20text%20only.%20Do%20not%20send."
+        ]
+      },
+      {
+        "ok": true,
+        "what": "390 \"Discuss a software project\" -> /contact?topic=custom_apps: topic preselected (custom_apps)",
+        "detail": {
+          "path": "/contact",
+          "search": "?topic=custom_apps",
+          "topic": "custom_apps",
+          "cctv": null,
+          "companyRequired": false,
+          "companyLabel": "Company / Organization (Optional)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 \"Discuss a software project\": email-draft status says draft/email app, no sent/received claim, values kept",
+        "detail": {
+          "status": "Continue in your email app.\n\nIf your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.\n\nPrefer WhatsApp? You can also send this directly via WhatsApp.",
+          "errors": []
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 \"Discuss a software project\": WhatsApp message prepared (window.open hooked, wa.me blocked, nothing sent)",
+        "detail": [
+          "https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%0AMy%20name%20is%20QA%20Test.%0AI%20am%20inquiring%20about%3A%20Custom%20Web%20Application.%0ARequirement%3A%20QA%20stage%206%20test%20text%20only.%20Do%20not%20send."
+        ]
+      },
+      {
+        "ok": true,
+        "what": "390 \"Discuss your requirement\" -> /contact: topic preselected (none)",
+        "detail": {
+          "path": "/contact",
+          "search": "",
+          "topic": "not_sure",
+          "cctv": null,
+          "companyRequired": false,
+          "companyLabel": "Company / Organization (Optional)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 \"Discuss your requirement\": email-draft status says draft/email app, no sent/received claim, values kept",
+        "detail": {
+          "status": "Continue in your email app.\n\nIf your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.\n\nPrefer WhatsApp? You can also send this directly via WhatsApp.",
+          "errors": []
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 \"Discuss your requirement\": WhatsApp message prepared (window.open hooked, wa.me blocked, nothing sent)",
+        "detail": [
+          "https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%0AMy%20name%20is%20QA%20Test.%0AI%20am%20inquiring%20about%3A%20Not%20sure%20yet%20%2F%20General%20enquiry.%0ARequirement%3A%20QA%20stage%206%20test%20text%20only.%20Do%20not%20send."
+        ]
+      },
+      {
+        "ok": true,
+        "what": "1440 \"For my home\" -> /contact?topic=cctv_residential: topic preselected (hardware_cctv/residential)",
+        "detail": {
+          "path": "/contact",
+          "search": "?topic=cctv_residential",
+          "topic": "hardware_cctv",
+          "cctv": "residential",
+          "companyRequired": false,
+          "companyLabel": "Company / Organization (Optional)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 \"For my home\": email-draft status says draft/email app, no sent/received claim, values kept",
+        "detail": {
+          "status": "Continue in your email app.\n\nIf your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.\n\nPrefer WhatsApp? You can also send this directly via WhatsApp.",
+          "errors": []
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440: company empty accepted for residential CCTV",
+        "detail": {
+          "path": "/contact",
+          "search": "?topic=cctv_residential",
+          "topic": "hardware_cctv",
+          "cctv": "residential",
+          "companyRequired": false,
+          "companyLabel": "Company / Organization (Optional)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 \"For my home\": WhatsApp message prepared (window.open hooked, wa.me blocked, nothing sent)",
+        "detail": [
+          "https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%0AMy%20name%20is%20QA%20Test.%0AI%20am%20inquiring%20about%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home).%0ARequirement%3A%20QA%20stage%206%20test%20text%20only.%20Do%20not%20send."
+        ]
+      },
+      {
+        "ok": true,
+        "what": "1440 \"Discuss a software project\" -> /contact?topic=custom_apps: topic preselected (custom_apps)",
+        "detail": {
+          "path": "/contact",
+          "search": "?topic=custom_apps",
+          "topic": "custom_apps",
+          "cctv": null,
+          "companyRequired": false,
+          "companyLabel": "Company / Organization (Optional)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 \"Discuss a software project\": email-draft status says draft/email app, no sent/received claim, values kept",
+        "detail": {
+          "status": "Continue in your email app.\n\nIf your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.\n\nPrefer WhatsApp? You can also send this directly via WhatsApp.",
+          "errors": []
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 \"Discuss a software project\": WhatsApp message prepared (window.open hooked, wa.me blocked, nothing sent)",
+        "detail": [
+          "https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%0AMy%20name%20is%20QA%20Test.%0AI%20am%20inquiring%20about%3A%20Custom%20Web%20Application.%0ARequirement%3A%20QA%20stage%206%20test%20text%20only.%20Do%20not%20send."
+        ]
+      },
+      {
+        "ok": true,
+        "what": "1440 \"Discuss your requirement\" -> /contact: topic preselected (none)",
+        "detail": {
+          "path": "/contact",
+          "search": "",
+          "topic": "not_sure",
+          "cctv": null,
+          "companyRequired": false,
+          "companyLabel": "Company / Organization (Optional)"
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 \"Discuss your requirement\": email-draft status says draft/email app, no sent/received claim, values kept",
+        "detail": {
+          "status": "Continue in your email app.\n\nIf your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.\n\nPrefer WhatsApp? You can also send this directly via WhatsApp.",
+          "errors": []
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 \"Discuss your requirement\": WhatsApp message prepared (window.open hooked, wa.me blocked, nothing sent)",
+        "detail": [
+          "https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%0AMy%20name%20is%20QA%20Test.%0AI%20am%20inquiring%20about%3A%20Not%20sure%20yet%20%2F%20General%20enquiry.%0ARequirement%3A%20QA%20stage%206%20test%20text%20only.%20Do%20not%20send."
+        ]
+      }
+    ]
+  }
+}

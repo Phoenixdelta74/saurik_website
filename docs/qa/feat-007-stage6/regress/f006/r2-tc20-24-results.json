@@ -1,0 +1,763 @@
+{
+  "origin": "http://127.0.0.1:4290",
+  "browser": "Chrome/158.0.8127.89",
+  "at": "2026-12-04T14:18:58.123Z",
+  "widths": {
+    "360": {
+      "g": {
+        "edges": {
+          "h1": 16,
+          "h2": [
+            16,
+            16,
+            16,
+            16,
+            16,
+            16
+          ]
+        },
+        "pad": [
+          "52px",
+          "52px"
+        ],
+        "panels": [
+          880,
+          1034.2
+        ],
+        "s2H": 2240.3,
+        "overflow": 0,
+        "footerGap": 80,
+        "bodyBg": "rgb(247, 249, 248)",
+        "itemPad": "0px 14px",
+        "lineMt": "6px",
+        "inView": []
+      },
+      "faces": {
+        "Inter Variable": 1058
+      },
+      "anims": [
+        {
+          "sec": "who-we-work-with",
+          "t": 2797,
+          "y": 800,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        },
+        {
+          "sec": "service-paths",
+          "t": 4350,
+          "y": 1800,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        },
+        {
+          "sec": "how-we-work",
+          "t": 7774,
+          "y": 4000,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        },
+        {
+          "sec": "example",
+          "t": 9641,
+          "y": 5200,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        },
+        {
+          "sec": "about-saurik-it",
+          "t": 11501,
+          "y": 6400,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        },
+        {
+          "sec": "start-enquiry",
+          "t": 12431,
+          "y": 7000,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        }
+      ],
+      "replays": 0,
+      "cls": 0,
+      "shifts": []
+    },
+    "390": {
+      "g": {
+        "edges": {
+          "h1": 16,
+          "h2": [
+            16,
+            16,
+            16,
+            16,
+            16,
+            16
+          ]
+        },
+        "pad": [
+          "52px",
+          "52px"
+        ],
+        "panels": [
+          863.7,
+          1020.8
+        ],
+        "s2H": 2210.6,
+        "overflow": 0,
+        "footerGap": 80,
+        "bodyBg": "rgb(247, 249, 248)",
+        "itemPad": "0px 14px",
+        "lineMt": "6px",
+        "inView": []
+      },
+      "faces": {
+        "Inter Variable": 1062
+      },
+      "anims": [
+        {
+          "sec": "who-we-work-with",
+          "t": 2376,
+          "y": 600,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        },
+        {
+          "sec": "service-paths",
+          "t": 3938,
+          "y": 1600,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        },
+        {
+          "sec": "how-we-work",
+          "t": 7358,
+          "y": 3800,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        },
+        {
+          "sec": "example",
+          "t": 9224,
+          "y": 5000,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        },
+        {
+          "sec": "about-saurik-it",
+          "t": 10774,
+          "y": 6000,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        },
+        {
+          "sec": "start-enquiry",
+          "t": 11702,
+          "y": 6600,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        }
+      ],
+      "replays": 0,
+      "cls": 0,
+      "shifts": []
+    },
+    "768": {
+      "g": {
+        "edges": {
+          "h1": 24,
+          "h2": [
+            24,
+            24,
+            24,
+            24,
+            24,
+            24
+          ]
+        },
+        "pad": [
+          "72px",
+          "72px"
+        ],
+        "panels": [
+          868.5,
+          1015.7
+        ],
+        "s2H": 2213.7,
+        "overflow": 0,
+        "footerGap": 80,
+        "bodyBg": "rgb(247, 249, 248)",
+        "itemPad": "0px 14px",
+        "lineMt": "6px",
+        "inView": []
+      },
+      "faces": {
+        "Inter Variable": 1074
+      },
+      "anims": [
+        {
+          "sec": "who-we-work-with",
+          "t": 1746,
+          "y": 200,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        },
+        {
+          "sec": "service-paths",
+          "t": 2984,
+          "y": 1000,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        },
+        {
+          "sec": "how-we-work",
+          "t": 6406,
+          "y": 3200,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        },
+        {
+          "sec": "example",
+          "t": 7952,
+          "y": 4200,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        },
+        {
+          "sec": "about-saurik-it",
+          "t": 9190,
+          "y": 5000,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        },
+        {
+          "sec": "start-enquiry",
+          "t": 9812,
+          "y": 5400,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        }
+      ],
+      "replays": 0,
+      "cls": 0.00003805384039878845,
+      "shifts": [
+        {
+          "t": 205.5,
+          "v": 0.00003805384039878845,
+          "src": [
+            "DIV.flex xl:hidden gap-2 items-cen"
+          ]
+        }
+      ]
+    },
+    "1024": {
+      "g": {
+        "edges": {
+          "h1": 32,
+          "h2": [
+            32,
+            32,
+            32,
+            32,
+            32,
+            32
+          ]
+        },
+        "pad": [
+          "88px",
+          "88px"
+        ],
+        "panels": [
+          1071.3,
+          1071.3
+        ],
+        "s2H": 1421,
+        "overflow": 0,
+        "footerGap": 80,
+        "bodyBg": "rgb(247, 249, 248)",
+        "itemPad": "0px 14px",
+        "lineMt": "6px",
+        "inView": []
+      },
+      "faces": {
+        "Inter Variable": 1067
+      },
+      "anims": [
+        {
+          "sec": "who-we-work-with",
+          "t": 2068,
+          "y": 400,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        },
+        {
+          "sec": "service-paths",
+          "t": 3307,
+          "y": 1200,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        },
+        {
+          "sec": "how-we-work",
+          "t": 5484,
+          "y": 2600,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        },
+        {
+          "sec": "example",
+          "t": 6411,
+          "y": 3200,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        },
+        {
+          "sec": "about-saurik-it",
+          "t": 7346,
+          "y": 3800,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        },
+        {
+          "sec": "start-enquiry",
+          "t": 7963,
+          "y": 4200,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        }
+      ],
+      "replays": 0,
+      "cls": 0.00003805384039878845,
+      "shifts": [
+        {
+          "t": 217.5,
+          "v": 0.00003805384039878845,
+          "src": [
+            "DIV.flex xl:hidden gap-2 items-cen"
+          ]
+        }
+      ]
+    },
+    "1440": {
+      "g": {
+        "edges": {
+          "h1": 112,
+          "h2": [
+            112,
+            112,
+            112,
+            112,
+            112,
+            112
+          ]
+        },
+        "pad": [
+          "88px",
+          "88px"
+        ],
+        "panels": [
+          970.3,
+          970.3
+        ],
+        "s2H": 1333.6,
+        "overflow": 0,
+        "footerGap": 80,
+        "bodyBg": "rgb(247, 249, 248)",
+        "itemPad": "0px 14px",
+        "lineMt": "6px",
+        "inView": []
+      },
+      "faces": {
+        "Inter Variable": 1074
+      },
+      "anims": [
+        {
+          "sec": "who-we-work-with",
+          "t": 1796,
+          "y": 200,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        },
+        {
+          "sec": "service-paths",
+          "t": 3031,
+          "y": 1000,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        },
+        {
+          "sec": "how-we-work",
+          "t": 5209,
+          "y": 2400,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        },
+        {
+          "sec": "example",
+          "t": 6141,
+          "y": 3000,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        },
+        {
+          "sec": "about-saurik-it",
+          "t": 7074,
+          "y": 3600,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        },
+        {
+          "sec": "start-enquiry",
+          "t": 7692,
+          "y": 4000,
+          "k": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200
+        }
+      ],
+      "replays": 0,
+      "cls": 0.0002991145799843536,
+      "shifts": [
+        {
+          "t": 223.80000019073486,
+          "v": 0.0002991145799843536,
+          "src": [
+            "NAV.hidden xl:flex items-center ga",
+            "DIV.hidden xl:block"
+          ]
+        }
+      ]
+    }
+  },
+  "R": {
+    "TC-20": [
+      {
+        "ok": true,
+        "what": "360: h1 + 6 lower h2 edges = 16; overflow 0; canvas; S-2 30 nodes render only Inter ({\"Inter Variable\":1058}); DEF-01 CSS live (item padding 0px 14px, line margin 6px)",
+        "detail": {
+          "g": {
+            "edges": {
+              "h1": 16,
+              "h2": [
+                16,
+                16,
+                16,
+                16,
+                16,
+                16
+              ]
+            },
+            "pad": [
+              "52px",
+              "52px"
+            ],
+            "panels": [
+              880,
+              1034.2
+            ],
+            "s2H": 2240.3,
+            "overflow": 0,
+            "footerGap": 80,
+            "bodyBg": "rgb(247, 249, 248)",
+            "itemPad": "0px 14px",
+            "lineMt": "6px",
+            "inView": []
+          },
+          "faces": {
+            "Inter Variable": 1058
+          }
+        }
+      },
+      {
+        "ok": true,
+        "what": "360 observation: S-2 padding 52px/52px, S-2 height 2240.3, panels 880 / 1034.2, main->footer gap 80"
+      },
+      {
+        "ok": true,
+        "what": "390: h1 + 6 lower h2 edges = 16; overflow 0; canvas; S-2 30 nodes render only Inter ({\"Inter Variable\":1062}); DEF-01 CSS live (item padding 0px 14px, line margin 6px)",
+        "detail": {
+          "g": {
+            "edges": {
+              "h1": 16,
+              "h2": [
+                16,
+                16,
+                16,
+                16,
+                16,
+                16
+              ]
+            },
+            "pad": [
+              "52px",
+              "52px"
+            ],
+            "panels": [
+              863.7,
+              1020.8
+            ],
+            "s2H": 2210.6,
+            "overflow": 0,
+            "footerGap": 80,
+            "bodyBg": "rgb(247, 249, 248)",
+            "itemPad": "0px 14px",
+            "lineMt": "6px",
+            "inView": []
+          },
+          "faces": {
+            "Inter Variable": 1062
+          }
+        }
+      },
+      {
+        "ok": true,
+        "what": "390 observation: S-2 padding 52px/52px, S-2 height 2210.6, panels 863.7 / 1020.8, main->footer gap 80"
+      },
+      {
+        "ok": true,
+        "what": "768: h1 + 6 lower h2 edges = 24; overflow 0; canvas; S-2 30 nodes render only Inter ({\"Inter Variable\":1074}); DEF-01 CSS live (item padding 0px 14px, line margin 6px)",
+        "detail": {
+          "g": {
+            "edges": {
+              "h1": 24,
+              "h2": [
+                24,
+                24,
+                24,
+                24,
+                24,
+                24
+              ]
+            },
+            "pad": [
+              "72px",
+              "72px"
+            ],
+            "panels": [
+              868.5,
+              1015.7
+            ],
+            "s2H": 2213.7,
+            "overflow": 0,
+            "footerGap": 80,
+            "bodyBg": "rgb(247, 249, 248)",
+            "itemPad": "0px 14px",
+            "lineMt": "6px",
+            "inView": []
+          },
+          "faces": {
+            "Inter Variable": 1074
+          }
+        }
+      },
+      {
+        "ok": true,
+        "what": "768 observation: S-2 padding 72px/72px, S-2 height 2213.7, panels 868.5 / 1015.7, main->footer gap 80"
+      },
+      {
+        "ok": true,
+        "what": "1024: h1 + 6 lower h2 edges = 32; overflow 0; canvas; S-2 30 nodes render only Inter ({\"Inter Variable\":1067}); DEF-01 CSS live (item padding 0px 14px, line margin 6px)",
+        "detail": {
+          "g": {
+            "edges": {
+              "h1": 32,
+              "h2": [
+                32,
+                32,
+                32,
+                32,
+                32,
+                32
+              ]
+            },
+            "pad": [
+              "88px",
+              "88px"
+            ],
+            "panels": [
+              1071.3,
+              1071.3
+            ],
+            "s2H": 1421,
+            "overflow": 0,
+            "footerGap": 80,
+            "bodyBg": "rgb(247, 249, 248)",
+            "itemPad": "0px 14px",
+            "lineMt": "6px",
+            "inView": []
+          },
+          "faces": {
+            "Inter Variable": 1067
+          }
+        }
+      },
+      {
+        "ok": true,
+        "what": "1024 observation: S-2 padding 88px/88px, S-2 height 1421, panels 1071.3 / 1071.3, main->footer gap 80"
+      },
+      {
+        "ok": true,
+        "what": "1440: h1 + 6 lower h2 edges = 112; overflow 0; canvas; S-2 30 nodes render only Inter ({\"Inter Variable\":1074}); DEF-01 CSS live (item padding 0px 14px, line margin 6px)",
+        "detail": {
+          "g": {
+            "edges": {
+              "h1": 112,
+              "h2": [
+                112,
+                112,
+                112,
+                112,
+                112,
+                112
+              ]
+            },
+            "pad": [
+              "88px",
+              "88px"
+            ],
+            "panels": [
+              970.3,
+              970.3
+            ],
+            "s2H": 1333.6,
+            "overflow": 0,
+            "footerGap": 80,
+            "bodyBg": "rgb(247, 249, 248)",
+            "itemPad": "0px 14px",
+            "lineMt": "6px",
+            "inView": []
+          },
+          "faces": {
+            "Inter Variable": 1074
+          }
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440 observation: S-2 padding 88px/88px, S-2 height 1333.6, panels 970.3 / 970.3, main->footer gap 80"
+      }
+    ],
+    "TC-24": [
+      {
+        "ok": true,
+        "what": "360: one rise per section entering after load (S-2: 1, 200 ms, [{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]); in-view-at-load sections [] not animated; 0 live after 1 s; no replay; CLS 0.00000",
+        "detail": {
+          "per": {
+            "who-we-work-with": 1,
+            "service-paths": 1,
+            "how-we-work": 1,
+            "example": 1,
+            "about-saurik-it": 1,
+            "start-enquiry": 1
+          },
+          "inView": [],
+          "live": 0,
+          "replays": 0,
+          "cls": 0,
+          "shifts": []
+        }
+      },
+      {
+        "ok": true,
+        "what": "390: one rise per section entering after load (S-2: 1, 200 ms, [{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]); in-view-at-load sections [] not animated; 0 live after 1 s; no replay; CLS 0.00000",
+        "detail": {
+          "per": {
+            "who-we-work-with": 1,
+            "service-paths": 1,
+            "how-we-work": 1,
+            "example": 1,
+            "about-saurik-it": 1,
+            "start-enquiry": 1
+          },
+          "inView": [],
+          "live": 0,
+          "replays": 0,
+          "cls": 0,
+          "shifts": []
+        }
+      },
+      {
+        "ok": true,
+        "what": "768: one rise per section entering after load (S-2: 1, 200 ms, [{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]); in-view-at-load sections [] not animated; 0 live after 1 s; no replay; CLS 0.00004",
+        "detail": {
+          "per": {
+            "who-we-work-with": 1,
+            "service-paths": 1,
+            "how-we-work": 1,
+            "example": 1,
+            "about-saurik-it": 1,
+            "start-enquiry": 1
+          },
+          "inView": [],
+          "live": 0,
+          "replays": 0,
+          "cls": 0.00003805384039878845,
+          "shifts": [
+            {
+              "t": 205.5,
+              "v": 0.00003805384039878845,
+              "src": [
+                "DIV.flex xl:hidden gap-2 items-cen"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "ok": true,
+        "what": "1024: one rise per section entering after load (S-2: 1, 200 ms, [{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]); in-view-at-load sections [] not animated; 0 live after 1 s; no replay; CLS 0.00004",
+        "detail": {
+          "per": {
+            "who-we-work-with": 1,
+            "service-paths": 1,
+            "how-we-work": 1,
+            "example": 1,
+            "about-saurik-it": 1,
+            "start-enquiry": 1
+          },
+          "inView": [],
+          "live": 0,
+          "replays": 0,
+          "cls": 0.00003805384039878845,
+          "shifts": [
+            {
+              "t": 217.5,
+              "v": 0.00003805384039878845,
+              "src": [
+                "DIV.flex xl:hidden gap-2 items-cen"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440: one rise per section entering after load (S-2: 1, 200 ms, [{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]); in-view-at-load sections [] not animated; 0 live after 1 s; no replay; CLS 0.00030",
+        "detail": {
+          "per": {
+            "who-we-work-with": 1,
+            "service-paths": 1,
+            "how-we-work": 1,
+            "example": 1,
+            "about-saurik-it": 1,
+            "start-enquiry": 1
+          },
+          "inView": [],
+          "live": 0,
+          "replays": 0,
+          "cls": 0.0002991145799843536,
+          "shifts": [
+            {
+              "t": 223.80000019073486,
+              "v": 0.0002991145799843536,
+              "src": [
+                "NAV.hidden xl:flex items-center ga",
+                "DIV.hidden xl:block"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

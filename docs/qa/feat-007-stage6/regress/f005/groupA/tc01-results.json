@@ -1,0 +1,1193 @@
+{
+  "origin": "http://127.0.0.1:4290",
+  "date": "2026-12-04T14:30:00.492Z",
+  "results": [
+    {
+      "width": 360,
+      "height": 640,
+      "browser": "Chrome/158.0.8127.89",
+      "reset": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "viewport": "360x640@1"
+      },
+      "pass": true,
+      "checks": {
+        "ariaHidden": true,
+        "pointerNone": true,
+        "fields2or3": true,
+        "atLeastOneAnim": true,
+        "allRunning": true,
+        "durations": true,
+        "infinite": true,
+        "propsOnly": true,
+        "hitsOk": true,
+        "layerBelowText": true
+      },
+      "hydrated": true,
+      "dataState": "running",
+      "ariaHidden": "true",
+      "pointerEvents": "none",
+      "zIndex": "-1",
+      "position": "absolute",
+      "stageIsolation": "isolate",
+      "stageZ": "auto",
+      "heroZ": "auto",
+      "fieldCount": 3,
+      "childCount": 3,
+      "anims": [
+        {
+          "name": "living-drift-a",
+          "target": "living-bg__field living-bg__field--a",
+          "playState": "running",
+          "duration": 38000,
+          "iterations": "Infinity",
+          "direction": "alternate",
+          "props": [
+            "offset",
+            "easing",
+            "composite",
+            "transform",
+            "computedOffset"
+          ],
+          "keyframes": [
+            {
+              "offset": 0,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(-3%, 2%) scale(1)",
+              "computedOffset": 0
+            },
+            {
+              "offset": 1,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(5%, -4%) scale(1.14)",
+              "computedOffset": 1
+            }
+          ]
+        },
+        {
+          "name": "living-drift-b",
+          "target": "living-bg__field living-bg__field--b",
+          "playState": "running",
+          "duration": 34000,
+          "iterations": "Infinity",
+          "direction": "alternate",
+          "props": [
+            "offset",
+            "easing",
+            "composite",
+            "transform",
+            "computedOffset"
+          ],
+          "keyframes": [
+            {
+              "offset": 0,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(3%, -2%) scale(1.04)",
+              "computedOffset": 0
+            },
+            {
+              "offset": 1,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(-5%, 4%) scale(1.16)",
+              "computedOffset": 1
+            }
+          ]
+        },
+        {
+          "name": "living-drift-c",
+          "target": "living-bg__field living-bg__field--c",
+          "playState": "running",
+          "duration": 30000,
+          "iterations": "Infinity",
+          "direction": "alternate",
+          "props": [
+            "offset",
+            "easing",
+            "composite",
+            "transform",
+            "computedOffset"
+          ],
+          "keyframes": [
+            {
+              "offset": 0,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(0px) scale(1)",
+              "computedOffset": 0
+            },
+            {
+              "offset": 1,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(-6%, 5%) scale(1.2)",
+              "computedOffset": 1
+            }
+          ]
+        }
+      ],
+      "hits": [
+        {
+          "el": "action hardware /hardware",
+          "x": 180,
+          "y": 448,
+          "scrolledTo": 0,
+          "hit": "action hardware",
+          "ok": true,
+          "layerInStack": -1,
+          "targetInStack": 0
+        },
+        {
+          "el": "action software /software",
+          "x": 180,
+          "y": 504,
+          "scrolledTo": 0,
+          "hit": "action software",
+          "ok": true,
+          "layerInStack": -1,
+          "targetInStack": 0
+        },
+        {
+          "el": "division-card division-card--hardware /hardware",
+          "x": 180,
+          "y": 629,
+          "scrolledTo": 0,
+          "hit": "division-card division-card--hardware",
+          "ok": true,
+          "layerInStack": -1,
+          "targetInStack": 0
+        },
+        {
+          "el": "division-card division-card--software /software",
+          "x": 180,
+          "y": 382,
+          "scrolledTo": 381,
+          "hit": "division-card division-card--software",
+          "ok": true,
+          "layerInStack": -1,
+          "targetInStack": 0
+        }
+      ],
+      "texts": [
+        {
+          "el": "H1.",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "P.",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "SPAN.division-card__label",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "SPAN.division-card__line",
+          "offscreen": true
+        },
+        {
+          "el": "SPAN.division-card__label",
+          "offscreen": true
+        },
+        {
+          "el": "SPAN.division-card__line",
+          "offscreen": true
+        },
+        {
+          "el": "LI.",
+          "offscreen": true
+        },
+        {
+          "el": "LI.",
+          "offscreen": true
+        },
+        {
+          "el": "LI.",
+          "offscreen": true
+        }
+      ],
+      "scrollY": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "browser": "Chrome/158.0.8127.89",
+      "reset": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "viewport": "390x844@1"
+      },
+      "pass": true,
+      "checks": {
+        "ariaHidden": true,
+        "pointerNone": true,
+        "fields2or3": true,
+        "atLeastOneAnim": true,
+        "allRunning": true,
+        "durations": true,
+        "infinite": true,
+        "propsOnly": true,
+        "hitsOk": true,
+        "layerBelowText": true
+      },
+      "hydrated": true,
+      "dataState": "running",
+      "ariaHidden": "true",
+      "pointerEvents": "none",
+      "zIndex": "-1",
+      "position": "absolute",
+      "stageIsolation": "isolate",
+      "stageZ": "auto",
+      "heroZ": "auto",
+      "fieldCount": 3,
+      "childCount": 3,
+      "anims": [
+        {
+          "name": "living-drift-a",
+          "target": "living-bg__field living-bg__field--a",
+          "playState": "running",
+          "duration": 38000,
+          "iterations": "Infinity",
+          "direction": "alternate",
+          "props": [
+            "offset",
+            "easing",
+            "composite",
+            "transform",
+            "computedOffset"
+          ],
+          "keyframes": [
+            {
+              "offset": 0,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(-3%, 2%) scale(1)",
+              "computedOffset": 0
+            },
+            {
+              "offset": 1,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(5%, -4%) scale(1.14)",
+              "computedOffset": 1
+            }
+          ]
+        },
+        {
+          "name": "living-drift-b",
+          "target": "living-bg__field living-bg__field--b",
+          "playState": "running",
+          "duration": 34000,
+          "iterations": "Infinity",
+          "direction": "alternate",
+          "props": [
+            "offset",
+            "easing",
+            "composite",
+            "transform",
+            "computedOffset"
+          ],
+          "keyframes": [
+            {
+              "offset": 0,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(3%, -2%) scale(1.04)",
+              "computedOffset": 0
+            },
+            {
+              "offset": 1,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(-5%, 4%) scale(1.16)",
+              "computedOffset": 1
+            }
+          ]
+        },
+        {
+          "name": "living-drift-c",
+          "target": "living-bg__field living-bg__field--c",
+          "playState": "running",
+          "duration": 30000,
+          "iterations": "Infinity",
+          "direction": "alternate",
+          "props": [
+            "offset",
+            "easing",
+            "composite",
+            "transform",
+            "computedOffset"
+          ],
+          "keyframes": [
+            {
+              "offset": 0,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(0px) scale(1)",
+              "computedOffset": 0
+            },
+            {
+              "offset": 1,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(-6%, 5%) scale(1.2)",
+              "computedOffset": 1
+            }
+          ]
+        }
+      ],
+      "hits": [
+        {
+          "el": "action hardware /hardware",
+          "x": 195,
+          "y": 457,
+          "scrolledTo": 0,
+          "hit": "action hardware",
+          "ok": true,
+          "layerInStack": -1,
+          "targetInStack": 0
+        },
+        {
+          "el": "action software /software",
+          "x": 195,
+          "y": 513,
+          "scrolledTo": 0,
+          "hit": "action software",
+          "ok": true,
+          "layerInStack": -1,
+          "targetInStack": 0
+        },
+        {
+          "el": "division-card division-card--hardware /hardware",
+          "x": 195,
+          "y": 638,
+          "scrolledTo": 0,
+          "hit": "division-card division-card--hardware",
+          "ok": true,
+          "layerInStack": -1,
+          "targetInStack": 0
+        },
+        {
+          "el": "division-card division-card--software /software",
+          "x": 195,
+          "y": 771,
+          "scrolledTo": 0,
+          "hit": "division-card division-card--software",
+          "ok": true,
+          "layerInStack": -1,
+          "targetInStack": 0
+        }
+      ],
+      "texts": [
+        {
+          "el": "H1.",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "P.",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "SPAN.division-card__label",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "SPAN.division-card__line",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "SPAN.division-card__label",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "SPAN.division-card__line",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "LI.",
+          "offscreen": true
+        },
+        {
+          "el": "LI.",
+          "offscreen": true
+        },
+        {
+          "el": "LI.",
+          "offscreen": true
+        }
+      ],
+      "scrollY": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "browser": "Chrome/158.0.8127.89",
+      "reset": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "viewport": "768x1024@1"
+      },
+      "pass": true,
+      "checks": {
+        "ariaHidden": true,
+        "pointerNone": true,
+        "fields2or3": true,
+        "atLeastOneAnim": true,
+        "allRunning": true,
+        "durations": true,
+        "infinite": true,
+        "propsOnly": true,
+        "hitsOk": true,
+        "layerBelowText": true
+      },
+      "hydrated": true,
+      "dataState": "running",
+      "ariaHidden": "true",
+      "pointerEvents": "none",
+      "zIndex": "-1",
+      "position": "absolute",
+      "stageIsolation": "isolate",
+      "stageZ": "auto",
+      "heroZ": "auto",
+      "fieldCount": 3,
+      "childCount": 3,
+      "anims": [
+        {
+          "name": "living-drift-a",
+          "target": "living-bg__field living-bg__field--a",
+          "playState": "running",
+          "duration": 38000,
+          "iterations": "Infinity",
+          "direction": "alternate",
+          "props": [
+            "offset",
+            "easing",
+            "composite",
+            "transform",
+            "computedOffset"
+          ],
+          "keyframes": [
+            {
+              "offset": 0,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(-3%, 2%) scale(1)",
+              "computedOffset": 0
+            },
+            {
+              "offset": 1,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(5%, -4%) scale(1.14)",
+              "computedOffset": 1
+            }
+          ]
+        },
+        {
+          "name": "living-drift-b",
+          "target": "living-bg__field living-bg__field--b",
+          "playState": "running",
+          "duration": 34000,
+          "iterations": "Infinity",
+          "direction": "alternate",
+          "props": [
+            "offset",
+            "easing",
+            "composite",
+            "transform",
+            "computedOffset"
+          ],
+          "keyframes": [
+            {
+              "offset": 0,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(3%, -2%) scale(1.04)",
+              "computedOffset": 0
+            },
+            {
+              "offset": 1,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(-5%, 4%) scale(1.16)",
+              "computedOffset": 1
+            }
+          ]
+        },
+        {
+          "name": "living-drift-c",
+          "target": "living-bg__field living-bg__field--c",
+          "playState": "running",
+          "duration": 30000,
+          "iterations": "Infinity",
+          "direction": "alternate",
+          "props": [
+            "offset",
+            "easing",
+            "composite",
+            "transform",
+            "computedOffset"
+          ],
+          "keyframes": [
+            {
+              "offset": 0,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(0px) scale(1)",
+              "computedOffset": 0
+            },
+            {
+              "offset": 1,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(-6%, 5%) scale(1.2)",
+              "computedOffset": 1
+            }
+          ]
+        }
+      ],
+      "hits": [
+        {
+          "el": "action hardware /hardware",
+          "x": 182,
+          "y": 593,
+          "scrolledTo": 0,
+          "hit": "action hardware",
+          "ok": true,
+          "layerInStack": -1,
+          "targetInStack": 0
+        },
+        {
+          "el": "action software /software",
+          "x": 182,
+          "y": 653,
+          "scrolledTo": 0,
+          "hit": "action software",
+          "ok": true,
+          "layerInStack": -1,
+          "targetInStack": 0
+        },
+        {
+          "el": "division-card division-card--hardware /hardware",
+          "x": 558,
+          "y": 312,
+          "scrolledTo": 0,
+          "hit": "division-card division-card--hardware",
+          "ok": true,
+          "layerInStack": -1,
+          "targetInStack": 0
+        },
+        {
+          "el": "division-card division-card--software /software",
+          "x": 558,
+          "y": 444,
+          "scrolledTo": 0,
+          "hit": "division-card division-card--software",
+          "ok": true,
+          "layerInStack": -1,
+          "targetInStack": 0
+        }
+      ],
+      "texts": [
+        {
+          "el": "H1.",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "P.",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "SPAN.division-card__label",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "SPAN.division-card__line",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "SPAN.division-card__label",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "SPAN.division-card__line",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "LI.",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "LI.",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "LI.",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        }
+      ],
+      "scrollY": 0
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "browser": "Chrome/158.0.8127.89",
+      "reset": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "viewport": "1024x768@1"
+      },
+      "pass": true,
+      "checks": {
+        "ariaHidden": true,
+        "pointerNone": true,
+        "fields2or3": true,
+        "atLeastOneAnim": true,
+        "allRunning": true,
+        "durations": true,
+        "infinite": true,
+        "propsOnly": true,
+        "hitsOk": true,
+        "layerBelowText": true
+      },
+      "hydrated": true,
+      "dataState": "running",
+      "ariaHidden": "true",
+      "pointerEvents": "none",
+      "zIndex": "-1",
+      "position": "absolute",
+      "stageIsolation": "isolate",
+      "stageZ": "auto",
+      "heroZ": "auto",
+      "fieldCount": 3,
+      "childCount": 3,
+      "anims": [
+        {
+          "name": "living-drift-a",
+          "target": "living-bg__field living-bg__field--a",
+          "playState": "running",
+          "duration": 38000,
+          "iterations": "Infinity",
+          "direction": "alternate",
+          "props": [
+            "offset",
+            "easing",
+            "composite",
+            "transform",
+            "computedOffset"
+          ],
+          "keyframes": [
+            {
+              "offset": 0,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(-3%, 2%) scale(1)",
+              "computedOffset": 0
+            },
+            {
+              "offset": 1,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(5%, -4%) scale(1.14)",
+              "computedOffset": 1
+            }
+          ]
+        },
+        {
+          "name": "living-drift-b",
+          "target": "living-bg__field living-bg__field--b",
+          "playState": "running",
+          "duration": 34000,
+          "iterations": "Infinity",
+          "direction": "alternate",
+          "props": [
+            "offset",
+            "easing",
+            "composite",
+            "transform",
+            "computedOffset"
+          ],
+          "keyframes": [
+            {
+              "offset": 0,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(3%, -2%) scale(1.04)",
+              "computedOffset": 0
+            },
+            {
+              "offset": 1,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(-5%, 4%) scale(1.16)",
+              "computedOffset": 1
+            }
+          ]
+        },
+        {
+          "name": "living-drift-c",
+          "target": "living-bg__field living-bg__field--c",
+          "playState": "running",
+          "duration": 30000,
+          "iterations": "Infinity",
+          "direction": "alternate",
+          "props": [
+            "offset",
+            "easing",
+            "composite",
+            "transform",
+            "computedOffset"
+          ],
+          "keyframes": [
+            {
+              "offset": 0,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(0px) scale(1)",
+              "computedOffset": 0
+            },
+            {
+              "offset": 1,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(-6%, 5%) scale(1.2)",
+              "computedOffset": 1
+            }
+          ]
+        }
+      ],
+      "hits": [
+        {
+          "el": "action hardware /hardware",
+          "x": 239,
+          "y": 553,
+          "scrolledTo": 0,
+          "hit": "action hardware",
+          "ok": true,
+          "layerInStack": -1,
+          "targetInStack": 0
+        },
+        {
+          "el": "action software /software",
+          "x": 239,
+          "y": 613,
+          "scrolledTo": 0,
+          "hit": "action software",
+          "ok": true,
+          "layerInStack": -1,
+          "targetInStack": 0
+        },
+        {
+          "el": "division-card division-card--hardware /hardware",
+          "x": 749,
+          "y": 317,
+          "scrolledTo": 0,
+          "hit": "division-card division-card--hardware",
+          "ok": true,
+          "layerInStack": -1,
+          "targetInStack": 0
+        },
+        {
+          "el": "division-card division-card--software /software",
+          "x": 749,
+          "y": 441,
+          "scrolledTo": 0,
+          "hit": "division-card division-card--software",
+          "ok": true,
+          "layerInStack": -1,
+          "targetInStack": 0
+        }
+      ],
+      "texts": [
+        {
+          "el": "H1.",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "P.",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "SPAN.division-card__label",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "SPAN.division-card__line",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "SPAN.division-card__label",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "SPAN.division-card__line",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "LI.",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "LI.",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "LI.",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        }
+      ],
+      "scrollY": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "browser": "Chrome/158.0.8127.89",
+      "reset": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "viewport": "1440x900@1"
+      },
+      "pass": true,
+      "checks": {
+        "ariaHidden": true,
+        "pointerNone": true,
+        "fields2or3": true,
+        "atLeastOneAnim": true,
+        "allRunning": true,
+        "durations": true,
+        "infinite": true,
+        "propsOnly": true,
+        "hitsOk": true,
+        "layerBelowText": true
+      },
+      "hydrated": true,
+      "dataState": "running",
+      "ariaHidden": "true",
+      "pointerEvents": "none",
+      "zIndex": "-1",
+      "position": "absolute",
+      "stageIsolation": "isolate",
+      "stageZ": "auto",
+      "heroZ": "auto",
+      "fieldCount": 3,
+      "childCount": 3,
+      "anims": [
+        {
+          "name": "living-drift-a",
+          "target": "living-bg__field living-bg__field--a",
+          "playState": "running",
+          "duration": 38000,
+          "iterations": "Infinity",
+          "direction": "alternate",
+          "props": [
+            "offset",
+            "easing",
+            "composite",
+            "transform",
+            "computedOffset"
+          ],
+          "keyframes": [
+            {
+              "offset": 0,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(-3%, 2%) scale(1)",
+              "computedOffset": 0
+            },
+            {
+              "offset": 1,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(5%, -4%) scale(1.14)",
+              "computedOffset": 1
+            }
+          ]
+        },
+        {
+          "name": "living-drift-b",
+          "target": "living-bg__field living-bg__field--b",
+          "playState": "running",
+          "duration": 34000,
+          "iterations": "Infinity",
+          "direction": "alternate",
+          "props": [
+            "offset",
+            "easing",
+            "composite",
+            "transform",
+            "computedOffset"
+          ],
+          "keyframes": [
+            {
+              "offset": 0,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(3%, -2%) scale(1.04)",
+              "computedOffset": 0
+            },
+            {
+              "offset": 1,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(-5%, 4%) scale(1.16)",
+              "computedOffset": 1
+            }
+          ]
+        },
+        {
+          "name": "living-drift-c",
+          "target": "living-bg__field living-bg__field--c",
+          "playState": "running",
+          "duration": 30000,
+          "iterations": "Infinity",
+          "direction": "alternate",
+          "props": [
+            "offset",
+            "easing",
+            "composite",
+            "transform",
+            "computedOffset"
+          ],
+          "keyframes": [
+            {
+              "offset": 0,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(0px) scale(1)",
+              "computedOffset": 0
+            },
+            {
+              "offset": 1,
+              "easing": "ease-in-out",
+              "composite": "auto",
+              "transform": "translate(-6%, 5%) scale(1.2)",
+              "computedOffset": 1
+            }
+          ]
+        }
+      ],
+      "hits": [
+        {
+          "el": "action hardware /hardware",
+          "x": 235,
+          "y": 638,
+          "scrolledTo": 0,
+          "hit": "action hardware",
+          "ok": true,
+          "layerInStack": -1,
+          "targetInStack": 0
+        },
+        {
+          "el": "action software /software",
+          "x": 490,
+          "y": 638,
+          "scrolledTo": 0,
+          "hit": "action software",
+          "ok": true,
+          "layerInStack": -1,
+          "targetInStack": 0
+        },
+        {
+          "el": "division-card division-card--hardware /hardware",
+          "x": 1023,
+          "y": 330,
+          "scrolledTo": 0,
+          "hit": "division-card division-card--hardware",
+          "ok": true,
+          "layerInStack": -1,
+          "targetInStack": 0
+        },
+        {
+          "el": "division-card division-card--software /software",
+          "x": 1023,
+          "y": 454,
+          "scrolledTo": 0,
+          "hit": "division-card division-card--software",
+          "ok": true,
+          "layerInStack": -1,
+          "targetInStack": 0
+        }
+      ],
+      "texts": [
+        {
+          "el": "H1.",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "P.",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "SPAN.division-card__label",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "SPAN.division-card__line",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "SPAN.division-card__label",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "SPAN.division-card__line",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "LI.",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "LI.",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        },
+        {
+          "el": "LI.",
+          "textIndex": 0,
+          "layerIndex": -1,
+          "layerBelow": true
+        }
+      ],
+      "scrollY": 0
+    }
+  ]
+}

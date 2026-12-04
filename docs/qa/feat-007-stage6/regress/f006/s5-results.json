@@ -1,0 +1,3346 @@
+{
+  "browser": "Chrome/158.0.8127.89",
+  "origin": "http://127.0.0.1:4290",
+  "tc23": {
+    "A-360": {
+      "samples": 32,
+      "ssrStyle": [],
+      "linksA": [
+        "/hardware#cctv",
+        "/contact?topic=cctv_residential",
+        "/contact?topic=cctv_commercial",
+        "/hardware#computers",
+        "/hardware#servers",
+        "/contact?topic=hardware_quote",
+        "/contact?topic=hardware_quote",
+        "/software#data-analytics",
+        "/software#generative-ai",
+        "/software#agentic-ai",
+        "/software#custom-apps",
+        "/software#web-design",
+        "/software#mobile-apps",
+        "/contact?topic=custom_apps",
+        "/about",
+        "/contact"
+      ]
+    },
+    "B-360": {
+      "fontState": {
+        "status": "loaded",
+        "faces": [
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:loaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:loaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:loaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:loaded",
+          "Outfit:unloaded",
+          "Outfit:unloaded",
+          "Outfit:unloaded",
+          "Outfit:unloaded",
+          "Outfit:unloaded",
+          "Outfit:unloaded",
+          "Outfit:unloaded",
+          "Outfit:loaded",
+          "Inter Variable:loaded"
+        ]
+      },
+      "samples": 66,
+      "firstPaint": {
+        "t": 198,
+        "y": 0,
+        "bad": []
+      },
+      "bad": [],
+      "lowerAnims": [],
+      "cls": 0
+    },
+    "C-360": {
+      "fontState": {
+        "status": "loaded",
+        "faces": [
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:loaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:loaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:loaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:loaded",
+          "Outfit:unloaded",
+          "Outfit:unloaded",
+          "Outfit:unloaded",
+          "Outfit:unloaded",
+          "Outfit:unloaded",
+          "Outfit:unloaded",
+          "Outfit:unloaded",
+          "Outfit:loaded",
+          "Inter Variable:error"
+        ]
+      },
+      "samples": 61,
+      "firstPaint": {
+        "t": 126,
+        "y": 0,
+        "bad": []
+      },
+      "bad": [
+        {
+          "t": 1754,
+          "y": 900,
+          "bad": [
+            {
+              "sec": "who-we-work-with",
+              "el": "wrap",
+              "op": "1",
+              "tr": "matrix(1, 0, 0, 1, 0, 8.1349)",
+              "vis": "visible"
+            }
+          ]
+        },
+        {
+          "t": 1857,
+          "y": 1200,
+          "bad": [
+            {
+              "sec": "who-we-work-with",
+              "el": "wrap",
+              "op": "1",
+              "tr": "matrix(1, 0, 0, 1, 0, 0.475953)",
+              "vis": "visible"
+            }
+          ]
+        },
+        {
+          "t": 2153,
+          "y": 1800,
+          "bad": [
+            {
+              "sec": "service-paths",
+              "el": "wrap",
+              "op": "1",
+              "tr": "matrix(1, 0, 0, 1, 0, 5.46502)",
+              "vis": "visible"
+            }
+          ]
+        },
+        {
+          "t": 2257,
+          "y": 2100,
+          "bad": [
+            {
+              "sec": "service-paths",
+              "el": "wrap",
+              "op": "1",
+              "tr": "matrix(1, 0, 0, 1, 0, 0.134166)",
+              "vis": "visible"
+            }
+          ]
+        },
+        {
+          "t": 2952,
+          "y": 3900,
+          "bad": [
+            {
+              "sec": "how-we-work",
+              "el": "wrap",
+              "op": "1",
+              "tr": "matrix(1, 0, 0, 1, 0, 16)",
+              "vis": "visible"
+            }
+          ]
+        }
+      ],
+      "lowerAnims": [
+        {
+          "t": 1697.9000000953674,
+          "y": 900,
+          "sec": "who-we-work-with",
+          "el": "DIV.wrap",
+          "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200,
+          "easing": "cubic-bezier(0.2, 0, 0, 1)"
+        },
+        {
+          "t": 2082.7000000476837,
+          "y": 1800,
+          "sec": "service-paths",
+          "el": "DIV.wrap",
+          "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200,
+          "easing": "cubic-bezier(0.2, 0, 0, 1)"
+        },
+        {
+          "t": 2944.600000143051,
+          "y": 3900,
+          "sec": "how-we-work",
+          "el": "DIV.wrap",
+          "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200,
+          "easing": "cubic-bezier(0.2, 0, 0, 1)"
+        },
+        {
+          "t": 3440.300000190735,
+          "y": 5100,
+          "sec": "example",
+          "el": "DIV.wrap",
+          "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200,
+          "easing": "cubic-bezier(0.2, 0, 0, 1)"
+        },
+        {
+          "t": 3939.800000190735,
+          "y": 6300,
+          "sec": "about-saurik-it",
+          "el": "DIV.wrap",
+          "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200,
+          "easing": "cubic-bezier(0.2, 0, 0, 1)"
+        },
+        {
+          "t": 4201.700000047684,
+          "y": 6900,
+          "sec": "start-enquiry",
+          "el": "DIV.wrap",
+          "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200,
+          "easing": "cubic-bezier(0.2, 0, 0, 1)"
+        }
+      ],
+      "cls": 0
+    },
+    "A-1440": {
+      "samples": 20,
+      "ssrStyle": [],
+      "linksA": [
+        "/hardware#cctv",
+        "/contact?topic=cctv_residential",
+        "/contact?topic=cctv_commercial",
+        "/hardware#computers",
+        "/hardware#servers",
+        "/contact?topic=hardware_quote",
+        "/contact?topic=hardware_quote",
+        "/software#data-analytics",
+        "/software#generative-ai",
+        "/software#agentic-ai",
+        "/software#custom-apps",
+        "/software#web-design",
+        "/software#mobile-apps",
+        "/contact?topic=custom_apps",
+        "/about",
+        "/contact"
+      ]
+    },
+    "B-1440": {
+      "fontState": {
+        "status": "loaded",
+        "faces": [
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:loaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:loaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:loaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:loaded",
+          "Outfit:unloaded",
+          "Outfit:unloaded",
+          "Outfit:unloaded",
+          "Outfit:unloaded",
+          "Outfit:unloaded",
+          "Outfit:unloaded",
+          "Outfit:unloaded",
+          "Outfit:loaded",
+          "Inter Variable:loaded"
+        ]
+      },
+      "samples": 49,
+      "firstPaint": {
+        "t": 171,
+        "y": 0,
+        "bad": []
+      },
+      "bad": [],
+      "lowerAnims": [],
+      "cls": 0.0002991145799843536
+    },
+    "C-1440": {
+      "fontState": {
+        "status": "loaded",
+        "faces": [
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:loaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:loaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:loaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:unloaded",
+          "Inter:loaded",
+          "Outfit:unloaded",
+          "Outfit:unloaded",
+          "Outfit:unloaded",
+          "Outfit:unloaded",
+          "Outfit:unloaded",
+          "Outfit:unloaded",
+          "Outfit:unloaded",
+          "Outfit:loaded",
+          "Inter Variable:error"
+        ]
+      },
+      "samples": 48,
+      "firstPaint": {
+        "t": 134,
+        "y": 0,
+        "bad": []
+      },
+      "bad": [
+        {
+          "t": 1515,
+          "y": 300,
+          "bad": [
+            {
+              "sec": "who-we-work-with",
+              "el": "wrap",
+              "op": "1",
+              "tr": "matrix(1, 0, 0, 1, 0, 8.75006)",
+              "vis": "visible"
+            }
+          ]
+        },
+        {
+          "t": 1611,
+          "y": 600,
+          "bad": [
+            {
+              "sec": "who-we-work-with",
+              "el": "wrap",
+              "op": "1",
+              "tr": "matrix(1, 0, 0, 1, 0, 0.47655)",
+              "vis": "visible"
+            }
+          ]
+        },
+        {
+          "t": 1913,
+          "y": 1200,
+          "bad": [
+            {
+              "sec": "service-paths",
+              "el": "wrap",
+              "op": "1",
+              "tr": "matrix(1, 0, 0, 1, 0, 3.73222)",
+              "vis": "visible"
+            }
+          ]
+        },
+        {
+          "t": 2011,
+          "y": 1500,
+          "bad": [
+            {
+              "sec": "service-paths",
+              "el": "wrap",
+              "op": "1",
+              "tr": "matrix(1, 0, 0, 1, 0, 0.0470104)",
+              "vis": "visible"
+            }
+          ]
+        },
+        {
+          "t": 2410,
+          "y": 2400,
+          "bad": [
+            {
+              "sec": "how-we-work",
+              "el": "wrap",
+              "op": "1",
+              "tr": "matrix(1, 0, 0, 1, 0, 5.47758)",
+              "vis": "visible"
+            }
+          ]
+        }
+      ],
+      "lowerAnims": [
+        {
+          "t": 1424.5,
+          "y": 300,
+          "sec": "who-we-work-with",
+          "el": "DIV.wrap",
+          "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200,
+          "easing": "cubic-bezier(0.2, 0, 0, 1)"
+        },
+        {
+          "t": 1821.5,
+          "y": 1200,
+          "sec": "service-paths",
+          "el": "DIV.wrap",
+          "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200,
+          "easing": "cubic-bezier(0.2, 0, 0, 1)"
+        },
+        {
+          "t": 2338.5999999046326,
+          "y": 2400,
+          "sec": "how-we-work",
+          "el": "DIV.wrap",
+          "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200,
+          "easing": "cubic-bezier(0.2, 0, 0, 1)"
+        },
+        {
+          "t": 2586.199999809265,
+          "y": 3000,
+          "sec": "example",
+          "el": "DIV.wrap",
+          "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200,
+          "easing": "cubic-bezier(0.2, 0, 0, 1)"
+        },
+        {
+          "t": 2849.0999999046326,
+          "y": 3600,
+          "sec": "about-saurik-it",
+          "el": "DIV.wrap",
+          "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200,
+          "easing": "cubic-bezier(0.2, 0, 0, 1)"
+        },
+        {
+          "t": 3109.5999999046326,
+          "y": 4200,
+          "sec": "start-enquiry",
+          "el": "DIV.wrap",
+          "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200,
+          "easing": "cubic-bezier(0.2, 0, 0, 1)"
+        }
+      ],
+      "cls": 0.0002991145799843536
+    }
+  },
+  "tc24": {
+    "390": {
+      "atLoad": [],
+      "firstIntersect": {
+        "who-we-work-with": 600,
+        "service-paths": 1400,
+        "how-we-work": 3600,
+        "example": 4800,
+        "about-saurik-it": 6000,
+        "start-enquiry": 6600
+      },
+      "lower": [
+        {
+          "t": 2466.2999999523163,
+          "y": 600,
+          "sec": "who-we-work-with",
+          "el": "DIV.wrap",
+          "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200,
+          "easing": "cubic-bezier(0.2, 0, 0, 1)"
+        },
+        {
+          "t": 4107.899999856949,
+          "y": 1600,
+          "sec": "service-paths",
+          "el": "DIV.wrap",
+          "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200,
+          "easing": "cubic-bezier(0.2, 0, 0, 1)"
+        },
+        {
+          "t": 7705.699999809265,
+          "y": 3800,
+          "sec": "how-we-work",
+          "el": "DIV.wrap",
+          "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200,
+          "easing": "cubic-bezier(0.2, 0, 0, 1)"
+        },
+        {
+          "t": 9665.699999809265,
+          "y": 5000,
+          "sec": "example",
+          "el": "DIV.wrap",
+          "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200,
+          "easing": "cubic-bezier(0.2, 0, 0, 1)"
+        },
+        {
+          "t": 11317.599999904633,
+          "y": 6000,
+          "sec": "about-saurik-it",
+          "el": "DIV.wrap",
+          "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200,
+          "easing": "cubic-bezier(0.2, 0, 0, 1)"
+        },
+        {
+          "t": 12323.699999809265,
+          "y": 6600,
+          "sec": "start-enquiry",
+          "el": "DIV.wrap",
+          "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200,
+          "easing": "cubic-bezier(0.2, 0, 0, 1)"
+        }
+      ],
+      "live1": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cls": 0,
+      "reload": {
+        "y": 0,
+        "inView": [],
+        "log": [
+          {
+            "t": 518.0999999046326,
+            "y": 4353,
+            "sec": "service-paths",
+            "el": "DIV.wrap",
+            "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+            "dur": 200,
+            "easing": "cubic-bezier(0.2, 0, 0, 1)"
+          },
+          {
+            "t": 694.2999999523163,
+            "y": 2100,
+            "sec": "who-we-work-with",
+            "el": "DIV.wrap",
+            "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+            "dur": 200,
+            "easing": "cubic-bezier(0.2, 0, 0, 1)"
+          }
+        ]
+      },
+      "hash": {
+        "y": 2108,
+        "inView": [
+          "who-we-work-with",
+          "service-paths"
+        ],
+        "log": [
+          {
+            "t": 520.4000000953674,
+            "y": 606,
+            "sec": "who-we-work-with",
+            "el": "DIV.wrap",
+            "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+            "dur": 200,
+            "easing": "cubic-bezier(0.2, 0, 0, 1)"
+          },
+          {
+            "t": 614.7999999523163,
+            "y": 1437,
+            "sec": "service-paths",
+            "el": "DIV.wrap",
+            "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+            "dur": 200,
+            "easing": "cubic-bezier(0.2, 0, 0, 1)"
+          }
+        ],
+        "target": 111.671875
+      }
+    },
+    "1440": {
+      "atLoad": [],
+      "firstIntersect": {
+        "who-we-work-with": 200,
+        "service-paths": 1000,
+        "how-we-work": 2400,
+        "example": 3000,
+        "about-saurik-it": 3600,
+        "start-enquiry": 4000
+      },
+      "lower": [
+        {
+          "t": 1832.6999998092651,
+          "y": 200,
+          "sec": "who-we-work-with",
+          "el": "DIV.wrap",
+          "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200,
+          "easing": "cubic-bezier(0.2, 0, 0, 1)"
+        },
+        {
+          "t": 3165.0999999046326,
+          "y": 1000,
+          "sec": "service-paths",
+          "el": "DIV.wrap",
+          "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200,
+          "easing": "cubic-bezier(0.2, 0, 0, 1)"
+        },
+        {
+          "t": 5542.599999904633,
+          "y": 2400,
+          "sec": "how-we-work",
+          "el": "DIV.wrap",
+          "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200,
+          "easing": "cubic-bezier(0.2, 0, 0, 1)"
+        },
+        {
+          "t": 6558.199999809265,
+          "y": 3000,
+          "sec": "example",
+          "el": "DIV.wrap",
+          "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200,
+          "easing": "cubic-bezier(0.2, 0, 0, 1)"
+        },
+        {
+          "t": 7558,
+          "y": 3600,
+          "sec": "about-saurik-it",
+          "el": "DIV.wrap",
+          "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200,
+          "easing": "cubic-bezier(0.2, 0, 0, 1)"
+        },
+        {
+          "t": 8216.599999904633,
+          "y": 4000,
+          "sec": "start-enquiry",
+          "el": "DIV.wrap",
+          "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+          "dur": 200,
+          "easing": "cubic-bezier(0.2, 0, 0, 1)"
+        }
+      ],
+      "live1": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cls": 0.0002991145799843536,
+      "reload": {
+        "y": 2952,
+        "inView": [
+          "service-paths",
+          "how-we-work",
+          "example"
+        ],
+        "log": []
+      },
+      "hash": {
+        "y": 1654,
+        "inView": [
+          "who-we-work-with",
+          "service-paths"
+        ],
+        "log": [
+          {
+            "t": 371.7999999523163,
+            "y": 122,
+            "sec": "who-we-work-with",
+            "el": "DIV.wrap",
+            "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+            "dur": 200,
+            "easing": "cubic-bezier(0.2, 0, 0, 1)"
+          },
+          {
+            "t": 486.2999999523163,
+            "y": 968,
+            "sec": "service-paths",
+            "el": "DIV.wrap",
+            "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+            "dur": 200,
+            "easing": "cubic-bezier(0.2, 0, 0, 1)"
+          }
+        ],
+        "target": 112.453125
+      }
+    }
+  },
+  "tc30": {
+    "390": {
+      "first": {
+        "t": 1955.0999999046326,
+        "y": 600,
+        "sec": "who-we-work-with",
+        "el": "DIV.wrap",
+        "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+        "dur": 200,
+        "easing": "cubic-bezier(0.2, 0, 0, 1)"
+      },
+      "observers": 2,
+      "final": [
+        [
+          "who-we-work-with",
+          "1",
+          "none",
+          0
+        ],
+        [
+          "service-paths",
+          "1",
+          "none",
+          0
+        ],
+        [
+          "how-we-work",
+          "1",
+          "none",
+          0
+        ],
+        [
+          "example",
+          "1",
+          "none",
+          0
+        ],
+        [
+          "about-saurik-it",
+          "1",
+          "none",
+          0
+        ],
+        [
+          "start-enquiry",
+          "1",
+          "none",
+          0
+        ]
+      ]
+    },
+    "1440": {
+      "first": {
+        "t": 1633.6000001430511,
+        "y": 200,
+        "sec": "who-we-work-with",
+        "el": "DIV.wrap",
+        "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+        "dur": 200,
+        "easing": "cubic-bezier(0.2, 0, 0, 1)"
+      },
+      "observers": 2,
+      "final": [
+        [
+          "who-we-work-with",
+          "1",
+          "none",
+          0
+        ],
+        [
+          "service-paths",
+          "1",
+          "none",
+          0
+        ],
+        [
+          "how-we-work",
+          "1",
+          "none",
+          0
+        ],
+        [
+          "example",
+          "1",
+          "none",
+          0
+        ],
+        [
+          "about-saurik-it",
+          "1",
+          "none",
+          0
+        ],
+        [
+          "start-enquiry",
+          "1",
+          "none",
+          0
+        ]
+      ]
+    }
+  },
+  "tc31": {
+    "390": {
+      "a": {
+        "top": 112,
+        "inner": 844,
+        "log": [
+          {
+            "t": 501.2999999523163,
+            "y": 1436,
+            "sec": "service-paths",
+            "el": "DIV.wrap",
+            "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+            "dur": 200,
+            "easing": "cubic-bezier(0.2, 0, 0, 1)"
+          }
+        ]
+      },
+      "fb": [
+        {
+          "t": 1436,
+          "op": "1",
+          "tr": "none",
+          "h2Top": 403,
+          "inView": true
+        },
+        {
+          "t": 1517,
+          "op": "1",
+          "tr": "matrix(1, 0, 0, 1, 0, 5.65189)",
+          "h2Top": 409,
+          "inView": true
+        },
+        {
+          "t": 1610,
+          "op": "1",
+          "tr": "matrix(1, 0, 0, 1, 0, 0.274914)",
+          "h2Top": 403,
+          "inView": true
+        },
+        {
+          "t": 1703,
+          "op": "1",
+          "tr": "none",
+          "h2Top": 403,
+          "inView": true
+        }
+      ],
+      "stamps": [
+        {
+          "t": 1458,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 2718,
+          "bottom": 2762,
+          "inner": 844
+        },
+        {
+          "t": 1533,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 2665,
+          "bottom": 2709,
+          "inner": 844
+        },
+        {
+          "t": 1609,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 2374,
+          "bottom": 2418,
+          "inner": 844
+        },
+        {
+          "t": 1672,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 1645,
+          "bottom": 1689,
+          "inner": 844
+        },
+        {
+          "t": 1735,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "matrix(1, 0, 0, 1, 0, 15.2355)",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 1190,
+          "bottom": 1234,
+          "inner": 844
+        },
+        {
+          "t": 1812,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "matrix(1, 0, 0, 1, 0, 2.45202)",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 854,
+          "bottom": 898,
+          "inner": 844
+        },
+        {
+          "t": 1874,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "matrix(1, 0, 0, 1, 0, 0.365352)",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 698,
+          "bottom": 742,
+          "inner": 844
+        },
+        {
+          "t": 1951,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 566,
+          "bottom": 610,
+          "inner": 844
+        },
+        {
+          "t": 2014,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 499,
+          "bottom": 543,
+          "inner": 844
+        },
+        {
+          "t": 2090,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 442,
+          "bottom": 486,
+          "inner": 844
+        },
+        {
+          "t": 2152,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 416,
+          "bottom": 460,
+          "inner": 844
+        },
+        {
+          "t": 2214,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 403,
+          "bottom": 447,
+          "inner": 844
+        },
+        {
+          "t": 2291,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 400,
+          "bottom": 444,
+          "inner": 844
+        },
+        {
+          "t": 2369,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 400,
+          "bottom": 444,
+          "inner": 844
+        },
+        {
+          "t": 2431,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 400,
+          "bottom": 444,
+          "inner": 844
+        },
+        {
+          "t": 2509,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 400,
+          "bottom": 444,
+          "inner": 844
+        },
+        {
+          "t": 2586,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 400,
+          "bottom": 444,
+          "inner": 844
+        },
+        {
+          "t": 2662,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 400,
+          "bottom": 444,
+          "inner": 844
+        },
+        {
+          "t": 2725,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 400,
+          "bottom": 444,
+          "inner": 844
+        },
+        {
+          "t": 2787,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 400,
+          "bottom": 444,
+          "inner": 844
+        },
+        {
+          "t": 2848,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 400,
+          "bottom": 444,
+          "inner": 844
+        },
+        {
+          "t": 2910,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 400,
+          "bottom": 444,
+          "inner": 844
+        },
+        {
+          "t": 2974,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 400,
+          "bottom": 444,
+          "inner": 844
+        },
+        {
+          "t": 3036,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 400,
+          "bottom": 444,
+          "inner": 844
+        },
+        {
+          "t": 3100,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 400,
+          "bottom": 444,
+          "inner": 844
+        },
+        {
+          "t": 3178,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 400,
+          "bottom": 444,
+          "inner": 844
+        },
+        {
+          "t": 3239,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 400,
+          "bottom": 444,
+          "inner": 844
+        },
+        {
+          "t": 3303,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 400,
+          "bottom": 444,
+          "inner": 844
+        },
+        {
+          "t": 3365,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 400,
+          "bottom": 444,
+          "inner": 844
+        },
+        {
+          "t": 3442,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 400,
+          "bottom": 444,
+          "inner": 844
+        }
+      ],
+      "d": [
+        [
+          "who-we-work-with",
+          "1",
+          "none",
+          0
+        ],
+        [
+          "service-paths",
+          "1",
+          "none",
+          0
+        ],
+        [
+          "how-we-work",
+          "1",
+          "none",
+          0
+        ],
+        [
+          "example",
+          "1",
+          "none",
+          0
+        ],
+        [
+          "about-saurik-it",
+          "1",
+          "none",
+          0
+        ],
+        [
+          "start-enquiry",
+          "1",
+          "none",
+          0
+        ]
+      ]
+    },
+    "1440": {
+      "a": {
+        "top": 112,
+        "inner": 900,
+        "log": [
+          {
+            "t": 458,
+            "y": 968,
+            "sec": "service-paths",
+            "el": "DIV.wrap",
+            "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+            "dur": 200,
+            "easing": "cubic-bezier(0.2, 0, 0, 1)"
+          }
+        ]
+      },
+      "fb": [
+        {
+          "t": 1433,
+          "op": "1",
+          "tr": "none",
+          "h2Top": 388,
+          "inView": true
+        },
+        {
+          "t": 1523,
+          "op": "1",
+          "tr": "matrix(1, 0, 0, 1, 0, 3.37703)",
+          "h2Top": 391,
+          "inView": true
+        },
+        {
+          "t": 1617,
+          "op": "1",
+          "tr": "matrix(1, 0, 0, 1, 0, 0.135379)",
+          "h2Top": 388,
+          "inView": true
+        },
+        {
+          "t": 1711,
+          "op": "1",
+          "tr": "none",
+          "h2Top": 388,
+          "inView": true
+        }
+      ],
+      "stamps": [
+        {
+          "t": 1446,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 2363,
+          "bottom": 2407,
+          "inner": 900
+        },
+        {
+          "t": 1521,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 2308,
+          "bottom": 2352,
+          "inner": 900
+        },
+        {
+          "t": 1597,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 1922,
+          "bottom": 1966,
+          "inner": 900
+        },
+        {
+          "t": 1660,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "matrix(1, 0, 0, 1, 0, 16)",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 1324,
+          "bottom": 1368,
+          "inner": 900
+        },
+        {
+          "t": 1722,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "matrix(1, 0, 0, 1, 0, 4.92794)",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 948,
+          "bottom": 992,
+          "inner": 900
+        },
+        {
+          "t": 1785,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "matrix(1, 0, 0, 1, 0, 1.09653)",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 757,
+          "bottom": 801,
+          "inner": 900
+        },
+        {
+          "t": 1865,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 607,
+          "bottom": 651,
+          "inner": 900
+        },
+        {
+          "t": 1941,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 516,
+          "bottom": 560,
+          "inner": 900
+        },
+        {
+          "t": 2018,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 463,
+          "bottom": 507,
+          "inner": 900
+        },
+        {
+          "t": 2094,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 438,
+          "bottom": 482,
+          "inner": 900
+        },
+        {
+          "t": 2171,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 428,
+          "bottom": 472,
+          "inner": 900
+        },
+        {
+          "t": 2234,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 428,
+          "bottom": 472,
+          "inner": 900
+        },
+        {
+          "t": 2298,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 428,
+          "bottom": 472,
+          "inner": 900
+        },
+        {
+          "t": 2361,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 428,
+          "bottom": 472,
+          "inner": 900
+        },
+        {
+          "t": 2437,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 428,
+          "bottom": 472,
+          "inner": 900
+        },
+        {
+          "t": 2501,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 428,
+          "bottom": 472,
+          "inner": 900
+        },
+        {
+          "t": 2578,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 428,
+          "bottom": 472,
+          "inner": 900
+        },
+        {
+          "t": 2655,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 428,
+          "bottom": 472,
+          "inner": 900
+        },
+        {
+          "t": 2731,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 428,
+          "bottom": 472,
+          "inner": 900
+        },
+        {
+          "t": 2808,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 428,
+          "bottom": 472,
+          "inner": 900
+        },
+        {
+          "t": 2871,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 428,
+          "bottom": 472,
+          "inner": 900
+        },
+        {
+          "t": 2947,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 428,
+          "bottom": 472,
+          "inner": 900
+        },
+        {
+          "t": 3009,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 428,
+          "bottom": 472,
+          "inner": 900
+        },
+        {
+          "t": 3072,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 428,
+          "bottom": 472,
+          "inner": 900
+        },
+        {
+          "t": 3150,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 428,
+          "bottom": 472,
+          "inner": 900
+        },
+        {
+          "t": 3211,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 428,
+          "bottom": 472,
+          "inner": 900
+        },
+        {
+          "t": 3287,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 428,
+          "bottom": 472,
+          "inner": 900
+        },
+        {
+          "t": 3351,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 428,
+          "bottom": 472,
+          "inner": 900
+        },
+        {
+          "t": 3412,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 428,
+          "bottom": 472,
+          "inner": 900
+        },
+        {
+          "t": 3488,
+          "href": "/hardware#cctv",
+          "op": "1",
+          "tr": "none",
+          "focusVisible": true,
+          "outline": "solid",
+          "top": 428,
+          "bottom": 472,
+          "inner": 900
+        }
+      ],
+      "d": [
+        [
+          "who-we-work-with",
+          "1",
+          "none",
+          0
+        ],
+        [
+          "service-paths",
+          "1",
+          "none",
+          0
+        ],
+        [
+          "how-we-work",
+          "1",
+          "none",
+          0
+        ],
+        [
+          "example",
+          "1",
+          "none",
+          0
+        ],
+        [
+          "about-saurik-it",
+          "1",
+          "none",
+          0
+        ],
+        [
+          "start-enquiry",
+          "1",
+          "none",
+          0
+        ]
+      ]
+    },
+    "print": [
+      [
+        "who-we-work-with",
+        "1",
+        "none",
+        "block",
+        494,
+        "block"
+      ],
+      [
+        "service-paths",
+        "1",
+        "none",
+        "block",
+        1076,
+        "block"
+      ],
+      [
+        "how-we-work",
+        "1",
+        "none",
+        "block",
+        604,
+        "-"
+      ],
+      [
+        "example",
+        "1",
+        "none",
+        "block",
+        662,
+        "none"
+      ],
+      [
+        "about-saurik-it",
+        "1",
+        "none",
+        "block",
+        433,
+        "-"
+      ],
+      [
+        "start-enquiry",
+        "1",
+        "none",
+        "block",
+        378,
+        "-"
+      ]
+    ]
+  },
+  "R": {
+    "TC-23": [
+      {
+        "ok": true,
+        "what": "A no-JS 360: every sample opacity 1, transform none, visible",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "A no-JS 360: no offsetting/hiding class or inline style on lower sections, children or ancestors",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "A no-JS 360: 16 lower links with href",
+        "detail": [
+          "/hardware#cctv",
+          "/contact?topic=cctv_residential",
+          "/contact?topic=cctv_commercial",
+          "/hardware#computers",
+          "/hardware#servers",
+          "/contact?topic=hardware_quote",
+          "/contact?topic=hardware_quote",
+          "/software#data-analytics",
+          "/software#generative-ai",
+          "/software#agentic-ai",
+          "/software#custom-apps",
+          "/software#web-design",
+          "/software#mobile-apps",
+          "/contact?topic=custom_apps",
+          "/about",
+          "/contact"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "B reduced-motion 360: 66 samples from first paint, all opacity 1 + transform none",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "B reduced-motion 360: getAnimations() empty on entry and 1 s later; 0 animate() calls on lower",
+        "detail": {
+          "entered": [],
+          "after1s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "lowerAnims": []
+        }
+      },
+      {
+        "ok": true,
+        "what": "B 360: detail, topic and /about links work",
+        "detail": [
+          {
+            "path": "/hardware",
+            "search": "",
+            "hash": "#servers",
+            "h1": "Computer and CCTV sales. Server installation and s"
+          },
+          {
+            "path": "/contact",
+            "search": "?topic=cctv_commercial",
+            "hash": "",
+            "h1": "Discuss your requirement."
+          },
+          {
+            "path": "/about",
+            "search": "",
+            "hash": "",
+            "h1": "Technology, Deliberately."
+          }
+        ]
+      },
+      {
+        "ok": true,
+        "what": "B 360: no uncaught errors",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "C font-blocked 360: font request failed and document.fonts reports error",
+        "detail": {
+          "fontState": {
+            "status": "loaded",
+            "faces": [
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:loaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:loaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:loaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:loaded",
+              "Outfit:unloaded",
+              "Outfit:unloaded",
+              "Outfit:unloaded",
+              "Outfit:unloaded",
+              "Outfit:unloaded",
+              "Outfit:unloaded",
+              "Outfit:unloaded",
+              "Outfit:loaded",
+              "Inter Variable:error"
+            ]
+          },
+          "failed": [
+            "inspector",
+            "inspector"
+          ]
+        }
+      },
+      {
+        "ok": true,
+        "what": "C font-blocked 360: first paint opacity 1/transform none; never hidden (transforms during rise allowed per QA-Q4)",
+        "detail": {
+          "firstPaint": {
+            "t": 126,
+            "y": 0,
+            "bad": []
+          },
+          "hidden": []
+        }
+      },
+      {
+        "ok": true,
+        "what": "C font-blocked 360: rise animations observed (observation, QA-Q4)",
+        "detail": [
+          [
+            "who-we-work-with",
+            200,
+            "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]"
+          ],
+          [
+            "service-paths",
+            200,
+            "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]"
+          ],
+          [
+            "how-we-work",
+            200,
+            "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]"
+          ],
+          [
+            "example",
+            200,
+            "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]"
+          ],
+          [
+            "about-saurik-it",
+            200,
+            "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]"
+          ],
+          [
+            "start-enquiry",
+            200,
+            "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "C font-blocked 360: no overflow, no clipped text; fallback face Segoe UI Semibold",
+        "detail": {
+          "overflow": 0,
+          "clipped": [],
+          "ff": "\"Inter Variable\", \"Segoe UI\", system-ui, sans-serif"
+        }
+      },
+      {
+        "ok": true,
+        "what": "C 360: detail, topic and /about links work",
+        "detail": [
+          {
+            "path": "/hardware",
+            "search": "",
+            "hash": "#servers",
+            "h1": "Computer and CCTV sales. Server installation and s"
+          },
+          {
+            "path": "/contact",
+            "search": "?topic=cctv_commercial",
+            "hash": "",
+            "h1": "Discuss your requirement."
+          },
+          {
+            "path": "/about",
+            "search": "",
+            "hash": "",
+            "h1": "Technology, Deliberately."
+          }
+        ]
+      },
+      {
+        "ok": true,
+        "what": "C 360: no uncaught errors",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "A no-JS 360: served documents for /hardware, /contact, /about have their own canonical (QA-Q8)",
+        "detail": {
+          "/hardware/": "https://www.saurikit.in/hardware",
+          "/contact/": "https://www.saurikit.in/contact",
+          "/about/": "https://www.saurikit.in/about"
+        }
+      },
+      {
+        "ok": true,
+        "what": "A no-JS 1440: every sample opacity 1, transform none, visible",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "A no-JS 1440: no offsetting/hiding class or inline style on lower sections, children or ancestors",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "A no-JS 1440: 16 lower links with href",
+        "detail": [
+          "/hardware#cctv",
+          "/contact?topic=cctv_residential",
+          "/contact?topic=cctv_commercial",
+          "/hardware#computers",
+          "/hardware#servers",
+          "/contact?topic=hardware_quote",
+          "/contact?topic=hardware_quote",
+          "/software#data-analytics",
+          "/software#generative-ai",
+          "/software#agentic-ai",
+          "/software#custom-apps",
+          "/software#web-design",
+          "/software#mobile-apps",
+          "/contact?topic=custom_apps",
+          "/about",
+          "/contact"
+        ]
+      },
+      {
+        "ok": true,
+        "what": "B reduced-motion 1440: 49 samples from first paint, all opacity 1 + transform none",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "B reduced-motion 1440: getAnimations() empty on entry and 1 s later; 0 animate() calls on lower",
+        "detail": {
+          "entered": [],
+          "after1s": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "lowerAnims": []
+        }
+      },
+      {
+        "ok": true,
+        "what": "B 1440: detail, topic and /about links work",
+        "detail": [
+          {
+            "path": "/hardware",
+            "search": "",
+            "hash": "#servers",
+            "h1": "Computer and CCTV sales. Server installation and s"
+          },
+          {
+            "path": "/contact",
+            "search": "?topic=cctv_commercial",
+            "hash": "",
+            "h1": "Discuss your requirement."
+          },
+          {
+            "path": "/about",
+            "search": "",
+            "hash": "",
+            "h1": "Technology, Deliberately."
+          }
+        ]
+      },
+      {
+        "ok": true,
+        "what": "B 1440: no uncaught errors",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "C font-blocked 1440: font request failed and document.fonts reports error",
+        "detail": {
+          "fontState": {
+            "status": "loaded",
+            "faces": [
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:loaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:loaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:loaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:unloaded",
+              "Inter:loaded",
+              "Outfit:unloaded",
+              "Outfit:unloaded",
+              "Outfit:unloaded",
+              "Outfit:unloaded",
+              "Outfit:unloaded",
+              "Outfit:unloaded",
+              "Outfit:unloaded",
+              "Outfit:loaded",
+              "Inter Variable:error"
+            ]
+          },
+          "failed": [
+            "inspector",
+            "inspector"
+          ]
+        }
+      },
+      {
+        "ok": true,
+        "what": "C font-blocked 1440: first paint opacity 1/transform none; never hidden (transforms during rise allowed per QA-Q4)",
+        "detail": {
+          "firstPaint": {
+            "t": 134,
+            "y": 0,
+            "bad": []
+          },
+          "hidden": []
+        }
+      },
+      {
+        "ok": true,
+        "what": "C font-blocked 1440: rise animations observed (observation, QA-Q4)",
+        "detail": [
+          [
+            "who-we-work-with",
+            200,
+            "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]"
+          ],
+          [
+            "service-paths",
+            200,
+            "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]"
+          ],
+          [
+            "how-we-work",
+            200,
+            "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]"
+          ],
+          [
+            "example",
+            200,
+            "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]"
+          ],
+          [
+            "about-saurik-it",
+            200,
+            "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]"
+          ],
+          [
+            "start-enquiry",
+            200,
+            "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "C font-blocked 1440: no overflow, no clipped text; fallback face Segoe UI Semibold",
+        "detail": {
+          "overflow": 0,
+          "clipped": [],
+          "ff": "\"Inter Variable\", \"Segoe UI\", system-ui, sans-serif"
+        }
+      },
+      {
+        "ok": true,
+        "what": "C 1440: detail, topic and /about links work",
+        "detail": [
+          {
+            "path": "/hardware",
+            "search": "",
+            "hash": "#servers",
+            "h1": "Computer and CCTV sales. Server installation and s"
+          },
+          {
+            "path": "/contact",
+            "search": "?topic=cctv_commercial",
+            "hash": "",
+            "h1": "Discuss your requirement."
+          },
+          {
+            "path": "/about",
+            "search": "",
+            "hash": "",
+            "h1": "Technology, Deliberately."
+          }
+        ]
+      },
+      {
+        "ok": true,
+        "what": "C 1440: no uncaught errors",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "A no-JS 1440: served documents for /hardware, /contact, /about have their own canonical (QA-Q8)",
+        "detail": {
+          "/hardware/": "https://www.saurikit.in/hardware",
+          "/contact/": "https://www.saurikit.in/contact",
+          "/about/": "https://www.saurikit.in/about"
+        }
+      }
+    ],
+    "TC-24": [
+      {
+        "ok": true,
+        "what": "390: exactly one animation per section entering after load; none for in-view-at-load []",
+        "detail": {
+          "perSec": {
+            "who-we-work-with": 1,
+            "service-paths": 1,
+            "how-we-work": 1,
+            "example": 1,
+            "about-saurik-it": 1,
+            "start-enquiry": 1
+          },
+          "expectAnim": [
+            "who-we-work-with",
+            "service-paths",
+            "how-we-work",
+            "example",
+            "about-saurik-it",
+            "start-enquiry"
+          ]
+        }
+      },
+      {
+        "ok": true,
+        "what": "390: transform-only keyframes, translate <= 24px, duration <= 220 ms, no fill",
+        "detail": [
+          [
+            "who-we-work-with",
+            "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+            200,
+            "cubic-bezier(0.2, 0, 0, 1)",
+            null
+          ],
+          [
+            "service-paths",
+            "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+            200,
+            "cubic-bezier(0.2, 0, 0, 1)",
+            null
+          ],
+          [
+            "how-we-work",
+            "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+            200,
+            "cubic-bezier(0.2, 0, 0, 1)",
+            null
+          ],
+          [
+            "example",
+            "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+            200,
+            "cubic-bezier(0.2, 0, 0, 1)",
+            null
+          ],
+          [
+            "about-saurik-it",
+            "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+            200,
+            "cubic-bezier(0.2, 0, 0, 1)",
+            null
+          ],
+          [
+            "start-enquiry",
+            "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+            200,
+            "cubic-bezier(0.2, 0, 0, 1)",
+            null
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "390: duration < 150 ms observation (QA-Q11)",
+        "detail": 0
+      },
+      {
+        "ok": true,
+        "what": "390: opacity stays 1 during the rise",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "390: transforms observed during rise (sample)",
+        "detail": [
+          [
+            "who-we-work-with",
+            "1",
+            "matrix(1, 0, 0, 1, 0, 3.73801)"
+          ],
+          [
+            "who-we-work-with",
+            "1",
+            "matrix(1, 0, 0, 1, 0, 0.00494436)"
+          ],
+          [
+            "service-paths",
+            "1",
+            "matrix(1, 0, 0, 1, 0, 2.26812)"
+          ],
+          [
+            "how-we-work",
+            "1",
+            "matrix(1, 0, 0, 1, 0, 2.63201)"
+          ]
+        ]
+      },
+      {
+        "ok": false,
+        "what": "390: each animation starts at the scroll step of first-pixel intersection (threshold 0)",
+        "detail": [
+          [
+            "who-we-work-with",
+            600,
+            600
+          ],
+          [
+            "service-paths",
+            1600,
+            1400
+          ],
+          [
+            "how-we-work",
+            3800,
+            3600
+          ],
+          [
+            "example",
+            5000,
+            4800
+          ],
+          [
+            "about-saurik-it",
+            6000,
+            6000
+          ],
+          [
+            "start-enquiry",
+            6600,
+            6600
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "390: getAnimations empty 1 s after entry",
+        "detail": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "ok": true,
+        "what": "390: no replay after scrolling back up and down",
+        "detail": {
+          "first": 6,
+          "after": 6
+        }
+      },
+      {
+        "ok": false,
+        "what": "390: reload mid-S-3 (scroll restored 4608->0): sections in view do not animate",
+        "detail": {
+          "y": 0,
+          "inView": [],
+          "log": [
+            {
+              "t": 518.0999999046326,
+              "y": 4353,
+              "sec": "service-paths",
+              "el": "DIV.wrap",
+              "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+              "dur": 200,
+              "easing": "cubic-bezier(0.2, 0, 0, 1)"
+            },
+            {
+              "t": 694.2999999523163,
+              "y": 2100,
+              "sec": "who-we-work-with",
+              "el": "DIV.wrap",
+              "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+              "dur": 200,
+              "easing": "cubic-bezier(0.2, 0, 0, 1)"
+            }
+          ]
+        }
+      },
+      {
+        "ok": false,
+        "what": "390: load #service-paths: target in view, sections in view do not animate",
+        "detail": {
+          "y": 2108,
+          "inView": [
+            "who-we-work-with",
+            "service-paths"
+          ],
+          "log": [
+            {
+              "t": 520.4000000953674,
+              "y": 606,
+              "sec": "who-we-work-with",
+              "el": "DIV.wrap",
+              "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+              "dur": 200,
+              "easing": "cubic-bezier(0.2, 0, 0, 1)"
+            },
+            {
+              "t": 614.7999999523163,
+              "y": 1437,
+              "sec": "service-paths",
+              "el": "DIV.wrap",
+              "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+              "dur": 200,
+              "easing": "cubic-bezier(0.2, 0, 0, 1)"
+            }
+          ],
+          "target": 111.671875
+        }
+      },
+      {
+        "ok": true,
+        "what": "390: CLS over the full scroll sequence <= 0.01",
+        "detail": {
+          "cls": 0,
+          "entries": 0
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440: exactly one animation per section entering after load; none for in-view-at-load []",
+        "detail": {
+          "perSec": {
+            "who-we-work-with": 1,
+            "service-paths": 1,
+            "how-we-work": 1,
+            "example": 1,
+            "about-saurik-it": 1,
+            "start-enquiry": 1
+          },
+          "expectAnim": [
+            "who-we-work-with",
+            "service-paths",
+            "how-we-work",
+            "example",
+            "about-saurik-it",
+            "start-enquiry"
+          ]
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440: transform-only keyframes, translate <= 24px, duration <= 220 ms, no fill",
+        "detail": [
+          [
+            "who-we-work-with",
+            "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+            200,
+            "cubic-bezier(0.2, 0, 0, 1)",
+            null
+          ],
+          [
+            "service-paths",
+            "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+            200,
+            "cubic-bezier(0.2, 0, 0, 1)",
+            null
+          ],
+          [
+            "how-we-work",
+            "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+            200,
+            "cubic-bezier(0.2, 0, 0, 1)",
+            null
+          ],
+          [
+            "example",
+            "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+            200,
+            "cubic-bezier(0.2, 0, 0, 1)",
+            null
+          ],
+          [
+            "about-saurik-it",
+            "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+            200,
+            "cubic-bezier(0.2, 0, 0, 1)",
+            null
+          ],
+          [
+            "start-enquiry",
+            "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+            200,
+            "cubic-bezier(0.2, 0, 0, 1)",
+            null
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "1440: duration < 150 ms observation (QA-Q11)",
+        "detail": 0
+      },
+      {
+        "ok": true,
+        "what": "1440: opacity stays 1 during the rise",
+        "detail": []
+      },
+      {
+        "ok": true,
+        "what": "1440: transforms observed during rise (sample)",
+        "detail": [
+          [
+            "who-we-work-with",
+            "1",
+            "matrix(1, 0, 0, 1, 0, 2.55766)"
+          ],
+          [
+            "who-we-work-with",
+            "1",
+            "matrix(1, 0, 0, 1, 0, 6.34043e-06)"
+          ],
+          [
+            "service-paths",
+            "1",
+            "matrix(1, 0, 0, 1, 0, 2.71706)"
+          ],
+          [
+            "service-paths",
+            "1",
+            "matrix(1, 0, 0, 1, 0, 0.00487354)"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "1440: each animation starts at the scroll step of first-pixel intersection (threshold 0)",
+        "detail": [
+          [
+            "who-we-work-with",
+            200,
+            200
+          ],
+          [
+            "service-paths",
+            1000,
+            1000
+          ],
+          [
+            "how-we-work",
+            2400,
+            2400
+          ],
+          [
+            "example",
+            3000,
+            3000
+          ],
+          [
+            "about-saurik-it",
+            3600,
+            3600
+          ],
+          [
+            "start-enquiry",
+            4000,
+            4000
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "1440: getAnimations empty 1 s after entry",
+        "detail": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "ok": true,
+        "what": "1440: no replay after scrolling back up and down",
+        "detail": {
+          "first": 6,
+          "after": 6
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440: reload mid-S-3 (scroll restored 2952->2952): sections in view do not animate",
+        "detail": {
+          "y": 2952,
+          "inView": [
+            "service-paths",
+            "how-we-work",
+            "example"
+          ],
+          "log": []
+        }
+      },
+      {
+        "ok": false,
+        "what": "1440: load #service-paths: target in view, sections in view do not animate",
+        "detail": {
+          "y": 1654,
+          "inView": [
+            "who-we-work-with",
+            "service-paths"
+          ],
+          "log": [
+            {
+              "t": 371.7999999523163,
+              "y": 122,
+              "sec": "who-we-work-with",
+              "el": "DIV.wrap",
+              "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+              "dur": 200,
+              "easing": "cubic-bezier(0.2, 0, 0, 1)"
+            },
+            {
+              "t": 486.2999999523163,
+              "y": 968,
+              "sec": "service-paths",
+              "el": "DIV.wrap",
+              "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+              "dur": 200,
+              "easing": "cubic-bezier(0.2, 0, 0, 1)"
+            }
+          ],
+          "target": 112.453125
+        }
+      },
+      {
+        "ok": true,
+        "what": "1440: CLS over the full scroll sequence <= 0.01",
+        "detail": {
+          "cls": 0.0002991145799843536,
+          "entries": 1
+        }
+      }
+    ],
+    "TC-30": [
+      {
+        "ok": true,
+        "what": "(a) 390: no IntersectionObserver: all sections opacity 1 + transform none throughout, no uncaught errors, page intact",
+        "detail": {
+          "io": "undefined",
+          "bad": [],
+          "ex": [],
+          "cdpEx": [],
+          "anim": 0
+        }
+      },
+      {
+        "ok": true,
+        "what": "(b) 390: after 2 observers disconnected (first animated: who-we-work-with), every section in final state, no errors",
+        "detail": {
+          "final": [
+            [
+              "who-we-work-with",
+              "1",
+              "none",
+              0
+            ],
+            [
+              "service-paths",
+              "1",
+              "none",
+              0
+            ],
+            [
+              "how-we-work",
+              "1",
+              "none",
+              0
+            ],
+            [
+              "example",
+              "1",
+              "none",
+              0
+            ],
+            [
+              "about-saurik-it",
+              "1",
+              "none",
+              0
+            ],
+            [
+              "start-enquiry",
+              "1",
+              "none",
+              0
+            ]
+          ],
+          "animated": [
+            "who-we-work-with"
+          ],
+          "ex": []
+        }
+      },
+      {
+        "ok": true,
+        "what": "(a) 1440: no IntersectionObserver: all sections opacity 1 + transform none throughout, no uncaught errors, page intact",
+        "detail": {
+          "io": "undefined",
+          "bad": [],
+          "ex": [],
+          "cdpEx": [],
+          "anim": 0
+        }
+      },
+      {
+        "ok": true,
+        "what": "(b) 1440: after 2 observers disconnected (first animated: who-we-work-with), every section in final state, no errors",
+        "detail": {
+          "final": [
+            [
+              "who-we-work-with",
+              "1",
+              "none",
+              0
+            ],
+            [
+              "service-paths",
+              "1",
+              "none",
+              0
+            ],
+            [
+              "how-we-work",
+              "1",
+              "none",
+              0
+            ],
+            [
+              "example",
+              "1",
+              "none",
+              0
+            ],
+            [
+              "about-saurik-it",
+              "1",
+              "none",
+              0
+            ],
+            [
+              "start-enquiry",
+              "1",
+              "none",
+              0
+            ]
+          ],
+          "animated": [
+            "who-we-work-with"
+          ],
+          "ex": []
+        }
+      }
+    ],
+    "TC-31": [
+      {
+        "ok": false,
+        "what": "(a) 390: #service-paths in view at load, does not animate",
+        "detail": {
+          "top": 112,
+          "inner": 844,
+          "log": [
+            {
+              "t": 501.2999999523163,
+              "y": 1436,
+              "sec": "service-paths",
+              "el": "DIV.wrap",
+              "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+              "dur": 200,
+              "easing": "cubic-bezier(0.2, 0, 0, 1)"
+            }
+          ]
+        }
+      },
+      {
+        "ok": true,
+        "what": "(b) 390: find-in-page matches S-5 heading while not yet entered (opacity 1, transform none); after scrolling the match into view it is visible, opacity 1, final within ~240 ms (headless window.find matched but did not move the viewport, so the match is then scrolled into view instantly, as the find bar would)",
+        "detail": {
+          "found": true,
+          "preFind": {
+            "sel": "",
+            "op": "1",
+            "tr": "none",
+            "y": 0
+          },
+          "fb": [
+            {
+              "t": 1436,
+              "op": "1",
+              "tr": "none",
+              "h2Top": 403,
+              "inView": true
+            },
+            {
+              "t": 1517,
+              "op": "1",
+              "tr": "matrix(1, 0, 0, 1, 0, 5.65189)",
+              "h2Top": 409,
+              "inView": true
+            },
+            {
+              "t": 1610,
+              "op": "1",
+              "tr": "matrix(1, 0, 0, 1, 0, 0.274914)",
+              "h2Top": 403,
+              "inView": true
+            },
+            {
+              "t": 1703,
+              "op": "1",
+              "tr": "none",
+              "h2Top": 403,
+              "inView": true
+            }
+          ]
+        }
+      },
+      {
+        "ok": true,
+        "what": "(c) 390: first S-2 link focused by Tab: ring visible and opacity 1 throughout; final state 77 ms after it first enters the viewport (shell smooth-scroll ~1 s)",
+        "detail": [
+          [
+            1458,
+            2718,
+            "none"
+          ],
+          [
+            1533,
+            2665,
+            "none"
+          ],
+          [
+            1609,
+            2374,
+            "none"
+          ],
+          [
+            1672,
+            1645,
+            "none"
+          ],
+          [
+            1735,
+            1190,
+            "offset"
+          ],
+          [
+            1812,
+            854,
+            "offset"
+          ],
+          [
+            1874,
+            698,
+            "offset"
+          ],
+          [
+            1951,
+            566,
+            "none"
+          ],
+          [
+            2014,
+            499,
+            "none"
+          ],
+          [
+            2090,
+            442,
+            "none"
+          ],
+          [
+            2152,
+            416,
+            "none"
+          ],
+          [
+            2214,
+            403,
+            "none"
+          ],
+          [
+            2291,
+            400,
+            "none"
+          ],
+          [
+            2369,
+            400,
+            "none"
+          ],
+          [
+            2431,
+            400,
+            "none"
+          ],
+          [
+            2509,
+            400,
+            "none"
+          ],
+          [
+            2586,
+            400,
+            "none"
+          ],
+          [
+            2662,
+            400,
+            "none"
+          ],
+          [
+            2725,
+            400,
+            "none"
+          ],
+          [
+            2787,
+            400,
+            "none"
+          ],
+          [
+            2848,
+            400,
+            "none"
+          ],
+          [
+            2910,
+            400,
+            "none"
+          ],
+          [
+            2974,
+            400,
+            "none"
+          ],
+          [
+            3036,
+            400,
+            "none"
+          ],
+          [
+            3100,
+            400,
+            "none"
+          ],
+          [
+            3178,
+            400,
+            "none"
+          ],
+          [
+            3239,
+            400,
+            "none"
+          ],
+          [
+            3303,
+            400,
+            "none"
+          ],
+          [
+            3365,
+            400,
+            "none"
+          ],
+          [
+            3442,
+            400,
+            "none"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "(d) 390: after /hardware#cctv and Back, every section reaches final state",
+        "detail": {
+          "back": "/",
+          "d": [
+            [
+              "who-we-work-with",
+              "1",
+              "none",
+              0
+            ],
+            [
+              "service-paths",
+              "1",
+              "none",
+              0
+            ],
+            [
+              "how-we-work",
+              "1",
+              "none",
+              0
+            ],
+            [
+              "example",
+              "1",
+              "none",
+              0
+            ],
+            [
+              "about-saurik-it",
+              "1",
+              "none",
+              0
+            ],
+            [
+              "start-enquiry",
+              "1",
+              "none",
+              0
+            ]
+          ]
+        }
+      },
+      {
+        "ok": false,
+        "what": "(a) 1440: #service-paths in view at load, does not animate",
+        "detail": {
+          "top": 112,
+          "inner": 900,
+          "log": [
+            {
+              "t": 458,
+              "y": 968,
+              "sec": "service-paths",
+              "el": "DIV.wrap",
+              "kf": "[{\"transform\":\"translateY(16px)\"},{\"transform\":\"none\"}]",
+              "dur": 200,
+              "easing": "cubic-bezier(0.2, 0, 0, 1)"
+            }
+          ]
+        }
+      },
+      {
+        "ok": true,
+        "what": "(b) 1440: find-in-page matches S-5 heading while not yet entered (opacity 1, transform none); after scrolling the match into view it is visible, opacity 1, final within ~240 ms (headless window.find matched but did not move the viewport, so the match is then scrolled into view instantly, as the find bar would)",
+        "detail": {
+          "found": true,
+          "preFind": {
+            "sel": "",
+            "op": "1",
+            "tr": "none",
+            "y": 0
+          },
+          "fb": [
+            {
+              "t": 1433,
+              "op": "1",
+              "tr": "none",
+              "h2Top": 388,
+              "inView": true
+            },
+            {
+              "t": 1523,
+              "op": "1",
+              "tr": "matrix(1, 0, 0, 1, 0, 3.37703)",
+              "h2Top": 391,
+              "inView": true
+            },
+            {
+              "t": 1617,
+              "op": "1",
+              "tr": "matrix(1, 0, 0, 1, 0, 0.135379)",
+              "h2Top": 388,
+              "inView": true
+            },
+            {
+              "t": 1711,
+              "op": "1",
+              "tr": "none",
+              "h2Top": 388,
+              "inView": true
+            }
+          ]
+        }
+      },
+      {
+        "ok": true,
+        "what": "(c) 1440: first S-2 link focused by Tab: ring visible and opacity 1 throughout; final state 80 ms after it first enters the viewport (shell smooth-scroll ~1 s)",
+        "detail": [
+          [
+            1446,
+            2363,
+            "none"
+          ],
+          [
+            1521,
+            2308,
+            "none"
+          ],
+          [
+            1597,
+            1922,
+            "none"
+          ],
+          [
+            1660,
+            1324,
+            "offset"
+          ],
+          [
+            1722,
+            948,
+            "offset"
+          ],
+          [
+            1785,
+            757,
+            "offset"
+          ],
+          [
+            1865,
+            607,
+            "none"
+          ],
+          [
+            1941,
+            516,
+            "none"
+          ],
+          [
+            2018,
+            463,
+            "none"
+          ],
+          [
+            2094,
+            438,
+            "none"
+          ],
+          [
+            2171,
+            428,
+            "none"
+          ],
+          [
+            2234,
+            428,
+            "none"
+          ],
+          [
+            2298,
+            428,
+            "none"
+          ],
+          [
+            2361,
+            428,
+            "none"
+          ],
+          [
+            2437,
+            428,
+            "none"
+          ],
+          [
+            2501,
+            428,
+            "none"
+          ],
+          [
+            2578,
+            428,
+            "none"
+          ],
+          [
+            2655,
+            428,
+            "none"
+          ],
+          [
+            2731,
+            428,
+            "none"
+          ],
+          [
+            2808,
+            428,
+            "none"
+          ],
+          [
+            2871,
+            428,
+            "none"
+          ],
+          [
+            2947,
+            428,
+            "none"
+          ],
+          [
+            3009,
+            428,
+            "none"
+          ],
+          [
+            3072,
+            428,
+            "none"
+          ],
+          [
+            3150,
+            428,
+            "none"
+          ],
+          [
+            3211,
+            428,
+            "none"
+          ],
+          [
+            3287,
+            428,
+            "none"
+          ],
+          [
+            3351,
+            428,
+            "none"
+          ],
+          [
+            3412,
+            428,
+            "none"
+          ],
+          [
+            3488,
+            428,
+            "none"
+          ]
+        ]
+      },
+      {
+        "ok": true,
+        "what": "(d) 1440: after /hardware#cctv and Back, every section reaches final state",
+        "detail": {
+          "back": "/",
+          "d": [
+            [
+              "who-we-work-with",
+              "1",
+              "none",
+              0
+            ],
+            [
+              "service-paths",
+              "1",
+              "none",
+              0
+            ],
+            [
+              "how-we-work",
+              "1",
+              "none",
+              0
+            ],
+            [
+              "example",
+              "1",
+              "none",
+              0
+            ],
+            [
+              "about-saurik-it",
+              "1",
+              "none",
+              0
+            ],
+            [
+              "start-enquiry",
+              "1",
+              "none",
+              0
+            ]
+          ]
+        }
+      },
+      {
+        "ok": true,
+        "what": "(e) print media: six sections displayed, opacity 1, transform none (PDF saved for manual review)",
+        "detail": [
+          [
+            "who-we-work-with",
+            "1",
+            "none",
+            "block",
+            494,
+            "block"
+          ],
+          [
+            "service-paths",
+            "1",
+            "none",
+            "block",
+            1076,
+            "block"
+          ],
+          [
+            "how-we-work",
+            "1",
+            "none",
+            "block",
+            604,
+            "-"
+          ],
+          [
+            "example",
+            "1",
+            "none",
+            "block",
+            662,
+            "none"
+          ],
+          [
+            "about-saurik-it",
+            "1",
+            "none",
+            "block",
+            433,
+            "-"
+          ],
+          [
+            "start-enquiry",
+            "1",
+            "none",
+            "block",
+            378,
+            "-"
+          ]
+        ]
+      }
+    ]
+  }
+}

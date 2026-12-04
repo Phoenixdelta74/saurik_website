@@ -1,0 +1,3481 @@
+{
+  "origin": "http://127.0.0.1:4290",
+  "date": "2026-12-04T14:32:20.023Z",
+  "results": [
+    {
+      "width": 360,
+      "height": 640,
+      "browser": "Chrome/158.0.8127.89",
+      "reset": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "reduce"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "viewport": "360x640@1"
+      },
+      "reducedMotionMatches": true,
+      "samples": [
+        {
+          "t": 2,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 517,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 1014,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 1514,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 2017,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 2509,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 3008,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 3503,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 4018,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 4518,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 5022,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 5512,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 6009,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 6505,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 7016,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 7512,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 8013,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 8509,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 9008,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 9516,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        }
+      ],
+      "geo": {
+        "layer": {
+          "x": 0,
+          "y": 81,
+          "w": 360,
+          "h": 909.015625,
+          "display": "block",
+          "visibility": "visible"
+        },
+        "fields": [
+          {
+            "display": "block",
+            "bg": "radial-gradient(closest-side, rgba(36, 8",
+            "transform": "matrix(1, 0, 0, 1, -12.6, 8.4)"
+          },
+          {
+            "display": "block",
+            "bg": "radial-gradient(closest-side, rgba(8, 12",
+            "transform": "matrix(1.04, 0, 0, 1.04, 11.4, -7.6)"
+          },
+          {
+            "display": "block",
+            "bg": "radial-gradient(50% 30%, rgba(61, 159, 1",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)"
+          }
+        ],
+        "nudge": {
+          "x": 16,
+          "y": 572,
+          "w": 1,
+          "h": 1
+        },
+        "toggle": {
+          "present": true,
+          "display": "none",
+          "visibility": "visible",
+          "tabIndex": 0,
+          "focusable": false
+        }
+      },
+      "toggleReached": false,
+      "tabSequence": [
+        {
+          "cls": "action hardware",
+          "text": "IT Infrastructure & Support",
+          "inHero": true
+        },
+        {
+          "cls": "action software",
+          "text": "Software & AI",
+          "inHero": true
+        },
+        {
+          "cls": "division-card division-card--hardware",
+          "text": "IT InfrastructureCCTV and inte",
+          "inHero": true
+        },
+        {
+          "cls": "division-card division-card--software",
+          "text": "Software & AICustom apps, auto",
+          "inHero": true
+        },
+        {
+          "cls": "A",
+          "text": "CCTV and intercom installation",
+          "inHero": false
+        },
+        {
+          "cls": "lower-chip",
+          "text": "For my home",
+          "inHero": false
+        },
+        {
+          "cls": "lower-chip",
+          "text": "For my business",
+          "inHero": false
+        }
+      ],
+      "diff": {
+        "changedPixels": 0,
+        "comparedPixels": 201204
+      },
+      "contrast": {
+        "phase": null,
+        "text": [
+          {
+            "name": "pause control label",
+            "missing": false,
+            "hidden": true
+          },
+          {
+            "name": "h1",
+            "scrollY": 0,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 39,
+            "fontWeight": 480,
+            "large": true,
+            "threshold": 3,
+            "worst": 11.25,
+            "at": {
+              "x": 290,
+              "y": 176,
+              "bg": [
+                215,
+                224,
+                234
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "intro p",
+            "scrollY": 0,
+            "color": [
+              77,
+              96,
+              113
+            ],
+            "fontSize": 16,
+            "fontWeight": 400,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 5.6,
+            "at": {
+              "x": 302,
+              "y": 360,
+              "bg": [
+                232,
+                239,
+                242
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "action hardware label",
+            "scrollY": 0,
+            "color": [
+              34,
+              76,
+              136
+            ],
+            "fontSize": 13,
+            "fontWeight": 650,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 7.67,
+            "at": {
+              "x": 30,
+              "y": 440,
+              "bg": [
+                237,
+                243,
+                253
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "action software label",
+            "scrollY": 0,
+            "color": [
+              0,
+              101,
+              92
+            ],
+            "fontSize": 13,
+            "fontWeight": 650,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 6.31,
+            "at": {
+              "x": 30,
+              "y": 496,
+              "bg": [
+                236,
+                246,
+                243
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card hw label",
+            "scrollY": 0,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 17,
+            "fontWeight": 650,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 15.01,
+            "at": {
+              "x": 99,
+              "y": 591,
+              "bg": [
+                255,
+                255,
+                255
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card hw line",
+            "scrollY": 332,
+            "color": [
+              77,
+              96,
+              113
+            ],
+            "fontSize": 15,
+            "fontWeight": 400,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 6.51,
+            "at": {
+              "x": 51,
+              "y": 299,
+              "bg": [
+                255,
+                255,
+                255
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card sw label",
+            "scrollY": 415,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 17,
+            "fontWeight": 650,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 15.01,
+            "at": {
+              "x": 99,
+              "y": 310,
+              "bg": [
+                255,
+                255,
+                255
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card sw line",
+            "scrollY": 465,
+            "color": [
+              77,
+              96,
+              113
+            ],
+            "fontSize": 15,
+            "fontWeight": 400,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 6.51,
+            "at": {
+              "x": 51,
+              "y": 299,
+              "bg": [
+                255,
+                255,
+                255
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "strip 1",
+            "scrollY": 529,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 13,
+            "fontWeight": 600,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 12.32,
+            "at": {
+              "x": 65,
+              "y": 312,
+              "bg": [
+                226,
+                234,
+                238
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "strip 2",
+            "scrollY": 552,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 13,
+            "fontWeight": 600,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 12.3,
+            "at": {
+              "x": 161,
+              "y": 322,
+              "bg": [
+                220,
+                236,
+                232
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "strip 3",
+            "scrollY": 574,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 13,
+            "fontWeight": 600,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 12.31,
+            "at": {
+              "x": 161,
+              "y": 315,
+              "bg": [
+                220,
+                236,
+                233
+              ]
+            },
+            "pass": true
+          }
+        ],
+        "focus": [
+          {
+            "name": "action hardware",
+            "focusVisible": true,
+            "active": true,
+            "outlineStyle": "solid",
+            "outlineColor": [
+              34,
+              76,
+              136
+            ],
+            "outlineWidth": 3,
+            "outlineOffset": 4,
+            "radius": 8,
+            "boxShadow": "none",
+            "rect": {
+              "x": 16,
+              "y": 425.453125,
+              "w": 328,
+              "h": 46
+            },
+            "scrollY": 0,
+            "drawnPixel": [
+              34,
+              76,
+              136
+            ],
+            "drawnMatch": true,
+            "samples": 3050,
+            "worst": 7.72,
+            "at": {
+              "x": 284,
+              "y": 416,
+              "bg": [
+                240,
+                244,
+                245
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "action software",
+            "focusVisible": true,
+            "active": true,
+            "outlineStyle": "solid",
+            "outlineColor": [
+              34,
+              76,
+              136
+            ],
+            "outlineWidth": 3,
+            "outlineOffset": 4,
+            "radius": 8,
+            "boxShadow": "none",
+            "rect": {
+              "x": 16,
+              "y": 481.453125,
+              "w": 328,
+              "h": 46
+            },
+            "scrollY": 0,
+            "drawnPixel": [
+              34,
+              76,
+              136
+            ],
+            "drawnMatch": true,
+            "samples": 3050,
+            "worst": 7.94,
+            "at": {
+              "x": 110,
+              "y": 536,
+              "bg": [
+                245,
+                247,
+                246
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card hardware",
+            "focusVisible": true,
+            "active": true,
+            "outlineStyle": "solid",
+            "outlineColor": [
+              34,
+              76,
+              136
+            ],
+            "outlineWidth": 3,
+            "outlineOffset": 3,
+            "radius": 12,
+            "boxShadow": "rgba(22, 56, 89, 0.07) 0px 6px 16px 0px, rgba(22, 56, 89, 0.05) 0px 1px 3px 0px",
+            "rect": {
+              "x": 31,
+              "y": 258.453125,
+              "w": 298,
+              "h": 123.5
+            },
+            "scrollY": 309,
+            "drawnPixel": [
+              34,
+              76,
+              136
+            ],
+            "drawnMatch": true,
+            "samples": 2720,
+            "worst": 5.88,
+            "at": {
+              "x": 65,
+              "y": 382,
+              "bg": [
+                205,
+                215,
+                229
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card software",
+            "focusVisible": true,
+            "active": true,
+            "outlineStyle": "solid",
+            "outlineColor": [
+              34,
+              76,
+              136
+            ],
+            "outlineWidth": 3,
+            "outlineOffset": 3,
+            "radius": 12,
+            "boxShadow": "rgba(22, 56, 89, 0.07) 0px 6px 16px 0px, rgba(22, 56, 89, 0.05) 0px 1px 3px 0px",
+            "rect": {
+              "x": 31,
+              "y": 257.953125,
+              "w": 298,
+              "h": 123.5
+            },
+            "scrollY": 443,
+            "drawnPixel": [
+              34,
+              76,
+              136
+            ],
+            "drawnMatch": true,
+            "samples": 2728,
+            "worst": 5.94,
+            "at": {
+              "x": 65,
+              "y": 249,
+              "bg": [
+                206,
+                216,
+                230
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "pause control",
+            "hidden": true
+          }
+        ],
+        "scrolls": [
+          {
+            "requested": 0,
+            "actual": 0,
+            "hiddenFixed": 0
+          },
+          {
+            "requested": 332,
+            "actual": 332,
+            "hiddenFixed": 3
+          },
+          {
+            "requested": 415,
+            "actual": 415,
+            "hiddenFixed": 3
+          },
+          {
+            "requested": 465,
+            "actual": 465,
+            "hiddenFixed": 3
+          },
+          {
+            "requested": 529,
+            "actual": 529,
+            "hiddenFixed": 3
+          },
+          {
+            "requested": 552,
+            "actual": 552,
+            "hiddenFixed": 3
+          },
+          {
+            "requested": 574,
+            "actual": 574,
+            "hiddenFixed": 3
+          }
+        ]
+      },
+      "checks": {
+        "zeroAnimationsAlways": true,
+        "samplesCount": 20,
+        "identical": true,
+        "layerPresentWithFields": true,
+        "toggleAbsentOrHidden": true,
+        "noTabStop": true,
+        "textContrast": true,
+        "focusContrast": true
+      },
+      "pass": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "browser": "Chrome/158.0.8127.89",
+      "reset": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "reduce"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "viewport": "390x844@1"
+      },
+      "reducedMotionMatches": true,
+      "samples": [
+        {
+          "t": 2,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 514,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 1011,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 1508,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 2010,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 2511,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 3015,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 3513,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 4007,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 4521,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 5015,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 5509,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 6010,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 6506,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 7006,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 7503,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 8004,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 8516,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 9013,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 9524,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        }
+      ],
+      "geo": {
+        "layer": {
+          "x": 0,
+          "y": 81,
+          "w": 390,
+          "h": 917.546875,
+          "display": "block",
+          "visibility": "visible"
+        },
+        "fields": [
+          {
+            "display": "block",
+            "bg": "radial-gradient(closest-side, rgba(36, 8",
+            "transform": "matrix(1, 0, 0, 1, -12.6, 8.4)"
+          },
+          {
+            "display": "block",
+            "bg": "radial-gradient(closest-side, rgba(8, 12",
+            "transform": "matrix(1.04, 0, 0, 1.04, 11.4, -7.6)"
+          },
+          {
+            "display": "block",
+            "bg": "radial-gradient(50% 30%, rgba(61, 159, 1",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)"
+          }
+        ],
+        "nudge": {
+          "x": 16,
+          "y": 776,
+          "w": 1,
+          "h": 1
+        },
+        "toggle": {
+          "present": true,
+          "display": "none",
+          "visibility": "visible",
+          "tabIndex": 0,
+          "focusable": false
+        }
+      },
+      "toggleReached": false,
+      "tabSequence": [
+        {
+          "cls": "action hardware",
+          "text": "IT Infrastructure & Support",
+          "inHero": true
+        },
+        {
+          "cls": "action software",
+          "text": "Software & AI",
+          "inHero": true
+        },
+        {
+          "cls": "division-card division-card--hardware",
+          "text": "IT InfrastructureCCTV and inte",
+          "inHero": true
+        },
+        {
+          "cls": "division-card division-card--software",
+          "text": "Software & AICustom apps, auto",
+          "inHero": true
+        },
+        {
+          "cls": "A",
+          "text": "CCTV and intercom installation",
+          "inHero": false
+        },
+        {
+          "cls": "lower-chip",
+          "text": "For my home",
+          "inHero": false
+        },
+        {
+          "cls": "lower-chip",
+          "text": "For my business",
+          "inHero": false
+        }
+      ],
+      "diff": {
+        "changedPixels": 0,
+        "comparedPixels": 297534
+      },
+      "contrast": {
+        "phase": null,
+        "text": [
+          {
+            "name": "pause control label",
+            "missing": false,
+            "hidden": true
+          },
+          {
+            "name": "h1",
+            "scrollY": 0,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 41.73,
+            "fontWeight": 480,
+            "large": true,
+            "threshold": 3,
+            "worst": 11.36,
+            "at": {
+              "x": 308,
+              "y": 170,
+              "bg": [
+                216,
+                225,
+                235
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "intro p",
+            "scrollY": 0,
+            "color": [
+              77,
+              96,
+              113
+            ],
+            "fontSize": 16,
+            "fontWeight": 400,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 5.71,
+            "at": {
+              "x": 318,
+              "y": 370,
+              "bg": [
+                235,
+                241,
+                244
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "action hardware label",
+            "scrollY": 0,
+            "color": [
+              34,
+              76,
+              136
+            ],
+            "fontSize": 13,
+            "fontWeight": 650,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 7.67,
+            "at": {
+              "x": 30,
+              "y": 448,
+              "bg": [
+                237,
+                243,
+                253
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "action software label",
+            "scrollY": 0,
+            "color": [
+              0,
+              101,
+              92
+            ],
+            "fontSize": 13,
+            "fontWeight": 650,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 6.31,
+            "at": {
+              "x": 30,
+              "y": 504,
+              "bg": [
+                236,
+                246,
+                243
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card hw label",
+            "scrollY": 0,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 17,
+            "fontWeight": 650,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 15.01,
+            "at": {
+              "x": 99,
+              "y": 600,
+              "bg": [
+                255,
+                255,
+                255
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card hw line",
+            "scrollY": 0,
+            "color": [
+              77,
+              96,
+              113
+            ],
+            "fontSize": 15,
+            "fontWeight": 400,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 6.51,
+            "at": {
+              "x": 51,
+              "y": 639,
+              "bg": [
+                255,
+                255,
+                255
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card sw label",
+            "scrollY": 0,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 17,
+            "fontWeight": 650,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 15.01,
+            "at": {
+              "x": 99,
+              "y": 733,
+              "bg": [
+                255,
+                255,
+                255
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card sw line",
+            "scrollY": 0,
+            "color": [
+              77,
+              96,
+              113
+            ],
+            "fontSize": 15,
+            "fontWeight": 400,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 6.51,
+            "at": {
+              "x": 51,
+              "y": 773,
+              "bg": [
+                255,
+                255,
+                255
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "strip 1",
+            "scrollY": 436,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 13,
+            "fontWeight": 600,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 12.08,
+            "at": {
+              "x": 65,
+              "y": 414,
+              "bg": [
+                223,
+                232,
+                236
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "strip 2",
+            "scrollY": 458,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 13,
+            "fontWeight": 600,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 12.23,
+            "at": {
+              "x": 177,
+              "y": 416,
+              "bg": [
+                220,
+                235,
+                233
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "strip 3",
+            "scrollY": 480,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 13,
+            "fontWeight": 600,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 12.2,
+            "at": {
+              "x": 161,
+              "y": 418,
+              "bg": [
+                219,
+                235,
+                233
+              ]
+            },
+            "pass": true
+          }
+        ],
+        "focus": [
+          {
+            "name": "action hardware",
+            "focusVisible": true,
+            "active": true,
+            "outlineStyle": "solid",
+            "outlineColor": [
+              34,
+              76,
+              136
+            ],
+            "outlineWidth": 3,
+            "outlineOffset": 4,
+            "radius": 8,
+            "boxShadow": "none",
+            "rect": {
+              "x": 16,
+              "y": 433.984375,
+              "w": 358,
+              "h": 46
+            },
+            "scrollY": 0,
+            "drawnPixel": [
+              34,
+              76,
+              136
+            ],
+            "drawnMatch": true,
+            "samples": 3350,
+            "worst": 7.84,
+            "at": {
+              "x": 316,
+              "y": 424,
+              "bg": [
+                242,
+                246,
+                244
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "action software",
+            "focusVisible": true,
+            "active": true,
+            "outlineStyle": "solid",
+            "outlineColor": [
+              34,
+              76,
+              136
+            ],
+            "outlineWidth": 3,
+            "outlineOffset": 4,
+            "radius": 8,
+            "boxShadow": "none",
+            "rect": {
+              "x": 16,
+              "y": 489.984375,
+              "w": 358,
+              "h": 46
+            },
+            "scrollY": 0,
+            "drawnPixel": [
+              34,
+              76,
+              136
+            ],
+            "drawnMatch": true,
+            "samples": 3350,
+            "worst": 7.94,
+            "at": {
+              "x": 118,
+              "y": 544,
+              "bg": [
+                245,
+                247,
+                246
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card hardware",
+            "focusVisible": true,
+            "active": true,
+            "outlineStyle": "solid",
+            "outlineColor": [
+              34,
+              76,
+              136
+            ],
+            "outlineWidth": 3,
+            "outlineOffset": 3,
+            "radius": 12,
+            "boxShadow": "rgba(22, 56, 89, 0.07) 0px 6px 16px 0px, rgba(22, 56, 89, 0.05) 0px 1px 3px 0px",
+            "rect": {
+              "x": 31,
+              "y": 575.984375,
+              "w": 328,
+              "h": 123.5
+            },
+            "scrollY": 0,
+            "drawnPixel": [
+              34,
+              76,
+              136
+            ],
+            "drawnMatch": true,
+            "samples": 2968,
+            "worst": 5.88,
+            "at": {
+              "x": 30,
+              "y": 610,
+              "bg": [
+                204,
+                215,
+                232
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card software",
+            "focusVisible": true,
+            "active": true,
+            "outlineStyle": "solid",
+            "outlineColor": [
+              34,
+              76,
+              136
+            ],
+            "outlineWidth": 3,
+            "outlineOffset": 3,
+            "radius": 12,
+            "boxShadow": "rgba(22, 56, 89, 0.07) 0px 6px 16px 0px, rgba(22, 56, 89, 0.05) 0px 1px 3px 0px",
+            "rect": {
+              "x": 31,
+              "y": 360.484375,
+              "w": 328,
+              "h": 123.5
+            },
+            "scrollY": 349,
+            "drawnPixel": [
+              34,
+              76,
+              136
+            ],
+            "drawnMatch": true,
+            "samples": 2960,
+            "worst": 5.95,
+            "at": {
+              "x": 281,
+              "y": 484,
+              "bg": [
+                200,
+                219,
+                220
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "pause control",
+            "hidden": true
+          }
+        ],
+        "scrolls": [
+          {
+            "requested": 0,
+            "actual": 0,
+            "hiddenFixed": 0
+          },
+          {
+            "requested": 436,
+            "actual": 436,
+            "hiddenFixed": 3
+          },
+          {
+            "requested": 458,
+            "actual": 458,
+            "hiddenFixed": 3
+          },
+          {
+            "requested": 480,
+            "actual": 480,
+            "hiddenFixed": 3
+          }
+        ]
+      },
+      "checks": {
+        "zeroAnimationsAlways": true,
+        "samplesCount": 20,
+        "identical": true,
+        "layerPresentWithFields": true,
+        "toggleAbsentOrHidden": true,
+        "noTabStop": true,
+        "textContrast": true,
+        "focusContrast": true
+      },
+      "pass": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "browser": "Chrome/158.0.8127.89",
+      "reset": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "reduce"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "viewport": "768x1024@1"
+      },
+      "reducedMotionMatches": true,
+      "samples": [
+        {
+          "t": 3,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 516,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 1008,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 1508,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 2010,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 2505,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 3015,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 3513,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 4012,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 4512,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 5007,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 5519,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 6019,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 6509,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 7002,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 7517,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 8017,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 8515,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 9012,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 9511,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        }
+      ],
+      "geo": {
+        "layer": {
+          "x": 0,
+          "y": 81,
+          "w": 768,
+          "h": 678.15625,
+          "display": "block",
+          "visibility": "visible"
+        },
+        "fields": [
+          {
+            "display": "block",
+            "bg": "radial-gradient(closest-side, rgba(36, 8",
+            "transform": "matrix(1, 0, 0, 1, -15.667, 10.4447)"
+          },
+          {
+            "display": "block",
+            "bg": "radial-gradient(closest-side, rgba(8, 12",
+            "transform": "matrix(1.04, 0, 0, 1.04, 13.8239, -9.21594)"
+          },
+          {
+            "display": "block",
+            "bg": "radial-gradient(50% 30%, rgba(61, 159, 1",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)"
+          }
+        ],
+        "nudge": {
+          "x": 24,
+          "y": 948,
+          "w": 1,
+          "h": 1
+        },
+        "toggle": {
+          "present": true,
+          "display": "none",
+          "visibility": "visible",
+          "tabIndex": 0,
+          "focusable": false
+        }
+      },
+      "toggleReached": false,
+      "tabSequence": [
+        {
+          "cls": "action hardware",
+          "text": "IT Infrastructure & Support",
+          "inHero": true
+        },
+        {
+          "cls": "action software",
+          "text": "Software & AI",
+          "inHero": true
+        },
+        {
+          "cls": "division-card division-card--hardware",
+          "text": "IT InfrastructureCCTV and inte",
+          "inHero": true
+        },
+        {
+          "cls": "division-card division-card--software",
+          "text": "Software & AICustom apps, auto",
+          "inHero": true
+        },
+        {
+          "cls": "A",
+          "text": "CCTV and intercom installation",
+          "inHero": false
+        },
+        {
+          "cls": "lower-chip",
+          "text": "For my home",
+          "inHero": false
+        },
+        {
+          "cls": "lower-chip",
+          "text": "For my business",
+          "inHero": false
+        }
+      ],
+      "diff": {
+        "changedPixels": 0,
+        "comparedPixels": 521472
+      },
+      "contrast": {
+        "phase": null,
+        "text": [
+          {
+            "name": "pause control label",
+            "missing": false,
+            "hidden": true
+          },
+          {
+            "name": "h1",
+            "scrollY": 0,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 46,
+            "fontWeight": 480,
+            "large": true,
+            "threshold": 3,
+            "worst": 13.38,
+            "at": {
+              "x": 268,
+              "y": 214,
+              "bg": [
+                237,
+                243,
+                243
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "intro p",
+            "scrollY": 0,
+            "color": [
+              77,
+              96,
+              113
+            ],
+            "fontSize": 17,
+            "fontWeight": 400,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 5.67,
+            "at": {
+              "x": 32,
+              "y": 528,
+              "bg": [
+                233,
+                241,
+                240
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "action hardware label",
+            "scrollY": 0,
+            "color": [
+              34,
+              76,
+              136
+            ],
+            "fontSize": 13,
+            "fontWeight": 650,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 7.67,
+            "at": {
+              "x": 38,
+              "y": 585,
+              "bg": [
+                237,
+                243,
+                253
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "action software label",
+            "scrollY": 0,
+            "color": [
+              0,
+              101,
+              92
+            ],
+            "fontSize": 13,
+            "fontWeight": 650,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 6.31,
+            "at": {
+              "x": 38,
+              "y": 645,
+              "bg": [
+                236,
+                246,
+                243
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card hw label",
+            "scrollY": 0,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 17,
+            "fontWeight": 650,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 15.01,
+            "at": {
+              "x": 456,
+              "y": 275,
+              "bg": [
+                255,
+                255,
+                255
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card hw line",
+            "scrollY": 0,
+            "color": [
+              77,
+              96,
+              113
+            ],
+            "fontSize": 14,
+            "fontWeight": 400,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 6.51,
+            "at": {
+              "x": 408,
+              "y": 315,
+              "bg": [
+                255,
+                255,
+                255
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card sw label",
+            "scrollY": 0,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 17,
+            "fontWeight": 650,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 15.01,
+            "at": {
+              "x": 456,
+              "y": 408,
+              "bg": [
+                255,
+                255,
+                255
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card sw line",
+            "scrollY": 0,
+            "color": [
+              77,
+              96,
+              113
+            ],
+            "fontSize": 14,
+            "fontWeight": 400,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 6.51,
+            "at": {
+              "x": 408,
+              "y": 447,
+              "bg": [
+                255,
+                255,
+                255
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "strip 1",
+            "scrollY": 0,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 13,
+            "fontWeight": 600,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 12.07,
+            "at": {
+              "x": 445,
+              "y": 523,
+              "bg": [
+                223,
+                232,
+                235
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "strip 2",
+            "scrollY": 0,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 13,
+            "fontWeight": 600,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 12.06,
+            "at": {
+              "x": 517,
+              "y": 547,
+              "bg": [
+                220,
+                233,
+                232
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "strip 3",
+            "scrollY": 0,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 13,
+            "fontWeight": 600,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 12.22,
+            "at": {
+              "x": 529,
+              "y": 571,
+              "bg": [
+                220,
+                235,
+                232
+              ]
+            },
+            "pass": true
+          }
+        ],
+        "focus": [
+          {
+            "name": "action hardware",
+            "focusVisible": true,
+            "active": true,
+            "outlineStyle": "solid",
+            "outlineColor": [
+              34,
+              76,
+              136
+            ],
+            "outlineWidth": 3,
+            "outlineOffset": 4,
+            "radius": 8,
+            "boxShadow": "none",
+            "rect": {
+              "x": 24,
+              "y": 568.15625,
+              "w": 316.9375,
+              "h": 50
+            },
+            "scrollY": 0,
+            "drawnPixel": [
+              34,
+              76,
+              136
+            ],
+            "drawnMatch": true,
+            "samples": 2970,
+            "worst": 7.27,
+            "at": {
+              "x": 21,
+              "y": 600,
+              "bg": [
+                228,
+                239,
+                237
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "action software",
+            "focusVisible": true,
+            "active": true,
+            "outlineStyle": "solid",
+            "outlineColor": [
+              34,
+              76,
+              136
+            ],
+            "outlineWidth": 3,
+            "outlineOffset": 4,
+            "radius": 8,
+            "boxShadow": "none",
+            "rect": {
+              "x": 24,
+              "y": 628.15625,
+              "w": 316.9375,
+              "h": 50
+            },
+            "scrollY": 0,
+            "drawnPixel": [
+              34,
+              76,
+              136
+            ],
+            "drawnMatch": true,
+            "samples": 2970,
+            "worst": 7.35,
+            "at": {
+              "x": 48,
+              "y": 620,
+              "bg": [
+                230,
+                240,
+                237
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card hardware",
+            "focusVisible": true,
+            "active": true,
+            "outlineStyle": "solid",
+            "outlineColor": [
+              34,
+              76,
+              136
+            ],
+            "outlineWidth": 3,
+            "outlineOffset": 3,
+            "radius": 12,
+            "boxShadow": "rgba(22, 56, 89, 0.07) 0px 6px 16px 0px, rgba(22, 56, 89, 0.05) 0px 1px 3px 0px",
+            "rect": {
+              "x": 388.9375,
+              "y": 251.203125,
+              "w": 338.0625,
+              "h": 120.59375
+            },
+            "scrollY": 0,
+            "drawnPixel": [
+              34,
+              76,
+              136
+            ],
+            "drawnMatch": true,
+            "samples": 3016,
+            "worst": 5.86,
+            "at": {
+              "x": 421,
+              "y": 372,
+              "bg": [
+                204,
+                215,
+                228
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card software",
+            "focusVisible": true,
+            "active": true,
+            "outlineStyle": "solid",
+            "outlineColor": [
+              34,
+              76,
+              136
+            ],
+            "outlineWidth": 3,
+            "outlineOffset": 3,
+            "radius": 12,
+            "boxShadow": "rgba(22, 56, 89, 0.07) 0px 6px 16px 0px, rgba(22, 56, 89, 0.05) 0px 1px 3px 0px",
+            "rect": {
+              "x": 388.9375,
+              "y": 383.796875,
+              "w": 338.0625,
+              "h": 120.59375
+            },
+            "scrollY": 0,
+            "drawnPixel": [
+              34,
+              76,
+              136
+            ],
+            "drawnMatch": true,
+            "samples": 3024,
+            "worst": 6,
+            "at": {
+              "x": 661,
+              "y": 505,
+              "bg": [
+                201,
+                220,
+                219
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "pause control",
+            "hidden": true
+          }
+        ],
+        "scrolls": [
+          {
+            "requested": 0,
+            "actual": 0,
+            "hiddenFixed": 0
+          }
+        ]
+      },
+      "checks": {
+        "zeroAnimationsAlways": true,
+        "samplesCount": 20,
+        "identical": true,
+        "layerPresentWithFields": true,
+        "toggleAbsentOrHidden": true,
+        "noTabStop": true,
+        "textContrast": true,
+        "focusContrast": true
+      },
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "browser": "Chrome/158.0.8127.89",
+      "reset": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "reduce"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "viewport": "1024x768@1"
+      },
+      "reducedMotionMatches": true,
+      "samples": [
+        {
+          "t": 1,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 514,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 1009,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 1506,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 2006,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 2505,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 3003,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 3518,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 4014,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 4511,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 5010,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 5508,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 6005,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 6504,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 7005,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 7515,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 8013,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 8506,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 9009,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 9506,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        }
+      ],
+      "geo": {
+        "layer": {
+          "x": 0,
+          "y": 81,
+          "w": 1024,
+          "h": 637.59375,
+          "display": "block",
+          "visibility": "visible"
+        },
+        "fields": [
+          {
+            "display": "block",
+            "bg": "radial-gradient(closest-side, rgba(36, 8",
+            "transform": "matrix(1, 0, 0, 1, -20.8894, 13.9263)"
+          },
+          {
+            "display": "block",
+            "bg": "radial-gradient(closest-side, rgba(8, 12",
+            "transform": "matrix(1.04, 0, 0, 1.04, 18.4317, -12.2878)"
+          },
+          {
+            "display": "block",
+            "bg": "radial-gradient(50% 30%, rgba(61, 159, 1",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)"
+          }
+        ],
+        "nudge": {
+          "x": 24,
+          "y": 692,
+          "w": 1,
+          "h": 1
+        },
+        "toggle": {
+          "present": true,
+          "display": "none",
+          "visibility": "visible",
+          "tabIndex": 0,
+          "focusable": false
+        }
+      },
+      "toggleReached": false,
+      "tabSequence": [
+        {
+          "cls": "action hardware",
+          "text": "IT Infrastructure & Support",
+          "inHero": true
+        },
+        {
+          "cls": "action software",
+          "text": "Software & AI",
+          "inHero": true
+        },
+        {
+          "cls": "division-card division-card--hardware",
+          "text": "IT InfrastructureCCTV and inte",
+          "inHero": true
+        },
+        {
+          "cls": "division-card division-card--software",
+          "text": "Software & AICustom apps, auto",
+          "inHero": true
+        },
+        {
+          "cls": "A",
+          "text": "CCTV and intercom installation",
+          "inHero": false
+        },
+        {
+          "cls": "lower-chip",
+          "text": "For my home",
+          "inHero": false
+        },
+        {
+          "cls": "lower-chip",
+          "text": "For my business",
+          "inHero": false
+        }
+      ],
+      "diff": {
+        "changedPixels": 0,
+        "comparedPixels": 653276
+      },
+      "contrast": {
+        "phase": null,
+        "text": [
+          {
+            "name": "pause control label",
+            "missing": false,
+            "hidden": true
+          },
+          {
+            "name": "h1",
+            "scrollY": 0,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 48.3328,
+            "fontWeight": 480,
+            "large": true,
+            "threshold": 3,
+            "worst": 13.1,
+            "at": {
+              "x": 370,
+              "y": 218,
+              "bg": [
+                233,
+                241,
+                242
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "intro p",
+            "scrollY": 0,
+            "color": [
+              77,
+              96,
+              113
+            ],
+            "fontSize": 17,
+            "fontWeight": 400,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 5.45,
+            "at": {
+              "x": 36,
+              "y": 486,
+              "bg": [
+                227,
+                237,
+                236
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "action hardware label",
+            "scrollY": 0,
+            "color": [
+              34,
+              76,
+              136
+            ],
+            "fontSize": 13,
+            "fontWeight": 650,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 7.67,
+            "at": {
+              "x": 46,
+              "y": 544,
+              "bg": [
+                237,
+                243,
+                253
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "action software label",
+            "scrollY": 0,
+            "color": [
+              0,
+              101,
+              92
+            ],
+            "fontSize": 13,
+            "fontWeight": 650,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 6.31,
+            "at": {
+              "x": 46,
+              "y": 604,
+              "bg": [
+                236,
+                246,
+                243
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card hw label",
+            "scrollY": 0,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 18,
+            "fontWeight": 650,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 15.01,
+            "at": {
+              "x": 591,
+              "y": 288,
+              "bg": [
+                255,
+                255,
+                255
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card hw line",
+            "scrollY": 0,
+            "color": [
+              77,
+              96,
+              113
+            ],
+            "fontSize": 14,
+            "fontWeight": 400,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 6.51,
+            "at": {
+              "x": 543,
+              "y": 332,
+              "bg": [
+                255,
+                255,
+                255
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card sw label",
+            "scrollY": 0,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 18,
+            "fontWeight": 650,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 15.01,
+            "at": {
+              "x": 591,
+              "y": 412,
+              "bg": [
+                255,
+                255,
+                255
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card sw line",
+            "scrollY": 0,
+            "color": [
+              77,
+              96,
+              113
+            ],
+            "fontSize": 14,
+            "fontWeight": 400,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 6.51,
+            "at": {
+              "x": 543,
+              "y": 456,
+              "bg": [
+                255,
+                255,
+                255
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "strip 1",
+            "scrollY": 0,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 14,
+            "fontWeight": 600,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 12.51,
+            "at": {
+              "x": 604,
+              "y": 517,
+              "bg": [
+                227,
+                236,
+                238
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "strip 2",
+            "scrollY": 0,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 14,
+            "fontWeight": 600,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 12.06,
+            "at": {
+              "x": 772,
+              "y": 517,
+              "bg": [
+                217,
+                234,
+                231
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "strip 3",
+            "scrollY": 0,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 14,
+            "fontWeight": 600,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 11.57,
+            "at": {
+              "x": 918,
+              "y": 517,
+              "bg": [
+                210,
+                230,
+                228
+              ]
+            },
+            "pass": true
+          }
+        ],
+        "focus": [
+          {
+            "name": "action hardware",
+            "focusVisible": true,
+            "active": true,
+            "outlineStyle": "solid",
+            "outlineColor": [
+              34,
+              76,
+              136
+            ],
+            "outlineWidth": 3,
+            "outlineOffset": 4,
+            "radius": 8,
+            "boxShadow": "none",
+            "rect": {
+              "x": 32,
+              "y": 527.59375,
+              "w": 413.328125,
+              "h": 50
+            },
+            "scrollY": 0,
+            "drawnPixel": [
+              34,
+              76,
+              136
+            ],
+            "drawnMatch": true,
+            "samples": 3940,
+            "worst": 7.13,
+            "at": {
+              "x": 24,
+              "y": 556,
+              "bg": [
+                225,
+                237,
+                235
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "action software",
+            "focusVisible": true,
+            "active": true,
+            "outlineStyle": "solid",
+            "outlineColor": [
+              34,
+              76,
+              136
+            ],
+            "outlineWidth": 3,
+            "outlineOffset": 4,
+            "radius": 8,
+            "boxShadow": "none",
+            "rect": {
+              "x": 32,
+              "y": 587.59375,
+              "w": 413.328125,
+              "h": 50
+            },
+            "scrollY": 0,
+            "drawnPixel": [
+              34,
+              76,
+              136
+            ],
+            "drawnMatch": true,
+            "samples": 3940,
+            "worst": 7.23,
+            "at": {
+              "x": 56,
+              "y": 578,
+              "bg": [
+                228,
+                238,
+                238
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card hardware",
+            "focusVisible": true,
+            "active": true,
+            "outlineStyle": "solid",
+            "outlineColor": [
+              34,
+              76,
+              136
+            ],
+            "outlineWidth": 3,
+            "outlineOffset": 3,
+            "radius": 12,
+            "boxShadow": "rgba(22, 56, 89, 0.07) 0px 6px 16px 0px, rgba(22, 56, 89, 0.05) 0px 1px 3px 0px",
+            "rect": {
+              "x": 523.765625,
+              "y": 261,
+              "w": 451.234375,
+              "h": 112
+            },
+            "scrollY": 0,
+            "drawnPixel": [
+              34,
+              76,
+              136
+            ],
+            "drawnMatch": true,
+            "samples": 3864,
+            "worst": 5.86,
+            "at": {
+              "x": 556,
+              "y": 373,
+              "bg": [
+                204,
+                215,
+                227
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card software",
+            "focusVisible": true,
+            "active": true,
+            "outlineStyle": "solid",
+            "outlineColor": [
+              34,
+              76,
+              136
+            ],
+            "outlineWidth": 3,
+            "outlineOffset": 3,
+            "radius": 12,
+            "boxShadow": "rgba(22, 56, 89, 0.07) 0px 6px 16px 0px, rgba(22, 56, 89, 0.05) 0px 1px 3px 0px",
+            "rect": {
+              "x": 523.765625,
+              "y": 385,
+              "w": 451.234375,
+              "h": 112
+            },
+            "scrollY": 0,
+            "drawnPixel": [
+              34,
+              76,
+              136
+            ],
+            "drawnMatch": true,
+            "samples": 3864,
+            "worst": 5.88,
+            "at": {
+              "x": 892,
+              "y": 497,
+              "bg": [
+                198,
+                218,
+                219
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "pause control",
+            "hidden": true
+          }
+        ],
+        "scrolls": [
+          {
+            "requested": 0,
+            "actual": 0,
+            "hiddenFixed": 0
+          }
+        ]
+      },
+      "checks": {
+        "zeroAnimationsAlways": true,
+        "samplesCount": 20,
+        "identical": true,
+        "layerPresentWithFields": true,
+        "toggleAbsentOrHidden": true,
+        "noTabStop": true,
+        "textContrast": true,
+        "focusContrast": true
+      },
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "browser": "Chrome/158.0.8127.89",
+      "reset": {
+        "blockedURLs": [],
+        "network": "no throttling",
+        "media": "screen",
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "reduce"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "cpu": 1,
+        "viewport": "1440x900@1"
+      },
+      "reducedMotionMatches": true,
+      "samples": [
+        {
+          "t": 2,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 513,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 1013,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 1506,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 2007,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 2516,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 3025,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 3514,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 4013,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 4516,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 5011,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 5508,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 6005,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 6517,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 7014,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 7514,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 8014,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 8512,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 9013,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        },
+        {
+          "t": 9513,
+          "n": 0,
+          "all": 0,
+          "dataState": "running"
+        }
+      ],
+      "geo": {
+        "layer": {
+          "x": 0,
+          "y": 81,
+          "w": 1440,
+          "h": 663.1875,
+          "display": "block",
+          "visibility": "visible"
+        },
+        "fields": [
+          {
+            "display": "block",
+            "bg": "radial-gradient(closest-side, rgba(36, 8",
+            "transform": "matrix(1, 0, 0, 1, -29.3756, 19.5837)"
+          },
+          {
+            "display": "block",
+            "bg": "radial-gradient(closest-side, rgba(8, 12",
+            "transform": "matrix(1.04, 0, 0, 1.04, 25.92, -17.28)"
+          },
+          {
+            "display": "block",
+            "bg": "radial-gradient(50% 30%, rgba(61, 159, 1",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)"
+          }
+        ],
+        "nudge": {
+          "x": 24,
+          "y": 824,
+          "w": 1,
+          "h": 1
+        },
+        "toggle": {
+          "present": true,
+          "display": "none",
+          "visibility": "visible",
+          "tabIndex": 0,
+          "focusable": false
+        }
+      },
+      "toggleReached": false,
+      "tabSequence": [
+        {
+          "cls": "action hardware",
+          "text": "IT Infrastructure & Support",
+          "inHero": true
+        },
+        {
+          "cls": "action software",
+          "text": "Software & AI",
+          "inHero": true
+        },
+        {
+          "cls": "division-card division-card--hardware",
+          "text": "IT InfrastructureCCTV and inte",
+          "inHero": true
+        },
+        {
+          "cls": "division-card division-card--software",
+          "text": "Software & AICustom apps, auto",
+          "inHero": true
+        },
+        {
+          "cls": "A",
+          "text": "CCTV and intercom installation",
+          "inHero": false
+        },
+        {
+          "cls": "lower-chip",
+          "text": "For my home",
+          "inHero": false
+        },
+        {
+          "cls": "lower-chip",
+          "text": "For my business",
+          "inHero": false
+        }
+      ],
+      "diff": {
+        "changedPixels": 0,
+        "comparedPixels": 956160
+      },
+      "contrast": {
+        "phase": null,
+        "text": [
+          {
+            "name": "pause control label",
+            "missing": false,
+            "hidden": true
+          },
+          {
+            "name": "h1",
+            "scrollY": 0,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 67.968,
+            "fontWeight": 480,
+            "large": true,
+            "threshold": 3,
+            "worst": 12.51,
+            "at": {
+              "x": 592,
+              "y": 228,
+              "bg": [
+                223,
+                237,
+                239
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "intro p",
+            "scrollY": 0,
+            "color": [
+              77,
+              96,
+              113
+            ],
+            "fontSize": 20,
+            "fontWeight": 400,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 5.25,
+            "at": {
+              "x": 114,
+              "y": 532,
+              "bg": [
+                219,
+                234,
+                231
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "action hardware label",
+            "scrollY": 0,
+            "color": [
+              34,
+              76,
+              136
+            ],
+            "fontSize": 13,
+            "fontWeight": 650,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 7.67,
+            "at": {
+              "x": 126,
+              "y": 630,
+              "bg": [
+                237,
+                243,
+                253
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "action software label",
+            "scrollY": 0,
+            "color": [
+              0,
+              101,
+              92
+            ],
+            "fontSize": 13,
+            "fontWeight": 650,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 6.31,
+            "at": {
+              "x": 381,
+              "y": 630,
+              "bg": [
+                236,
+                246,
+                243
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card hw label",
+            "scrollY": 0,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 18,
+            "fontWeight": 650,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 15.01,
+            "at": {
+              "x": 821,
+              "y": 302,
+              "bg": [
+                255,
+                255,
+                255
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card hw line",
+            "scrollY": 0,
+            "color": [
+              77,
+              96,
+              113
+            ],
+            "fontSize": 15,
+            "fontWeight": 400,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 6.51,
+            "at": {
+              "x": 773,
+              "y": 343,
+              "bg": [
+                255,
+                255,
+                255
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card sw label",
+            "scrollY": 0,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 18,
+            "fontWeight": 650,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 15.01,
+            "at": {
+              "x": 821,
+              "y": 426,
+              "bg": [
+                255,
+                255,
+                255
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card sw line",
+            "scrollY": 0,
+            "color": [
+              77,
+              96,
+              113
+            ],
+            "fontSize": 15,
+            "fontWeight": 400,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 6.51,
+            "at": {
+              "x": 773,
+              "y": 467,
+              "bg": [
+                255,
+                255,
+                255
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "strip 1",
+            "scrollY": 0,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 14,
+            "fontWeight": 600,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 12.07,
+            "at": {
+              "x": 887,
+              "y": 534,
+              "bg": [
+                220,
+                233,
+                234
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "strip 2",
+            "scrollY": 0,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 14,
+            "fontWeight": 600,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 11.85,
+            "at": {
+              "x": 1031,
+              "y": 534,
+              "bg": [
+                215,
+                232,
+                230
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "strip 3",
+            "scrollY": 0,
+            "color": [
+              18,
+              40,
+              62
+            ],
+            "fontSize": 14,
+            "fontWeight": 600,
+            "large": false,
+            "threshold": 4.5,
+            "worst": 11.67,
+            "at": {
+              "x": 1199,
+              "y": 530,
+              "bg": [
+                211,
+                231,
+                228
+              ]
+            },
+            "pass": true
+          }
+        ],
+        "focus": [
+          {
+            "name": "action hardware",
+            "focusVisible": true,
+            "active": true,
+            "outlineStyle": "solid",
+            "outlineColor": [
+              34,
+              76,
+              136
+            ],
+            "outlineWidth": 3,
+            "outlineOffset": 4,
+            "radius": 8,
+            "boxShadow": "none",
+            "rect": {
+              "x": 112,
+              "y": 613.1875,
+              "w": 245,
+              "h": 50
+            },
+            "scrollY": 0,
+            "drawnPixel": [
+              34,
+              76,
+              136
+            ],
+            "drawnMatch": true,
+            "samples": 2260,
+            "worst": 7.14,
+            "at": {
+              "x": 136,
+              "y": 604,
+              "bg": [
+                226,
+                237,
+                235
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "action software",
+            "focusVisible": true,
+            "active": true,
+            "outlineStyle": "solid",
+            "outlineColor": [
+              34,
+              76,
+              136
+            ],
+            "outlineWidth": 3,
+            "outlineOffset": 4,
+            "radius": 8,
+            "boxShadow": "none",
+            "rect": {
+              "x": 367,
+              "y": 613.1875,
+              "w": 245,
+              "h": 50
+            },
+            "scrollY": 0,
+            "drawnPixel": [
+              34,
+              76,
+              136
+            ],
+            "drawnMatch": true,
+            "samples": 2260,
+            "worst": 7.78,
+            "at": {
+              "x": 358,
+              "y": 640,
+              "bg": [
+                241,
+                245,
+                244
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card hardware",
+            "focusVisible": true,
+            "active": true,
+            "outlineStyle": "solid",
+            "outlineColor": [
+              34,
+              76,
+              136
+            ],
+            "outlineWidth": 3,
+            "outlineOffset": 3,
+            "radius": 12,
+            "boxShadow": "rgba(22, 56, 89, 0.07) 0px 6px 16px 0px, rgba(22, 56, 89, 0.05) 0px 1px 3px 0px",
+            "rect": {
+              "x": 747,
+              "y": 273.796875,
+              "w": 552,
+              "h": 112
+            },
+            "scrollY": 0,
+            "drawnPixel": [
+              34,
+              76,
+              136
+            ],
+            "drawnMatch": true,
+            "samples": 4664,
+            "worst": 5.82,
+            "at": {
+              "x": 815,
+              "y": 386,
+              "bg": [
+                204,
+                214,
+                227
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "card software",
+            "focusVisible": true,
+            "active": true,
+            "outlineStyle": "solid",
+            "outlineColor": [
+              34,
+              76,
+              136
+            ],
+            "outlineWidth": 3,
+            "outlineOffset": 3,
+            "radius": 12,
+            "boxShadow": "rgba(22, 56, 89, 0.07) 0px 6px 16px 0px, rgba(22, 56, 89, 0.05) 0px 1px 3px 0px",
+            "rect": {
+              "x": 747,
+              "y": 397.796875,
+              "w": 552,
+              "h": 112
+            },
+            "scrollY": 0,
+            "drawnPixel": [
+              34,
+              76,
+              136
+            ],
+            "drawnMatch": true,
+            "samples": 4664,
+            "worst": 5.74,
+            "at": {
+              "x": 767,
+              "y": 390,
+              "bg": [
+                204,
+                212,
+                228
+              ]
+            },
+            "pass": true
+          },
+          {
+            "name": "pause control",
+            "hidden": true
+          }
+        ],
+        "scrolls": [
+          {
+            "requested": 0,
+            "actual": 0,
+            "hiddenFixed": 0
+          }
+        ]
+      },
+      "checks": {
+        "zeroAnimationsAlways": true,
+        "samplesCount": 20,
+        "identical": true,
+        "layerPresentWithFields": true,
+        "toggleAbsentOrHidden": true,
+        "noTabStop": true,
+        "textContrast": true,
+        "focusContrast": true
+      },
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,1332 @@
+{
+ "mode": "blocked",
+ "new": "http://127.0.0.1:4211/",
+ "ref": "http://127.0.0.1:4213/homepage-preview",
+ "widths": {
+  "360": {
+   "new": {
+    "h1Count": 1,
+    "h1": {
+     "x": 16,
+     "y": 119,
+     "w": 328,
+     "h": 175.6,
+     "b": 294.6
+    },
+    "h1Text": "IT infrastructure in Tripura. Software and AI across India. Infrastructure that runs. Software that thinks.",
+    "overflow": 0,
+    "display": {
+     "fs": "39px",
+     "fw": "480",
+     "lh": "40.56px",
+     "ls": "-1.794px",
+     "color": "rgb(18, 40, 62)",
+     "ff": "\"Inter Variable\", \"Segoe UI\", system-ui,",
+     "lines": 3,
+     "box": {
+      "x": 16,
+      "y": 173,
+      "w": 328,
+      "h": 121.6,
+      "b": 294.6
+     }
+    },
+    "intent": {
+     "fs": "15px",
+     "fw": "620",
+     "lh": "21px",
+     "ls": "-0.15px",
+     "mb": "12px",
+     "display": "block",
+     "box": {
+      "x": 16,
+      "y": 119,
+      "w": 328,
+      "h": 42,
+      "b": 161
+     },
+     "lines": 2
+    },
+    "hw": {
+     "color": "rgb(34, 76, 136)",
+     "fw": "620",
+     "lines": 1,
+     "box": {
+      "x": 16,
+      "y": 119,
+      "w": 328,
+      "h": 21,
+      "b": 140
+     }
+    },
+    "sw": {
+     "color": "rgb(0, 101, 92)",
+     "fw": "620",
+     "lines": 1,
+     "box": {
+      "x": 16,
+      "y": 140,
+      "w": 328,
+      "h": 21,
+      "b": 161
+     }
+    },
+    "gapIntentToDisplay": 12,
+    "actions": [
+     {
+      "coveredBy": [],
+      "overlapFixed": [],
+      "text": "IT Infrastructure & Support",
+      "box": {
+       "x": 16,
+       "y": 425.5,
+       "w": 328,
+       "h": 46,
+       "b": 471.5
+      },
+      "inViewport": true,
+      "unobscured": true
+     },
+     {
+      "coveredBy": [],
+      "overlapFixed": [],
+      "text": "Software & AI",
+      "box": {
+       "x": 16,
+       "y": 481.5,
+       "w": 328,
+       "h": 46,
+       "b": 527.5
+      },
+      "inViewport": true,
+      "unobscured": true
+     }
+    ],
+    "introP": {
+     "box": {
+      "x": 16,
+      "y": 307.6,
+      "w": 276,
+      "h": 99.8,
+      "b": 407.5
+     },
+     "fs": "16px"
+    },
+    "actionsTopMinusH1Bottom": 130.8,
+    "divisionPanel": {
+     "x": 16,
+     "y": 552.5,
+     "w": 328,
+     "h": 365.6,
+     "b": 918
+    },
+    "fontsLoaded": [],
+    "platformDisplay": [
+     "Segoe UI x45"
+    ],
+    "platformHw": [
+     "Segoe UI Semibold x29"
+    ],
+    "platformSw": [
+     "Segoe UI Semibold x29"
+    ]
+   },
+   "ref": {
+    "h1Count": 1,
+    "h1": {
+     "x": 16,
+     "y": 119,
+     "w": 328,
+     "h": 121.6,
+     "b": 240.6
+    },
+    "h1Text": "Infrastructure that runs. Software that thinks.",
+    "overflow": 0,
+    "display": {
+     "fs": "39px",
+     "fw": "480",
+     "lh": "40.56px",
+     "ls": "-1.794px",
+     "color": "rgb(18, 40, 62)",
+     "ff": "\"Inter Variable\", \"Segoe UI\", system-ui,",
+     "lines": 3,
+     "box": {
+      "x": 16,
+      "y": 119,
+      "w": 328,
+      "h": 121.6,
+      "b": 240.6
+     }
+    },
+    "actions": [
+     {
+      "coveredBy": [],
+      "overlapFixed": [],
+      "text": "IT Infrastructure & Support",
+      "box": {
+       "x": 16,
+       "y": 371.5,
+       "w": 328,
+       "h": 46,
+       "b": 417.5
+      },
+      "inViewport": true,
+      "unobscured": true
+     },
+     {
+      "coveredBy": [],
+      "overlapFixed": [],
+      "text": "Software & AI",
+      "box": {
+       "x": 16,
+       "y": 427.5,
+       "w": 328,
+       "h": 46,
+       "b": 473.5
+      },
+      "inViewport": true,
+      "unobscured": true
+     }
+    ],
+    "introP": {
+     "box": {
+      "x": 16,
+      "y": 253.6,
+      "w": 276,
+      "h": 99.8,
+      "b": 353.5
+     },
+     "fs": "16px"
+    },
+    "actionsTopMinusH1Bottom": 130.8,
+    "divisionPanel": {
+     "x": 16,
+     "y": 498.5,
+     "w": 328,
+     "h": 365.6,
+     "b": 864
+    },
+    "platformDisplay": [
+     "Segoe UI x45"
+    ]
+   },
+   "compare": {
+    "displayFs": [
+     "39px",
+     "39px"
+    ],
+    "displayLines": [
+     3,
+     3
+    ],
+    "displayH": [
+     121.6,
+     121.6
+    ],
+    "displayW": [
+     328,
+     328
+    ],
+    "displayLs": [
+     "-1.794px",
+     "-1.794px"
+    ],
+    "displayColor": [
+     "rgb(18, 40, 62)",
+     "rgb(18, 40, 62)"
+    ],
+    "h1Growth": 54,
+    "action2Bottom": [
+     473.5,
+     527.5
+    ],
+    "actionsGapBelowH1": [
+     130.8,
+     130.8
+    ],
+    "actionSizes": [
+     [
+      [
+       328,
+       46
+      ],
+      [
+       328,
+       46
+      ]
+     ],
+     [
+      [
+       328,
+       46
+      ],
+      [
+       328,
+       46
+      ]
+     ]
+    ]
+   }
+  },
+  "390": {
+   "new": {
+    "h1Count": 1,
+    "h1": {
+     "x": 16,
+     "y": 119,
+     "w": 358,
+     "h": 184.2,
+     "b": 303.2
+    },
+    "h1Text": "IT infrastructure in Tripura. Software and AI across India. Infrastructure that runs. Software that thinks.",
+    "overflow": 0,
+    "display": {
+     "fs": "41.73px",
+     "fw": "480",
+     "lh": "43.3992px",
+     "ls": "-1.91958px",
+     "color": "rgb(18, 40, 62)",
+     "ff": "\"Inter Variable\", \"Segoe UI\", system-ui,",
+     "lines": 3,
+     "box": {
+      "x": 16,
+      "y": 173,
+      "w": 358,
+      "h": 130.2,
+      "b": 303.2
+     }
+    },
+    "intent": {
+     "fs": "15px",
+     "fw": "620",
+     "lh": "21px",
+     "ls": "-0.15px",
+     "mb": "12px",
+     "display": "block",
+     "box": {
+      "x": 16,
+      "y": 119,
+      "w": 358,
+      "h": 42,
+      "b": 161
+     },
+     "lines": 2
+    },
+    "hw": {
+     "color": "rgb(34, 76, 136)",
+     "fw": "620",
+     "lines": 1,
+     "box": {
+      "x": 16,
+      "y": 119,
+      "w": 358,
+      "h": 21,
+      "b": 140
+     }
+    },
+    "sw": {
+     "color": "rgb(0, 101, 92)",
+     "fw": "620",
+     "lines": 1,
+     "box": {
+      "x": 16,
+      "y": 140,
+      "w": 358,
+      "h": 21,
+      "b": 161
+     }
+    },
+    "gapIntentToDisplay": 12,
+    "actions": [
+     {
+      "coveredBy": [],
+      "overlapFixed": [],
+      "text": "IT Infrastructure & Support",
+      "box": {
+       "x": 16,
+       "y": 434,
+       "w": 358,
+       "h": 46,
+       "b": 480
+      },
+      "inViewport": true,
+      "unobscured": true
+     },
+     {
+      "coveredBy": [],
+      "overlapFixed": [],
+      "text": "Software & AI",
+      "box": {
+       "x": 16,
+       "y": 490,
+       "w": 358,
+       "h": 46,
+       "b": 536
+      },
+      "inViewport": true,
+      "unobscured": true
+     }
+    ],
+    "introP": {
+     "box": {
+      "x": 16,
+      "y": 316.2,
+      "w": 276,
+      "h": 99.8,
+      "b": 416
+     },
+     "fs": "16px"
+    },
+    "actionsTopMinusH1Bottom": 130.8,
+    "divisionPanel": {
+     "x": 16,
+     "y": 561,
+     "w": 358,
+     "h": 365.6,
+     "b": 926.5
+    },
+    "fontsLoaded": [],
+    "platformDisplay": [
+     "Segoe UI x45"
+    ],
+    "platformHw": [
+     "Segoe UI Semibold x29"
+    ],
+    "platformSw": [
+     "Segoe UI Semibold x29"
+    ]
+   },
+   "ref": {
+    "h1Count": 1,
+    "h1": {
+     "x": 16,
+     "y": 119,
+     "w": 358,
+     "h": 130.2,
+     "b": 249.2
+    },
+    "h1Text": "Infrastructure that runs. Software that thinks.",
+    "overflow": 0,
+    "display": {
+     "fs": "41.73px",
+     "fw": "480",
+     "lh": "43.3992px",
+     "ls": "-1.91958px",
+     "color": "rgb(18, 40, 62)",
+     "ff": "\"Inter Variable\", \"Segoe UI\", system-ui,",
+     "lines": 3,
+     "box": {
+      "x": 16,
+      "y": 119,
+      "w": 358,
+      "h": 130.2,
+      "b": 249.2
+     }
+    },
+    "actions": [
+     {
+      "coveredBy": [],
+      "overlapFixed": [],
+      "text": "IT Infrastructure & Support",
+      "box": {
+       "x": 16,
+       "y": 380,
+       "w": 358,
+       "h": 46,
+       "b": 426
+      },
+      "inViewport": true,
+      "unobscured": true
+     },
+     {
+      "coveredBy": [],
+      "overlapFixed": [],
+      "text": "Software & AI",
+      "box": {
+       "x": 16,
+       "y": 436,
+       "w": 358,
+       "h": 46,
+       "b": 482
+      },
+      "inViewport": true,
+      "unobscured": true
+     }
+    ],
+    "introP": {
+     "box": {
+      "x": 16,
+      "y": 262.2,
+      "w": 276,
+      "h": 99.8,
+      "b": 362
+     },
+     "fs": "16px"
+    },
+    "actionsTopMinusH1Bottom": 130.8,
+    "divisionPanel": {
+     "x": 16,
+     "y": 507,
+     "w": 358,
+     "h": 365.6,
+     "b": 872.5
+    },
+    "platformDisplay": [
+     "Segoe UI x45"
+    ]
+   },
+   "compare": {
+    "displayFs": [
+     "41.73px",
+     "41.73px"
+    ],
+    "displayLines": [
+     3,
+     3
+    ],
+    "displayH": [
+     130.2,
+     130.2
+    ],
+    "displayW": [
+     358,
+     358
+    ],
+    "displayLs": [
+     "-1.91958px",
+     "-1.91958px"
+    ],
+    "displayColor": [
+     "rgb(18, 40, 62)",
+     "rgb(18, 40, 62)"
+    ],
+    "h1Growth": 54,
+    "action2Bottom": [
+     482,
+     536
+    ],
+    "actionsGapBelowH1": [
+     130.8,
+     130.8
+    ],
+    "actionSizes": [
+     [
+      [
+       358,
+       46
+      ],
+      [
+       358,
+       46
+      ]
+     ],
+     [
+      [
+       358,
+       46
+      ],
+      [
+       358,
+       46
+      ]
+     ]
+    ]
+   }
+  },
+  "768": {
+   "new": {
+    "h1Count": 1,
+    "h1": {
+     "x": 24,
+     "y": 158,
+     "w": 316.9,
+     "h": 252.1,
+     "b": 410.1
+    },
+    "h1Text": "IT infrastructure in Tripura. Software and AI across India. Infrastructure that runs. Software that thinks.",
+    "overflow": 0,
+    "display": {
+     "fs": "46px",
+     "fw": "480",
+     "lh": "47.84px",
+     "ls": "-2.116px",
+     "color": "rgb(18, 40, 62)",
+     "ff": "\"Inter Variable\", \"Segoe UI\", system-ui,",
+     "lines": 4,
+     "box": {
+      "x": 24,
+      "y": 218.8,
+      "w": 316.9,
+      "h": 191.3,
+      "b": 410.1
+     }
+    },
+    "intent": {
+     "fs": "16px",
+     "fw": "620",
+     "lh": "22.4px",
+     "ls": "-0.16px",
+     "mb": "16px",
+     "display": "block",
+     "box": {
+      "x": 24,
+      "y": 158,
+      "w": 316.9,
+      "h": 44.8,
+      "b": 202.8
+     },
+     "lines": 2
+    },
+    "hw": {
+     "color": "rgb(34, 76, 136)",
+     "fw": "620",
+     "lines": 1,
+     "box": {
+      "x": 24,
+      "y": 158,
+      "w": 316.9,
+      "h": 22.4,
+      "b": 180.4
+     }
+    },
+    "sw": {
+     "color": "rgb(0, 101, 92)",
+     "fw": "620",
+     "lines": 1,
+     "box": {
+      "x": 24,
+      "y": 180.4,
+      "w": 316.9,
+      "h": 22.4,
+      "b": 202.8
+     }
+    },
+    "gapIntentToDisplay": 16,
+    "actions": [
+     {
+      "coveredBy": [],
+      "overlapFixed": [],
+      "text": "IT Infrastructure & Support",
+      "box": {
+       "x": 24,
+       "y": 568.2,
+       "w": 316.9,
+       "h": 50,
+       "b": 618.2
+      },
+      "inViewport": true,
+      "unobscured": true
+     },
+     {
+      "coveredBy": [],
+      "overlapFixed": [],
+      "text": "Software & AI",
+      "box": {
+       "x": 24,
+       "y": 628.2,
+       "w": 316.9,
+       "h": 50,
+       "b": 678.2
+      },
+      "inViewport": true,
+      "unobscured": true
+     }
+    ],
+    "introP": {
+     "box": {
+      "x": 24,
+      "y": 433.1,
+      "w": 293.3,
+      "h": 106.1,
+      "b": 539.2
+     },
+     "fs": "17px"
+    },
+    "actionsTopMinusH1Bottom": 158.1,
+    "divisionPanel": {
+     "x": 371.9,
+     "y": 234.2,
+     "w": 372.1,
+     "h": 367.8,
+     "b": 602
+    },
+    "fontsLoaded": [],
+    "platformDisplay": [
+     "Segoe UI x44"
+    ],
+    "platformHw": [
+     "Segoe UI Semibold x29"
+    ],
+    "platformSw": [
+     "Segoe UI Semibold x29"
+    ]
+   },
+   "ref": {
+    "h1Count": 1,
+    "h1": {
+     "x": 24,
+     "y": 158,
+     "w": 316.9,
+     "h": 191.3,
+     "b": 349.3
+    },
+    "h1Text": "Infrastructure that runs. Software that thinks.",
+    "overflow": 0,
+    "display": {
+     "fs": "46px",
+     "fw": "480",
+     "lh": "47.84px",
+     "ls": "-2.116px",
+     "color": "rgb(18, 40, 62)",
+     "ff": "\"Inter Variable\", \"Segoe UI\", system-ui,",
+     "lines": 4,
+     "box": {
+      "x": 24,
+      "y": 158,
+      "w": 316.9,
+      "h": 191.3,
+      "b": 349.3
+     }
+    },
+    "actions": [
+     {
+      "coveredBy": [],
+      "overlapFixed": [],
+      "text": "IT Infrastructure & Support",
+      "box": {
+       "x": 24,
+       "y": 507.4,
+       "w": 316.9,
+       "h": 50,
+       "b": 557.4
+      },
+      "inViewport": true,
+      "unobscured": true
+     },
+     {
+      "coveredBy": [],
+      "overlapFixed": [],
+      "text": "Software & AI",
+      "box": {
+       "x": 24,
+       "y": 567.4,
+       "w": 316.9,
+       "h": 50,
+       "b": 617.4
+      },
+      "inViewport": true,
+      "unobscured": true
+     }
+    ],
+    "introP": {
+     "box": {
+      "x": 24,
+      "y": 372.3,
+      "w": 293.3,
+      "h": 106.1,
+      "b": 478.4
+     },
+     "fs": "17px"
+    },
+    "actionsTopMinusH1Bottom": 158.1,
+    "divisionPanel": {
+     "x": 371.9,
+     "y": 203.8,
+     "w": 372.1,
+     "h": 367.8,
+     "b": 571.6
+    },
+    "platformDisplay": [
+     "Segoe UI x44"
+    ]
+   },
+   "compare": {
+    "displayFs": [
+     "46px",
+     "46px"
+    ],
+    "displayLines": [
+     4,
+     4
+    ],
+    "displayH": [
+     191.3,
+     191.3
+    ],
+    "displayW": [
+     316.9,
+     316.9
+    ],
+    "displayLs": [
+     "-2.116px",
+     "-2.116px"
+    ],
+    "displayColor": [
+     "rgb(18, 40, 62)",
+     "rgb(18, 40, 62)"
+    ],
+    "h1Growth": 60.8,
+    "action2Bottom": [
+     617.4,
+     678.2
+    ],
+    "actionsGapBelowH1": [
+     158.1,
+     158.1
+    ],
+    "actionSizes": [
+     [
+      [
+       316.9,
+       50
+      ],
+      [
+       316.9,
+       50
+      ]
+     ],
+     [
+      [
+       316.9,
+       50
+      ],
+      [
+       316.9,
+       50
+      ]
+     ]
+    ]
+   }
+  },
+  "1024": {
+   "new": {
+    "h1Count": 1,
+    "h1": {
+     "x": 32,
+     "y": 158,
+     "w": 413.3,
+     "h": 211.5,
+     "b": 369.5
+    },
+    "h1Text": "IT infrastructure in Tripura. Software and AI across India. Infrastructure that runs. Software that thinks.",
+    "overflow": 0,
+    "display": {
+     "fs": "48.3328px",
+     "fw": "480",
+     "lh": "50.2661px",
+     "ls": "-2.22331px",
+     "color": "rgb(18, 40, 62)",
+     "ff": "\"Inter Variable\", \"Segoe UI\", system-ui,",
+     "lines": 3,
+     "box": {
+      "x": 32,
+      "y": 218.8,
+      "w": 413.3,
+      "h": 150.8,
+      "b": 369.5
+     }
+    },
+    "intent": {
+     "fs": "16px",
+     "fw": "620",
+     "lh": "22.4px",
+     "ls": "-0.16px",
+     "mb": "16px",
+     "display": "block",
+     "box": {
+      "x": 32,
+      "y": 158,
+      "w": 413.3,
+      "h": 44.8,
+      "b": 202.8
+     },
+     "lines": 2
+    },
+    "hw": {
+     "color": "rgb(34, 76, 136)",
+     "fw": "620",
+     "lines": 1,
+     "box": {
+      "x": 32,
+      "y": 158,
+      "w": 413.3,
+      "h": 22.4,
+      "b": 180.4
+     }
+    },
+    "sw": {
+     "color": "rgb(0, 101, 92)",
+     "fw": "620",
+     "lines": 1,
+     "box": {
+      "x": 32,
+      "y": 180.4,
+      "w": 413.3,
+      "h": 22.4,
+      "b": 202.8
+     }
+    },
+    "gapIntentToDisplay": 16,
+    "actions": [
+     {
+      "coveredBy": [],
+      "overlapFixed": [],
+      "text": "IT Infrastructure & Support",
+      "box": {
+       "x": 32,
+       "y": 527.6,
+       "w": 413.3,
+       "h": 50,
+       "b": 577.6
+      },
+      "inViewport": true,
+      "unobscured": true
+     },
+     {
+      "coveredBy": [],
+      "overlapFixed": [],
+      "text": "Software & AI",
+      "box": {
+       "x": 32,
+       "y": 587.6,
+       "w": 413.3,
+       "h": 50,
+       "b": 637.6
+      },
+      "inViewport": true,
+      "unobscured": true
+     }
+    ],
+    "introP": {
+     "box": {
+      "x": 32,
+      "y": 392.5,
+      "w": 293.3,
+      "h": 106.1,
+      "b": 498.6
+     },
+     "fs": "17px"
+    },
+    "actionsTopMinusH1Bottom": 158.1,
+    "divisionPanel": {
+     "x": 506.8,
+     "y": 244,
+     "w": 485.2,
+     "h": 307.6,
+     "b": 551.6
+    },
+    "fontsLoaded": [],
+    "platformDisplay": [
+     "Segoe UI x45"
+    ],
+    "platformHw": [
+     "Segoe UI Semibold x29"
+    ],
+    "platformSw": [
+     "Segoe UI Semibold x29"
+    ]
+   },
+   "ref": {
+    "h1Count": 1,
+    "h1": {
+     "x": 32,
+     "y": 158,
+     "w": 413.3,
+     "h": 150.8,
+     "b": 308.8
+    },
+    "h1Text": "Infrastructure that runs. Software that thinks.",
+    "overflow": 0,
+    "display": {
+     "fs": "48.3328px",
+     "fw": "480",
+     "lh": "50.2661px",
+     "ls": "-2.22331px",
+     "color": "rgb(18, 40, 62)",
+     "ff": "\"Inter Variable\", \"Segoe UI\", system-ui,",
+     "lines": 3,
+     "box": {
+      "x": 32,
+      "y": 158,
+      "w": 413.3,
+      "h": 150.8,
+      "b": 308.8
+     }
+    },
+    "actions": [
+     {
+      "coveredBy": [],
+      "overlapFixed": [],
+      "text": "IT Infrastructure & Support",
+      "box": {
+       "x": 32,
+       "y": 466.8,
+       "w": 413.3,
+       "h": 50,
+       "b": 516.8
+      },
+      "inViewport": true,
+      "unobscured": true
+     },
+     {
+      "coveredBy": [],
+      "overlapFixed": [],
+      "text": "Software & AI",
+      "box": {
+       "x": 32,
+       "y": 526.8,
+       "w": 413.3,
+       "h": 50,
+       "b": 576.8
+      },
+      "inViewport": true,
+      "unobscured": true
+     }
+    ],
+    "introP": {
+     "box": {
+      "x": 32,
+      "y": 331.8,
+      "w": 293.3,
+      "h": 106.1,
+      "b": 437.8
+     },
+     "fs": "17px"
+    },
+    "actionsTopMinusH1Bottom": 158.1,
+    "divisionPanel": {
+     "x": 506.8,
+     "y": 213.6,
+     "w": 485.2,
+     "h": 307.6,
+     "b": 521.2
+    },
+    "platformDisplay": [
+     "Segoe UI x45"
+    ]
+   },
+   "compare": {
+    "displayFs": [
+     "48.3328px",
+     "48.3328px"
+    ],
+    "displayLines": [
+     3,
+     3
+    ],
+    "displayH": [
+     150.8,
+     150.8
+    ],
+    "displayW": [
+     413.3,
+     413.3
+    ],
+    "displayLs": [
+     "-2.22331px",
+     "-2.22331px"
+    ],
+    "displayColor": [
+     "rgb(18, 40, 62)",
+     "rgb(18, 40, 62)"
+    ],
+    "h1Growth": 60.7,
+    "action2Bottom": [
+     576.8,
+     637.6
+    ],
+    "actionsGapBelowH1": [
+     158.1,
+     158.1
+    ],
+    "actionSizes": [
+     [
+      [
+       413.3,
+       50
+      ],
+      [
+       413.3,
+       50
+      ]
+     ],
+     [
+      [
+       413.3,
+       50
+      ],
+      [
+       413.3,
+       50
+      ]
+     ]
+    ]
+   }
+  },
+  "1440": {
+   "new": {
+    "h1Count": 1,
+    "h1": {
+     "x": 112,
+     "y": 158,
+     "w": 519.6,
+     "h": 278.4,
+     "b": 436.4
+    },
+    "h1Text": "IT infrastructure in Tripura. Software and AI across India. Infrastructure that runs. Software that thinks.",
+    "overflow": 0,
+    "display": {
+     "fs": "67.968px",
+     "fw": "480",
+     "lh": "70.6867px",
+     "ls": "-3.12653px",
+     "color": "rgb(18, 40, 62)",
+     "ff": "\"Inter Variable\", \"Segoe UI\", system-ui,",
+     "lines": 3,
+     "box": {
+      "x": 112,
+      "y": 224.4,
+      "w": 519.6,
+      "h": 212.1,
+      "b": 436.4
+     }
+    },
+    "intent": {
+     "fs": "18px",
+     "fw": "620",
+     "lh": "25.2px",
+     "ls": "-0.18px",
+     "mb": "16px",
+     "display": "block",
+     "box": {
+      "x": 112,
+      "y": 158,
+      "w": 519.6,
+      "h": 50.4,
+      "b": 208.4
+     },
+     "lines": 2
+    },
+    "hw": {
+     "color": "rgb(34, 76, 136)",
+     "fw": "620",
+     "lines": 1,
+     "box": {
+      "x": 112,
+      "y": 158,
+      "w": 519.6,
+      "h": 25.2,
+      "b": 183.2
+     }
+    },
+    "sw": {
+     "color": "rgb(0, 101, 92)",
+     "fw": "620",
+     "lines": 1,
+     "box": {
+      "x": 112,
+      "y": 183.2,
+      "w": 519.6,
+      "h": 25.2,
+      "b": 208.4
+     }
+    },
+    "gapIntentToDisplay": 16,
+    "actions": [
+     {
+      "coveredBy": [],
+      "overlapFixed": [],
+      "text": "IT Infrastructure & Support",
+      "box": {
+       "x": 112,
+       "y": 613.2,
+       "w": 245,
+       "h": 50,
+       "b": 663.2
+      },
+      "inViewport": true,
+      "unobscured": true
+     },
+     {
+      "coveredBy": [],
+      "overlapFixed": [],
+      "text": "Software & AI",
+      "box": {
+       "x": 367,
+       "y": 613.2,
+       "w": 245,
+       "h": 50,
+       "b": 663.2
+      },
+      "inViewport": true,
+      "unobscured": true
+     }
+    ],
+    "introP": {
+     "box": {
+      "x": 112,
+      "y": 459.4,
+      "w": 345,
+      "h": 124.8,
+      "b": 584.2
+     },
+     "fs": "20px"
+    },
+    "actionsTopMinusH1Bottom": 176.8,
+    "divisionPanel": {
+     "x": 718,
+     "y": 244.8,
+     "w": 610,
+     "h": 331.6,
+     "b": 576.4
+    },
+    "fontsLoaded": [],
+    "platformDisplay": [
+     "Segoe UI x45"
+    ],
+    "platformHw": [
+     "Segoe UI Semibold x29"
+    ],
+    "platformSw": [
+     "Segoe UI Semibold x29"
+    ]
+   },
+   "ref": {
+    "h1Count": 1,
+    "h1": {
+     "x": 112,
+     "y": 158,
+     "w": 519.6,
+     "h": 212.1,
+     "b": 370.1
+    },
+    "h1Text": "Infrastructure that runs. Software that thinks.",
+    "overflow": 0,
+    "display": {
+     "fs": "67.968px",
+     "fw": "480",
+     "lh": "70.6867px",
+     "ls": "-3.12653px",
+     "color": "rgb(18, 40, 62)",
+     "ff": "\"Inter Variable\", \"Segoe UI\", system-ui,",
+     "lines": 3,
+     "box": {
+      "x": 112,
+      "y": 158,
+      "w": 519.6,
+      "h": 212.1,
+      "b": 370.1
+     }
+    },
+    "actions": [
+     {
+      "coveredBy": [],
+      "overlapFixed": [],
+      "text": "IT Infrastructure & Support",
+      "box": {
+       "x": 112,
+       "y": 546.8,
+       "w": 245,
+       "h": 50,
+       "b": 596.8
+      },
+      "inViewport": true,
+      "unobscured": true
+     },
+     {
+      "coveredBy": [],
+      "overlapFixed": [],
+      "text": "Software & AI",
+      "box": {
+       "x": 367,
+       "y": 546.8,
+       "w": 245,
+       "h": 50,
+       "b": 596.8
+      },
+      "inViewport": true,
+      "unobscured": true
+     }
+    ],
+    "introP": {
+     "box": {
+      "x": 112,
+      "y": 393.1,
+      "w": 345,
+      "h": 124.8,
+      "b": 517.8
+     },
+     "fs": "20px"
+    },
+    "actionsTopMinusH1Bottom": 176.8,
+    "divisionPanel": {
+     "x": 718,
+     "y": 211.6,
+     "w": 610,
+     "h": 331.6,
+     "b": 543.2
+    },
+    "platformDisplay": [
+     "Segoe UI x45"
+    ]
+   },
+   "compare": {
+    "displayFs": [
+     "67.968px",
+     "67.968px"
+    ],
+    "displayLines": [
+     3,
+     3
+    ],
+    "displayH": [
+     212.1,
+     212.1
+    ],
+    "displayW": [
+     519.6,
+     519.6
+    ],
+    "displayLs": [
+     "-3.12653px",
+     "-3.12653px"
+    ],
+    "displayColor": [
+     "rgb(18, 40, 62)",
+     "rgb(18, 40, 62)"
+    ],
+    "h1Growth": 66.3,
+    "action2Bottom": [
+     596.8,
+     663.2
+    ],
+    "actionsGapBelowH1": [
+     176.8,
+     176.8
+    ],
+    "actionSizes": [
+     [
+      [
+       245,
+       50
+      ],
+      [
+       245,
+       50
+      ]
+     ],
+     [
+      [
+       245,
+       50
+      ],
+      [
+       245,
+       50
+      ]
+     ]
+    ]
+   }
+  }
+ }
+}
