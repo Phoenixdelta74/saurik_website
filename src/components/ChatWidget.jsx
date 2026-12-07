@@ -32,6 +32,9 @@ function welcome(path) {
 const prefersReducedMotion = () =>
   typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+const createSessionId = () =>
+  (typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function' ? crypto.randomUUID() : undefined);
+
 const ChatWidget = () => {
   const location = useLocation();
   const isTrack = location.pathname.startsWith('/track');
@@ -107,12 +110,15 @@ const ChatWidget = () => {
   const logRef = useRef(null);
   const dialogRef = useRef(null);
   const pageModeRef = useRef(pageMode);
+  const pathnameRef = useRef(location.pathname);
+  const chatSessionIdRef = useRef(undefined);
   const messagesRef = useRef(messages);
   const voiceAgentRef = useRef(null);
 
   useEffect(() => {
     pageModeRef.current = pageMode;
-  }, [pageMode]);
+    pathnameRef.current = location.pathname;
+  }, [pageMode, location.pathname]);
 
   useEffect(() => {
     messagesRef.current = messages;
@@ -129,6 +135,9 @@ const ChatWidget = () => {
     setStatus('sending');
 
     try {
+      if (!chatSessionIdRef.current) {
+        chatSessionIdRef.current = createSessionId();
+      }
       const response = await fetch('/api/chat', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -136,6 +145,8 @@ const ChatWidget = () => {
           messages: nextMessages.slice(-10),
           source,
           ...(lang ? { lang } : {}),
+          ...(chatSessionIdRef.current ? { sessionId: chatSessionIdRef.current } : {}),
+          page: pathnameRef.current,
           mode: pageModeRef.current,
         }),
       });

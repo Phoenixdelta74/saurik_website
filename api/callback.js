@@ -1,7 +1,10 @@
 import { guardRequest } from './_lib/requestGuard.js';
+import { getSupabaseConfig, insertSupabaseRow } from './_lib/supabaseStore.js';
 
 const topics = new Set(['General enquiry', 'CCTV', 'Software', 'Hardware', 'Arthos', 'Saurik Track', 'AI chatbot', 'Demand planning']);
 const uuid = /^[a-f\d]{8}-[a-f\d]{4}-4[a-f\d]{3}-[89ab][a-f\d]{3}-[a-f\d]{12}$/i;
+const ALLOWED_PAGES = new Set(['/', '/arthos', '/track', '/ai-chatbot', '/software', '/hardware', '/services/cctv-installation', '/use-cases']);
+
 export default async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
   if (req.method !== 'POST') return res.status(405).json({});
@@ -14,14 +17,21 @@ export default async function handler(req, res) {
       typeof contact !== 'string' || contact.length > 254 || !validContact || !topics.has(topic) || consent !== true) {
     return res.status(400).json({});
   }
-  const { CALLBACK_SUPABASE_URL: url, CALLBACK_SUPABASE_KEY: key } = process.env;
-  if (!url || !key) return res.status(503).json({});
+  if (!getSupabaseConfig()) return res.status(503).json({});
   try {
-    const result = await fetch(new URL('/rest/v1/website_callbacks?on_conflict=id', url), {
-      method: 'POST', redirect: 'error', signal: AbortSignal.timeout(6000),
-      headers: { apikey: key, Authorization: `Bearer ${key}`, 'Content-Type': 'application/json', Prefer: 'resolution=ignore-duplicates,return=minimal' },
-      body: JSON.stringify({ id, name: name.trim(), channel, contact: contact.trim(), topic, notice_version: '1', source_page: ['/','/arthos','/track','/ai-chatbot','/software','/hardware','/services/cctv-installation','/use-cases'].includes(page) ? page : 'other' }),
-    });
+    const result = await insertSupabaseRow(
+      'website_callbacks',
+      {
+        id,
+        name: name.trim(),
+        channel,
+        contact: contact.trim(),
+        topic,
+        notice_version: '1',
+        source_page: ALLOWED_PAGES.has(page) ? page : 'other',
+      },
+      { onConflict: 'id', prefer: 'resolution=ignore-duplicates,return=minimal', timeoutMs: 6000 }
+    );
     return res.status(result.ok ? 200 : 502).json({ received: result.ok });
   } catch {
     return res.status(503).json({});

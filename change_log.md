@@ -4,6 +4,18 @@ All notable changes to the SAURIK IT Private Limited website codebase will be do
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] - 2026-12-07
+
+### Added
+
+- **Cookieless Website Analytics:** Integrated `@vercel/analytics/react` (`<Analytics />` in `src/App.jsx`) for site-wide aggregate visitor, page-view, referrer, and geography tracking.
+- **Server-Side Chat Logging & Analytics Schema:** Added `api/_lib/supabaseStore.js` and `deploy/website_chat_logs.sql` (including `website_chat_daily_stats` view), and updated `api/chat.js` and `src/components/ChatWidget.jsx` to log chat sessions (`session_id`, `page_mode`, `source_page`, `source`, `lang`, `turn_index`, `user_message`, `assistant_reply`, `reply_source`) fail-safely to Supabase without impacting chat latency or reliability.
+- **Documentation & Tests:** Added `ADR-009` in `docs/decisions.md`, updated `architecture.md`, updated `/privacy` disclosures in `src/pages/Privacy.jsx`, and extended `test/visitor-assistant.test.js` to cover chat session validation and fail-safe logging.
+
+### Changed
+
+- **Hero Living Background (ADR-009):** Replaced the infinite hero gradient loop and the centered `"Pause background animation"` button (`LivingBackground.jsx`, `Homepage.css`, `useAssistantNudge.js`, `livingSiteContent.js`, `test/verify_homepage.cjs`) with a finite 4.2s–4.8s automatic entrance settle that stops within 5 seconds (WCAG 2.2.2 compliant without a pause control).
+
 ## [Unreleased] - 2026-12-04
 
 ### Fixed

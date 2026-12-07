@@ -17,9 +17,9 @@ const fontPreload = `<link rel="preload" href="${fontUrl}" as="font" type="font/
 const homeFontMaxBytes = 120 * 1024;
 // P-03 (FEAT-007 Gate A, Q1 = A): the H1 intent line, then the unchanged display line (P-04).
 const P03 = 'IT infrastructure in Tripura. Software and AI across India.';
-// P-20 (FEAT-007 Gate A, Q7) and the OD-3 pre-approved variant used only when the closing video ships.
-const P20 = 'On our homepage, your browser may store small settings on your device: whether you paused the moving background and when the assistant invitation was last shown. They contain no personal data, are never sent to us, and you can clear them in your browser settings.';
-const P20_WITH_VIDEO = 'On our homepage, your browser may store small settings on your device: whether you paused the moving background or the background video, and when the assistant invitation was last shown. They contain no personal data, are never sent to us, and you can clear them in your browser settings.';
+// P-20 (FEAT-007 Gate A, Q7, updated 2026-12-07 after removing the living-background pause control).
+const P20 = 'On our homepage, your browser may store a small setting on your device recording when the assistant invitation was last shown. It contains no personal data, is never sent to us, and you can clear it in your browser settings.';
+const P20_WITH_VIDEO = 'On our homepage, your browser may store small settings on your device: whether you paused the background video and when the assistant invitation was last shown. They contain no personal data, are never sent to us, and you can clear them in your browser settings.';
 // The 16 prerendered routes other than / (scripts/prerender.js).
 const OTHER_ROUTES = ['software', 'hardware', 'about', 'contact', 'privacy', 'use-cases', 'use-cases/fmcg-demand-planning',
   'use-cases/manufacturing-demand-planning', 'use-cases/apparel-demand-planning', 'services/website-development',
@@ -299,7 +299,7 @@ function listFiles(directory) {
   const policy = await load('src/hooks/assistantNudgePolicy.js');
   assert.deepEqual(living.ASSISTANT_NUDGE_COPY.suggestions, ['Do you install CCTV at home?', 'Do you build custom software?', 'Can you service my server?']);
   assert.equal(living.ASSISTANT_NUDGE_COPY.message, 'Hi! Ask me about CCTV, computers, servers or software.');
-  assert.equal(living.LIVING_BACKGROUND_COPY.pauseLabel, 'Pause background animation');
+  assert.equal('LIVING_BACKGROUND_COPY' in living, false, 'Pause label is removed with the infinite background loop');
   const { publicAnswer } = await load('api/_lib/publicFaq.js');
   const answers = [
     'Yes, we help with home CCTV installations. Which areas would you like to cover?',
@@ -307,7 +307,7 @@ function listFiles(directory) {
     'We offer server installation and service. What issue are you seeing, and which system is affected?',
   ];
   living.ASSISTANT_NUDGE_COPY.suggestions.forEach((question, index) => assert.equal(publicAnswer([{ role: 'user', content: question }]), answers[index]));
-  for (const value of [living.ASSISTANT_NUDGE_COPY.message, ...living.ASSISTANT_NUDGE_COPY.suggestions, living.ASSISTANT_NUDGE_COPY.suggestionsLabel, living.ASSISTANT_NUDGE_COPY.dismissLabel, living.LIVING_BACKGROUND_COPY.pauseLabel]) {
+  for (const value of [living.ASSISTANT_NUDGE_COPY.message, ...living.ASSISTANT_NUDGE_COPY.suggestions, living.ASSISTANT_NUDGE_COPY.suggestionsLabel, living.ASSISTANT_NUDGE_COPY.dismissLabel]) {
     assert.doesNotMatch(value, /\b(?:24\/7|instant|within|guarantee|AMC)\b|%|\p{Extended_Pictographic}/iu);
     // ChatWidget already contains a matching legacy FAQ question, independent of this feature.
     for (const file of ['AssistantNudge.jsx', 'LivingBackground.jsx', 'HomeFloatingControls.jsx', 'Homepage.jsx']) {
@@ -337,7 +337,7 @@ function listFiles(directory) {
     const html = home;
     assert.match(html, /class="living-bg" aria-hidden="true"/);
     assert.equal((html.match(/class="living-bg__field /g) || []).length, 3);
-    assert.match(html, /class="living-bg-toggle" aria-pressed="false"/);
+    assert.doesNotMatch(html, /living-bg-toggle|Pause background animation/, 'No visible background-animation pause pill on /');
     assert.match(html, /class="pv-nudge" data-state="hidden"><p class="pv-nudge__message" role="status"><\/p>/);
     assert.match(html, /class="actions" data-nudge-avoid/);
     assert.match(html, /class="division-cards" data-nudge-avoid/);
@@ -417,10 +417,9 @@ function listFiles(directory) {
   const livingEnd = homeCss.indexOf('/* end FEAT-005 living background */') + '/* end FEAT-005 living background */'.length;
   assert.ok(livingStart >= 0 && livingEnd > livingStart && livingEnd < homeCss.indexOf('/* DEF-08'));
   const livingCss = homeCss.slice(livingStart, livingEnd);
-  assert.doesNotMatch(homeCss.slice(0, livingStart) + homeCss.slice(livingEnd), /infinite/, 'Only the living background may loop');
-  assert.equal((livingCss.match(/animation: living-drift-[abc] (?:30|34|38)s ease-in-out infinite alternate;/g) || []).length, 3);
-  assert.match(livingCss, /animation-play-state: paused/);
-  assert.match(livingCss, /:not\(\[data-state\]\) ~ \.living-bg-toggle/);
+  assert.doesNotMatch(homeCss, /infinite/, 'No homepage animation may loop infinitely');
+  assert.equal((livingCss.match(/animation: living-drift-[abc] 4\.[258]s cubic-bezier\([^)]+\) 1 both;/g) || []).length, 3, 'Hero background fields settle automatically within 5s');
+  assert.doesNotMatch(livingCss, /living-bg-toggle/, 'Pause toggle styles are removed');
   assert.doesNotMatch(livingCss, /(?:backdrop-)?filter\s*:|mix-blend-mode|will-change/);
   assert.match(homeCss, /animation: pv-fab-pulse 600ms ease-out 3;/);
   const motionStart = homeCss.indexOf('@media (prefers-reduced-motion: no-preference) {');

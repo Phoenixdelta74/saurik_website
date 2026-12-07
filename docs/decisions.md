@@ -260,3 +260,20 @@ Revisit this ADR if:
 - the video is wanted on phones or from a third-party host
 
 [FEAT-007 technical design](homepage-promotion/technical-design.md)
+
+---
+
+## ADR-009 — Finite hero entrance animation, Vercel Web Analytics, and Supabase chat logging
+
+- **Status** · Accepted 2026-12-07 (owner in chat). Amends ADR-006 and ADR-008.
+- **Date** · 2026-12-07
+- **Decision owner** · Solution Architect and site owner
+
+### Context
+1. The infinite 30–38s background gradient drift on `/` required a visible `Pause background animation` button under WCAG 2.2.2, which sat centered beneath the hero actions and looked visually out of place.
+2. The existing PostHog analytics required visitors to visit `/privacy` and tick an opt-in checkbox before counting page views, and `/api/chat` did not log visitor questions, leaving the site owner without visibility into site traffic or chat usage.
+
+### Decisions
+1. **Finite <=5s hero entrance settle (amends ADR-006 / ADR-008):** Replace the infinite background drift with a single 4.2s–4.8s ease-out settle (`data-state="ready"`, transform-only, `prefers-reduced-motion: no-preference`). Because the animation stops automatically within 5 seconds, WCAG 2.2.2 does not require a pause button, so the pill button and `living-background` storage usage are removed from `LivingBackground.jsx` and `Homepage.css`.
+2. **Cookieless Vercel Web Analytics:** Mount `@vercel/analytics/react` (`<Analytics />`) in `src/App.jsx` to measure aggregate visitor counts, pages, referrers, and geography without cross-site tracking cookies. Keep the optional PostHog consent toggle on `/privacy`.
+3. **Fail-safe server-side chat logging:** Update `api/chat.js` and `ChatWidget.jsx` to record conversation turns (with per-session UUID, `page_mode`, `source_page`, `source`, `lang`, `turn_index`, `user_message`, `assistant_reply`, `reply_source`) to `public.website_chat_logs` in Supabase (`deploy/website_chat_logs.sql`) via `api/_lib/supabaseStore.js`. Logging uses a 2.5s timeout and never blocks or fails visitor responses if Supabase is unconfigured or unreachable. Update `/privacy` to disclose both Vercel Web Analytics and chat turn logging.

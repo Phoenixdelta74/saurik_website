@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import WhatsAppCTA from './components/WhatsAppCTA';
@@ -125,6 +126,7 @@ function App() {
       <PageMetadata />
       <a href="#main-content" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 bg-white p-3">Skip to content</a>
       <AppContent />
+      <Analytics />
     </Router>
   );
 }

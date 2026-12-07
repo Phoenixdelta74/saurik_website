@@ -276,7 +276,7 @@
   .homepage-opening .story-grid { grid-template-columns: 1fr; }
 }
 
-/* FEAT-005 living background (homepage only). */
+/* FEAT-005 living background (homepage only; finite <=5s automatic entrance settle, no pause control needed per WCAG 2.2.2). */
 .homepage-opening .hero-stage { position: relative; isolation: isolate; }
 .homepage-opening .living-bg { position: absolute; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; contain: strict; }
 .homepage-opening .living-bg::after { content: ""; position: absolute; inset: auto 0 0; height: 40%; background: linear-gradient(rgb(247 249 248 / 0), #f7f9f8 85%); }
@@ -286,26 +286,17 @@
 .homepage-opening .living-bg__field--c { --size: clamp(380px, 64vw, 1000px); left: 50%; top: 30%; background: radial-gradient(50% 30% at 50% 50%, rgb(61 159 184 / .18), rgb(61 159 184 / .10) 52%, transparent); transform: translate(0, 0) scale(1); }
 .homepage-opening .intro { position: relative; }
 .homepage-opening .intro::before { content: ""; position: absolute; inset: -40px -56px; z-index: -1; pointer-events: none; background: radial-gradient(closest-side, rgb(247 249 248 / .84), rgb(247 249 248 / .72) 55%, transparent); }
-.homepage-opening .living-bg-toggle { position: absolute; left: 0; right: 0; bottom: 18px; z-index: 1; display: flex; width: max-content; min-height: 44px; margin-inline: auto; align-items: center; gap: 7px; padding: 0 16px 0 13px; border: 1px solid #d7e4e5; border-radius: 999px; background: rgb(255 255 255 / .86); color: #4d6071; font: 600 12px/1 "Inter Variable", "Segoe UI", system-ui, sans-serif; cursor: pointer; }
-.homepage-opening .living-bg-toggle:hover { background: #fff; border-color: #87a4ca; color: #12283e; }
-.homepage-opening .living-bg-toggle:focus-visible { outline: 3px solid #224c88; outline-offset: 3px; }
-.homepage-opening .living-bg-toggle:active { background: #edf3fd; }
-.homepage-opening .living-bg-toggle[aria-pressed="true"] { background: #12283e; border-color: #12283e; color: #fff; }
-.homepage-opening .living-bg-toggle[aria-pressed="true"]:hover { background: #1d3a57; border-color: #1d3a57; }
-.homepage-opening .living-bg:not([data-state]) ~ .living-bg-toggle { display: none; }
-@media (max-width: 760px) { .homepage-opening .hero { padding-bottom: 72px; } .homepage-opening .living-bg-toggle { bottom: 14px; } .homepage-opening .intro::before { inset: -28px -16px; } }
+@media (max-width: 760px) { .homepage-opening .intro::before { inset: -28px -16px; } }
 @media (prefers-reduced-motion: no-preference) {
-  .homepage-opening .living-bg[data-state] .living-bg__field--a { animation: living-drift-a 38s ease-in-out infinite alternate; }
-  .homepage-opening .living-bg[data-state] .living-bg__field--b { animation: living-drift-b 34s ease-in-out infinite alternate; }
-  .homepage-opening .living-bg[data-state] .living-bg__field--c { animation: living-drift-c 30s ease-in-out infinite alternate; }
-  .homepage-opening .living-bg[data-state="paused"] .living-bg__field { animation-play-state: paused; }
-  @keyframes living-drift-a { from { transform: translate(-3%, 2%) scale(1); } to { transform: translate(5%, -4%) scale(1.14); } }
-  @keyframes living-drift-b { from { transform: translate(3%, -2%) scale(1.04); } to { transform: translate(-5%, 4%) scale(1.16); } }
-  @keyframes living-drift-c { from { transform: translate(0, 0) scale(1); } to { transform: translate(-6%, 5%) scale(1.2); } }
+  .homepage-opening .living-bg[data-state="ready"] .living-bg__field--a { animation: living-drift-a 4.5s cubic-bezier(.22, 1, .36, 1) 1 both; }
+  .homepage-opening .living-bg[data-state="ready"] .living-bg__field--b { animation: living-drift-b 4.2s cubic-bezier(.22, 1, .36, 1) 1 both; }
+  .homepage-opening .living-bg[data-state="ready"] .living-bg__field--c { animation: living-drift-c 4.8s cubic-bezier(.22, 1, .36, 1) 1 both; }
+  @keyframes living-drift-a { 0% { transform: translate(-14%, 10%) scale(.86); } 55% { transform: translate(4%, -4%) scale(1.08); } 100% { transform: translate(-3%, 2%) scale(1); } }
+  @keyframes living-drift-b { 0% { transform: translate(14%, -10%) scale(.88); } 55% { transform: translate(-4%, 4%) scale(1.12); } 100% { transform: translate(3%, -2%) scale(1.04); } }
+  @keyframes living-drift-c { 0% { transform: translate(10%, 8%) scale(.85); } 55% { transform: translate(-5%, -4%) scale(1.14); } 100% { transform: translate(0, 0) scale(1); } }
 }
-@media (prefers-reduced-motion: reduce) { .homepage-opening .living-bg-toggle { display: none; } }
-@media (forced-colors: active) { .homepage-opening .living-bg, .homepage-opening .living-bg-toggle, .homepage-opening .intro::before { display: none; } }
-@media print { .homepage-opening .living-bg, .homepage-opening .living-bg-toggle, .homepage-opening .intro::before { display: none; } }
+@media (forced-colors: active) { .homepage-opening .living-bg, .homepage-opening .intro::before { display: none; } }
+@media print { .homepage-opening .living-bg, .homepage-opening .intro::before { display: none; } }
 /* end FEAT-005 living background */
 
 /* FEAT-006 lower sections (homepage only). Values from docs/homepage-lower/design.md sections 2-5.
