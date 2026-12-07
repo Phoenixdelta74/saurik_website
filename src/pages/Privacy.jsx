@@ -50,8 +50,8 @@ const Privacy = () => {
 
         <section id="website-privacy" className="space-y-3">
           <h2 className="font-heading text-xl font-bold text-ink-primary">Your choices on this website</h2>
-          <p>You can ask the website assistant questions without sharing contact details. The assistant uses published answers or sends recent conversation turns to the configured AI provider. Please keep personal details out of chat. If you request follow-up, the team receives your name, preferred contact method, enquiry topic and the page where you asked.</p>
-          <p>Optional analytics help us count visits and see which pages and links people use. If you allow this, we store a random browser identifier and send page names and selected actions to PostHog. Your answers and contact details stay out of these events. You can change this choice here.</p>
+          <p>You can ask the website assistant questions without sharing contact details. The assistant uses published answers or sends recent conversation turns to the configured AI provider, and questions and replies (with page context, interaction mode and language) may be saved to our database to review enquiries and improve answers. Please keep personal details out of chat. If you request follow-up, the team receives your name, preferred contact method, enquiry topic and the page where you asked.</p>
+          <p>We use cookieless Vercel Web Analytics to count visits and page views in aggregate without tracking individuals across sites. Optional PostHog analytics also help us see which links people use; if you allow that below, we store a random browser identifier and send page names and selected actions to PostHog without chat answers or contact details.</p>
           <label className="inline-flex min-h-11 items-center gap-2"><input type="checkbox" disabled={!available} checked={enabled} onChange={event => {
             window.siteMetrics?.setConsent(event.target.checked);
             setEnabled(Boolean(window.siteMetrics?.enabled()));

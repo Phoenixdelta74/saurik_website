@@ -8,7 +8,7 @@ const writeOutcome = (outcome) => {
   writeKey(NUDGE_KEY, serializeNudgeRecord({ v: 1, at: outcome === 'shown' ? Date.now() : existing?.at ?? Date.now(), outcome }));
 };
 const allowed = () => !documentMemory.shown && !documentMemory.engaged && isNudgeAllowed(parseNudgeRecord(readKey(NUDGE_KEY)));
-const avoids = (rect) => [...document.querySelectorAll('[data-nudge-avoid], .living-bg-toggle, .pv-fab--whatsapp .pv-fab-launcher')]
+const avoids = (rect) => [...document.querySelectorAll('[data-nudge-avoid], .pv-fab--whatsapp .pv-fab-launcher')]
   .some((el) => rectsIntersect(rect, el.getBoundingClientRect()));
 const fitsViewport = (rect) => rect.left >= 0 && rect.right <= window.innerWidth && rect.top >= 0 && rect.bottom <= window.innerHeight;
 

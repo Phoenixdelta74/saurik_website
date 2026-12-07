@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { randomUUID } from 'node:crypto';
 import callback from '../api/callback.js';
+import chat from '../api/chat.js';
 import metrics from '../api/metrics.js';
 import { publicAnswer } from '../api/_lib/publicFaq.js';
 
@@ -41,4 +42,28 @@ test('analytics rejects unknown routes and sends only controlled dimensions', as
   assert.equal((await call(metrics, { ...event, page: '/contact?email=private' })).code, 400);
   assert.equal((await call(metrics, event)).code, 200);
   assert.doesNotMatch(outbound.mock.calls[0].arguments[1].body, /example.test/);
+});
+
+test('chat validates sessionId and logs turns fail-safely to Supabase when configured', async t => {
+  const sessionId = randomUUID();
+  const faqMessages = [{ role: 'user', content: 'Do you install CCTV at home?' }];
+  assert.equal((await call(chat, { messages: faqMessages, sessionId: 'not-a-uuid' })).code, 400);
+
+  process.env.CALLBACK_SUPABASE_URL = 'https://storage.example.test';
+  process.env.CALLBACK_SUPABASE_KEY = 'test';
+  const outbound = t.mock.method(globalThis, 'fetch', async () => ({ ok: true }));
+  const okRes = await call(chat, { messages: faqMessages, sessionId, page: '/services/cctv-installation/', source: 'text', lang: 'en-IN' });
+  assert.equal(okRes.code, 200);
+  assert.match(okRes.data.reply, /home CCTV/i);
+  assert.equal(outbound.mock.calls.length, 1);
+  const logged = JSON.parse(outbound.mock.calls[0].arguments[1].body);
+  assert.equal(logged.session_id, sessionId);
+  assert.equal(logged.source_page, '/services/cctv-installation');
+  assert.equal(logged.reply_source, 'faq');
+  assert.equal(logged.turn_index, 1);
+
+  outbound.mock.mockImplementation(async () => { throw new Error('supabase down'); });
+  const resilientRes = await call(chat, { messages: faqMessages, sessionId });
+  assert.equal(resilientRes.code, 200);
+  assert.match(resilientRes.data.reply, /home CCTV/i);
 });
