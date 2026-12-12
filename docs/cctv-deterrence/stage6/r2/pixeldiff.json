@@ -1,0 +1,64 @@
+{
+  "/ 390": {
+    "sizeB0": "390x9745",
+    "sizeB1": "390x9745",
+    "sameSize": true,
+    "diffPixels": 59552,
+    "firstDiff": [
+      24,
+      1647
+    ]
+  },
+  "/software 390": {
+    "sizeB0": "390x13129",
+    "sizeB1": "390x13129",
+    "sameSize": true,
+    "diffPixels": 0,
+    "firstDiff": null
+  },
+  "/services/cctv-installation 390": {
+    "sizeB0": "390x8036",
+    "sizeB1": "390x8036",
+    "sameSize": true,
+    "diffPixels": 0,
+    "firstDiff": null
+  },
+  "/contact 390": {
+    "sizeB0": "390x3558",
+    "sizeB1": "390x3558",
+    "sameSize": true,
+    "diffPixels": 1368,
+    "firstDiff": [
+      158,
+      28
+    ]
+  },
+  "/ 1440": {
+    "sizeB0": "1440x5894",
+    "sizeB1": "1440x5894",
+    "sameSize": true,
+    "diffPixels": 0,
+    "firstDiff": null
+  },
+  "/software 1440": {
+    "sizeB0": "1440x7807",
+    "sizeB1": "1440x7807",
+    "sameSize": true,
+    "diffPixels": 0,
+    "firstDiff": null
+  },
+  "/services/cctv-installation 1440": {
+    "sizeB0": "1440x4163",
+    "sizeB1": "1440x4163",
+    "sameSize": true,
+    "diffPixels": 0,
+    "firstDiff": null
+  },
+  "/contact 1440": {
+    "sizeB0": "1440x1808",
+    "sizeB1": "1440x1808",
+    "sameSize": true,
+    "diffPixels": 0,
+    "firstDiff": null
+  }
+}

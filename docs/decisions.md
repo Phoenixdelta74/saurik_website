@@ -277,3 +277,116 @@ Revisit this ADR if:
 1. **Finite <=5s hero entrance settle (amends ADR-006 / ADR-008):** Replace the infinite background drift with a single 4.2s–4.8s ease-out settle (`data-state="ready"`, transform-only, `prefers-reduced-motion: no-preference`). Because the animation stops automatically within 5 seconds, WCAG 2.2.2 does not require a pause button, so the pill button and `living-background` storage usage are removed from `LivingBackground.jsx` and `Homepage.css`.
 2. **Cookieless Vercel Web Analytics:** Mount `@vercel/analytics/react` (`<Analytics />`) in `src/App.jsx` to measure aggregate visitor counts, pages, referrers, and geography without cross-site tracking cookies. Keep the optional PostHog consent toggle on `/privacy`.
 3. **Fail-safe server-side chat logging:** Update `api/chat.js` and `ChatWidget.jsx` to record conversation turns (with per-session UUID, `page_mode`, `source_page`, `source`, `lang`, `turn_index`, `user_message`, `assistant_reply`, `reply_source`) to `public.website_chat_logs` in Supabase (`deploy/website_chat_logs.sql`) via `api/_lib/supabaseStore.js`. Logging uses a 2.5s timeout and never blocks or fails visitor responses if Supabase is unconfigured or unreachable. Update `/privacy` to disclose both Vercel Web Analytics and chat turn logging.
+
+---
+
+## ADR-010 — Homepage theme on `/hardware` through a page-scoped, parity-tested stylesheet
+
+- **Status** · Accepted (FEAT-008 Gate B, owner approval 2026-12-11). Amends ADR-008 Decision 3. Leaves ADR-008 Decision 2 unchanged.
+- **Date** · 2026-12-11
+- **Decision owner** · Solution Architect and site owner
+
+FEAT-008 must render `/hardware`'s main content in the homepage's typeface, colours, focus style, grid, actions and cards (spec FR-05 to FR-07, D-7 to D-9). Several existing constraints block the obvious route:
+
+- The homepage rules exist only under `.homepage-opening` in `Homepage.css`, and a test parses every selector to keep them there.
+- The homepage suite forbids `homepage-opening`, `lower-section` and `data-homepage-lower` in every other route's HTML.
+- Tailwind tokens must not change site-wide (D-7).
+- No homepage rule may change (spec C-5, NFR-07).
+- The prerender uses the Vite dev SSR loader, so CSS Modules would produce different class names in the static HTML and the client.
+
+**Decision 1 — Page-scoped stylesheet.**
+
+- `src/pages/Hardware.css` is imported by `src/main.jsx` immediately after `Homepage.css`, so it joins the global CSS bundle as ADR-008 Decision 2 does for the homepage.
+- Every selector starts with `.hw-page`, and class names use the `hw-` prefix. None of them contains a word from the homepage isolation regexes.
+- The file declares no `@font-face`, `@keyframes` or `:root` rule.
+- Values are copied **literally** from `Homepage.css`, with the same custom-property names, for each role the page uses: tokens, type roles, labels, panels, actions, chips, steps, the dark band, focus, and their media variants.
+- A new test, `test/verify_hardware.cjs`, holds a parity map of homepage selector, hardware selector and properties. It fails when a mirrored declaration differs. The map names the allowed differences, such as the label-bar colour and the glass switches, which have no homepage counterpart.
+- `Homepage.css` stays byte-identical.
+
+**Decision 2 — Font preload on `/hardware` (amends ADR-008 Decision 3).**
+
+- `/hardware` renders the same `<link rel="preload">` for `/fonts/InterVariable-latin.woff2` as `/` does, as the first child of its page root inside `<main>`.
+- No route's `<head>` changes.
+- `font-display: swap` stays. Fallback-metric overrides are deferred to FEAT-004.
+
+**Rejected.**
+
+- Wrapping the page in `.homepage-opening`: it fails the isolation tests and leaks homepage-only rules with generic names.
+- Adding hardware selectors to the homepage rules: this changes released homepage rules.
+- Tailwind token changes: excluded by D-7.
+- A shared theme file extracted from `Homepage.css`: this is FEAT-004's natural next step, but it edits the homepage now.
+- CSS Modules: their hashed class names differ between the dev SSR loader and the client build.
+
+**Consequences.**
+
+- About 4 KB gzip of CSS (an estimate, measured at build) reaches every route.
+- Homepage values are duplicated in one more file. The parity test makes any drift a failing build, not a silent difference, and it turns a later FEAT-004 consolidation into a mechanical change.
+- `/hardware` main content no longer uses Outfit, the Tailwind ink, muted and border values, the teal focus ring or the solid `btn-hardware` button. Header, Footer and every other route are unchanged.
+- Rollback is a commit revert.
+
+Revisit this ADR when FEAT-004 introduces a shared theme scope, if a third route needs the theme (then extract it rather than mirror it again), or if routes become code-split. [FEAT-008 technical design, HW-2.1 and HW-2.2](cctv-deterrence/technical-design.md)
+
+## ADR-011 — Provenance-gated CCTV scene stills and CSS-driven glass switches on `/hardware`
+
+- **Status** · Accepted (FEAT-008 Gate B, owner approval 2026-12-11). Applies ADR-007 Decision 2 and addendum V1 Decision 2 to a new media set. Follows ADR-008 Decision 4's switch pattern.
+- **Date** · 2026-12-11
+- **Decision owner** · Solution Architect and site owner
+
+FEAT-008's CCTV centrepiece compares the same entrance with and without a visible camera, using four AI-generated stills. Their provenance is still open (D-17): they may not ship until the owner supplies the generator, the account-terms confirmation and the watermark decision. The owner wants images that can be swapped in or out without code changes, and a build that ships correctly without them.
+
+The owner-approved glass switches also bring three things the existing ADRs do not cover:
+
+- user-initiated transitions (a sliding selection and a scene change)
+- `backdrop-filter`
+- a premises choice that must keep both enquiry routes usable when JavaScript is off (spec AC-19, AC-21)
+
+**Decision 1 — A data-only register decides whether stills ship.**
+
+- `src/data/cctvSceneRegister.js` holds an `enabled` switch, a `reviewOverride` flag and four slots: `shop-with`, `shop-without`, `home-with` and `home-without`.
+- Each filled slot lists:
+  - its files, with name, width and SHA-256
+  - its dimensions
+  - its alt text, ending "(illustration)"
+  - its status
+  - type B provenance: generator, author line, date, processing, watermark decision and `termsConfirmed`
+- One predicate, `cctvScenesReady()` in `src/config/hardwareMedia.js`, is used by the component, `scripts/prerender.js` and the tests. It is true only when the register is enabled and all four slots are complete and approved.
+- Files are tracked at `media/cctv-scenes/`, outside `public/`. They are copied to `dist/media/cctv-scenes/` only when the predicate is true, are never imported from JS, and are never read from `docs/`.
+- If the register is incomplete, the build ships the CCTV section without scene or comparison control, and prints the missing fields.
+- If the register is complete but a file is missing or its hash differs, the build fails.
+- Adding, swapping or withdrawing a still is an edit to the register and the media folder only.
+
+**Decision 2 — Local concept review is allowed, but it cannot ship.**
+
+- `reviewOverride: true` lets concept-status slots pass the predicate, for a local dry run only.
+- `npm.cmd test` fails while it is true, and the prerender refuses to run with it when `VERCEL` is set.
+- The converted concept files are never committed. The suite fails if `media/cctv-scenes/` holds a file that no slot references.
+- This decision applies only if the owner approves it at Gate B (G-4).
+
+**Decision 3 — Switches are native radio groups whose visible state is driven by CSS.**
+
+- Each switch is a `fieldset` with two radio inputs inside labels. `:has(input:checked)` selects the premises panel, the image and the pill position.
+- There is no React state and no measuring script, so the switch works without JavaScript and the static HTML contains both premises routes.
+- Inside `@supports not selector(:has(*))`, the switches are hidden and both premises panels show.
+- The glass uses `backdrop-filter` only on the two switch tracks. A solid fallback applies under `@supports not`, `prefers-reduced-transparency` and forced colours. White switch text on dark glass needs a glass alpha of at least 0.66 to reach 4.5:1 over a white backdrop.
+
+**Decision 4 — User-initiated transitions are a separate, bounded motion class.**
+
+- A control may animate the result of the visitor's own action only when all of these hold:
+  - transform or opacity only
+  - 400 ms or less for the selection pill, and 240 ms or less for the scene cross-fade
+  - only under `prefers-reduced-motion: no-preference`
+  - the end state is set by CSS state, so no content depends on the transition finishing
+  - an element faded out is also `visibility: hidden`, so assistive technology does not read it
+- This class does not permit ambient, looping or scroll-triggered motion. Those remain under ADR-006, ADR-009 and ADR-007 Decision 1.
+
+**Not decided here.** Treatment B, a story sequence that carries meaning (spec C-8), needs its own ADR before any build. It would start from addendum V1 Decision 1: no media in the server HTML, nothing fetched under reduced motion or Save-Data, a pause control, and an equivalent still.
+
+**Consequences.**
+
+- `/hardware` can ship before D-17 closes, without the comparison, and gain it later with no code change.
+- The static HTML is larger, because both premises panels are always rendered.
+- Up to about 1.2 MB of WebP media may enter the repository once the stills are approved.
+- `:has()` becomes a dependency of the switch. Browsers without it still get all content.
+- Rollback for the images is `enabled: false`. Rollback for the feature is a commit revert.
+
+Revisit this ADR if real photographs replace the stills (they are ADR-007 type C and need consent references), if B is chosen, or if the switch needs to change content that is not already in the static HTML. [FEAT-008 technical design, HW-5 to HW-7](cctv-deterrence/technical-design.md)

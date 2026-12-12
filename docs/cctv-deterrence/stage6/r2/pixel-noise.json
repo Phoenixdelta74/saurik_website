@@ -1,0 +1,66 @@
+{
+  "/": {
+    "B0vsB0": {
+      "diff": 53931,
+      "box": [
+        17,
+        2392,
+        372,
+        2613
+      ]
+    },
+    "B1vsB1": {
+      "diff": 100914,
+      "box": [
+        17,
+        2020,
+        372,
+        2613
+      ]
+    },
+    "B0avsB1a": {
+      "diff": 46983,
+      "box": [
+        17,
+        2020,
+        372,
+        2240
+      ]
+    },
+    "B0bvsB1b": {
+      "diff": 0,
+      "box": null
+    },
+    "B0avsB1b": {
+      "diff": 53931,
+      "box": [
+        17,
+        2392,
+        372,
+        2613
+      ]
+    }
+  },
+  "/contact": {
+    "B0vsB0": {
+      "diff": 0,
+      "box": null
+    },
+    "B1vsB1": {
+      "diff": 0,
+      "box": null
+    },
+    "B0avsB1a": {
+      "diff": 0,
+      "box": null
+    },
+    "B0bvsB1b": {
+      "diff": 0,
+      "box": null
+    },
+    "B0avsB1b": {
+      "diff": 0,
+      "box": null
+    }
+  }
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CCTV visual direction | SAURIK IT</title>
+  <style>
+    @font-face{font-family:Inter;src:url('../../public/fonts/InterVariable-latin.woff2') format('woff2');font-weight:100 900;font-display:swap}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f7f9f8;color:#12283e;font-family:Inter,system-ui,sans-serif}button,a{font:inherit}button:focus-visible,a:focus-visible{outline:3px solid #224c88;outline-offset:4px}.preview{background:#12283e;color:#fff;text-align:center;padding:10px 16px;font-size:12px}.nav{max-width:1280px;margin:auto;padding:22px 5%;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.04em;font-size:21px}.nav span{color:#4d6071;font-size:13px}.intro{max-width:920px;margin:0 auto;text-align:center;padding:90px 24px 48px}.eyebrow{font-size:13px;font-weight:650;color:#224c88}.intro h1{font-size:clamp(46px,4.72vw,70px);font-weight:480;line-height:1.08;letter-spacing:-.046em;margin:24px auto}.intro p{font-size:clamp(16px,2vw,20px);line-height:1.6;color:#4d6071;max-width:620px;margin:auto}.switcher,.comparison{display:inline-flex;background:#fff;border:1px solid #dce4e9;border-radius:100px;padding:5px;gap:3px}.switcher{margin-top:32px}button{border:1px solid transparent;background:transparent;color:#224c88;padding:11px 21px;min-height:44px;cursor:pointer;border-radius:100px;font-weight:600;font-size:14px}button[aria-pressed=true]{background:#edf3fd;border-color:#c5d5ed;color:#224c88}.stage{max-width:1280px;margin:auto;padding:0 24px}.image-wrap{position:relative;overflow:hidden;border-radius:14px;background:#dce4e9}.scene{width:100%;height:clamp(340px,53vw,680px);object-fit:cover;display:block}.overlay{position:absolute;inset:auto 0 0;padding:65px 42px 35px;background:linear-gradient(transparent,rgba(8,24,36,.8));color:white;display:flex;justify-content:space-between;align-items:end;gap:20px}.overlay h2{font-size:clamp(25px,4vw,48px);font-weight:650;line-height:1.1;letter-spacing:-.025em;margin:0}.overlay p{font-size:13px;margin:10px 0 0;color:#fff}.comparison{flex-shrink:0}.caption{color:#4d6071;font-size:12px;padding:12px 4px}.closing{text-align:center;padding:100px 24px 110px}.closing h2{font-size:clamp(27px,3vw,37px);font-weight:595;line-height:1.16;letter-spacing:-.038em;margin:0 0 18px}.closing p{color:#4d6071;line-height:1.6;margin:0 auto 28px;max-width:600px}.cta{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border:1px solid #c5d5ed;border-radius:8px;background:#edf3fd;color:#224c88;text-decoration:none;font-size:14px;font-weight:650}.cta:hover{background:#e0ebfc}.note{font-size:12px!important;margin:18px auto 0!important}.footer{text-align:center;padding:26px;color:#4d6071;border-top:1px solid #dce4e9;font-size:12px}@media(max-width:600px){.nav span{display:none}.intro{padding:58px 20px 35px}.intro h1{font-size:clamp(39px,10.7vw,54px)}.stage{padding:0 14px}.scene{height:480px}.overlay{padding:65px 20px 20px;display:block}.comparison{margin-top:20px}.comparison button{padding:10px 15px;font-size:12px}.closing{padding:70px 24px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <div class="preview">HOMEPAGE TYPOGRAPHY PREVIEW · Imagery is illustrative · Copy is draft</div>
+  <header class="nav"><div class="brand">SAURIK IT</div><span>Hardware &amp; Infrastructure &nbsp; / &nbsp; CCTV</span></header>
+  <main>
+    <section class="intro" aria-labelledby="title">
+      <div class="eyebrow">CCTV for homes &amp; businesses in Tripura</div>
+      <h1 id="title">A moment<br>can make a difference.</h1>
+      <p>A visible camera can make someone think twice. Start with the place that matters to you.</p>
+      <div class="switcher" role="group" aria-label="Choose your premises"><button type="button" data-space="business" aria-pressed="true">My business</button><button type="button" data-space="home" aria-pressed="false">My home</button></div>
+    </section>
+    <section class="stage" aria-label="Compare CCTV at your premises">
+      <div class="image-wrap"><img class="scene" src="assets/shop-after.png" alt="Illustrative shop entrance with a visible CCTV camera">
+        <div class="overlay"><div><h2 id="scene-title">A clearer presence.<br>A visible difference.</h2><p id="scene-copy">A shop entrance, with CCTV in view.</p></div>
+          <div class="comparison" role="group" aria-label="Compare camera visibility"><button type="button" data-state="without" aria-pressed="false">Without CCTV</button><button type="button" data-state="with" aria-pressed="true">With CCTV</button></div>
+        </div>
+      </div><div class="caption">Illustrative concept. Camera placement and coverage depend on the site.</div>
+    </section>
+    <section class="closing"><div class="eyebrow">Made for your space</div><h2>Let’s plan what matters.</h2><p>From the entrance to the areas you want to keep in view, tell us about your premises and discuss the options.</p><a class="cta" id="contact" href="/contact?topic=cctv_commercial">Discuss business CCTV &nbsp; →</a><p class="note">Your quotation sets out the equipment and installation work included.</p></section>
+  </main><footer class="footer">SAURIK IT · Visual direction preview</footer>
+  <script>
+    const spaces={business:{name:'shop',title:'A shop entrance',button:'Discuss business CCTV',topic:'cctv_commercial'},home:{name:'home',title:'A home entrance',button:'Discuss home CCTV',topic:'cctv_residential'}};
+    let space='business',state='with';
+    function update(){const data=spaces[space];document.querySelector('.scene').src=`assets/${data.name}-${state==='with'?'after':'before'}.png`;document.querySelector('.scene').alt=`Illustrative ${data.title.toLowerCase()} ${state==='with'?'with a visible CCTV camera':'without a visible CCTV camera'}`;document.querySelector('#scene-copy').textContent=`${data.title}, ${state==='with'?'with CCTV in view':'before CCTV is installed'}.`;document.querySelector('#contact').textContent=data.button+'  →';document.querySelector('#contact').href='/contact?topic='+data.topic;document.querySelectorAll('[data-space]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.space===space)));document.querySelectorAll('[data-state]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.state===state)))}
+    document.querySelectorAll('[data-space]').forEach(b=>b.addEventListener('click',()=>{space=b.dataset.space;update()}));document.querySelectorAll('[data-state]').forEach(b=>b.addEventListener('click',()=>{state=b.dataset.state;update()}));
+  </script>
+</body>
+</html>

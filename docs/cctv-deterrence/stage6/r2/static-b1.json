@@ -1,0 +1,150 @@
+{
+ "title": "CCTV, Computers & Server Infrastructure | SAURIK IT",
+ "description": "Commercial and residential CCTV surveillance, business computer sales and servicing, and server installation and service in Tripura.",
+ "canonical": "https://www.saurikit.in/hardware",
+ "headings": [
+  "h1: Computer and CCTV sales. Server installation and service.",
+  "h2: CCTV installation for homes and businesses in Tripura",
+  "h3: Coverage & camera options",
+  "h3: Recording & access",
+  "h3: Cabling & installation context",
+  "h3: Home coverage",
+  "h3: Recording options",
+  "h3: Installation & viewing",
+  "h2: Computer sales & upgrades",
+  "h3: Possible computer service scope",
+  "h3: Terms to confirm before purchase",
+  "h2: Server installation & service",
+  "h3: Server deployment scope",
+  "h3: Possible maintenance checks",
+  "h2: How our equipment quotation and deployment works",
+  "h3: Step 1: Requirement",
+  "h3: Step 2: Recommendation & Quotation",
+  "h3: Step 3: Supply & Setup",
+  "h3: Step 4: Handover & Agreed Support",
+  "h3: AMC (annual maintenance contract)",
+  "h2: Common questions regarding hardware and installations",
+  "h3: Is a site assessment available for CCTV?",
+  "h3: Can remote CCTV viewing be included?",
+  "h3: What condition and warranty apply to computers or components?",
+  "h3: What can server servicing include?",
+  "h2: Need an itemized quotation for your facility or home?"
+ ],
+ "sections": [
+  "- hw-hero",
+  "cctv hw-section hw-section--rule hw-cctv",
+  "computers hw-section hw-section--band",
+  "servers hw-section",
+  "- hw-section hw-section--band",
+  "- hw-section",
+  "- hw-section hw-section--dark"
+ ],
+ "ids": [
+  "main-content",
+  "hw-title",
+  "hw-jump-label",
+  "cctv",
+  "hw-cctv-heading",
+  "computers",
+  "hw-computers-heading",
+  "servers",
+  "hw-servers-heading",
+  "hw-process-heading",
+  "hw-faq-heading",
+  "hw-faq-q-0",
+  "hw-faq-a-0",
+  "hw-faq-q-1",
+  "hw-faq-a-1",
+  "hw-faq-q-2",
+  "hw-faq-a-2",
+  "hw-faq-q-3",
+  "hw-faq-a-3",
+  "hw-closing-heading"
+ ],
+ "links": [
+  {
+   "href": "/contact?topic=hardware_quote",
+   "text": "Request a quotation"
+  },
+  {
+   "href": "https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%20I%20would%20like%20to%20discuss%20a%20requirement.",
+   "target": "_blank",
+   "rel": "noopener noreferrer",
+   "text": "WhatsApp equipment enquiry (opens in a new tab)"
+  },
+  {
+   "href": "#cctv",
+   "text": "CCTV and intercom"
+  },
+  {
+   "href": "#computers",
+   "text": "Computers"
+  },
+  {
+   "href": "#servers",
+   "text": "Servers"
+  },
+  {
+   "href": "/contact?topic=cctv_commercial",
+   "text": "Discuss CCTV for my business"
+  },
+  {
+   "href": "/contact?topic=cctv_residential",
+   "text": "Discuss CCTV for my home"
+  },
+  {
+   "href": "/services/cctv-installation",
+   "text": "Read the CCTV installation guide"
+  },
+  {
+   "href": "/contact?topic=hardware_computers",
+   "text": "Request computer quotation"
+  },
+  {
+   "href": "/contact?topic=hardware_servers",
+   "text": "Request server installation service"
+  },
+  {
+   "href": "/contact?topic=hardware_quote",
+   "text": "AMC (annual maintenance contract)"
+  },
+  {
+   "href": "/contact?topic=hardware_quote",
+   "text": "Request itemized quotation"
+  }
+ ],
+ "buttons": [
+  {
+   "attrs": "type=\"button\"  id=\"hw-faq-q-0\" aria-expanded=\"true\" aria-controls=\"hw-faq-a-0\"",
+   "text": "Is a site assessment available for CCTV?"
+  },
+  {
+   "attrs": "type=\"button\"  id=\"hw-faq-q-1\" aria-expanded=\"false\" aria-controls=\"hw-faq-a-1\"",
+   "text": "Can remote CCTV viewing be included?"
+  },
+  {
+   "attrs": "type=\"button\"  id=\"hw-faq-q-2\" aria-expanded=\"false\" aria-controls=\"hw-faq-a-2\"",
+   "text": "What condition and warranty apply to computers or components?"
+  },
+  {
+   "attrs": "type=\"button\"  id=\"hw-faq-q-3\" aria-expanded=\"false\" aria-controls=\"hw-faq-a-3\"",
+   "text": "What can server servicing include?"
+  }
+ ],
+ "inputs": [
+  "type=\"radio\" name=\"hw-premises\" checked=\"\" value=\"business\"/",
+  "type=\"radio\" name=\"hw-premises\" value=\"home\"/"
+ ],
+ "imgs": [],
+ "hiddenEls": [
+  "div hw-faq-a-1",
+  "div hw-faq-a-2",
+  "div hw-faq-a-3"
+ ],
+ "text": "Hardware & IT Support Computer and CCTV sales. Server installation and service. Discuss computer purchasing or service, residential and business CCTV, or installation and servicing for your owned on-premise server equipment. Installed and serviced on-site in Tripura. Request a quotation WhatsApp equipment enquiry (opens in a new tab) On this page CCTV and intercom Computers Servers CCTV and intercom CCTV installation for homes and businesses in Tripura A visible camera can make someone think twice. Tell us which areas you'd like to cover. Choose your premises For my business For my home Discuss CCTV for my business Discuss CCTV for my home Read the CCTV installation guide Your quotation sets out the equipment and installation work included. Intercom installation can be included in the same enquiry. Commercial premises Business premises and shared operational sites Coverage & camera options Discuss entrances, work areas, storage, lighting, image detail, viewing angles, and any existing cameras before models are selected. Recording & access Recording duration, recorder capacity, storage options, user permissions, and playback needs influence the proposed setup. Cabling & installation context Cable routes, distances, mounting surfaces, power, network equipment, weather exposure, and access constraints are reviewed for the site. The accepted quotation identifies any assessment, equipment, cabling, installation, configuration, and handover included. Residential premises Houses, apartments, and other residential premises Home coverage Identify the entrances, indoor or outdoor areas, lighting conditions, viewing preferences, and privacy considerations relevant to the home. Recording options Discuss local or provider-supported recording, retention needs, account ownership, recurring costs, and access before equipment is chosen. Installation & viewing Cable routing, finishes, mounting, internet access, compatible phones, and the people who need viewing access form part of the discussion. Company name is optional. You can begin with the areas to cover and whether this is a new installation or service request. Computers Computer sales & upgrades Computer requirements for individual users, teams, and specialist workloads Start with intended use, quantity, software needs, existing equipment, and budget. Brand, model, condition, configuration, availability, invoice, and warranty terms are then identified in the quotation. Possible computer service scope Laptop or desktop purchasing based on intended use, quantity, and preferred specifications. Custom workstations configured for CAD rendering, 3D modelling, and machine learning. Component upgrades: high-speed NVMe SSD replacements, DDR4/DDR5 RAM, and GPU installations. OS deployment, corporate domain joining, antivirus endpoint setup, and driver optimization. Request computer quotation Terms to confirm before purchase Warranty & invoice The applicable manufacturer or seller warranty and invoice details are stated in the quotation. Configuration & handover Operating-system, application, account, and handover tasks are included only when listed in the accepted scope. Diagnostics & chip-level repairs Available diagnostic and repair options are identified after the device and fault have been assessed. Servers Server installation & service On-premise rack and tower server setup, RAID storage configuration, and preventive maintenance The service can cover physical placement, local storage and operating-system configuration, or preventive maintenance for equipment you own. Service clarification We provide on-premise installation, physical deployment, and preventive servicing for your owned server equipment. We do not provide public cloud hosting or third-party web server rental. Server deployment scope Physical server rack mounting, cable dressing, PDU power management, and cooling review. Hardware RAID configuration selected for the agreed storage and redundancy requirement; RAID does not replace a backup. Operating system installation: Windows Server (Active Directory, DNS, File Share) or Linux. Preventive servicing: thermal paste renewal, dust extraction, fan diagnostics, and firmware upgrades. Request server installation service Possible maintenance checks RAID health & SMART monitoring Review of available controller status, disk health indicators, and rebuild state where supported by the equipment. Thermal & power redundancy Inspection of cooling and power status using the checks supported by the equipment and accepted service scope. Backup requirement review Existing backup targets, schedules, restoration needs, and responsibilities can be reviewed as part of the scope. How it works How our equipment quotation and deployment works Exact availability, model selection, itemized pricing, warranties, and deployment arrangements are confirmed in writing. 01 Step 1: Requirement Share the intended use, quantity, existing equipment, site context, and whether advice, supply, installation, or service is needed. 02 Step 2: Recommendation & Quotation Review a quotation that identifies the proposed equipment or work, assumptions, availability, pricing, warranty terms, and exclusions. 03 Step 3: Supply & Setup After acceptance, complete only the supply, configuration, installation, and testing recorded in the quotation. 04 Step 4: Handover & Agreed Support Confirm the delivered items, basic operation, documentation, warranty information, and any support arrangement included in the quotation. AMC (annual maintenance contract) Maintenance for your equipment, with terms agreed in your quotation. Questions Common questions regarding hardware and installations Is a site assessment available for CCTV? A site discussion or assessment may be recommended when camera coverage, lighting, cable routes, power, mounting, or existing equipment cannot be confirmed remotely. Availability and any assessment charge are confirmed for the enquiry. Can remote CCTV viewing be included? Remote viewing can be considered when the selected equipment, internet connection, account setup, and security requirements support it. Devices, features, recurring costs, and configuration responsibilities are confirmed in the quotation. What condition and warranty apply to computers or components? Brand, model, condition, included accessories, invoice details, and manufacturer or seller warranty terms are identified in the quotation. Do not assume a warranty or sealed-new condition unless it is recorded there. What can server servicing include? The scope may include hardware inspection, storage-health checks, cleaning, cooling review, firmware review, or backup checks. The actual tasks depend on the equipment, access, condition, and accepted service quotation. Talk to us Need an itemized quotation for your facility or home? Share your equipment list, site context, or service request so the email or WhatsApp conversation can begin with useful details. Request itemized quotation",
+ "mainBytes": 30439,
+ "scriptsInBody": [
+  "<script defer src=\"/site-metrics.js\"",
+  "<script type=\"module\" crossorigin src=\"/assets/index-Cq1L_19s.js\""
+ ]
+}

@@ -1,0 +1,1619 @@
+{
+  "browser": "Edg/159.0.4402.55",
+  "def02": {
+    "no-preference 390": {
+      "riseBlocks": 6,
+      "callsAtLoad": 0,
+      "calls": [
+        {
+          "cls": "hw-wrap hw-split",
+          "dur": 200,
+          "at": 2599,
+          "y": 1600
+        },
+        {
+          "cls": "hw-wrap hw-split",
+          "dur": 200,
+          "at": 3335,
+          "y": 3200
+        },
+        {
+          "cls": "hw-wrap",
+          "dur": 200,
+          "at": 4014,
+          "y": 4800
+        },
+        {
+          "cls": "hw-wrap hw-faq__grid",
+          "dur": 200,
+          "at": 4480,
+          "y": 6000
+        },
+        {
+          "cls": "hw-wrap hw-closing__grid",
+          "dur": 200,
+          "at": 4638,
+          "y": 6400
+        }
+      ],
+      "riseAnimationsSampledRunning": 8,
+      "finalOpacity": "1/none,1/none,1/none,1/none,1/none,1/none"
+    },
+    "no-preference 1024": {
+      "riseBlocks": 6,
+      "callsAtLoad": 0,
+      "calls": [
+        {
+          "cls": "hw-wrap hw-split",
+          "dur": 200,
+          "at": 2088,
+          "y": 1200
+        },
+        {
+          "cls": "hw-wrap hw-split",
+          "dur": 200,
+          "at": 2433,
+          "y": 2000
+        },
+        {
+          "cls": "hw-wrap",
+          "dur": 200,
+          "at": 2748,
+          "y": 2800
+        },
+        {
+          "cls": "hw-wrap hw-faq__grid",
+          "dur": 200,
+          "at": 3063,
+          "y": 3600
+        },
+        {
+          "cls": "hw-wrap hw-closing__grid",
+          "dur": 200,
+          "at": 3372,
+          "y": 4400
+        }
+      ],
+      "riseAnimationsSampledRunning": 6,
+      "finalOpacity": "1/none,1/none,1/none,1/none,1/none,1/none"
+    },
+    "no-preference 1440": {
+      "riseBlocks": 6,
+      "callsAtLoad": 0,
+      "calls": [
+        {
+          "cls": "hw-wrap hw-split",
+          "dur": 200,
+          "at": 2086,
+          "y": 1200
+        },
+        {
+          "cls": "hw-wrap hw-split",
+          "dur": 200,
+          "at": 2401,
+          "y": 2000
+        },
+        {
+          "cls": "hw-wrap",
+          "dur": 200,
+          "at": 2728,
+          "y": 2800
+        },
+        {
+          "cls": "hw-wrap hw-faq__grid",
+          "dur": 200,
+          "at": 3068,
+          "y": 3600
+        },
+        {
+          "cls": "hw-wrap hw-closing__grid",
+          "dur": 200,
+          "at": 3224,
+          "y": 4000
+        }
+      ],
+      "riseAnimationsSampledRunning": 7,
+      "finalOpacity": "1/none,1/none,1/none,1/none,1/none,1/none"
+    },
+    "reduce 390": {
+      "riseBlocks": 6,
+      "callsAtLoad": 0,
+      "calls": [],
+      "riseAnimationsSampledRunning": 0,
+      "finalOpacity": "1/none,1/none,1/none,1/none,1/none,1/none"
+    },
+    "reduce 1024": {
+      "riseBlocks": 6,
+      "callsAtLoad": 0,
+      "calls": [],
+      "riseAnimationsSampledRunning": 0,
+      "finalOpacity": "1/none,1/none,1/none,1/none,1/none,1/none"
+    },
+    "reduce 1440": {
+      "riseBlocks": 6,
+      "callsAtLoad": 0,
+      "calls": [],
+      "riseAnimationsSampledRunning": 0,
+      "finalOpacity": "1/none,1/none,1/none,1/none,1/none,1/none"
+    }
+  },
+  "hero": {
+    "360": {
+      "cols": "none",
+      "display": "block",
+      "labelVisible": false,
+      "labelText": "On this page",
+      "navLabelledby": "hw-jump-label",
+      "navAriaLabel": null,
+      "h1": [
+        16,
+        150,
+        328,
+        162
+      ],
+      "actions": [
+        16,
+        487,
+        328,
+        102
+      ],
+      "jump": [
+        16,
+        609,
+        328,
+        96
+      ],
+      "chips": [
+        [
+          16,
+          609,
+          183,
+          44
+        ],
+        [
+          207,
+          609,
+          126,
+          44
+        ],
+        [
+          16,
+          661,
+          104,
+          44
+        ]
+      ],
+      "heroH": 676,
+      "cctvH2Top": 839,
+      "scrollW": 360,
+      "iw": 360,
+      "overlaps": 0,
+      "chipsRightOfH1": false
+    },
+    "390": {
+      "cols": "none",
+      "display": "block",
+      "labelVisible": false,
+      "labelText": "On this page",
+      "navLabelledby": "hw-jump-label",
+      "navAriaLabel": null,
+      "h1": [
+        16,
+        150,
+        358,
+        174
+      ],
+      "actions": [
+        16,
+        498,
+        358,
+        102
+      ],
+      "jump": [
+        16,
+        620,
+        358,
+        96
+      ],
+      "chips": [
+        [
+          16,
+          620,
+          183,
+          44
+        ],
+        [
+          207,
+          620,
+          126,
+          44
+        ],
+        [
+          16,
+          672,
+          104,
+          44
+        ]
+      ],
+      "heroH": 687,
+      "cctvH2Top": 850,
+      "scrollW": 390,
+      "iw": 390,
+      "overlaps": 0,
+      "chipsRightOfH1": false
+    },
+    "768": {
+      "cols": "none",
+      "display": "block",
+      "labelVisible": false,
+      "labelText": "On this page",
+      "navLabelledby": "hw-jump-label",
+      "navAriaLabel": null,
+      "h1": [
+        24,
+        173,
+        529,
+        143
+      ],
+      "actions": [
+        24,
+        487,
+        500,
+        50
+      ],
+      "jump": [
+        24,
+        561,
+        720,
+        44
+      ],
+      "chips": [
+        [
+          24,
+          561,
+          183,
+          44
+        ],
+        [
+          215,
+          561,
+          126,
+          44
+        ],
+        [
+          349,
+          561,
+          104,
+          44
+        ]
+      ],
+      "heroH": 596,
+      "cctvH2Top": 780,
+      "scrollW": 768,
+      "iw": 768,
+      "overlaps": 0,
+      "chipsRightOfH1": false
+    },
+    "1023": {
+      "cols": "none",
+      "display": "block",
+      "labelVisible": false,
+      "labelText": "On this page",
+      "navLabelledby": "hw-jump-label",
+      "navAriaLabel": null,
+      "h1": [
+        24,
+        173,
+        555,
+        151
+      ],
+      "actions": [
+        24,
+        494,
+        500,
+        50
+      ],
+      "jump": [
+        24,
+        568,
+        975,
+        44
+      ],
+      "chips": [
+        [
+          24,
+          568,
+          183,
+          44
+        ],
+        [
+          215,
+          568,
+          126,
+          44
+        ],
+        [
+          349,
+          568,
+          104,
+          44
+        ]
+      ],
+      "heroH": 603,
+      "cctvH2Top": 788,
+      "scrollW": 1023,
+      "iw": 1023,
+      "overlaps": 0,
+      "chipsRightOfH1": false
+    },
+    "1024": {
+      "cols": "522.656px 373.328px",
+      "display": "grid",
+      "labelVisible": true,
+      "labelText": "On this page",
+      "navLabelledby": "hw-jump-label",
+      "navAriaLabel": null,
+      "h1": [
+        32,
+        194,
+        523,
+        151
+      ],
+      "actions": [
+        32,
+        515,
+        500,
+        110
+      ],
+      "jump": [
+        619,
+        503,
+        373,
+        123
+      ],
+      "chips": [
+        [
+          619,
+          529,
+          183,
+          44
+        ],
+        [
+          810,
+          529,
+          126,
+          44
+        ],
+        [
+          619,
+          581,
+          104,
+          44
+        ]
+      ],
+      "heroH": 625,
+      "cctvH2Top": 826,
+      "scrollW": 1024,
+      "iw": 1024,
+      "overlaps": 0,
+      "chipsRightOfH1": true
+    },
+    "1100": {
+      "cols": "567px 405px",
+      "display": "grid",
+      "labelVisible": true,
+      "labelText": "On this page",
+      "navLabelledby": "hw-jump-label",
+      "navAriaLabel": null,
+      "h1": [
+        32,
+        194,
+        567,
+        162
+      ],
+      "actions": [
+        32,
+        527,
+        500,
+        110
+      ],
+      "jump": [
+        663,
+        514,
+        405,
+        123
+      ],
+      "chips": [
+        [
+          663,
+          541,
+          183,
+          44
+        ],
+        [
+          854,
+          541,
+          126,
+          44
+        ],
+        [
+          663,
+          593,
+          104,
+          44
+        ]
+      ],
+      "heroH": 637,
+      "cctvH2Top": 837,
+      "scrollW": 1100,
+      "iw": 1100,
+      "overlaps": 0,
+      "chipsRightOfH1": true
+    },
+    "1180": {
+      "cols": "613.656px 438.328px",
+      "display": "grid",
+      "labelVisible": true,
+      "labelText": "On this page",
+      "navLabelledby": "hw-jump-label",
+      "navAriaLabel": null,
+      "h1": [
+        32,
+        194,
+        614,
+        174
+      ],
+      "actions": [
+        32,
+        539,
+        500,
+        110
+      ],
+      "jump": [
+        710,
+        578,
+        438,
+        71
+      ],
+      "chips": [
+        [
+          710,
+          605,
+          183,
+          44
+        ],
+        [
+          901,
+          605,
+          126,
+          44
+        ],
+        [
+          1035,
+          605,
+          104,
+          44
+        ]
+      ],
+      "heroH": 649,
+      "cctvH2Top": 849,
+      "scrollW": 1180,
+      "iw": 1180,
+      "overlaps": 0,
+      "chipsRightOfH1": true
+    },
+    "1280": {
+      "cols": "672px 480px",
+      "display": "grid",
+      "labelVisible": true,
+      "labelText": "On this page",
+      "navLabelledby": "hw-jump-label",
+      "navAriaLabel": null,
+      "h1": [
+        32,
+        194,
+        672,
+        188
+      ],
+      "actions": [
+        32,
+        561,
+        500,
+        50
+      ],
+      "jump": [
+        768,
+        540,
+        480,
+        71
+      ],
+      "chips": [
+        [
+          768,
+          567,
+          183,
+          44
+        ],
+        [
+          959,
+          567,
+          126,
+          44
+        ],
+        [
+          1093,
+          567,
+          104,
+          44
+        ]
+      ],
+      "heroH": 611,
+      "cctvH2Top": 811,
+      "scrollW": 1280,
+      "iw": 1280,
+      "overlaps": 0,
+      "chipsRightOfH1": true
+    },
+    "1440": {
+      "cols": "672px 480px",
+      "display": "grid",
+      "labelVisible": true,
+      "labelText": "On this page",
+      "navLabelledby": "hw-jump-label",
+      "navAriaLabel": null,
+      "h1": [
+        112,
+        194,
+        672,
+        212
+      ],
+      "actions": [
+        112,
+        591,
+        500,
+        50
+      ],
+      "jump": [
+        848,
+        570,
+        480,
+        71
+      ],
+      "chips": [
+        [
+          848,
+          597,
+          183,
+          44
+        ],
+        [
+          1039,
+          597,
+          126,
+          44
+        ],
+        [
+          1173,
+          597,
+          104,
+          44
+        ]
+      ],
+      "heroH": 641,
+      "cctvH2Top": 841,
+      "scrollW": 1440,
+      "iw": 1440,
+      "overlaps": 0,
+      "chipsRightOfH1": true
+    },
+    "axNav": [
+      "Main navigation",
+      "On this page"
+    ],
+    "heroTabOrder1440": [
+      "Request a quotation",
+      "WhatsApp equipment enquiry (op",
+      "CCTV and intercom",
+      "Computers",
+      "Servers"
+    ]
+  },
+  "tc13_34": {
+    "normal 390": {
+      "business": {
+        "track": "rgba(255, 255, 255, 0.6) bf:blur(16px) saturate(1.4)",
+        "pill": "block rgb(36, 86, 166) 1px linear-gradient(145deg, rgb(255, 255, 255), rgb(237, 243, 25",
+        "labels": [
+          {
+            "t": "For my business",
+            "checked": true,
+            "color": "rgb(34, 76, 136)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "weight": "600"
+          },
+          {
+            "t": "For my home",
+            "checked": false,
+            "color": "rgb(34, 76, 136)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "weight": "600"
+          }
+        ],
+        "actions": [
+          "Discuss CCTV for my business"
+        ]
+      },
+      "home": {
+        "track": "rgba(255, 255, 255, 0.6) bf:blur(16px) saturate(1.4)",
+        "pill": "block rgb(36, 86, 166) 1px linear-gradient(145deg, rgb(255, 255, 255), rgb(237, 243, 25",
+        "labels": [
+          {
+            "t": "For my business",
+            "checked": false,
+            "color": "rgb(34, 76, 136)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "weight": "600"
+          },
+          {
+            "t": "For my home",
+            "checked": true,
+            "color": "rgb(34, 76, 136)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "weight": "600"
+          }
+        ],
+        "actions": [
+          "Discuss CCTV for my home"
+        ]
+      },
+      "arrowLeftChecked": "business"
+    },
+    "nobackdrop 390": {
+      "business": {
+        "track": "rgba(255, 255, 255, 0.6) bf:none",
+        "pill": "block rgb(36, 86, 166) 1px linear-gradient(145deg, rgb(255, 255, 255), rgb(237, 243, 25",
+        "labels": [
+          {
+            "t": "For my business",
+            "checked": true,
+            "color": "rgb(34, 76, 136)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "weight": "600"
+          },
+          {
+            "t": "For my home",
+            "checked": false,
+            "color": "rgb(34, 76, 136)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "weight": "600"
+          }
+        ],
+        "actions": [
+          "Discuss CCTV for my business"
+        ]
+      },
+      "home": {
+        "track": "rgba(255, 255, 255, 0.6) bf:none",
+        "pill": "block rgb(36, 86, 166) 1px linear-gradient(145deg, rgb(255, 255, 255), rgb(237, 243, 25",
+        "labels": [
+          {
+            "t": "For my business",
+            "checked": false,
+            "color": "rgb(34, 76, 136)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "weight": "600"
+          },
+          {
+            "t": "For my home",
+            "checked": true,
+            "color": "rgb(34, 76, 136)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "weight": "600"
+          }
+        ],
+        "actions": [
+          "Discuss CCTV for my home"
+        ]
+      },
+      "arrowLeftChecked": "business"
+    },
+    "forced 390": {
+      "business": {
+        "track": "rgba(0, 0, 0, 0.6) bf:blur(16px) saturate(1.4)",
+        "pill": "none rgb(255, 255, 255) 1px none",
+        "labels": [
+          {
+            "t": "For my business",
+            "checked": true,
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "border": "2px solid rgb(26, 235, 255)",
+            "weight": "600"
+          },
+          {
+            "t": "For my home",
+            "checked": false,
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "border": "1px solid rgb(255, 255, 255)",
+            "weight": "600"
+          }
+        ],
+        "actions": [
+          "Discuss CCTV for my business"
+        ]
+      },
+      "home": {
+        "track": "rgba(0, 0, 0, 0.6) bf:blur(16px) saturate(1.4)",
+        "pill": "none rgb(255, 255, 255) 1px none",
+        "labels": [
+          {
+            "t": "For my business",
+            "checked": false,
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "border": "1px solid rgb(255, 255, 255)",
+            "weight": "600"
+          },
+          {
+            "t": "For my home",
+            "checked": true,
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "border": "2px solid rgb(26, 235, 255)",
+            "weight": "600"
+          }
+        ],
+        "actions": [
+          "Discuss CCTV for my home"
+        ]
+      },
+      "arrowLeftChecked": "business"
+    },
+    "normal 1440": {
+      "business": {
+        "track": "rgba(255, 255, 255, 0.6) bf:blur(16px) saturate(1.4)",
+        "pill": "block rgb(36, 86, 166) 1px linear-gradient(145deg, rgb(255, 255, 255), rgb(237, 243, 25",
+        "labels": [
+          {
+            "t": "For my business",
+            "checked": true,
+            "color": "rgb(34, 76, 136)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "weight": "600"
+          },
+          {
+            "t": "For my home",
+            "checked": false,
+            "color": "rgb(34, 76, 136)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "weight": "600"
+          }
+        ],
+        "actions": [
+          "Discuss CCTV for my business"
+        ]
+      },
+      "home": {
+        "track": "rgba(255, 255, 255, 0.6) bf:blur(16px) saturate(1.4)",
+        "pill": "block rgb(36, 86, 166) 1px linear-gradient(145deg, rgb(255, 255, 255), rgb(237, 243, 25",
+        "labels": [
+          {
+            "t": "For my business",
+            "checked": false,
+            "color": "rgb(34, 76, 136)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "weight": "600"
+          },
+          {
+            "t": "For my home",
+            "checked": true,
+            "color": "rgb(34, 76, 136)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "weight": "600"
+          }
+        ],
+        "actions": [
+          "Discuss CCTV for my home"
+        ]
+      },
+      "arrowLeftChecked": "business"
+    },
+    "nobackdrop 1440": {
+      "business": {
+        "track": "rgba(255, 255, 255, 0.6) bf:none",
+        "pill": "block rgb(36, 86, 166) 1px linear-gradient(145deg, rgb(255, 255, 255), rgb(237, 243, 25",
+        "labels": [
+          {
+            "t": "For my business",
+            "checked": true,
+            "color": "rgb(34, 76, 136)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "weight": "600"
+          },
+          {
+            "t": "For my home",
+            "checked": false,
+            "color": "rgb(34, 76, 136)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "weight": "600"
+          }
+        ],
+        "actions": [
+          "Discuss CCTV for my business"
+        ]
+      },
+      "home": {
+        "track": "rgba(255, 255, 255, 0.6) bf:none",
+        "pill": "block rgb(36, 86, 166) 1px linear-gradient(145deg, rgb(255, 255, 255), rgb(237, 243, 25",
+        "labels": [
+          {
+            "t": "For my business",
+            "checked": false,
+            "color": "rgb(34, 76, 136)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "weight": "600"
+          },
+          {
+            "t": "For my home",
+            "checked": true,
+            "color": "rgb(34, 76, 136)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "weight": "600"
+          }
+        ],
+        "actions": [
+          "Discuss CCTV for my home"
+        ]
+      },
+      "arrowLeftChecked": "business"
+    },
+    "forced 1440": {
+      "business": {
+        "track": "rgba(0, 0, 0, 0.6) bf:blur(16px) saturate(1.4)",
+        "pill": "none rgb(255, 255, 255) 1px none",
+        "labels": [
+          {
+            "t": "For my business",
+            "checked": true,
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "border": "2px solid rgb(26, 235, 255)",
+            "weight": "600"
+          },
+          {
+            "t": "For my home",
+            "checked": false,
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "border": "1px solid rgb(255, 255, 255)",
+            "weight": "600"
+          }
+        ],
+        "actions": [
+          "Discuss CCTV for my business"
+        ]
+      },
+      "home": {
+        "track": "rgba(0, 0, 0, 0.6) bf:blur(16px) saturate(1.4)",
+        "pill": "none rgb(255, 255, 255) 1px none",
+        "labels": [
+          {
+            "t": "For my business",
+            "checked": false,
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "border": "1px solid rgb(255, 255, 255)",
+            "weight": "600"
+          },
+          {
+            "t": "For my home",
+            "checked": true,
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "border": "2px solid rgb(26, 235, 255)",
+            "weight": "600"
+          }
+        ],
+        "actions": [
+          "Discuss CCTV for my home"
+        ]
+      },
+      "arrowLeftChecked": "business"
+    }
+  },
+  "tc15": {
+    "normal": {
+      "fontRequests": [
+        "/fonts/InterVariable-latin.woff2 200"
+      ],
+      "platformFonts": {
+        "#hw-title": "Inter Variable:55",
+        "#hw-cctv-heading": "Inter Variable:53",
+        ".hw-story": "Inter Variable:45",
+        ".hw-intro": "Inter Variable:40",
+        ".hw-action span": "Inter Variable:28",
+        ".hw-faq__q span": "Inter Variable:40"
+      },
+      "fontsStatus": "loaded",
+      "h1Visible": "visible 212.0625",
+      "preloadWarnings": []
+    },
+    "blocked": {
+      "fontRequests": [
+        "/fonts/InterVariable-latin.woff2 ",
+        "/fonts/InterVariable-latin.woff2 "
+      ],
+      "platformFonts": {
+        "#hw-title": "Segoe UI:55",
+        "#hw-cctv-heading": "Segoe UI Semibold:53",
+        ".hw-story": "Segoe UI:45",
+        ".hw-intro": "Segoe UI:40",
+        ".hw-action span": "Segoe UI:28",
+        ".hw-faq__q span": "Segoe UI:40"
+      },
+      "fontsStatus": "error",
+      "h1Visible": "visible 212.0625",
+      "preloadWarnings": []
+    }
+  },
+  "tc18": {
+    "390": {
+      "home": {
+        "h2": {
+          "sel": ".lower h2",
+          "text": "Who we work with.",
+          "fontFamily": "\"Inter Variable\", \"Segoe UI\", system-ui, sans-serif",
+          "fontSize": "27px",
+          "fontWeight": "595",
+          "letterSpacing": "-1.026px",
+          "lineHeight": "31.32px",
+          "color": "rgb(18, 40, 62)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "borderTopColor": "rgb(229, 231, 235)",
+          "borderTopWidth": "0px",
+          "borderLeftColor": "rgb(229, 231, 235)",
+          "borderRadius": "0px",
+          "minHeight": "0px",
+          "boxShadow": "none",
+          "paddingLeft": "0px"
+        },
+        "action": {
+          "text": "Request a hardware quote",
+          "cls": "lower-action",
+          "fontFamily": "\"Inter Variable\", \"Segoe UI\", system-ui, sans-serif",
+          "fontSize": "14px",
+          "fontWeight": "650",
+          "letterSpacing": "normal",
+          "lineHeight": "17.5px",
+          "color": "rgb(34, 76, 136)",
+          "backgroundColor": "rgb(237, 243, 253)",
+          "backgroundImage": "none",
+          "borderTopColor": "rgb(197, 213, 237)",
+          "borderTopWidth": "1px",
+          "borderLeftColor": "rgb(197, 213, 237)",
+          "borderRadius": "8px",
+          "minHeight": "48px",
+          "boxShadow": "none",
+          "paddingLeft": "16px"
+        },
+        "panel": {
+          "sel": ".lower-panel",
+          "text": "IT InfrastructureInstalled and",
+          "fontFamily": "\"Inter Variable\", \"Segoe UI\", system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "letterSpacing": "normal",
+          "lineHeight": "24.8px",
+          "color": "rgb(18, 40, 62)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "backgroundImage": "none",
+          "borderTopColor": "rgb(36, 86, 166)",
+          "borderTopWidth": "4px",
+          "borderLeftColor": "rgb(216, 228, 232)",
+          "borderRadius": "14px",
+          "minHeight": "auto",
+          "boxShadow": "rgba(22, 56, 89, 0.07) 0px 6px 16px 0px, rgba(22, 56, 89, 0.05) 0px 1px 3px 0px",
+          "paddingLeft": "18px"
+        },
+        "chip": {
+          "sel": ".lower-chip",
+          "text": "For my home",
+          "fontFamily": "\"Inter Variable\", \"Segoe UI\", system-ui, sans-serif",
+          "fontSize": "14px",
+          "fontWeight": "600",
+          "letterSpacing": "normal",
+          "lineHeight": "21.7px",
+          "color": "rgb(34, 76, 136)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "backgroundImage": "none",
+          "borderTopColor": "rgb(197, 213, 237)",
+          "borderTopWidth": "1px",
+          "borderLeftColor": "rgb(197, 213, 237)",
+          "borderRadius": "999px",
+          "minHeight": "44px",
+          "boxShadow": "none",
+          "paddingLeft": "12px"
+        }
+      },
+      "hw": {
+        "h2": {
+          "sel": "#hw-computers-heading",
+          "text": "Computer sales & upgrades",
+          "fontFamily": "\"Inter Variable\", \"Segoe UI\", system-ui, sans-serif",
+          "fontSize": "27px",
+          "fontWeight": "595",
+          "letterSpacing": "-1.026px",
+          "lineHeight": "31.32px",
+          "color": "rgb(18, 40, 62)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "borderTopColor": "rgb(229, 231, 235)",
+          "borderTopWidth": "0px",
+          "borderLeftColor": "rgb(229, 231, 235)",
+          "borderRadius": "0px",
+          "minHeight": "0px",
+          "boxShadow": "none",
+          "paddingLeft": "0px"
+        },
+        "action": {
+          "sel": "a.hw-action",
+          "text": "Discuss CCTV for my business",
+          "fontFamily": "\"Inter Variable\", \"Segoe UI\", system-ui, sans-serif",
+          "fontSize": "14px",
+          "fontWeight": "650",
+          "letterSpacing": "normal",
+          "lineHeight": "17.5px",
+          "color": "rgb(34, 76, 136)",
+          "backgroundColor": "rgb(237, 243, 253)",
+          "backgroundImage": "none",
+          "borderTopColor": "rgb(197, 213, 237)",
+          "borderTopWidth": "1px",
+          "borderLeftColor": "rgb(197, 213, 237)",
+          "borderRadius": "8px",
+          "minHeight": "48px",
+          "boxShadow": "none",
+          "paddingLeft": "16px"
+        },
+        "panel": {
+          "sel": ".hw-panel",
+          "text": "Commercial premisesBusiness pr",
+          "fontFamily": "\"Inter Variable\", \"Segoe UI\", system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "letterSpacing": "normal",
+          "lineHeight": "24.8px",
+          "color": "rgb(18, 40, 62)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "backgroundImage": "none",
+          "borderTopColor": "rgb(36, 86, 166)",
+          "borderTopWidth": "4px",
+          "borderLeftColor": "rgb(216, 228, 232)",
+          "borderRadius": "14px",
+          "minHeight": "0px",
+          "boxShadow": "rgba(22, 56, 89, 0.07) 0px 6px 16px 0px, rgba(22, 56, 89, 0.05) 0px 1px 3px 0px",
+          "paddingLeft": "18px"
+        },
+        "chip": {
+          "sel": "a.hw-chip",
+          "text": "CCTV and intercom",
+          "fontFamily": "\"Inter Variable\", \"Segoe UI\", system-ui, sans-serif",
+          "fontSize": "14px",
+          "fontWeight": "600",
+          "letterSpacing": "normal",
+          "lineHeight": "21.7px",
+          "color": "rgb(34, 76, 136)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "backgroundImage": "none",
+          "borderTopColor": "rgb(197, 213, 237)",
+          "borderTopWidth": "1px",
+          "borderLeftColor": "rgb(197, 213, 237)",
+          "borderRadius": "999px",
+          "minHeight": "44px",
+          "boxShadow": "none",
+          "paddingLeft": "12px"
+        },
+        "premisesTrack": {
+          "sel": ".hw-switch--premises",
+          "text": "For my businessFor my home",
+          "fontFamily": "\"Inter Variable\", \"Segoe UI\", system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "letterSpacing": "normal",
+          "lineHeight": "24.8px",
+          "color": "rgb(18, 40, 62)",
+          "backgroundColor": "rgba(255, 255, 255, 0.6)",
+          "backgroundImage": "none",
+          "borderTopColor": "rgb(197, 213, 237)",
+          "borderTopWidth": "1px",
+          "borderLeftColor": "rgb(197, 213, 237)",
+          "borderRadius": "999px",
+          "minHeight": "0px",
+          "boxShadow": "rgba(22, 48, 69, 0.08) 0px 5px 20px 0px, rgba(255, 255, 255, 0.8) 0px 1px 0px 0px inset",
+          "paddingLeft": "4px"
+        }
+      },
+      "diff": {
+        "h2": [],
+        "action": [],
+        "panel": [
+          "minHeight: home auto | hw 0px"
+        ],
+        "chip": []
+      }
+    },
+    "1440": {
+      "home": {
+        "h2": {
+          "sel": ".lower h2",
+          "text": "Who we work with.",
+          "fontFamily": "\"Inter Variable\", \"Segoe UI\", system-ui, sans-serif",
+          "fontSize": "37px",
+          "fontWeight": "595",
+          "letterSpacing": "-1.406px",
+          "lineHeight": "42.92px",
+          "color": "rgb(18, 40, 62)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "borderTopColor": "rgb(229, 231, 235)",
+          "borderTopWidth": "0px",
+          "borderLeftColor": "rgb(229, 231, 235)",
+          "borderRadius": "0px",
+          "minHeight": "0px",
+          "boxShadow": "none",
+          "paddingLeft": "0px"
+        },
+        "action": {
+          "text": "Request a hardware quote",
+          "cls": "lower-action",
+          "fontFamily": "\"Inter Variable\", \"Segoe UI\", system-ui, sans-serif",
+          "fontSize": "14px",
+          "fontWeight": "650",
+          "letterSpacing": "normal",
+          "lineHeight": "17.5px",
+          "color": "rgb(34, 76, 136)",
+          "backgroundColor": "rgb(237, 243, 253)",
+          "backgroundImage": "none",
+          "borderTopColor": "rgb(197, 213, 237)",
+          "borderTopWidth": "1px",
+          "borderLeftColor": "rgb(197, 213, 237)",
+          "borderRadius": "8px",
+          "minHeight": "48px",
+          "boxShadow": "none",
+          "paddingLeft": "16px"
+        },
+        "panel": {
+          "sel": ".lower-panel",
+          "text": "IT InfrastructureInstalled and",
+          "fontFamily": "\"Inter Variable\", \"Segoe UI\", system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "letterSpacing": "normal",
+          "lineHeight": "24.8px",
+          "color": "rgb(18, 40, 62)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "backgroundImage": "none",
+          "borderTopColor": "rgb(36, 86, 166)",
+          "borderTopWidth": "4px",
+          "borderLeftColor": "rgb(216, 228, 232)",
+          "borderRadius": "16px",
+          "minHeight": "auto",
+          "boxShadow": "rgba(22, 56, 89, 0.07) 0px 6px 16px 0px, rgba(22, 56, 89, 0.05) 0px 1px 3px 0px",
+          "paddingLeft": "28px"
+        },
+        "chip": {
+          "sel": ".lower-chip",
+          "text": "For my home",
+          "fontFamily": "\"Inter Variable\", \"Segoe UI\", system-ui, sans-serif",
+          "fontSize": "14px",
+          "fontWeight": "600",
+          "letterSpacing": "normal",
+          "lineHeight": "21.7px",
+          "color": "rgb(34, 76, 136)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "backgroundImage": "none",
+          "borderTopColor": "rgb(197, 213, 237)",
+          "borderTopWidth": "1px",
+          "borderLeftColor": "rgb(197, 213, 237)",
+          "borderRadius": "999px",
+          "minHeight": "44px",
+          "boxShadow": "none",
+          "paddingLeft": "12px"
+        }
+      },
+      "hw": {
+        "h2": {
+          "sel": "#hw-computers-heading",
+          "text": "Computer sales & upgrades",
+          "fontFamily": "\"Inter Variable\", \"Segoe UI\", system-ui, sans-serif",
+          "fontSize": "37px",
+          "fontWeight": "595",
+          "letterSpacing": "-1.406px",
+          "lineHeight": "42.92px",
+          "color": "rgb(18, 40, 62)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "borderTopColor": "rgb(229, 231, 235)",
+          "borderTopWidth": "0px",
+          "borderLeftColor": "rgb(229, 231, 235)",
+          "borderRadius": "0px",
+          "minHeight": "0px",
+          "boxShadow": "none",
+          "paddingLeft": "0px"
+        },
+        "action": {
+          "sel": "a.hw-action",
+          "text": "Discuss CCTV for my business",
+          "fontFamily": "\"Inter Variable\", \"Segoe UI\", system-ui, sans-serif",
+          "fontSize": "14px",
+          "fontWeight": "650",
+          "letterSpacing": "normal",
+          "lineHeight": "17.5px",
+          "color": "rgb(34, 76, 136)",
+          "backgroundColor": "rgb(237, 243, 253)",
+          "backgroundImage": "none",
+          "borderTopColor": "rgb(197, 213, 237)",
+          "borderTopWidth": "1px",
+          "borderLeftColor": "rgb(197, 213, 237)",
+          "borderRadius": "8px",
+          "minHeight": "48px",
+          "boxShadow": "none",
+          "paddingLeft": "16px"
+        },
+        "panel": {
+          "sel": ".hw-panel",
+          "text": "Commercial premisesBusiness pr",
+          "fontFamily": "\"Inter Variable\", \"Segoe UI\", system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "letterSpacing": "normal",
+          "lineHeight": "24.8px",
+          "color": "rgb(18, 40, 62)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "backgroundImage": "none",
+          "borderTopColor": "rgb(36, 86, 166)",
+          "borderTopWidth": "4px",
+          "borderLeftColor": "rgb(216, 228, 232)",
+          "borderRadius": "16px",
+          "minHeight": "0px",
+          "boxShadow": "rgba(22, 56, 89, 0.07) 0px 6px 16px 0px, rgba(22, 56, 89, 0.05) 0px 1px 3px 0px",
+          "paddingLeft": "28px"
+        },
+        "chip": {
+          "sel": "a.hw-chip",
+          "text": "CCTV and intercom",
+          "fontFamily": "\"Inter Variable\", \"Segoe UI\", system-ui, sans-serif",
+          "fontSize": "14px",
+          "fontWeight": "600",
+          "letterSpacing": "normal",
+          "lineHeight": "21.7px",
+          "color": "rgb(34, 76, 136)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "backgroundImage": "none",
+          "borderTopColor": "rgb(197, 213, 237)",
+          "borderTopWidth": "1px",
+          "borderLeftColor": "rgb(197, 213, 237)",
+          "borderRadius": "999px",
+          "minHeight": "44px",
+          "boxShadow": "none",
+          "paddingLeft": "12px"
+        },
+        "premisesTrack": {
+          "sel": ".hw-switch--premises",
+          "text": "For my businessFor my home",
+          "fontFamily": "\"Inter Variable\", \"Segoe UI\", system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "letterSpacing": "normal",
+          "lineHeight": "24.8px",
+          "color": "rgb(18, 40, 62)",
+          "backgroundColor": "rgba(255, 255, 255, 0.6)",
+          "backgroundImage": "none",
+          "borderTopColor": "rgb(197, 213, 237)",
+          "borderTopWidth": "1px",
+          "borderLeftColor": "rgb(197, 213, 237)",
+          "borderRadius": "999px",
+          "minHeight": "0px",
+          "boxShadow": "rgba(22, 48, 69, 0.08) 0px 5px 20px 0px, rgba(255, 255, 255, 0.8) 0px 1px 0px 0px inset",
+          "paddingLeft": "4px"
+        }
+      },
+      "diff": {
+        "h2": [],
+        "action": [],
+        "panel": [
+          "minHeight: home auto | hw 0px"
+        ],
+        "chip": []
+      }
+    }
+  },
+  "tc30": {
+    "business 390": {
+      "count": 92,
+      "failures": [],
+      "min": {
+        "t": "Hardware & IT Support",
+        "ratio": 6.15,
+        "need": 4.5,
+        "size": 13,
+        "gradient": null
+      }
+    },
+    "home 390": {
+      "count": 92,
+      "failures": [],
+      "min": {
+        "t": "Hardware & IT Support",
+        "ratio": 6.15,
+        "need": 4.5,
+        "size": 13,
+        "gradient": null
+      }
+    },
+    "business 1440": {
+      "count": 93,
+      "failures": [],
+      "min": {
+        "t": "Hardware & IT Support",
+        "ratio": 6.15,
+        "need": 4.5,
+        "size": 14,
+        "gradient": null
+      }
+    },
+    "home 1440": {
+      "count": 93,
+      "failures": [],
+      "min": {
+        "t": "Hardware & IT Support",
+        "ratio": 6.15,
+        "need": 4.5,
+        "size": 14,
+        "gradient": null
+      }
+    },
+    "nonText": {
+      "focus224c88_vs_canvas": 8.08,
+      "focus_vs_white": 8.55,
+      "focus_vs_tint": 7.67,
+      "darkFocus9fd9cf_vs_12283e": 9.51,
+      "pillBorder2456a6_vs_trackOnCanvas": 6.95,
+      "actionBorderC5d5ed_vs_white": 1.49,
+      "actionFillEdf3fd_vs_canvas": 1.05,
+      "chipIllustrationWorstCase_muted_on_white90_over_black": 5.19
+    }
+  },
+  "tc33": {
+    "B0 1440": {
+      "origins": [
+        "http://127.0.0.1:4301",
+        "https://fonts.googleapis.com",
+        "https://fonts.gstatic.com"
+      ],
+      "urls": [
+        "/_vercel/insights/script.js 404",
+        "/assets/index-X.css 200",
+        "/assets/index-X.js 200",
+        "/favicon.svg 200",
+        "/hardware 200",
+        "/logo-mark.png 200",
+        "/site-metrics.js 200",
+        "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap 200",
+        "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2 200",
+        "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2 200"
+      ]
+    },
+    "B0 390": {
+      "origins": [
+        "http://127.0.0.1:4301",
+        "https://fonts.googleapis.com",
+        "https://fonts.gstatic.com"
+      ],
+      "urls": [
+        "/_vercel/insights/script.js 404",
+        "/assets/index-X.css 200",
+        "/assets/index-X.js 200",
+        "/hardware 200",
+        "/logo-mark.png 200",
+        "/site-metrics.js 200",
+        "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap 200",
+        "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2 200",
+        "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2 200"
+      ]
+    },
+    "B1 1440": {
+      "origins": [
+        "http://127.0.0.1:4300",
+        "https://fonts.googleapis.com",
+        "https://fonts.gstatic.com"
+      ],
+      "urls": [
+        "/_vercel/insights/script.js 404",
+        "/assets/index-X.css 200",
+        "/assets/index-X.js 200",
+        "/fonts/InterVariable-latin.woff2 200",
+        "/hardware 200",
+        "/logo-mark.png 200",
+        "/site-metrics.js 200",
+        "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap 200",
+        "https://fonts.gstatic.com/l/font?kit=QGYFz_MVcBeNP4NjuGObqx1XmO1I4QK1aYqc4vi0GKDIIyGCBNBZBFQ&skey=bafc0b239d492b2c&v=v15 200",
+        "https://fonts.gstatic.com/l/font?kit=UcCB3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfU5NJeWUdIOjBeTGiXZdND2M&skey=c491285d6722e4fa&v=v21 200"
+      ]
+    },
+    "B1 390": {
+      "origins": [
+        "http://127.0.0.1:4300",
+        "https://fonts.googleapis.com",
+        "https://fonts.gstatic.com"
+      ],
+      "urls": [
+        "/_vercel/insights/script.js 404",
+        "/assets/index-X.css 200",
+        "/assets/index-X.js 200",
+        "/fonts/InterVariable-latin.woff2 200",
+        "/hardware 200",
+        "/logo-mark.png 200",
+        "/site-metrics.js 200",
+        "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap 200",
+        "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2 200",
+        "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2 200"
+      ]
+    },
+    "diff 1440": {
+      "onlyB1": [
+        "/fonts/InterVariable-latin.woff2 200",
+        "https://fonts.gstatic.com/l/font?kit=QGYFz_MVcBeNP4NjuGObqx1XmO1I4QK1aYqc4vi0GKDIIyGCBNBZBFQ&skey=bafc0b239d492b2c&v=v15 200",
+        "https://fonts.gstatic.com/l/font?kit=UcCB3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfU5NJeWUdIOjBeTGiXZdND2M&skey=c491285d6722e4fa&v=v21 200"
+      ],
+      "onlyB0": [
+        "/favicon.svg 200",
+        "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2 200",
+        "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2 200"
+      ],
+      "newOrigins": [
+        "http://127.0.0.1:4300"
+      ]
+    },
+    "diff 390": {
+      "onlyB1": [
+        "/fonts/InterVariable-latin.woff2 200"
+      ],
+      "onlyB0": [],
+      "newOrigins": [
+        "http://127.0.0.1:4300"
+      ]
+    }
+  },
+  "tc35": {
+    "B0": {
+      "desktopNavLink": "Hardware & IT Support",
+      "afterDesktopNav": "/hardware | CCTV, Computers & Server Infrastructure | SAURIK IT",
+      "menu360": {
+        "menuButtonReached": false,
+        "opened": {
+          "expanded": "false",
+          "focus": "Skip to contentSAURI",
+          "hasHardware": true
+        },
+        "closedByEsc": {
+          "expanded": "false",
+          "focus": null,
+          "menuVisible": false
+        },
+        "tabsToHardwareLink": null,
+        "landed": "/contact"
+      },
+      "menu1024": {
+        "menuButtonReached": false,
+        "opened": {
+          "expanded": "false",
+          "focus": "Skip to contentSAURI",
+          "hasHardware": true
+        },
+        "closedByEsc": {
+          "expanded": "false",
+          "focus": null,
+          "menuVisible": false
+        },
+        "tabsToHardwareLink": null,
+        "landed": "/hardware"
+      },
+      "widgets": {
+        "btns": [
+          "Close navigation menu",
+          "Open WhatsApp assistance helper",
+          "Chat on WhatsApp with SAURIK IT",
+          "Open AI Voice and Chat Assistant"
+        ],
+        "waState": {
+          "open": [],
+          "labels": [
+            "Close WhatsApp chat popup",
+            "Close WhatsApp chat"
+          ]
+        },
+        "chatOpen": true,
+        "chatAfterEsc": false,
+        "waOpens": []
+      },
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found) @/_vercel/insights/script.js"
+      ],
+      "exceptions": []
+    },
+    "B1": {
+      "desktopNavLink": "Hardware & IT Support",
+      "afterDesktopNav": "/hardware | CCTV, Computers & Server Infrastructure | SAURIK IT",
+      "menu360": {
+        "menuButtonReached": false,
+        "opened": {
+          "expanded": "false",
+          "focus": "Skip to contentSAURI",
+          "hasHardware": true
+        },
+        "closedByEsc": {
+          "expanded": "false",
+          "focus": null,
+          "menuVisible": false
+        },
+        "tabsToHardwareLink": null,
+        "landed": "/contact"
+      },
+      "menu1024": {
+        "menuButtonReached": false,
+        "opened": {
+          "expanded": "false",
+          "focus": "Skip to contentSAURI",
+          "hasHardware": true
+        },
+        "closedByEsc": {
+          "expanded": "false",
+          "focus": null,
+          "menuVisible": false
+        },
+        "tabsToHardwareLink": null,
+        "landed": "/hardware"
+      },
+      "widgets": {
+        "btns": [
+          "Close navigation menu",
+          "Open WhatsApp assistance helper",
+          "Chat on WhatsApp with SAURIK IT",
+          "Open AI Voice and Chat Assistant"
+        ],
+        "waState": {
+          "open": [],
+          "labels": [
+            "Close WhatsApp chat popup",
+            "Close WhatsApp chat"
+          ]
+        },
+        "chatOpen": true,
+        "chatAfterEsc": false,
+        "waOpens": []
+      },
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found) @/_vercel/insights/script.js"
+      ],
+      "exceptions": []
+    }
+  }
+}

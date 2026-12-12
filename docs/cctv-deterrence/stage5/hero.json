@@ -1,0 +1,561 @@
+{
+ "360": {
+  "hero": {
+   "vw": 360,
+   "wrap": {
+    "l": 16,
+    "r": 344,
+    "t": 119,
+    "b": 704.9,
+    "w": 328,
+    "h": 585.9
+   },
+   "section": {
+    "l": 0,
+    "r": 360,
+    "t": 81,
+    "b": 756.9,
+    "w": 360,
+    "h": 675.9
+   },
+   "h1": {
+    "l": 16,
+    "r": 344,
+    "t": 149.9,
+    "b": 312.1,
+    "w": 328,
+    "h": 162.2
+   },
+   "h1TextRight": 289.7,
+   "introTextRight": 322.5,
+   "actions": {
+    "l": 16,
+    "r": 344,
+    "t": 486.9,
+    "b": 588.9,
+    "w": 328,
+    "h": 102
+   },
+   "chips": [
+    {
+     "l": 16,
+     "r": 199.3,
+     "t": 608.9,
+     "b": 652.9,
+     "w": 183.3,
+     "h": 44
+    },
+    {
+     "l": 207.3,
+     "r": 333.4,
+     "t": 608.9,
+     "b": 652.9,
+     "w": 126.1,
+     "h": 44
+    },
+    {
+     "l": 16,
+     "r": 119.7,
+     "t": 660.9,
+     "b": 704.9,
+     "w": 103.7,
+     "h": 44
+    }
+   ],
+   "location": 330.8,
+   "maxContentRight": 344,
+   "emptyRight": 0,
+   "emptyRightPct": 0,
+   "headerLogoLeft": 16,
+   "headerBottom": 81,
+   "footerContainerLeft": 16,
+   "cctvTopInViewport": 756.9,
+   "fixed": [
+    {
+     "c": "fixed bottom-6 right-6 z-40 flex flex-col items-en",
+     "l": 284,
+     "r": 336,
+     "t": 564,
+     "b": 616,
+     "w": 52,
+     "h": 52
+    },
+    {
+     "c": "fixed bottom-6 left-6 z-40 flex flex-col items-sta",
+     "l": 24,
+     "r": 80,
+     "t": 560,
+     "b": 616,
+     "w": 56,
+     "h": 56
+    }
+   ],
+   "covered": [
+    [
+     "Computers",
+     1
+    ]
+   ]
+  },
+  "gapHw": {
+   "gap": 80,
+   "footerMt": "80px",
+   "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+   "bodyBg": "rgb(247, 249, 248)",
+   "mainBg": "rgba(0, 0, 0, 0)"
+  },
+  "gapHome": {
+   "gap": 96,
+   "footerMt": "80px",
+   "footerClass": "bg-surface border-t border-border-subtle pt-16 mt-20 text-ink-secondary pv-fab-footer",
+   "bodyBg": "rgb(247, 249, 248)",
+   "mainBg": "rgba(0, 0, 0, 0)"
+  }
+ },
+ "390": {
+  "hero": {
+   "vw": 390,
+   "wrap": {
+    "l": 16,
+    "r": 374,
+    "t": 119,
+    "b": 716.3,
+    "w": 358,
+    "h": 597.3
+   },
+   "section": {
+    "l": 0,
+    "r": 390,
+    "t": 81,
+    "b": 768.3,
+    "w": 390,
+    "h": 687.3
+   },
+   "h1": {
+    "l": 16,
+    "r": 374,
+    "t": 149.9,
+    "b": 323.5,
+    "w": 358,
+    "h": 173.6
+   },
+   "h1TextRight": 308.9,
+   "introTextRight": 353.1,
+   "actions": {
+    "l": 16,
+    "r": 374,
+    "t": 498.3,
+    "b": 600.3,
+    "w": 358,
+    "h": 102
+   },
+   "chips": [
+    {
+     "l": 16,
+     "r": 199.3,
+     "t": 620.3,
+     "b": 664.3,
+     "w": 183.3,
+     "h": 44
+    },
+    {
+     "l": 207.3,
+     "r": 333.4,
+     "t": 620.3,
+     "b": 664.3,
+     "w": 126.1,
+     "h": 44
+    },
+    {
+     "l": 16,
+     "r": 119.7,
+     "t": 672.3,
+     "b": 716.3,
+     "w": 103.7,
+     "h": 44
+    }
+   ],
+   "location": 330.8,
+   "maxContentRight": 374,
+   "emptyRight": 0,
+   "emptyRightPct": 0,
+   "headerLogoLeft": 16,
+   "headerBottom": 81,
+   "footerContainerLeft": 16,
+   "cctvTopInViewport": 768.3,
+   "fixed": [
+    {
+     "c": "fixed bottom-6 right-6 z-40 flex flex-col items-en",
+     "l": 314,
+     "r": 366,
+     "t": 768,
+     "b": 820,
+     "w": 52,
+     "h": 52
+    },
+    {
+     "c": "fixed bottom-6 left-6 z-40 flex flex-col items-sta",
+     "l": 24,
+     "r": 80,
+     "t": 764,
+     "b": 820,
+     "w": 56,
+     "h": 56
+    }
+   ],
+   "covered": []
+  },
+  "gapHw": {
+   "gap": 80,
+   "footerMt": "80px",
+   "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+   "bodyBg": "rgb(247, 249, 248)",
+   "mainBg": "rgba(0, 0, 0, 0)"
+  },
+  "gapHome": {
+   "gap": 96,
+   "footerMt": "80px",
+   "footerClass": "bg-surface border-t border-border-subtle pt-16 mt-20 text-ink-secondary pv-fab-footer",
+   "bodyBg": "rgb(247, 249, 248)",
+   "mainBg": "rgba(0, 0, 0, 0)"
+  }
+ },
+ "768": {
+  "hero": {
+   "vw": 768,
+   "wrap": {
+    "l": 24,
+    "r": 744,
+    "t": 137,
+    "b": 605.2,
+    "w": 720,
+    "h": 468.2
+   },
+   "section": {
+    "l": 0,
+    "r": 768,
+    "t": 81,
+    "b": 677.2,
+    "w": 768,
+    "h": 596.2
+   },
+   "h1": {
+    "l": 24,
+    "r": 553,
+    "t": 173.2,
+    "b": 316.7,
+    "w": 529,
+    "h": 143.5
+   },
+   "h1TextRight": 445.4,
+   "introTextRight": 496,
+   "actions": {
+    "l": 24,
+    "r": 524,
+    "t": 487.2,
+    "b": 537.2,
+    "w": 500,
+    "h": 50
+   },
+   "chips": [
+    {
+     "l": 24,
+     "r": 207.3,
+     "t": 561.2,
+     "b": 605.2,
+     "w": 183.3,
+     "h": 44
+    },
+    {
+     "l": 215.3,
+     "r": 341.4,
+     "t": 561.2,
+     "b": 605.2,
+     "w": 126.1,
+     "h": 44
+    },
+    {
+     "l": 349.4,
+     "r": 453.1,
+     "t": 561.2,
+     "b": 605.2,
+     "w": 103.7,
+     "h": 44
+    }
+   ],
+   "location": 338.8,
+   "maxContentRight": 524,
+   "emptyRight": 220,
+   "emptyRightPct": 30.6,
+   "headerLogoLeft": 24,
+   "headerBottom": 81,
+   "footerContainerLeft": 24,
+   "cctvTopInViewport": 677.2,
+   "fixed": [
+    {
+     "c": "fixed bottom-6 right-6 z-40 flex flex-col items-en",
+     "l": 535.5,
+     "r": 744,
+     "t": 948,
+     "b": 1000,
+     "w": 208.5,
+     "h": 52
+    },
+    {
+     "c": "fixed bottom-6 left-6 z-40 flex flex-col items-sta",
+     "l": 24,
+     "r": 80,
+     "t": 944,
+     "b": 1000,
+     "w": 56,
+     "h": 56
+    }
+   ],
+   "covered": [
+    [
+     "For my business",
+     1
+    ],
+    [
+     "For my home",
+     1
+    ]
+   ]
+  },
+  "gapHw": {
+   "gap": 80,
+   "footerMt": "80px",
+   "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+   "bodyBg": "rgb(247, 249, 248)",
+   "mainBg": "rgba(0, 0, 0, 0)"
+  },
+  "gapHome": {
+   "gap": 96,
+   "footerMt": "80px",
+   "footerClass": "bg-surface border-t border-border-subtle pt-16 mt-20 text-ink-secondary pv-fab-footer",
+   "bodyBg": "rgb(247, 249, 248)",
+   "mainBg": "rgba(0, 0, 0, 0)"
+  }
+ },
+ "1024": {
+  "hero": {
+   "vw": 1024,
+   "wrap": {
+    "l": 32,
+    "r": 992,
+    "t": 158,
+    "b": 693.5,
+    "w": 960,
+    "h": 535.5
+   },
+   "section": {
+    "l": 0,
+    "r": 1024,
+    "t": 81,
+    "b": 774.5,
+    "w": 1024,
+    "h": 693.5
+   },
+   "h1": {
+    "l": 32,
+    "r": 587.8,
+    "t": 194.2,
+    "b": 344.9,
+    "w": 555.8,
+    "h": 150.8
+   },
+   "h1TextRight": 474.8,
+   "introTextRight": 504,
+   "actions": {
+    "l": 32,
+    "r": 532,
+    "t": 515.5,
+    "b": 625.5,
+    "w": 500,
+    "h": 110
+   },
+   "chips": [
+    {
+     "l": 32,
+     "r": 215.3,
+     "t": 649.5,
+     "b": 693.5,
+     "w": 183.3,
+     "h": 44
+    },
+    {
+     "l": 223.3,
+     "r": 349.4,
+     "t": 649.5,
+     "b": 693.5,
+     "w": 126.1,
+     "h": 44
+    },
+    {
+     "l": 357.4,
+     "r": 461.1,
+     "t": 649.5,
+     "b": 693.5,
+     "w": 103.7,
+     "h": 44
+    }
+   ],
+   "location": 346.8,
+   "maxContentRight": 532,
+   "emptyRight": 460,
+   "emptyRightPct": 47.9,
+   "headerLogoLeft": 32,
+   "headerBottom": 81,
+   "footerContainerLeft": 32,
+   "cctvTopInViewport": 774.5,
+   "fixed": [
+    {
+     "c": "fixed bottom-6 right-6 z-40 flex flex-col items-en",
+     "l": 791.5,
+     "r": 1000,
+     "t": 692,
+     "b": 744,
+     "w": 208.5,
+     "h": 52
+    },
+    {
+     "c": "fixed bottom-6 left-6 z-40 flex flex-col items-sta",
+     "l": 24,
+     "r": 80,
+     "t": 688,
+     "b": 744,
+     "w": 56,
+     "h": 56
+    }
+   ],
+   "covered": [
+    [
+     "CCTV and intercom",
+     1
+    ]
+   ]
+  },
+  "gapHw": {
+   "gap": 80,
+   "footerMt": "80px",
+   "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+   "bodyBg": "rgb(247, 249, 248)",
+   "mainBg": "rgba(0, 0, 0, 0)"
+  },
+  "gapHome": {
+   "gap": 96,
+   "footerMt": "80px",
+   "footerClass": "bg-surface border-t border-border-subtle pt-16 mt-20 text-ink-secondary pv-fab-footer",
+   "bodyBg": "rgb(247, 249, 248)",
+   "mainBg": "rgba(0, 0, 0, 0)"
+  }
+ },
+ "1440": {
+  "hero": {
+   "vw": 1440,
+   "wrap": {
+    "l": 112,
+    "r": 1328,
+    "t": 158,
+    "b": 708.8,
+    "w": 1216,
+    "h": 550.8
+   },
+   "section": {
+    "l": 0,
+    "r": 1440,
+    "t": 81,
+    "b": 789.8,
+    "w": 1440,
+    "h": 708.8
+   },
+   "h1": {
+    "l": 112,
+    "r": 893.6,
+    "t": 194.2,
+    "b": 406.3,
+    "w": 781.6,
+    "h": 212.1
+   },
+   "h1TextRight": 734.6,
+   "introTextRight": 659,
+   "actions": {
+    "l": 112,
+    "r": 612,
+    "t": 590.8,
+    "b": 640.8,
+    "w": 500,
+    "h": 50
+   },
+   "chips": [
+    {
+     "l": 112,
+     "r": 295.3,
+     "t": 664.8,
+     "b": 708.8,
+     "w": 183.3,
+     "h": 44
+    },
+    {
+     "l": 303.3,
+     "r": 429.4,
+     "t": 664.8,
+     "b": 708.8,
+     "w": 126.1,
+     "h": 44
+    },
+    {
+     "l": 437.4,
+     "r": 541.1,
+     "t": 664.8,
+     "b": 708.8,
+     "w": 103.7,
+     "h": 44
+    }
+   ],
+   "location": 426.8,
+   "maxContentRight": 734.6,
+   "emptyRight": 593.4,
+   "emptyRightPct": 48.8,
+   "headerLogoLeft": 112,
+   "headerBottom": 81,
+   "footerContainerLeft": 112,
+   "cctvTopInViewport": 789.8,
+   "fixed": [
+    {
+     "c": "fixed bottom-6 right-6 z-40 flex flex-col items-en",
+     "l": 1207.5,
+     "r": 1416,
+     "t": 824,
+     "b": 876,
+     "w": 208.5,
+     "h": 52
+    },
+    {
+     "c": "fixed bottom-6 left-6 z-40 flex flex-col items-sta",
+     "l": 24,
+     "r": 80,
+     "t": 820,
+     "b": 876,
+     "w": 56,
+     "h": 56
+    }
+   ],
+   "covered": []
+  },
+  "gapHw": {
+   "gap": 80,
+   "footerMt": "80px",
+   "footerClass": "bg-surface border-t border-border-subtle pt-16 pb-12 mt-20 text-ink-secondary",
+   "bodyBg": "rgb(247, 249, 248)",
+   "mainBg": "rgba(0, 0, 0, 0)"
+  },
+  "gapHome": {
+   "gap": 96,
+   "footerMt": "80px",
+   "footerClass": "bg-surface border-t border-border-subtle pt-16 mt-20 text-ink-secondary pv-fab-footer",
+   "bodyBg": "rgb(247, 249, 248)",
+   "mainBg": "rgba(0, 0, 0, 0)"
+  }
+ }
+}

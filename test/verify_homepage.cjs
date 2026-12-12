@@ -1084,7 +1084,8 @@ async function verifyClosingVideo(closingVideoShips) {
     for (const file of listFiles(dist)) {
       assert.ok(!path.basename(file).includes('closing-band'), `dist must not contain ${path.relative(dist, file)} while the video is withdrawn`);
     }
-    assert.equal(fs.existsSync(path.join(dist, 'media')), false, 'No dist/media folder while the video is withdrawn');
+    // FEAT-008 DEF-01 (ADR-011): other media (dist/media/cctv-scenes/) may ship by data change, so only closing-band is barred.
+    assert.equal(fs.existsSync(distMediaDirectory), false, 'No dist/media/closing-band folder while the video is withdrawn');
   }
   for (const directory of mediaChecks) {
     for (const name of names) {

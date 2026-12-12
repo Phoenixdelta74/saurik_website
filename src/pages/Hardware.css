@@ -1,0 +1,379 @@
+/* FEAT-008 (ADR-010): /hardware main content. Page-scoped: every selector starts with .hw-page and every class uses the
+   hw- prefix. Rules marked "mirror" copy their declarations literally from src/components/Homepage.css (same custom
+   property names), and test/verify_hardware.cjs fails if a mirrored declaration drifts. No @font-face here: the page
+   relies on the single "Inter Variable" declaration in Homepage.css. Values: docs/cctv-deterrence/design.md. */
+
+/* ---- Root (mirror: .homepage-opening, .homepage-opening .lower, .homepage-opening .lower-panel hardware values) ---- */
+.hw-page {
+  color-scheme: light;
+  --canvas: #f7f9f8;
+  --surface: #fff;
+  --ink: #12283e;
+  --muted: #4d6071;
+  --line: #dce4e9;
+  --blue: #224c88;
+  --teal: #00655c;
+  --accent-hw: #2456a6;
+  --accent-sw: #087f72;
+  --tint-hw: #edf3fd;
+  --tint-sw: #ecf6f3;
+  --accent: var(--accent-hw);
+  --tint: var(--tint-hw);
+  --ink-accent: var(--blue);
+  --hover: #e0ebfc;
+  --chip-border: #c5d5ed;
+  font: 400 1rem/1.55 "Inter Variable", "Segoe UI", system-ui, sans-serif;
+  background: var(--canvas);
+  color: var(--ink);
+}
+.hw-page :where(h1, h2, h3, p, figure, fieldset, legend) { margin: 0; }
+.hw-page :is(h1, h2, h3, h4) { font-family: inherit; color: inherit; }
+.hw-page :is(ol, ul) { margin: 0; padding: 0; list-style: none; }
+.hw-page :focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
+.hw-page svg { flex-shrink: 0; }
+.hw-page .hw-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* ---- Grid and section rhythm (mirror: .wrap, .lower-section and variants) ---- */
+.hw-page .hw-wrap { width: min(100% - 32px, 1248px); margin-inline: auto; }
+@media (min-width: 640px) { .hw-page .hw-wrap { width: min(100% - 48px, 1232px); } }
+@media (min-width: 1024px) { .hw-page .hw-wrap { width: min(100% - 64px, 1216px); } }
+.hw-page .hw-section { padding-block: 88px; }
+.hw-page .hw-section--rule { padding-top: 0; }
+.hw-page .hw-section--rule > .hw-wrap { padding-top: 88px; border-top: 1px solid var(--line); }
+.hw-page .hw-section--band { background: var(--surface); border-block: 1px solid var(--line); }
+
+/* ---- Type roles (mirror: .lower-label, .lower h2, .lower-intro, .lower-tag, .lower-panel__label, h1) ---- */
+.hw-page .hw-label { display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: 14px; font-weight: 600; line-height: 1.3; letter-spacing: .005em; }
+/* Allowed difference (a): a solid hardware bar instead of the homepage's blue/teal split. */
+.hw-page .hw-label::before { content: ""; flex: none; width: 22px; height: 3px; border-radius: 2px; background: var(--accent-hw); }
+.hw-page h2 { margin-top: 12px; font-size: clamp(27px, 3vw, 37px); font-weight: 595; line-height: 1.16; letter-spacing: -.038em; text-wrap: balance; }
+.hw-page .hw-intro { max-width: 62ch; margin-top: 14px; color: var(--muted); font-size: clamp(16px, 1.25vw, 18px); line-height: 1.56; text-wrap: pretty; }
+.hw-page .hw-body { max-width: 62ch; margin-top: 12px; color: var(--muted); font-size: 16px; line-height: 1.56; }
+.hw-page .hw-tag { display: inline-flex; align-items: center; gap: 7px; font-size: 13px; font-weight: 650; line-height: 1.3; }
+.hw-page .hw-tag::before { content: ""; width: 8px; height: 8px; border-radius: 2px; background: currentColor; }
+.hw-page .hw-tag--hardware { color: var(--blue); }
+/* Premises tags carry the Building2 or House icon in place of the square (Gate B Q6: words and an icon, not colour). */
+.hw-page .hw-tag--icon::before { content: none; }
+.hw-page .hw-tag--icon svg { color: var(--accent-hw); }
+.hw-page .hw-panel__label { font-size: 19px; font-weight: 650; line-height: 1.25; letter-spacing: -.02em; }
+.hw-page h1 {
+  max-width: 11.5em;
+  font-size: clamp(46px, 4.72vw, 70px);
+  font-weight: 480;
+  line-height: 1.04;
+  letter-spacing: -.046em;
+  text-wrap: balance;
+}
+
+/* ---- Panel, icon box, chips, actions, links (mirror: .lower-panel, .lower-panel__icon, .lower-chip(s), .lower-action,
+   .action + .hardware, .lower-text-link, .lower-item h3 / a / __line, .lower-arrow, .lower-cta) ---- */
+.hw-page .hw-panel { --accent: var(--accent-hw); --tint: var(--tint-hw); --ink-accent: var(--blue); --hover: #e0ebfc; --chip-border: #c5d5ed;
+  display: flex; flex-direction: column; padding: 28px; border: 1px solid #d8e4e8; border-top: 4px solid var(--accent); border-radius: 16px; background: var(--surface); box-shadow: 0 6px 16px #16385912, 0 1px 3px #1638590d; }
+.hw-page .hw-icon-box { grid-row: span 2; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 10px; background: var(--tint); color: var(--accent); }
+.hw-page .hw-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.hw-page .hw-chip { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; padding: 0 14px 0 12px; border: 1px solid var(--chip-border); border-radius: 999px; background: #fff; color: var(--ink-accent); font-size: 14px; font-weight: 600; text-decoration: none; }
+.hw-page .hw-action { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 16px; border: 1px solid var(--chip-border); border-radius: 8px; background: var(--tint); color: var(--ink-accent); font-size: 14px; font-weight: 650; line-height: 1.25; text-decoration: none; }
+.hw-page .hw-action:active { border-color: var(--accent); background: var(--hover); }
+.hw-page .hw-hero-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  max-width: 500px;
+  margin-top: 29px;
+}
+.hw-page .hw-hero-action {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 50px;
+  padding: 9px 13px;
+  border: 1px solid var(--button-border);
+  border-radius: 8px;
+  background: var(--button-fill);
+  color: var(--button-ink);
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.25;
+  text-decoration: none;
+}
+.hw-page .hw-hero-action:hover { background: var(--button-hover); }
+.hw-page .hw-hardware { --button-fill: #edf3fd; --button-border: #c5d5ed; --button-hover: #e0ebfc; --button-ink: var(--blue); }
+/* Allowed difference (d): the WhatsApp action is the quiet (white) variant of the same hardware action. */
+.hw-page .hw-hardware--quiet { --button-fill: var(--surface); }
+.hw-page .hw-hero-action:active { border-color: var(--accent-hw); background: var(--button-hover); }
+.hw-page .hw-text-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-top: 18px; color: var(--blue); font-size: 16px; font-weight: 650; text-decoration: none; text-underline-offset: 4px; }
+.hw-page .hw-text-link:active { color: #1b3d6e; }
+.hw-page .hw-item-title { font-size: 16px; font-weight: 650; line-height: 1.3; letter-spacing: -.015em; }
+.hw-page .hw-item-title a { display: inline-flex; align-items: flex-end; gap: 6px; min-height: 44px; padding-top: 8px; text-decoration: none; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.hw-page .hw-arrow { margin-bottom: 2px; color: var(--accent); }
+.hw-page .hw-item-line { margin-top: 6px; color: var(--muted); font-size: 15px; line-height: 1.5; }
+.hw-page .hw-cta { display: inline-flex; justify-self: end; align-items: center; justify-content: space-between; gap: 14px; min-height: 52px; padding: 0 20px; border-radius: 8px; background: #fff; color: #12283e; font-size: 15px; font-weight: 650; text-decoration: none; }
+
+/* ---- 1. Hero (homepage hero values; compact in-page chips per Gate B Q5) ---- */
+.hw-page .hw-hero { padding-block: 77px 81px; }
+.hw-page .hw-hero h1 { margin-top: 18px; }
+.hw-page .hw-hero__intro { max-width: 46ch; margin-top: 23px; color: var(--muted); font-size: clamp(17px, 1.45vw, 20px); line-height: 1.56; text-wrap: pretty; }
+.hw-page .hw-location { display: flex; align-items: center; gap: 8px; margin-top: 18px; color: var(--ink); font-size: 15px; font-weight: 600; line-height: 1.4; }
+.hw-page .hw-location svg { color: var(--accent-hw); }
+.hw-page .hw-jump { margin-top: 24px; }
+.hw-page .hw-jump .hw-chips { margin-top: 0; }
+.hw-page .hw-chip svg { color: var(--accent-hw); }
+/* DES-01: the approved 7fr / 5fr hero (mockup.html) at 1024 px and wider, with the Q5 chips in the right column under a
+   visible "On this page" label. The base rule must precede the media block so the label shows only at 1024 px and wider. */
+.hw-page .hw-jump__label { display: none; margin-bottom: 10px; color: var(--muted); font-size: 13px; font-weight: 600; line-height: 1.3; }
+@media (min-width: 1024px) {
+  .hw-page .hw-hero .hw-wrap { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: 64px; align-items: end; }
+  .hw-page .hw-hero .hw-wrap > :not(.hw-jump) { grid-column: 1; }
+  .hw-page .hw-jump { grid-column: 2; grid-row: 1 / span 5; align-self: end; margin-top: 0; }
+  .hw-page .hw-jump__label { display: block; }
+}
+
+/* ---- 2. CCTV centrepiece ---- */
+.hw-page .hw-cctv__head { display: flex; flex-direction: column; align-items: center; max-width: 880px; margin-inline: auto; text-align: center; }
+.hw-page .hw-cctv__head .hw-intro { margin-top: 18px; }
+/* Story headline: the homepage .lower-about h2 display role, set on a <p> (design.md decision 4). */
+.hw-page .hw-story { max-width: 15em; margin-top: 22px; font-size: clamp(36px, 4.3vw, 60px); font-weight: 480; line-height: 1.04; letter-spacing: -.046em; text-wrap: balance; }
+
+/* Glass switches (ADR-011 Decision 3; FEAT-008 new values, design.md section 4). Native radios in a fieldset; the visible
+   state, the sliding pill and the premises panels follow :checked through :has(). */
+.hw-page .hw-switch-group { min-width: 0; padding: 0; border: 0; }
+.hw-page .hw-switch-group--premises { margin-top: 30px; }
+.hw-page .hw-switch { position: relative; isolation: isolate; display: inline-grid; grid-template-columns: 1fr 1fr; gap: 4px; border-radius: 999px; }
+.hw-page .hw-switch__option { position: relative; z-index: 1; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; border: 1px solid transparent; border-radius: 999px; font-size: 14px; font-weight: 600; line-height: 1.2; letter-spacing: -.01em; white-space: nowrap; cursor: pointer; }
+.hw-page .hw-switch__input { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; opacity: 0; }
+.hw-page .hw-switch--premises { padding: 4px; border: 1px solid #c5d5ed; background: rgb(255 255 255 / .6); box-shadow: 0 5px 20px rgb(22 48 69 / .08), inset 0 1px 0 rgb(255 255 255 / .8); -webkit-backdrop-filter: blur(16px) saturate(1.4); backdrop-filter: blur(16px) saturate(1.4); }
+.hw-page .hw-switch--premises .hw-switch__option { padding: 0 18px 0 16px; color: var(--blue); }
+.hw-page .hw-switch--view { padding: 5px; border: 1px solid rgb(255 255 255 / .35); background: rgb(18 40 62 / .76); box-shadow: 0 8px 24px rgb(8 24 36 / .28), inset 0 1px 0 rgb(255 255 255 / .18); -webkit-backdrop-filter: blur(16px) saturate(1.3); backdrop-filter: blur(16px) saturate(1.3); }
+.hw-page .hw-switch--view .hw-switch__option { padding: 0 18px; color: #fff; }
+/* DES-02: truly equal segments, so the 50 % pill always sits on the selected one even when a label is wider than 1fr. */
+.hw-page .hw-switch--view { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+@supports selector(:has(*)) {
+  /* Equal-width segments; the pill is a ::before positioned by the checked radio (no measuring script). */
+  .hw-page .hw-switch::before { content: ""; position: absolute; z-index: 0; top: 4px; bottom: 4px; left: 4px; width: calc(50% - 6px); border-radius: 999px; pointer-events: none; }
+  .hw-page .hw-switch--premises::before { border: 1px solid #2456a6; background: linear-gradient(145deg, #fff, #edf3fd); box-shadow: 0 2px 7px rgb(34 76 136 / .14), inset 0 1px 1px rgb(255 255 255 / .75); }
+  .hw-page .hw-switch--view::before { top: 5px; bottom: 5px; left: 5px; width: calc(50% - 7px); background: rgb(255 255 255 / .92); box-shadow: 0 2px 8px rgb(8 24 36 / .25); }
+  .hw-page .hw-switch:has(.hw-switch__option:nth-child(2) .hw-switch__input:checked)::before { transform: translateX(calc(100% + 4px)); }
+  .hw-page .hw-switch--view .hw-switch__option:has(.hw-switch__input:checked) { color: var(--ink); }
+  .hw-page .hw-switch--premises .hw-switch__option:has(.hw-switch__input:focus-visible) { outline: 3px solid var(--blue); outline-offset: 4px; }
+  /* G-11: the comparison ring is #9fd9cf with a navy inner ring, kept inside the 5 px track padding. */
+  .hw-page .hw-switch--view .hw-switch__option:has(.hw-switch__input:focus-visible) { outline: 3px solid #9fd9cf; outline-offset: 2px; box-shadow: 0 0 0 2px #12283e; }
+  @media (hover: hover) {
+    .hw-page .hw-switch--premises .hw-switch__option:not(:has(.hw-switch__input:checked)):hover { background: rgb(237 243 253 / .8); }
+    .hw-page .hw-switch--view .hw-switch__option:not(:has(.hw-switch__input:checked)):hover { background: rgb(255 255 255 / .12); }
+  }
+  .hw-page .hw-switch--premises .hw-switch__option:not(:has(.hw-switch__input:checked)):active { background: #e0ebfc; }
+  .hw-page .hw-switch--view .hw-switch__option:not(:has(.hw-switch__input:checked)):active { background: rgb(255 255 255 / .2); }
+
+  /* Premises: only the checked premises' action and planning panel show (HW-5). */
+  .hw-page .hw-cctv:has(input[name="hw-premises"][value="home"]:checked) .hw-premises--business { display: none; }
+  .hw-page .hw-cctv:has(input[name="hw-premises"][value="business"]:checked) .hw-premises--home { display: none; }
+
+  /* Scene: the image for the checked premises and view (default business, with visible CCTV). */
+  .hw-page .hw-cctv:has(input[name="hw-premises"][value="home"]:checked) .hw-scene__img--business-with,
+  .hw-page .hw-cctv:has(input[name="hw-view"][value="without"]:checked) .hw-scene__img--business-with { opacity: 0; visibility: hidden; }
+  .hw-page .hw-cctv:has(input[name="hw-premises"][value="business"]:checked):has(input[name="hw-view"][value="without"]:checked) .hw-scene__img--business-without,
+  .hw-page .hw-cctv:has(input[name="hw-premises"][value="home"]:checked):has(input[name="hw-view"][value="with"]:checked) .hw-scene__img--home-with,
+  .hw-page .hw-cctv:has(input[name="hw-premises"][value="home"]:checked):has(input[name="hw-view"][value="without"]:checked) .hw-scene__img--home-without { opacity: 1; visibility: visible; }
+}
+/* No :has(): the switches are hidden and both premises blocks show, one after the other (HW-4). */
+@supports not selector(:has(*)) {
+  .hw-page .hw-switch-group { display: none; }
+}
+/* No backdrop-filter, or reduced transparency: solid tracks with the same text colours. */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .hw-page .hw-switch--premises { background: var(--surface); }
+  .hw-page .hw-switch--view { background: rgb(18 40 62 / .9); }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .hw-page .hw-switch--premises { -webkit-backdrop-filter: none; backdrop-filter: none; background: var(--surface); }
+  .hw-page .hw-switch--view { -webkit-backdrop-filter: none; backdrop-filter: none; background: rgb(18 40 62 / .9); }
+}
+
+/* Scene (rendered only when cctvScenesReady(); ADR-011 Decision 1). No essential text on the image. */
+.hw-page .hw-scene { position: relative; margin-top: 40px; aspect-ratio: 16 / 9; overflow: hidden; border: 1px solid #d7e4e5; border-radius: 14px; background: linear-gradient(160deg, #f1f5fd, #e6eefb); box-shadow: 0 19px 43px #263b5414; }
+.hw-page .hw-scene[data-media="failed"] { display: none; }
+.hw-page .hw-scene__img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: 50% 50%; opacity: 0; visibility: hidden; }
+.hw-page .hw-scene__img--business-with { opacity: 1; visibility: visible; }
+.hw-page .hw-scene__tag { position: absolute; z-index: 2; top: 14px; left: 14px; padding: 3px 9px; border: 1px solid #d7e4e5; border-radius: 999px; background: rgb(255 255 255 / .9); color: var(--muted); font-size: 12px; font-weight: 600; line-height: 1.3; }
+.hw-page .hw-switch-group--view { position: absolute; z-index: 2; left: 24px; bottom: 24px; }
+
+/* Action row and notes */
+.hw-page .hw-cctv__actions { display: grid; grid-template-columns: auto auto minmax(0, 1fr); align-items: center; gap: 12px 28px; margin-top: 40px; }
+.hw-page .hw-cctv__cta { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.hw-page .hw-cctv__actions .hw-text-link { margin-top: 0; }
+.hw-page .hw-cctv__notes { justify-self: end; max-width: 46ch; }
+.hw-page .hw-note { color: var(--muted); font-size: 15px; line-height: 1.5; }
+.hw-page .hw-note + .hw-note { margin-top: 4px; }
+
+/* Planning detail (the retired selector's text, G-6) */
+.hw-page .hw-plan { margin-top: 56px; }
+.hw-page .hw-plan + .hw-plan { margin-top: 24px; }
+.hw-page .hw-plan__lead { max-width: 70ch; margin-top: 8px; color: var(--ink); font-size: 16px; line-height: 1.55; }
+.hw-page .hw-plan__items { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin-top: 24px; padding-top: 24px; border-top: 1px solid #e3eaee; }
+.hw-page .hw-plan__note { margin-top: 24px; padding-top: 16px; border-top: 1px solid #e3eaee; color: var(--muted); font-size: 15px; line-height: 1.5; }
+.hw-page .hw-feature h3 { margin-top: 14px; font-size: 16px; font-weight: 650; line-height: 1.3; letter-spacing: -.015em; }
+.hw-page .hw-feature p { margin-top: 6px; color: var(--muted); font-size: 15px; line-height: 1.5; }
+
+/* ---- 3/4. Computers and servers ---- */
+.hw-page .hw-split { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: start; gap: 56px; }
+.hw-page .hw-sub { margin-top: 32px; font-size: 18px; font-weight: 650; line-height: 1.3; letter-spacing: -.018em; }
+.hw-page .hw-checks { margin-top: 12px; }
+.hw-page .hw-checks li { display: grid; grid-template-columns: 18px minmax(0, 1fr); column-gap: 12px; padding-block: 10px; border-top: 1px solid #e3eaee; color: var(--muted); font-size: 15px; line-height: 1.5; }
+.hw-page .hw-checks li:first-child { border-top: 0; }
+.hw-page .hw-checks svg { margin-top: 2px; color: var(--accent-hw); }
+.hw-page .hw-split__action { margin-top: 28px; }
+.hw-page .hw-callout { display: grid; grid-template-columns: 18px minmax(0, 1fr); column-gap: 12px; max-width: 62ch; margin-top: 20px; padding: 16px 18px; border: 1px solid #d8e4e8; border-left: 3px solid var(--accent-hw); border-radius: 12px; background: var(--surface); }
+.hw-page .hw-callout svg { margin-top: 2px; color: var(--accent-hw); }
+.hw-page .hw-callout strong { display: block; color: var(--ink); font-size: 15px; font-weight: 650; }
+.hw-page .hw-callout p { margin-top: 2px; color: var(--muted); font-size: 15px; line-height: 1.5; }
+.hw-page .hw-terms ul { margin-top: 10px; }
+.hw-page .hw-terms li { display: grid; grid-template-columns: 40px minmax(0, 1fr); column-gap: 14px; padding-block: 16px; border-top: 1px solid #e3eaee; }
+.hw-page .hw-terms li:first-child { border-top: 0; }
+.hw-page .hw-terms strong { display: block; color: var(--ink); font-size: 16px; font-weight: 650; line-height: 1.3; letter-spacing: -.015em; }
+.hw-page .hw-terms p { margin-top: 4px; color: var(--muted); font-size: 15px; line-height: 1.5; }
+
+/* ---- 5. How it works (mirror: .lower-head-split, .lower-steps, .lower-step*) and the AMC service line (Gate B Q3) ---- */
+.hw-page .hw-head-split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); align-items: end; gap: 48px; }
+.hw-page .hw-head-split .hw-intro { margin-top: 0; }
+.hw-page .hw-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; margin-top: 48px; }
+.hw-page .hw-step { position: relative; }
+.hw-page .hw-step__num { position: relative; z-index: 1; display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid #c9d5dc; border-radius: 999px; background: var(--canvas); color: var(--ink); font-size: 14px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.hw-page .hw-step:not(:last-child)::before { content: ""; position: absolute; top: 22px; left: 52px; right: -20px; height: 1px; background: #c9d5dc; }
+.hw-page .hw-step h3 { margin-top: 18px; font-size: 18px; font-weight: 650; letter-spacing: -.018em; }
+.hw-page .hw-step__desc { margin-top: 8px; color: var(--muted); font-size: 15px; line-height: 1.55; }
+.hw-page .hw-amc { display: grid; grid-template-columns: 40px minmax(0, 1fr); column-gap: 14px; align-items: start; margin-top: 48px; padding: 14px 24px 20px; border: 1px solid #d8e4e8; border-radius: 16px; background: var(--surface); }
+.hw-page .hw-amc .hw-icon-box { margin-top: 6px; }
+.hw-page .hw-amc .hw-item-title a { color: var(--ink); }
+.hw-page .hw-amc .hw-item-line { margin-top: 2px; }
+
+/* ---- 6. Questions (page-specific disclosure; FAQAccordion stays untouched) ---- */
+.hw-page .hw-faq__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: start; gap: 64px; }
+.hw-page .hw-faq__list { border-bottom: 1px solid var(--line); }
+.hw-page .hw-faq__item { border-top: 1px solid var(--line); }
+.hw-page .hw-faq__q { display: grid; grid-template-columns: minmax(0, 1fr) 32px; align-items: center; gap: 16px; width: 100%; min-height: 64px; padding: 16px 0; border: 0; background: none; color: var(--ink); font: inherit; font-size: 17px; font-weight: 650; line-height: 1.35; letter-spacing: -.015em; text-align: left; cursor: pointer; }
+.hw-page .hw-faq__chev { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 999px; background: var(--tint-hw); color: var(--blue); }
+.hw-page .hw-faq__q[aria-expanded="true"] .hw-faq__chev svg { transform: rotate(180deg); }
+.hw-page .hw-faq__q:focus-visible { outline-offset: 2px; border-radius: 6px; }
+.hw-page .hw-faq__a { max-width: 64ch; padding: 0 48px 20px 0; color: var(--muted); font-size: 16px; line-height: 1.6; }
+
+/* ---- 7. Closing (mirror: .lower-section--dark and companions; allowed difference (b): hardware-only glow and label) ---- */
+.hw-page .hw-section--dark { position: relative; overflow: hidden; color: #fff; background-color: #12283e;
+  background-image: radial-gradient(ellipse 60% 90% at 100% 100%, rgb(36 86 166 / .26), transparent 70%), radial-gradient(ellipse 45% 80% at 100% 0%, rgb(36 86 166 / .30), transparent 70%); }
+.hw-page .hw-section--dark .hw-label { color: #c9d6e2; }
+.hw-page .hw-section--dark .hw-label::before { background: #7fb0ff; }
+.hw-page .hw-section--dark h2 { color: #fff; font-size: clamp(28px, 3.4vw, 44px); }
+.hw-page .hw-section--dark .hw-intro { color: #c9d6e2; }
+.hw-page .hw-section--dark :focus-visible { outline-color: #9fd9cf; }
+.hw-page .hw-closing__grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); align-items: end; gap: 48px; }
+
+/* ---- Hover, then pressed (pressed after hover: design-lessons 010) ---- */
+@media (hover: hover) {
+  .hw-page .hw-item-title a:hover { text-decoration-line: underline; text-decoration-color: var(--accent); }
+  .hw-page .hw-chip:hover { background: var(--tint); }
+  .hw-page .hw-action:hover { background: var(--hover); }
+  .hw-page .hw-text-link:hover { text-decoration-line: underline; }
+  /* Allowed difference (b): hardware tints replace the homepage's teal-tinted CTA hover and press. */
+  .hw-page .hw-cta:hover { background: #edf3fd; }
+  .hw-page .hw-faq__q:hover { color: var(--blue); }
+  .hw-page .hw-faq__q:hover .hw-faq__chev { background: #e0ebfc; }
+}
+.hw-page .hw-chip:active { background: var(--hover); }
+.hw-page .hw-cta:active { background: #e0ebfc; }
+
+/* ---- Motion: every transition only with no-preference (ADR-011 Decision 4; homepage 150 ms colour transitions) ---- */
+@media (prefers-reduced-motion: no-preference) {
+  .hw-page .hw-arrow, .hw-page .hw-text-link svg, .hw-page .hw-cta svg { transition: transform 150ms ease-out; }
+  .hw-page .hw-chip, .hw-page .hw-action, .hw-page .hw-cta { transition: background-color 150ms ease-out, border-color 150ms ease-out; }
+  .hw-page .hw-item-title a:hover .hw-arrow, .hw-page .hw-text-link:hover svg, .hw-page .hw-cta:hover svg { transform: translateX(3px); }
+  .hw-page .hw-cta:active, .hw-page .hw-action:active { transform: translateY(1px); }
+  .hw-page .hw-hero-action svg, .hw-page .hw-action svg { transition: transform 150ms ease-out; }
+  .hw-page .hw-hero-action:hover svg, .hw-page .hw-action:hover svg { transform: translateX(3px); }
+  .hw-page .hw-hero-action { transition: background-color 150ms ease-out, border-color 150ms ease-out; }
+  .hw-page .hw-hero-action:active { transform: translateY(1px); }
+  .hw-page .hw-switch__option, .hw-page .hw-faq__chev { transition: background-color 150ms ease-out, color 150ms ease-out; }
+  .hw-page .hw-faq__chev svg { transition: transform 150ms ease-out; }
+  /* FEAT-008 new: the pill slide (300 ms) and, only while the visitor is using the comparison switch, the scene
+     cross-fade (240 ms, opacity only; visibility flips with it so the faded image leaves the accessibility tree). */
+  .hw-page .hw-switch::before { transition: transform 300ms cubic-bezier(.2, .8, .2, 1); }
+  .hw-page .hw-cctv:has(.hw-switch--view:is(:hover, :focus-within)) .hw-scene__img { transition: opacity 240ms ease-out, visibility 240ms; }
+}
+
+/* ---- Breakpoints (homepage media queries) ---- */
+@media (max-width: 1180px) {
+  .hw-page .hw-hero-actions { grid-template-columns: 1fr; }
+  .hw-page .hw-panel { padding: 24px; }
+  .hw-page .hw-split { gap: 40px; }
+}
+@media (max-width: 1023px) {
+  .hw-page .hw-section { padding-block: 72px; }
+  .hw-page .hw-section--rule { padding-top: 0; }
+  .hw-page .hw-section--rule > .hw-wrap { padding-top: 72px; }
+  .hw-page .hw-head-split { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .hw-page .hw-steps { grid-template-columns: minmax(0, 1fr); gap: 0; margin-top: 36px; }
+  .hw-page .hw-step { display: grid; grid-template-columns: 44px minmax(0, 1fr); column-gap: 20px; padding-bottom: 28px; }
+  .hw-page .hw-step:not(:last-child)::before { top: 52px; bottom: 6px; left: 22px; right: auto; width: 1px; height: auto; }
+  .hw-page .hw-step h3 { margin-top: 10px; }
+  .hw-page .hw-closing__grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .hw-page .hw-cta { justify-self: start; }
+  /* Page layout (allowed difference (d)). */
+  .hw-page .hw-hero { padding-block: 56px 72px; }
+  .hw-page .hw-hero-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hw-page .hw-scene { aspect-ratio: 3 / 2; }
+  .hw-page .hw-cctv__actions { grid-template-columns: auto minmax(0, 1fr); }
+  .hw-page .hw-cctv__notes { grid-column: 1 / -1; justify-self: start; }
+  .hw-page .hw-plan__items { grid-template-columns: minmax(0, 1fr); gap: 0; padding-top: 4px; }
+  .hw-page .hw-feature { display: grid; grid-template-columns: 40px minmax(0, 1fr); column-gap: 14px; padding-block: 16px; }
+  .hw-page .hw-feature + .hw-feature { border-top: 1px solid #e3eaee; }
+  .hw-page .hw-feature h3 { margin-top: 0; }
+  .hw-page .hw-step__desc { grid-column: 2; }
+  .hw-page .hw-split { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  .hw-page .hw-faq__grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+}
+@media (max-width: 760px) {
+  .hw-page .hw-section { padding-block: 52px; }
+  .hw-page .hw-section--rule { padding-top: 0; }
+  .hw-page .hw-section--rule > .hw-wrap { padding-top: 52px; }
+  .hw-page .hw-label { font-size: 13px; }
+  .hw-page .hw-panel { padding: 20px 18px; border-radius: 14px; }
+  .hw-page .hw-steps { margin-top: 28px; }
+  .hw-page .hw-cta { justify-self: stretch; }
+  .hw-page h1 { font-size: clamp(39px, 10.7vw, 54px); }
+  .hw-page .hw-hero-action { min-height: 46px; }
+  /* Page layout (allowed difference (d)). */
+  .hw-page .hw-hero { padding-block: 38px 52px; }
+  .hw-page .hw-hero h1 { margin-top: 14px; }
+  .hw-page .hw-hero__intro { margin-top: 14px; font-size: 16px; }
+  .hw-page .hw-hero-actions { grid-template-columns: minmax(0, 1fr); margin-top: 22px; }
+  .hw-page .hw-jump { margin-top: 20px; }
+  .hw-page .hw-story { margin-top: 16px; }
+  .hw-page .hw-switch-group--premises { width: 100%; margin-top: 24px; }
+  .hw-page .hw-switch--premises { display: grid; width: 100%; }
+  .hw-page .hw-switch--premises .hw-switch__option { padding: 0 10px; }
+  .hw-page .hw-scene { margin-top: 28px; aspect-ratio: 4 / 5; border-radius: 12px; }
+  .hw-page .hw-scene__img--home-with, .hw-page .hw-scene__img--home-without { object-position: 36% 50%; }
+  .hw-page .hw-scene__tag { top: 10px; left: 10px; }
+  .hw-page .hw-switch-group--view { left: 10px; right: 10px; bottom: 10px; }
+  .hw-page .hw-switch--view { display: grid; }
+  .hw-page .hw-switch--view .hw-switch__option { padding: 0 8px; font-size: 13px; }
+  .hw-page .hw-cctv__actions { grid-template-columns: minmax(0, 1fr); gap: 4px; margin-top: 28px; }
+  .hw-page .hw-cctv__cta, .hw-page .hw-cctv__actions .hw-action { width: 100%; }
+  .hw-page .hw-cctv__notes { margin-top: 8px; }
+  .hw-page .hw-plan { margin-top: 40px; }
+  .hw-page .hw-amc { margin-top: 36px; padding: 12px 18px 18px; border-radius: 14px; }
+  .hw-page .hw-split__action .hw-action { width: 100%; }
+  .hw-page .hw-faq__q { font-size: 16px; }
+  .hw-page .hw-faq__a { padding-right: 0; }
+}
+/* DES-02: room for "Without visible CCTV" on the narrowest phones (after the 760 px block, which it overrides). */
+@media (max-width: 380px) { .hw-page .hw-switch--view .hw-switch__option { padding: 0 6px; } }
+
+/* ---- Forced colours and print ---- */
+@media (forced-colors: active) {
+  .hw-page .hw-scene { display: none; }
+  .hw-page .hw-switch::before { display: none; }
+  .hw-page .hw-switch .hw-switch__option:has(.hw-switch__input:checked) { border: 2px solid Highlight; }
+  .hw-page .hw-switch .hw-switch__option:has(.hw-switch__input:focus-visible) { outline-color: CanvasText; }
+  .hw-page .hw-section--dark :focus-visible { outline-color: CanvasText; }
+}
+@media print { .hw-page .hw-scene { display: none; } }

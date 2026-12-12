@@ -1,0 +1,357 @@
+{
+  "browser": "Edg/159.0.4402.55",
+  "topics": {
+    "hardware_quote": {
+      "B1": {
+        "serviceTopic": "hardware_quote",
+        "cctvType": null,
+        "serverType": null,
+        "selectedText": "General Hardware Quotation",
+        "companyRequired": null,
+        "companyLabel": "Company / Organization (Optional)",
+        "visibleRadios": []
+      },
+      "B0": {
+        "serviceTopic": "hardware_quote",
+        "cctvType": null,
+        "serverType": null,
+        "selectedText": "General Hardware Quotation",
+        "companyRequired": null,
+        "companyLabel": "Company / Organization (Optional)",
+        "visibleRadios": []
+      }
+    },
+    "cctv_commercial": {
+      "B1": {
+        "serviceTopic": "hardware_cctv",
+        "cctvType": "commercial",
+        "serverType": null,
+        "selectedText": "CCTV Sales, Installation & Services",
+        "companyRequired": null,
+        "companyLabel": "Company / Organization (Optional)",
+        "visibleRadios": [
+          "cctvType=commercial*",
+          "cctvType=residential"
+        ]
+      },
+      "B0": {
+        "serviceTopic": "hardware_cctv",
+        "cctvType": "commercial",
+        "serverType": null,
+        "selectedText": "CCTV Sales, Installation & Services",
+        "companyRequired": null,
+        "companyLabel": "Company / Organization (Optional)",
+        "visibleRadios": [
+          "cctvType=commercial*",
+          "cctvType=residential"
+        ]
+      }
+    },
+    "cctv_residential": {
+      "B1": {
+        "serviceTopic": "hardware_cctv",
+        "cctvType": "residential",
+        "serverType": null,
+        "selectedText": "CCTV Sales, Installation & Services",
+        "companyRequired": null,
+        "companyLabel": "Company / Organization (Optional)",
+        "visibleRadios": [
+          "cctvType=commercial",
+          "cctvType=residential*"
+        ]
+      },
+      "B0": {
+        "serviceTopic": "hardware_cctv",
+        "cctvType": "residential",
+        "serverType": null,
+        "selectedText": "CCTV Sales, Installation & Services",
+        "companyRequired": null,
+        "companyLabel": "Company / Organization (Optional)",
+        "visibleRadios": [
+          "cctvType=commercial",
+          "cctvType=residential*"
+        ]
+      }
+    },
+    "hardware_computers": {
+      "B1": {
+        "serviceTopic": "hardware_computers",
+        "cctvType": null,
+        "serverType": null,
+        "selectedText": "Business Computers & Workstations",
+        "companyRequired": null,
+        "companyLabel": "Company / Organization (Optional)",
+        "visibleRadios": []
+      },
+      "B0": {
+        "serviceTopic": "hardware_computers",
+        "cctvType": null,
+        "serverType": null,
+        "selectedText": "Business Computers & Workstations",
+        "companyRequired": null,
+        "companyLabel": "Company / Organization (Optional)",
+        "visibleRadios": []
+      }
+    },
+    "hardware_servers": {
+      "B1": {
+        "serviceTopic": "hardware_servers",
+        "cctvType": null,
+        "serverType": "installation",
+        "selectedText": "Server Installation & Maintenance",
+        "companyRequired": null,
+        "companyLabel": "Company / Organization (Optional)",
+        "visibleRadios": [
+          "serverType=installation*",
+          "serverType=service"
+        ]
+      },
+      "B0": {
+        "serviceTopic": "hardware_servers",
+        "cctvType": null,
+        "serverType": "installation",
+        "selectedText": "Server Installation & Maintenance",
+        "companyRequired": null,
+        "companyLabel": "Company / Organization (Optional)",
+        "visibleRadios": [
+          "serverType=installation*",
+          "serverType=service"
+        ]
+      }
+    },
+    "custom_apps": {
+      "B1": {
+        "serviceTopic": "custom_apps",
+        "cctvType": null,
+        "serverType": null,
+        "selectedText": "Custom Web Applications & Software",
+        "companyRequired": null,
+        "companyLabel": "Company / Organization (Optional)",
+        "visibleRadios": []
+      },
+      "B0": {
+        "serviceTopic": "custom_apps",
+        "cctvType": null,
+        "serverType": null,
+        "selectedText": "Custom Web Applications & Software",
+        "companyRequired": null,
+        "companyLabel": "Company / Organization (Optional)",
+        "visibleRadios": []
+      }
+    },
+    "data_analytics": {
+      "B1": {
+        "serviceTopic": "data_analytics",
+        "cctvType": null,
+        "serverType": null,
+        "selectedText": "Data Analytics as a Service (Predictive Modelling)",
+        "companyRequired": null,
+        "companyLabel": "Company / Organization (Optional)",
+        "visibleRadios": []
+      },
+      "B0": {
+        "serviceTopic": "data_analytics",
+        "cctvType": null,
+        "serverType": null,
+        "selectedText": "Data Analytics as a Service (Predictive Modelling)",
+        "companyRequired": null,
+        "companyLabel": "Company / Organization (Optional)",
+        "visibleRadios": []
+      }
+    }
+  },
+  "drafts": {
+    "cctv_residential": {
+      "B1": {
+        "fill": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "companyValue": "",
+        "errors": [],
+        "statusAfterEmail": [
+          "status|null|Continue in your email app.If your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.Prefer WhatsApp? You can also send this directly via WhatsApp."
+        ],
+        "captured": [
+          "nav:mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2C%0A%0AHere%20are%20the%20details%20of%20my%20enquiry%3A%0A%0AFull%20Name%3A%20QA%20Test%0AEmail%20Address%3A%20qa%40example.invalid%0APhone%3A%200000000000%0ACompany%20%2F%20Entity%3A%20Residential%20Client%0AService%20Topic%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%0AEstimated%20Timeframe%3A%20flexible%0A%0ARequirement%20Description%3A%0AQA%20stage%206%20test%20enquiry%2C%20not%20to%20be%20sent.%0A%0ASent%20via%20Saurik%20IT%20Website%20Contact%20Form."
+        ],
+        "urlAfterEmail": "http://127.0.0.1:4300/contact?topic=cctv_residential",
+        "waButton": "send this directly via WhatsApp",
+        "capturedAfterWa": [
+          "nav:mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2C%0A%0AHere%20are%20the%20details%20of%20my%20enquiry%3A%0A%0AFull%20Name%3A%20QA%20Test%0AEmail%20Address%3A%20qa%40example.invalid%0APhone%3A%200000000000%0ACompany%20%2F%20Entity%3A%20Residential%20Client%0AService%20Topic%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%0AEstimated%20Timeframe%3A%20flexible%0A%0ARequirement%20Description%3A%0AQA%20stage%206%20test%20enquiry%2C%20not%20to%20be%20sent.%0A%0ASent%20via%20Saurik%20IT%20Website%20Contact%20Form.",
+          "open:https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%0AMy%20name%20is%20QA%20Test.%0AI%20am%20inquiring%20about%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home).%0ARequirement%3A%20QA%20stage%206%20test%20enquiry%2C%20not%20to%20be%20sent."
+        ],
+        "statusAfterWa": [
+          "Continue in your email app.If your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.Prefer WhatsApp? You can also send this directly via WhatsApp."
+        ],
+        "bannedWords": [
+          " Nothing has been sent by this website."
+        ]
+      },
+      "B0": {
+        "fill": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "companyValue": "",
+        "errors": [],
+        "statusAfterEmail": [
+          "status|null|Continue in your email app.If your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.Prefer WhatsApp? You can also send this directly via WhatsApp."
+        ],
+        "captured": [
+          "nav:mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2C%0A%0AHere%20are%20the%20details%20of%20my%20enquiry%3A%0A%0AFull%20Name%3A%20QA%20Test%0AEmail%20Address%3A%20qa%40example.invalid%0APhone%3A%200000000000%0ACompany%20%2F%20Entity%3A%20Residential%20Client%0AService%20Topic%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%0AEstimated%20Timeframe%3A%20flexible%0A%0ARequirement%20Description%3A%0AQA%20stage%206%20test%20enquiry%2C%20not%20to%20be%20sent.%0A%0ASent%20via%20Saurik%20IT%20Website%20Contact%20Form."
+        ],
+        "urlAfterEmail": "http://127.0.0.1:4301/contact?topic=cctv_residential",
+        "waButton": "send this directly via WhatsApp",
+        "capturedAfterWa": [
+          "nav:mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2C%0A%0AHere%20are%20the%20details%20of%20my%20enquiry%3A%0A%0AFull%20Name%3A%20QA%20Test%0AEmail%20Address%3A%20qa%40example.invalid%0APhone%3A%200000000000%0ACompany%20%2F%20Entity%3A%20Residential%20Client%0AService%20Topic%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home)%0AEstimated%20Timeframe%3A%20flexible%0A%0ARequirement%20Description%3A%0AQA%20stage%206%20test%20enquiry%2C%20not%20to%20be%20sent.%0A%0ASent%20via%20Saurik%20IT%20Website%20Contact%20Form.",
+          "open:https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%0AMy%20name%20is%20QA%20Test.%0AI%20am%20inquiring%20about%3A%20CCTV%20Sales%20%26%20Services%20(Residential%20Home).%0ARequirement%3A%20QA%20stage%206%20test%20enquiry%2C%20not%20to%20be%20sent."
+        ],
+        "statusAfterWa": [
+          "Continue in your email app.If your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.Prefer WhatsApp? You can also send this directly via WhatsApp."
+        ],
+        "bannedWords": [
+          " Nothing has been sent by this website."
+        ]
+      }
+    },
+    "cctv_commercial": {
+      "B1": {
+        "fill": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "companyValue": "",
+        "errors": [],
+        "statusAfterEmail": [
+          "status|null|Continue in your email app.If your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.Prefer WhatsApp? You can also send this directly via WhatsApp."
+        ],
+        "captured": [
+          "nav:mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20Services%20(Commercial%20Facility)%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2C%0A%0AHere%20are%20the%20details%20of%20my%20enquiry%3A%0A%0AFull%20Name%3A%20QA%20Test%0AEmail%20Address%3A%20qa%40example.invalid%0APhone%3A%200000000000%0ACompany%20%2F%20Entity%3A%20Individual%20%2F%20Not%20provided%0AService%20Topic%3A%20CCTV%20Sales%20%26%20Services%20(Commercial%20Facility)%0AEstimated%20Timeframe%3A%20flexible%0A%0ARequirement%20Description%3A%0AQA%20stage%206%20test%20enquiry%2C%20not%20to%20be%20sent.%0A%0ASent%20via%20Saurik%20IT%20Website%20Contact%20Form."
+        ],
+        "urlAfterEmail": "http://127.0.0.1:4300/contact?topic=cctv_commercial",
+        "waButton": "send this directly via WhatsApp",
+        "capturedAfterWa": [
+          "nav:mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20Services%20(Commercial%20Facility)%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2C%0A%0AHere%20are%20the%20details%20of%20my%20enquiry%3A%0A%0AFull%20Name%3A%20QA%20Test%0AEmail%20Address%3A%20qa%40example.invalid%0APhone%3A%200000000000%0ACompany%20%2F%20Entity%3A%20Individual%20%2F%20Not%20provided%0AService%20Topic%3A%20CCTV%20Sales%20%26%20Services%20(Commercial%20Facility)%0AEstimated%20Timeframe%3A%20flexible%0A%0ARequirement%20Description%3A%0AQA%20stage%206%20test%20enquiry%2C%20not%20to%20be%20sent.%0A%0ASent%20via%20Saurik%20IT%20Website%20Contact%20Form.",
+          "open:https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%0AMy%20name%20is%20QA%20Test.%0AI%20am%20inquiring%20about%3A%20CCTV%20Sales%20%26%20Services%20(Commercial%20Facility).%0ARequirement%3A%20QA%20stage%206%20test%20enquiry%2C%20not%20to%20be%20sent."
+        ],
+        "statusAfterWa": [
+          "Continue in your email app.If your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.Prefer WhatsApp? You can also send this directly via WhatsApp."
+        ],
+        "bannedWords": [
+          " Nothing has been sent by this website."
+        ]
+      },
+      "B0": {
+        "fill": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "companyValue": "",
+        "errors": [],
+        "statusAfterEmail": [
+          "status|null|Continue in your email app.If your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.Prefer WhatsApp? You can also send this directly via WhatsApp."
+        ],
+        "captured": [
+          "nav:mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20Services%20(Commercial%20Facility)%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2C%0A%0AHere%20are%20the%20details%20of%20my%20enquiry%3A%0A%0AFull%20Name%3A%20QA%20Test%0AEmail%20Address%3A%20qa%40example.invalid%0APhone%3A%200000000000%0ACompany%20%2F%20Entity%3A%20Individual%20%2F%20Not%20provided%0AService%20Topic%3A%20CCTV%20Sales%20%26%20Services%20(Commercial%20Facility)%0AEstimated%20Timeframe%3A%20flexible%0A%0ARequirement%20Description%3A%0AQA%20stage%206%20test%20enquiry%2C%20not%20to%20be%20sent.%0A%0ASent%20via%20Saurik%20IT%20Website%20Contact%20Form."
+        ],
+        "urlAfterEmail": "http://127.0.0.1:4301/contact?topic=cctv_commercial",
+        "waButton": "send this directly via WhatsApp",
+        "capturedAfterWa": [
+          "nav:mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20CCTV%20Sales%20%26%20Services%20(Commercial%20Facility)%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2C%0A%0AHere%20are%20the%20details%20of%20my%20enquiry%3A%0A%0AFull%20Name%3A%20QA%20Test%0AEmail%20Address%3A%20qa%40example.invalid%0APhone%3A%200000000000%0ACompany%20%2F%20Entity%3A%20Individual%20%2F%20Not%20provided%0AService%20Topic%3A%20CCTV%20Sales%20%26%20Services%20(Commercial%20Facility)%0AEstimated%20Timeframe%3A%20flexible%0A%0ARequirement%20Description%3A%0AQA%20stage%206%20test%20enquiry%2C%20not%20to%20be%20sent.%0A%0ASent%20via%20Saurik%20IT%20Website%20Contact%20Form.",
+          "open:https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%0AMy%20name%20is%20QA%20Test.%0AI%20am%20inquiring%20about%3A%20CCTV%20Sales%20%26%20Services%20(Commercial%20Facility).%0ARequirement%3A%20QA%20stage%206%20test%20enquiry%2C%20not%20to%20be%20sent."
+        ],
+        "statusAfterWa": [
+          "Continue in your email app.If your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.Prefer WhatsApp? You can also send this directly via WhatsApp."
+        ],
+        "bannedWords": [
+          " Nothing has been sent by this website."
+        ]
+      }
+    },
+    "hardware_quote": {
+      "B1": {
+        "fill": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "companyValue": "",
+        "errors": [],
+        "statusAfterEmail": [
+          "status|null|Continue in your email app.If your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.Prefer WhatsApp? You can also send this directly via WhatsApp."
+        ],
+        "captured": [
+          "nav:mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20General%20Hardware%20Quotation%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2C%0A%0AHere%20are%20the%20details%20of%20my%20enquiry%3A%0A%0AFull%20Name%3A%20QA%20Test%0AEmail%20Address%3A%20qa%40example.invalid%0APhone%3A%200000000000%0ACompany%20%2F%20Entity%3A%20Individual%20%2F%20Not%20provided%0AService%20Topic%3A%20General%20Hardware%20Quotation%0AEstimated%20Timeframe%3A%20flexible%0A%0ARequirement%20Description%3A%0AQA%20stage%206%20test%20enquiry%2C%20not%20to%20be%20sent.%0A%0ASent%20via%20Saurik%20IT%20Website%20Contact%20Form."
+        ],
+        "urlAfterEmail": "http://127.0.0.1:4300/contact?topic=hardware_quote",
+        "waButton": "send this directly via WhatsApp",
+        "capturedAfterWa": [
+          "nav:mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20General%20Hardware%20Quotation%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2C%0A%0AHere%20are%20the%20details%20of%20my%20enquiry%3A%0A%0AFull%20Name%3A%20QA%20Test%0AEmail%20Address%3A%20qa%40example.invalid%0APhone%3A%200000000000%0ACompany%20%2F%20Entity%3A%20Individual%20%2F%20Not%20provided%0AService%20Topic%3A%20General%20Hardware%20Quotation%0AEstimated%20Timeframe%3A%20flexible%0A%0ARequirement%20Description%3A%0AQA%20stage%206%20test%20enquiry%2C%20not%20to%20be%20sent.%0A%0ASent%20via%20Saurik%20IT%20Website%20Contact%20Form.",
+          "open:https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%0AMy%20name%20is%20QA%20Test.%0AI%20am%20inquiring%20about%3A%20General%20Hardware%20Quotation.%0ARequirement%3A%20QA%20stage%206%20test%20enquiry%2C%20not%20to%20be%20sent."
+        ],
+        "statusAfterWa": [
+          "Continue in your email app.If your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.Prefer WhatsApp? You can also send this directly via WhatsApp."
+        ],
+        "bannedWords": [
+          " Nothing has been sent by this website."
+        ]
+      },
+      "B0": {
+        "fill": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "companyValue": "",
+        "errors": [],
+        "statusAfterEmail": [
+          "status|null|Continue in your email app.If your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.Prefer WhatsApp? You can also send this directly via WhatsApp."
+        ],
+        "captured": [
+          "nav:mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20General%20Hardware%20Quotation%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2C%0A%0AHere%20are%20the%20details%20of%20my%20enquiry%3A%0A%0AFull%20Name%3A%20QA%20Test%0AEmail%20Address%3A%20qa%40example.invalid%0APhone%3A%200000000000%0ACompany%20%2F%20Entity%3A%20Individual%20%2F%20Not%20provided%0AService%20Topic%3A%20General%20Hardware%20Quotation%0AEstimated%20Timeframe%3A%20flexible%0A%0ARequirement%20Description%3A%0AQA%20stage%206%20test%20enquiry%2C%20not%20to%20be%20sent.%0A%0ASent%20via%20Saurik%20IT%20Website%20Contact%20Form."
+        ],
+        "urlAfterEmail": "http://127.0.0.1:4301/contact?topic=hardware_quote",
+        "waButton": "send this directly via WhatsApp",
+        "capturedAfterWa": [
+          "nav:mailto:contact@saurikit.in?subject=Project%20Enquiry%3A%20General%20Hardware%20Quotation%20-%20QA%20Test&body=Hello%20SAURIK%20IT%20Team%2C%0A%0AHere%20are%20the%20details%20of%20my%20enquiry%3A%0A%0AFull%20Name%3A%20QA%20Test%0AEmail%20Address%3A%20qa%40example.invalid%0APhone%3A%200000000000%0ACompany%20%2F%20Entity%3A%20Individual%20%2F%20Not%20provided%0AService%20Topic%3A%20General%20Hardware%20Quotation%0AEstimated%20Timeframe%3A%20flexible%0A%0ARequirement%20Description%3A%0AQA%20stage%206%20test%20enquiry%2C%20not%20to%20be%20sent.%0A%0ASent%20via%20Saurik%20IT%20Website%20Contact%20Form.",
+          "open:https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%0AMy%20name%20is%20QA%20Test.%0AI%20am%20inquiring%20about%3A%20General%20Hardware%20Quotation.%0ARequirement%3A%20QA%20stage%206%20test%20enquiry%2C%20not%20to%20be%20sent."
+        ],
+        "statusAfterWa": [
+          "Continue in your email app.If your email app opened, review the draft and send it to contact@saurikit.in. Nothing has been sent by this website. If no app opened, copy your details into an email; your entries remain below.Prefer WhatsApp? You can also send this directly via WhatsApp."
+        ],
+        "bannedWords": [
+          " Nothing has been sent by this website."
+        ]
+      }
+    }
+  },
+  "hardwareActionLabels": [
+    "Request a quotation",
+    "WhatsApp equipment enquiry (opens in a new tab)",
+    "CCTV and intercom",
+    "Computers",
+    "Servers",
+    "Discuss CCTV for my business",
+    "Discuss CCTV for my home",
+    "Read the CCTV installation guide",
+    "Request computer quotation",
+    "Request server installation service",
+    "AMC (annual maintenance contract)",
+    "Is a site assessment available for CCTV?",
+    "Can remote CCTV viewing be included?",
+    "What condition and warranty apply to computers or components?",
+    "What can server servicing include?",
+    "Request itemized quotation"
+  ]
+}
