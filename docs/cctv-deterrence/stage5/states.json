@@ -1,0 +1,1874 @@
+{
+ "390": {
+  "held": {
+   "heroAction": {
+    "rest": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "heroQuiet": {
+    "rest": {
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "chip": {
+    "rest": {
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "premisesHome": {
+    "rest": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgba(0, 0, 0, 0)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgba(0, 0, 0, 0)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgba(0, 0, 0, 0)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "cctvAction": {
+    "rest": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "guide": {
+    "rest": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "amc": {
+    "rest": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "compAction": {
+    "rest": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "faq": {
+    "rest": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(18, 40, 62)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": "rgb(237, 243, 253)",
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(18, 40, 62)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": "rgb(237, 243, 253)",
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(18, 40, 62)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": "rgb(237, 243, 253)",
+     "span": "none"
+    }
+   },
+   "cta": {
+    "rest": {
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   }
+  },
+  "heldReduced": {
+   "heroAction": {
+    "rest": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgb(224, 235, 252)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgb(224, 235, 252)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(36, 86, 166)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "heroQuiet": {
+    "rest": {
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgb(224, 235, 252)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgb(224, 235, 252)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(36, 86, 166)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "chip": {
+    "rest": {
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgb(224, 235, 252)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "premisesHome": {
+    "rest": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgba(0, 0, 0, 0)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgba(237, 243, 253, 0.8)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgba(0, 0, 0, 0)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgb(224, 235, 252)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgba(0, 0, 0, 0)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "cctvAction": {
+    "rest": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgb(224, 235, 252)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgb(224, 235, 252)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(36, 86, 166)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "guide": {
+    "rest": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "underline rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(27, 61, 110)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "underline rgb(27, 61, 110)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "amc": {
+    "rest": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "underline rgb(36, 86, 166)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "underline rgb(36, 86, 166)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "compAction": {
+    "rest": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgb(224, 235, 252)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgb(224, 235, 252)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(36, 86, 166)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "faq": {
+    "rest": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(18, 40, 62)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": "rgb(237, 243, 253)",
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(34, 76, 136)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": "rgb(224, 235, 252)",
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(34, 76, 136)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": "rgb(224, 235, 252)",
+     "span": "none"
+    }
+   },
+   "cta": {
+    "rest": {
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgb(224, 235, 252)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   }
+  },
+  "focus": [
+   {
+    "txt": "Request a quotation",
+    "tag": "A",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "4px",
+    "shadow": "none",
+    "radius": "8px",
+    "top": 498,
+    "y": 498,
+    "headerB": 81
+   },
+   {
+    "txt": "WhatsApp equipment enquiry (open",
+    "tag": "A",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "4px",
+    "shadow": "none",
+    "radius": "8px",
+    "top": 554,
+    "y": 554,
+    "headerB": 81
+   },
+   {
+    "txt": "CCTV and intercom",
+    "tag": "A",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "4px",
+    "shadow": "none",
+    "radius": "999px",
+    "top": 620,
+    "y": 620,
+    "headerB": 81
+   },
+   {
+    "txt": "Computers",
+    "tag": "A",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "4px",
+    "shadow": "none",
+    "radius": "999px",
+    "top": 620,
+    "y": 620,
+    "headerB": 81
+   },
+   {
+    "txt": "Servers",
+    "tag": "A",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "4px",
+    "shadow": "none",
+    "radius": "999px",
+    "top": 672,
+    "y": 672,
+    "headerB": 81
+   },
+   {
+    "txt": "For my business",
+    "tag": "INPUT",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "4px",
+    "shadow": "none",
+    "radius": "999px",
+    "top": 456,
+    "y": 1113,
+    "headerB": 81
+   },
+   {
+    "txt": "Discuss CCTV for my business",
+    "tag": "A",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "4px",
+    "shadow": "none",
+    "radius": "8px",
+    "top": 533,
+    "y": 1190,
+    "headerB": 81
+   },
+   {
+    "txt": "Read the CCTV installation guide",
+    "tag": "A",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "4px",
+    "shadow": "none",
+    "radius": "0px",
+    "top": 585,
+    "y": 1242,
+    "headerB": 81
+   },
+   {
+    "txt": "Request computer quotation",
+    "tag": "A",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "4px",
+    "shadow": "none",
+    "radius": "8px",
+    "top": 398,
+    "y": 2952,
+    "headerB": 81
+   },
+   {
+    "txt": "Request server installation serv",
+    "tag": "A",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "4px",
+    "shadow": "none",
+    "radius": "8px",
+    "top": 398,
+    "y": 4544,
+    "headerB": 81
+   },
+   {
+    "txt": "AMC (annual maintenance contract",
+    "tag": "A",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "4px",
+    "shadow": "none",
+    "radius": "0px",
+    "top": 398,
+    "y": 6185,
+    "headerB": 81
+   },
+   {
+    "txt": "Is a site assessment available f",
+    "tag": "BUTTON",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "2px",
+    "shadow": "none",
+    "radius": "6px",
+    "top": 739,
+    "y": 6526,
+    "headerB": 81
+   },
+   {
+    "txt": "Can remote CCTV viewing be inclu",
+    "tag": "BUTTON",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "2px",
+    "shadow": "none",
+    "radius": "6px",
+    "top": 390,
+    "y": 6764,
+    "headerB": 81
+   },
+   {
+    "txt": "What condition and warranty appl",
+    "tag": "BUTTON",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "2px",
+    "shadow": "none",
+    "radius": "6px",
+    "top": 455,
+    "y": 6829,
+    "headerB": 81
+   },
+   {
+    "txt": "What can server servicing includ",
+    "tag": "BUTTON",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "2px",
+    "shadow": "none",
+    "radius": "6px",
+    "top": 531,
+    "y": 6905,
+    "headerB": 81
+   },
+   {
+    "txt": "Request itemized quotation",
+    "tag": "A",
+    "outline": "solid 3px rgb(159, 217, 207)",
+    "offset": "4px",
+    "shadow": "none",
+    "radius": "8px",
+    "top": 396,
+    "y": 7285,
+    "headerB": 81
+   }
+  ],
+  "motion": {
+   "reduce": {
+    "afterLoad": 0,
+    "trans": {
+     "pill": "none 0s ease",
+     "seg": "none 0s ease",
+     "chip": "none 0s ease",
+     "heroAction": "none 0s ease",
+     "cta": "none 0s ease",
+     "chevSvg": "none 0s ease"
+    },
+    "animations": [],
+    "pillMid80ms": "matrix(1, 0, 0, 1, 176, 0)",
+    "pillEnd": "matrix(1, 0, 0, 1, 176, 0)"
+   },
+   "nopref": {
+    "afterLoad": 3,
+    "trans": {
+     "pill": "transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1)",
+     "seg": "background-color, color 0.15s, 0.15s ease-out, ease-out",
+     "chip": "background-color, border-color 0.15s, 0.15s ease-out, ease-out",
+     "heroAction": "background-color, border-color 0.15s, 0.15s ease-out, ease-out",
+     "cta": "background-color, border-color 0.15s, 0.15s ease-out, ease-out",
+     "chevSvg": "transform 0.15s ease-out"
+    },
+    "animations": [
+     "{\"el\":\"\",\"id\":\"\",\"dur\":1000,\"ease\":\"linear\",\"fill\":\"none\",\"from\":\"none\",\"o\":\"0.6\"}",
+     "{\"el\":\"\",\"id\":\"\",\"dur\":2000,\"ease\":\"linear\",\"fill\":\"none\",\"o\":\"1\"}",
+     "{\"el\":\"\",\"id\":\"\",\"dur\":1000,\"ease\":\"linear\",\"fill\":\"none\",\"from\":\"none\"}"
+    ],
+    "pillMid80ms": "none",
+    "pillEnd": "none"
+   }
+  },
+  "fallbacks": {
+   "nohasRules": 2,
+   "nohas": {
+    "switches": [],
+    "actions": [
+     [
+      "Discuss CCTV for my business",
+      1112,
+      16,
+      358
+     ],
+     [
+      "Discuss CCTV for my home",
+      1168,
+      16,
+      358
+     ]
+    ],
+    "plans": [
+     [
+      "Commercial premises",
+      1434,
+      35,
+      320
+     ],
+     [
+      "Residential premises",
+      2163,
+      35,
+      320
+     ]
+    ],
+    "guide": [
+     [
+      "Read the CCTV installation guide",
+      1220,
+      16,
+      358
+     ]
+    ],
+    "notes": [
+     [
+      "Your quotation sets out the equipment an",
+      1276,
+      16,
+      358
+     ]
+    ]
+   },
+   "noglassRules": 1,
+   "noglass": {
+    "bg": "rgb(255, 255, 255)",
+    "bf": "none",
+    "label": "rgb(34, 76, 136)"
+   },
+   "rtMatches": true,
+   "rt": {
+    "bg": "rgb(255, 255, 255)",
+    "bf": "none"
+   },
+   "fc": {
+    "matches": true,
+    "opts": [
+     [
+      "For my business",
+      "2px solid rgb(26, 235, 255)"
+     ],
+     [
+      "For my home",
+      "1px solid rgb(255, 255, 255)"
+     ]
+    ],
+    "pill": "none"
+   },
+   "jsoff": "eval-ok"
+  }
+ },
+ "1440": {
+  "held": {
+   "heroAction": {
+    "rest": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "heroQuiet": {
+    "rest": {
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgb(224, 235, 252)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "matrix(1, 0, 0, 1, 3, 0)",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgb(224, 235, 252)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(36, 86, 166)",
+     "transform": "matrix(1, 0, 0, 1, 0, 1)",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "matrix(1, 0, 0, 1, 3, 0)",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "chip": {
+    "rest": {
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "premisesHome": {
+    "rest": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgba(0, 0, 0, 0)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgba(0, 0, 0, 0)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgba(0, 0, 0, 0)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "cctvAction": {
+    "rest": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "guide": {
+    "rest": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "underline rgb(34, 76, 136)",
+     "svg": "matrix(1, 0, 0, 1, 3, 0)",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(27, 61, 110)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "underline rgb(27, 61, 110)",
+     "svg": "matrix(1, 0, 0, 1, 3, 0)",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "amc": {
+    "rest": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "compAction": {
+    "rest": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "faq": {
+    "rest": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(18, 40, 62)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": "rgb(237, 243, 253)",
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(18, 40, 62)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": "rgb(237, 243, 253)",
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(18, 40, 62)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": "rgb(237, 243, 253)",
+     "span": "none"
+    }
+   },
+   "cta": {
+    "rest": {
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   }
+  },
+  "heldReduced": {
+   "heroAction": {
+    "rest": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgb(224, 235, 252)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgb(224, 235, 252)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(36, 86, 166)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "heroQuiet": {
+    "rest": {
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgb(224, 235, 252)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgb(224, 235, 252)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(36, 86, 166)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "chip": {
+    "rest": {
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgb(224, 235, 252)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "premisesHome": {
+    "rest": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgba(0, 0, 0, 0)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgba(237, 243, 253, 0.8)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgba(0, 0, 0, 0)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgb(224, 235, 252)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgba(0, 0, 0, 0)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "cctvAction": {
+    "rest": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgb(224, 235, 252)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgb(224, 235, 252)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(36, 86, 166)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "guide": {
+    "rest": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "underline rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(27, 61, 110)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "underline rgb(27, 61, 110)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "amc": {
+    "rest": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "underline rgb(36, 86, 166)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "underline rgb(36, 86, 166)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "compAction": {
+    "rest": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgb(224, 235, 252)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(197, 213, 237)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgb(224, 235, 252)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(36, 86, 166)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   },
+   "faq": {
+    "rest": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(18, 40, 62)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": "rgb(237, 243, 253)",
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(34, 76, 136)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": "rgb(224, 235, 252)",
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 76, 136)",
+     "border": "rgb(34, 76, 136)",
+     "transform": "none",
+     "deco": "none rgb(34, 76, 136)",
+     "svg": "none",
+     "chev": "rgb(224, 235, 252)",
+     "span": "none"
+    }
+   },
+   "cta": {
+    "rest": {
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "hover": {
+     "bg": "rgb(237, 243, 253)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    },
+    "pressed": {
+     "bg": "rgb(224, 235, 252)",
+     "color": "rgb(18, 40, 62)",
+     "border": "rgb(229, 231, 235)",
+     "transform": "none",
+     "deco": "none rgb(18, 40, 62)",
+     "svg": "none",
+     "chev": null,
+     "span": "none"
+    }
+   }
+  },
+  "focus": [
+   {
+    "txt": "Request a quotation",
+    "tag": "A",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "4px",
+    "shadow": "none",
+    "radius": "8px",
+    "top": 591,
+    "y": 591,
+    "headerB": 81
+   },
+   {
+    "txt": "WhatsApp equipment enquiry (open",
+    "tag": "A",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "4px",
+    "shadow": "none",
+    "radius": "8px",
+    "top": 591,
+    "y": 591,
+    "headerB": 81
+   },
+   {
+    "txt": "CCTV and intercom",
+    "tag": "A",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "4px",
+    "shadow": "none",
+    "radius": "999px",
+    "top": 665,
+    "y": 665,
+    "headerB": 81
+   },
+   {
+    "txt": "Computers",
+    "tag": "A",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "4px",
+    "shadow": "none",
+    "radius": "999px",
+    "top": 665,
+    "y": 665,
+    "headerB": 81
+   },
+   {
+    "txt": "Servers",
+    "tag": "A",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "4px",
+    "shadow": "none",
+    "radius": "999px",
+    "top": 665,
+    "y": 665,
+    "headerB": 81
+   },
+   {
+    "txt": "For my business",
+    "tag": "INPUT",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "4px",
+    "shadow": "none",
+    "radius": "999px",
+    "top": 484,
+    "y": 1180,
+    "headerB": 81
+   },
+   {
+    "txt": "Discuss CCTV for my business",
+    "tag": "A",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "4px",
+    "shadow": "none",
+    "radius": "8px",
+    "top": 585,
+    "y": 1281,
+    "headerB": 81
+   },
+   {
+    "txt": "Read the CCTV installation guide",
+    "tag": "A",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "4px",
+    "shadow": "none",
+    "radius": "0px",
+    "top": 587,
+    "y": 1283,
+    "headerB": 81
+   },
+   {
+    "txt": "Request computer quotation",
+    "tag": "A",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "4px",
+    "shadow": "none",
+    "radius": "8px",
+    "top": 426,
+    "y": 2460,
+    "headerB": 81
+   },
+   {
+    "txt": "Request server installation serv",
+    "tag": "A",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "4px",
+    "shadow": "none",
+    "radius": "8px",
+    "top": 426,
+    "y": 3373,
+    "headerB": 81
+   },
+   {
+    "txt": "AMC (annual maintenance contract",
+    "tag": "A",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "4px",
+    "shadow": "none",
+    "radius": "0px",
+    "top": 428,
+    "y": 4016,
+    "headerB": 81
+   },
+   {
+    "txt": "Is a site assessment available f",
+    "tag": "BUTTON",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "2px",
+    "shadow": "none",
+    "radius": "6px",
+    "top": 695,
+    "y": 4283,
+    "headerB": 81
+   },
+   {
+    "txt": "Can remote CCTV viewing be inclu",
+    "tag": "BUTTON",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "2px",
+    "shadow": "none",
+    "radius": "6px",
+    "top": 836,
+    "y": 4471,
+    "headerB": 81
+   },
+   {
+    "txt": "What condition and warranty appl",
+    "tag": "BUTTON",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "2px",
+    "shadow": "none",
+    "radius": "6px",
+    "top": 418,
+    "y": 4536,
+    "headerB": 81
+   },
+   {
+    "txt": "What can server servicing includ",
+    "tag": "BUTTON",
+    "outline": "solid 3px rgb(34, 76, 136)",
+    "offset": "2px",
+    "shadow": "none",
+    "radius": "6px",
+    "top": 483,
+    "y": 4601,
+    "headerB": 81
+   },
+   {
+    "txt": "Request itemized quotation",
+    "tag": "A",
+    "outline": "solid 3px rgb(159, 217, 207)",
+    "offset": "4px",
+    "shadow": "none",
+    "radius": "8px",
+    "top": 848,
+    "y": 4992,
+    "headerB": 81
+   }
+  ],
+  "motion": {
+   "reduce": {
+    "afterLoad": 0,
+    "trans": {
+     "pill": "none 0s ease",
+     "seg": "none 0s ease",
+     "chip": "none 0s ease",
+     "heroAction": "none 0s ease",
+     "cta": "none 0s ease",
+     "chevSvg": "none 0s ease"
+    },
+    "animations": [],
+    "pillMid80ms": "matrix(1, 0, 0, 1, 172.328, 0)",
+    "pillEnd": "matrix(1, 0, 0, 1, 172.328, 0)"
+   },
+   "nopref": {
+    "afterLoad": 5,
+    "trans": {
+     "pill": "transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1)",
+     "seg": "background-color, color 0.15s, 0.15s ease-out, ease-out",
+     "chip": "background-color, border-color 0.15s, 0.15s ease-out, ease-out",
+     "heroAction": "background-color, border-color 0.15s, 0.15s ease-out, ease-out",
+     "cta": "background-color, border-color 0.15s, 0.15s ease-out, ease-out",
+     "chevSvg": "transform 0.15s ease-out"
+    },
+    "animations": [
+     "{\"el\":\"\",\"id\":\"\",\"dur\":1000,\"ease\":\"linear\",\"fill\":\"none\",\"from\":\"none\",\"o\":\"1\"}",
+     "{\"el\":\"\",\"id\":\"\",\"dur\":1000,\"ease\":\"linear\",\"fill\":\"none\",\"from\":\"translateY(-25%)\"}",
+     "{\"el\":\"\",\"id\":\"\",\"dur\":1000,\"ease\":\"linear\",\"fill\":\"none\",\"from\":\"none\",\"o\":\"0.6\"}",
+     "{\"el\":\"\",\"id\":\"\",\"dur\":2000,\"ease\":\"linear\",\"fill\":\"none\",\"o\":\"1\"}",
+     "{\"el\":\"\",\"id\":\"\",\"dur\":1000,\"ease\":\"linear\",\"fill\":\"none\",\"from\":\"none\"}",
+     "{\"el\":\"hw-section\",\"id\":\"servers\",\"dur\":200,\"ease\":\"cubic-bezier(0.2, 0, 0, 1)\",\"fill\":\"auto\",\"from\":\"translateY(16px)\"}",
+     "{\"el\":\"hw-section hw-section--band\",\"id\":\"\",\"dur\":200,\"ease\":\"cubic-bezier(0.2, 0, 0, 1)\",\"fill\":\"auto\",\"from\":\"translateY(16px)\"}"
+    ],
+    "pillMid80ms": "none",
+    "pillEnd": "none"
+   }
+  },
+  "fallbacks": {
+   "nohasRules": 2,
+   "nohas": {
+    "switches": [],
+    "actions": [
+     [
+      "Discuss CCTV for my business",
+      1185,
+      112,
+      270
+     ],
+     [
+      "Discuss CCTV for my home",
+      1241,
+      112,
+      246
+     ]
+    ],
+    "plans": [
+     [
+      "Commercial premises",
+      1377,
+      141,
+      1158
+     ],
+     [
+      "Residential premises",
+      1772,
+      141,
+      1158
+     ]
+    ],
+    "guide": [
+     [
+      "Read the CCTV installation guide",
+      1215,
+      410,
+      278
+     ]
+    ],
+    "notes": [
+     [
+      "Your quotation sets out the equipment an",
+      1201,
+      865,
+      463
+     ]
+    ]
+   },
+   "noglassRules": 1,
+   "noglass": {
+    "bg": "rgb(255, 255, 255)",
+    "bf": "none",
+    "label": "rgb(34, 76, 136)"
+   },
+   "rtMatches": true,
+   "rt": {
+    "bg": "rgb(255, 255, 255)",
+    "bf": "none"
+   },
+   "fc": {
+    "matches": true,
+    "opts": [
+     [
+      "For my business",
+      "2px solid rgb(26, 235, 255)"
+     ],
+     [
+      "For my home",
+      "1px solid rgb(255, 255, 255)"
+     ]
+    ],
+    "pill": "none"
+   },
+   "jsoff": "eval-ok"
+  }
+ }
+}

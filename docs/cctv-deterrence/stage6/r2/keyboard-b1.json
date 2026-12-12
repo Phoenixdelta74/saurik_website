@@ -1,0 +1,2397 @@
+{
+  "browser": "Edg/159.0.4402.55",
+  "origin": "http://127.0.0.1:4300",
+  "runs": {
+    "390": {
+      "state0": {
+        "blocked": [],
+        "cacheDisabled": true,
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "noScript": false,
+        "viewport": "390x800@1",
+        "origin": "http://127.0.0.1:4300"
+      },
+      "forward": [
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Request a quotation",
+          "href": "/contact?topic=hardware_quote",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 16,
+            "y": 498,
+            "w": 358,
+            "h": 46
+          },
+          "docY": 498,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "WhatsApp equipment enquiry (opens in a new ta",
+          "href": "https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%20I%20would%20like%20to%20discuss%20a%20requirement.",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 16,
+            "y": 554,
+            "w": 358,
+            "h": 46
+          },
+          "docY": 554,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "CCTV and intercom",
+          "href": "#cctv",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 16,
+            "y": 620,
+            "w": 183,
+            "h": 44
+          },
+          "docY": 620,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Computers",
+          "href": "#computers",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 207,
+            "y": 620,
+            "w": 126,
+            "h": 44
+          },
+          "docY": 620,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Servers",
+          "href": "#servers",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 16,
+            "y": 672,
+            "w": 104,
+            "h": 44
+          },
+          "docY": 672,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "INPUT",
+          "type": "radio",
+          "value": "business",
+          "checked": true,
+          "text": "For my business",
+          "href": null,
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": "solid 3px rgb(34, 76, 136) off 4px",
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 21,
+            "y": 560,
+            "w": 172,
+            "h": 44
+          },
+          "docY": 1113,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Discuss CCTV for my business",
+          "href": "/contact?topic=cctv_commercial",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 16,
+            "y": 512,
+            "w": 358,
+            "h": 48
+          },
+          "docY": 1190,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Read the CCTV installation guide",
+          "href": "/services/cctv-installation",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 16,
+            "y": 563,
+            "w": 358,
+            "h": 44
+          },
+          "docY": 1242,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Request computer quotation",
+          "href": "/contact?topic=hardware_computers",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 16,
+            "y": 1395,
+            "w": 358,
+            "h": 48
+          },
+          "docY": 2968,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": true,
+          "covered": "P.hw-intro"
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Request server installation service",
+          "href": "/contact?topic=hardware_servers",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 16,
+            "y": 2085,
+            "w": 358,
+            "h": 48
+          },
+          "docY": 4544,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": true,
+          "covered": "STRONG."
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "AMC (annual maintenance contract)",
+          "href": "/contact?topic=hardware_quote",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 89,
+            "y": 2864,
+            "w": 266,
+            "h": 50
+          },
+          "docY": 6185,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": true,
+          "covered": "DIV."
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "value": null,
+          "checked": null,
+          "text": "Is a site assessment available for CCTV?",
+          "href": null,
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 2px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 16,
+            "y": 2411,
+            "w": 358,
+            "h": 64
+          },
+          "docY": 6526,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": true,
+          "covered": "P."
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "value": null,
+          "checked": null,
+          "text": "Can remote CCTV viewing be included?",
+          "href": null,
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 2px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 16,
+            "y": 1692,
+            "w": 358,
+            "h": 64
+          },
+          "docY": 6764,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": true,
+          "covered": "P.hw-step__desc"
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "value": null,
+          "checked": null,
+          "text": "What condition and warranty apply to computer",
+          "href": null,
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 2px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 16,
+            "y": 724,
+            "w": 358,
+            "h": 75
+          },
+          "docY": 6834,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "value": null,
+          "checked": null,
+          "text": "What can server servicing include?",
+          "href": null,
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 2px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 16,
+            "y": 731,
+            "w": 358,
+            "h": 64
+          },
+          "docY": 6905,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Request itemized quotation",
+          "href": "/contact?topic=hardware_quote",
+          "inMain": true,
+          "dark": true,
+          "outline": {
+            "el": "solid 3px rgb(159, 217, 207) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 16,
+            "y": 527,
+            "w": 358,
+            "h": 52
+          },
+          "docY": 7287,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "value": null,
+          "checked": null,
+          "text": "Chat on WhatsApp with SAURIK IT",
+          "href": null,
+          "inMain": false,
+          "dark": false,
+          "outline": {
+            "el": "solid 2px rgba(0, 0, 0, 0) off 2px",
+            "label": null,
+            "boxShadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(167, 243, 208) 0px 0px 0px 4px, rgba(16, 42, 67, 0.1) 0px 12px 24px -6px, rgba(16, 42, 67, 0.06) 0px 4px 8px -2px"
+          },
+          "rect": {
+            "x": 314,
+            "y": 724,
+            "w": 52,
+            "h": 52
+          },
+          "docY": 7631,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        }
+      ],
+      "leftMain": true,
+      "backward": [
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Request itemized quotation",
+          "href": "/contact?topic=hardware_quote",
+          "inMain": true,
+          "dark": true,
+          "outline": {
+            "el": "solid 3px rgb(159, 217, 207) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 16,
+            "y": 374,
+            "w": 358,
+            "h": 52
+          },
+          "docY": 7285,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "value": null,
+          "checked": null,
+          "text": "What can server servicing include?",
+          "href": null,
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 2px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 16,
+            "y": 0,
+            "w": 358,
+            "h": 64
+          },
+          "docY": 6905,
+          "headerBottom": 81,
+          "underHeader": true,
+          "offscreen": false,
+          "covered": "SPAN.font-sans font-semibold uppercase tracki"
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "value": null,
+          "checked": null,
+          "text": "What condition and warranty apply to computer",
+          "href": null,
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 2px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 16,
+            "y": 297,
+            "w": 358,
+            "h": 75
+          },
+          "docY": 6829,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "value": null,
+          "checked": null,
+          "text": "Can remote CCTV viewing be included?",
+          "href": null,
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 2px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 16,
+            "y": 297,
+            "w": 358,
+            "h": 64
+          },
+          "docY": 6764,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "value": null,
+          "checked": null,
+          "text": "Is a site assessment available for CCTV?",
+          "href": null,
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 2px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 16,
+            "y": 59,
+            "w": 358,
+            "h": 64
+          },
+          "docY": 6526,
+          "headerBottom": 81,
+          "underHeader": true,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "AMC (annual maintenance contract)",
+          "href": "/contact?topic=hardware_quote",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 89,
+            "y": 238,
+            "w": 266,
+            "h": 50
+          },
+          "docY": 6185,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Request server installation service",
+          "href": "/contact?topic=hardware_servers",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 16,
+            "y": -555,
+            "w": 358,
+            "h": 48
+          },
+          "docY": 4544,
+          "headerBottom": 81,
+          "underHeader": true,
+          "offscreen": true,
+          "covered": "DIV.max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h"
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Request computer quotation",
+          "href": "/contact?topic=hardware_computers",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 16,
+            "y": -1478,
+            "w": 358,
+            "h": 48
+          },
+          "docY": 2952,
+          "headerBottom": 81,
+          "underHeader": true,
+          "offscreen": true,
+          "covered": "DIV.max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h"
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Read the CCTV installation guide",
+          "href": "/services/cctv-installation",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 16,
+            "y": -2620,
+            "w": 358,
+            "h": 44
+          },
+          "docY": 1242,
+          "headerBottom": 81,
+          "underHeader": true,
+          "offscreen": true,
+          "covered": "DIV.max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h"
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Discuss CCTV for my business",
+          "href": "/contact?topic=cctv_commercial",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 16,
+            "y": -1789,
+            "w": 358,
+            "h": 48
+          },
+          "docY": 1190,
+          "headerBottom": 81,
+          "underHeader": true,
+          "offscreen": true,
+          "covered": "DIV.max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h"
+        },
+        {
+          "tag": "INPUT",
+          "type": "radio",
+          "value": "business",
+          "checked": true,
+          "text": "For my business",
+          "href": null,
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": "solid 3px rgb(34, 76, 136) off 4px",
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 21,
+            "y": -1058,
+            "w": 172,
+            "h": 44
+          },
+          "docY": 1113,
+          "headerBottom": 81,
+          "underHeader": true,
+          "offscreen": true,
+          "covered": "DIV.max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h"
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Servers",
+          "href": "#servers",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 16,
+            "y": -708,
+            "w": 104,
+            "h": 44
+          },
+          "docY": 672,
+          "headerBottom": 81,
+          "underHeader": true,
+          "offscreen": true,
+          "covered": "DIV.max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h"
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Computers",
+          "href": "#computers",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 207,
+            "y": -51,
+            "w": 126,
+            "h": 44
+          },
+          "docY": 620,
+          "headerBottom": 81,
+          "underHeader": true,
+          "offscreen": true,
+          "covered": "DIV.max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h"
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "CCTV and intercom",
+          "href": "#cctv",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 16,
+            "y": 0,
+            "w": 183,
+            "h": 44
+          },
+          "docY": 620,
+          "headerBottom": 81,
+          "underHeader": true,
+          "offscreen": false,
+          "covered": "SPAN.tracking-tight"
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "WhatsApp equipment enquiry (opens in a new ta",
+          "href": "https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%20I%20would%20like%20to%20discuss%20a%20requirement.",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 16,
+            "y": 331,
+            "w": 358,
+            "h": 46
+          },
+          "docY": 554,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Request a quotation",
+          "href": "/contact?topic=hardware_quote",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 16,
+            "y": 321,
+            "w": 358,
+            "h": 46
+          },
+          "docY": 498,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "value": null,
+          "checked": null,
+          "text": "Open navigation menu",
+          "href": null,
+          "inMain": false,
+          "dark": false,
+          "outline": {
+            "el": "solid 2px rgb(7, 110, 99) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 326,
+            "y": 16,
+            "w": 48,
+            "h": 48
+          },
+          "docY": 193,
+          "headerBottom": 81,
+          "underHeader": true,
+          "offscreen": false,
+          "covered": null
+        }
+      ],
+      "radioFocus": {
+        "tag": "INPUT",
+        "type": "radio",
+        "value": "business",
+        "checked": true,
+        "text": "For my business",
+        "href": null,
+        "inMain": true,
+        "dark": false,
+        "outline": {
+          "el": "solid 3px rgb(34, 76, 136) off 4px",
+          "label": "solid 3px rgb(34, 76, 136) off 4px",
+          "boxShadow": "none"
+        },
+        "rect": {
+          "x": 21,
+          "y": 454,
+          "w": 172,
+          "h": 44
+        },
+        "docY": 1113,
+        "headerBottom": 81,
+        "underHeader": false,
+        "offscreen": false,
+        "covered": null
+      },
+      "afterArrowRight": {
+        "tag": "INPUT",
+        "type": "radio",
+        "value": "home",
+        "checked": true,
+        "text": "For my home",
+        "href": null,
+        "inMain": true,
+        "dark": false,
+        "outline": {
+          "el": "solid 3px rgb(34, 76, 136) off 4px",
+          "label": "solid 3px rgb(34, 76, 136) off 4px",
+          "boxShadow": "none"
+        },
+        "rect": {
+          "x": 197,
+          "y": 434,
+          "w": 172,
+          "h": 44
+        },
+        "docY": 1113,
+        "headerBottom": 81,
+        "underHeader": false,
+        "offscreen": false,
+        "covered": null
+      },
+      "actionAfterRight": [
+        "/contact?topic=cctv_residential"
+      ],
+      "afterArrowLeft": {
+        "tag": "INPUT",
+        "type": "radio",
+        "value": "business",
+        "checked": true,
+        "text": "For my business",
+        "href": null,
+        "inMain": true,
+        "dark": false,
+        "outline": {
+          "el": "solid 3px rgb(34, 76, 136) off 4px",
+          "label": "solid 3px rgb(34, 76, 136) off 4px",
+          "boxShadow": "none"
+        },
+        "rect": {
+          "x": 21,
+          "y": 434,
+          "w": 172,
+          "h": 44
+        },
+        "docY": 1113,
+        "headerBottom": 81,
+        "underHeader": false,
+        "offscreen": false,
+        "covered": null
+      },
+      "actionAfterLeft": [
+        "/contact?topic=cctv_commercial"
+      ],
+      "afterArrowDown": {
+        "tag": "INPUT",
+        "type": "radio",
+        "value": "home",
+        "checked": true,
+        "text": "For my home",
+        "href": null,
+        "inMain": true,
+        "dark": false,
+        "outline": {
+          "el": "solid 3px rgb(34, 76, 136) off 4px",
+          "label": "solid 3px rgb(34, 76, 136) off 4px",
+          "boxShadow": "none"
+        },
+        "rect": {
+          "x": 197,
+          "y": 434,
+          "w": 172,
+          "h": 44
+        },
+        "docY": 1113,
+        "headerBottom": 81,
+        "underHeader": false,
+        "offscreen": false,
+        "covered": null
+      },
+      "afterSpace": {
+        "tag": "INPUT",
+        "type": "radio",
+        "value": "home",
+        "checked": true,
+        "text": "For my home",
+        "href": null,
+        "inMain": true,
+        "dark": false,
+        "outline": {
+          "el": "solid 3px rgb(34, 76, 136) off 4px",
+          "label": "solid 3px rgb(34, 76, 136) off 4px",
+          "boxShadow": "none"
+        },
+        "rect": {
+          "x": 197,
+          "y": 434,
+          "w": 172,
+          "h": 44
+        },
+        "docY": 1113,
+        "headerBottom": 81,
+        "underHeader": false,
+        "offscreen": false,
+        "covered": null
+      },
+      "tabToAction": {
+        "tag": "A",
+        "type": null,
+        "value": null,
+        "checked": null,
+        "text": "Discuss CCTV for my home",
+        "href": "/contact?topic=cctv_residential",
+        "inMain": true,
+        "dark": false,
+        "outline": {
+          "el": "solid 3px rgb(34, 76, 136) off 4px",
+          "label": null,
+          "boxShadow": "none"
+        },
+        "rect": {
+          "x": 16,
+          "y": 511,
+          "w": 358,
+          "h": 48
+        },
+        "docY": 1190,
+        "headerBottom": 81,
+        "underHeader": false,
+        "offscreen": false,
+        "covered": null
+      },
+      "tabToGuide": {
+        "tag": "A",
+        "type": null,
+        "value": null,
+        "checked": null,
+        "text": "Read the CCTV installation guide",
+        "href": "/services/cctv-installation",
+        "inMain": true,
+        "dark": false,
+        "outline": {
+          "el": "solid 3px rgb(34, 76, 136) off 4px",
+          "label": null,
+          "boxShadow": "none"
+        },
+        "rect": {
+          "x": 16,
+          "y": 563,
+          "w": 358,
+          "h": 44
+        },
+        "docY": 1242,
+        "headerBottom": 81,
+        "underHeader": false,
+        "offscreen": false,
+        "covered": null
+      },
+      "enterOnActionUrl": "/contact?topic=cctv_residential",
+      "contactSelected": {
+        "checked": [
+          "Residential / Home / Villa / Apartment"
+        ],
+        "selects": [
+          "serviceTopic=hardware_cctv",
+          "timeframe=flexible"
+        ],
+        "pressed": []
+      },
+      "enterOnGuideUrl": "/services/cctv-installation",
+      "ax": [
+        {
+          "role": "group",
+          "name": "Choose your premises",
+          "ignored": false,
+          "props": ""
+        },
+        {
+          "role": "button",
+          "name": "Is a site assessment available for CCTV?",
+          "ignored": false,
+          "props": "focusable=true,expanded=true"
+        },
+        {
+          "role": "button",
+          "name": "Can remote CCTV viewing be included?",
+          "ignored": false,
+          "props": "focusable=true,expanded=false"
+        },
+        {
+          "role": "button",
+          "name": "What condition and warranty apply to computers or components?",
+          "ignored": false,
+          "props": "focusable=true,expanded=false"
+        },
+        {
+          "role": "button",
+          "name": "What can server servicing include?",
+          "ignored": false,
+          "props": "focusable=true,expanded=false"
+        },
+        {
+          "role": "radio",
+          "name": "For my business",
+          "ignored": false,
+          "props": "focusable=true,checked=true"
+        },
+        {
+          "role": "radio",
+          "name": "For my home",
+          "ignored": false,
+          "props": "focusable=true,checked=false"
+        }
+      ],
+      "faq": [
+        {
+          "q": 0,
+          "initial": "true/shown",
+          "afterEnter": "false/hidden",
+          "afterSpace": "true/shown"
+        },
+        {
+          "q": 1,
+          "initial": "false/hidden",
+          "afterEnter": "true/shown",
+          "afterSpace": "false/hidden"
+        },
+        {
+          "q": 2,
+          "initial": "false/hidden",
+          "afterEnter": "true/shown",
+          "afterSpace": "false/hidden"
+        },
+        {
+          "q": 3,
+          "initial": "false/hidden",
+          "afterEnter": "true/shown",
+          "afterSpace": "false/hidden"
+        }
+      ],
+      "faqAnswersInAx": [],
+      "console": [],
+      "exceptions": []
+    },
+    "1440": {
+      "state0": {
+        "blocked": [],
+        "cacheDisabled": true,
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "noScript": false,
+        "viewport": "1440x900@1",
+        "origin": "http://127.0.0.1:4300"
+      },
+      "forward": [
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Request a quotation",
+          "href": "/contact?topic=hardware_quote",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 112,
+            "y": 591,
+            "w": 245,
+            "h": 50
+          },
+          "docY": 591,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "WhatsApp equipment enquiry (opens in a new ta",
+          "href": "https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%20I%20would%20like%20to%20discuss%20a%20requirement.",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 367,
+            "y": 591,
+            "w": 245,
+            "h": 50
+          },
+          "docY": 591,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "CCTV and intercom",
+          "href": "#cctv",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 848,
+            "y": 597,
+            "w": 183,
+            "h": 44
+          },
+          "docY": 597,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Computers",
+          "href": "#computers",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 1039,
+            "y": 597,
+            "w": 126,
+            "h": 44
+          },
+          "docY": 597,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Servers",
+          "href": "#servers",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 1173,
+            "y": 597,
+            "w": 104,
+            "h": 44
+          },
+          "docY": 597,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "INPUT",
+          "type": "radio",
+          "value": "business",
+          "checked": true,
+          "text": "For my business",
+          "href": null,
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": "solid 3px rgb(34, 76, 136) off 4px",
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 550,
+            "y": 582,
+            "w": 168,
+            "h": 44
+          },
+          "docY": 1112,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Discuss CCTV for my business",
+          "href": "/contact?topic=cctv_commercial",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 112,
+            "y": 589,
+            "w": 270,
+            "h": 48
+          },
+          "docY": 1213,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Read the CCTV installation guide",
+          "href": "/services/cctv-installation",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 410,
+            "y": 587,
+            "w": 278,
+            "h": 44
+          },
+          "docY": 1215,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Request computer quotation",
+          "href": "/contact?topic=hardware_computers",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 112,
+            "y": 1236,
+            "w": 254,
+            "h": 48
+          },
+          "docY": 2400,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": true,
+          "covered": "P.hw-body"
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Request server installation service",
+          "href": "/contact?topic=hardware_servers",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 112,
+            "y": 1046,
+            "w": 295,
+            "h": 48
+          },
+          "docY": 3310,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": true,
+          "covered": "LI."
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "AMC (annual maintenance contract)",
+          "href": "/contact?topic=hardware_quote",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 191,
+            "y": 884,
+            "w": 293,
+            "h": 44
+          },
+          "docY": 3954,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "value": null,
+          "checked": null,
+          "text": "Is a site assessment available for CCTV?",
+          "href": null,
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 2px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 656,
+            "y": 547,
+            "w": 672,
+            "h": 64
+          },
+          "docY": 4219,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "value": null,
+          "checked": null,
+          "text": "Can remote CCTV viewing be included?",
+          "href": null,
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 2px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 656,
+            "y": 608,
+            "w": 672,
+            "h": 64
+          },
+          "docY": 4403,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "value": null,
+          "checked": null,
+          "text": "What condition and warranty apply to computer",
+          "href": null,
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 2px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 656,
+            "y": 671,
+            "w": 672,
+            "h": 64
+          },
+          "docY": 4468,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "value": null,
+          "checked": null,
+          "text": "What can server servicing include?",
+          "href": null,
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 2px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 656,
+            "y": 736,
+            "w": 672,
+            "h": 64
+          },
+          "docY": 4533,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Request itemized quotation",
+          "href": "/contact?topic=hardware_quote",
+          "inMain": true,
+          "dark": true,
+          "outline": {
+            "el": "solid 3px rgb(159, 217, 207) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 1057,
+            "y": 561,
+            "w": 271,
+            "h": 52
+          },
+          "docY": 4925,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "BUTTON",
+          "type": "submit",
+          "value": null,
+          "checked": null,
+          "text": "WhatsApp Enquiry",
+          "href": null,
+          "inMain": false,
+          "dark": false,
+          "outline": {
+            "el": "solid 2px rgb(7, 110, 99) off 4px",
+            "label": null,
+            "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(16, 42, 67, 0.06) 0px 2px 8px -2px, rgba(16, 42, 67, 0.04) 0px 1px 4px -1px"
+          },
+          "rect": {
+            "x": 1207,
+            "y": 835,
+            "w": 149,
+            "h": 30
+          },
+          "docY": 5333,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        }
+      ],
+      "leftMain": true,
+      "backward": [
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Request itemized quotation",
+          "href": "/contact?topic=hardware_quote",
+          "inMain": true,
+          "dark": true,
+          "outline": {
+            "el": "solid 3px rgb(159, 217, 207) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 1057,
+            "y": 424,
+            "w": 271,
+            "h": 52
+          },
+          "docY": 4924,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "value": null,
+          "checked": null,
+          "text": "What can server servicing include?",
+          "href": null,
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 2px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 656,
+            "y": 33,
+            "w": 672,
+            "h": 64
+          },
+          "docY": 4533,
+          "headerBottom": 81,
+          "underHeader": true,
+          "offscreen": false,
+          "covered": "DIV.max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h"
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "value": null,
+          "checked": null,
+          "text": "What condition and warranty apply to computer",
+          "href": null,
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 2px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 656,
+            "y": 0,
+            "w": 672,
+            "h": 64
+          },
+          "docY": 4468,
+          "headerBottom": 81,
+          "underHeader": true,
+          "offscreen": false,
+          "covered": "SPAN."
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "value": null,
+          "checked": null,
+          "text": "Can remote CCTV viewing be included?",
+          "href": null,
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 2px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 656,
+            "y": 350,
+            "w": 672,
+            "h": 64
+          },
+          "docY": 4403,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "value": null,
+          "checked": null,
+          "text": "Is a site assessment available for CCTV?",
+          "href": null,
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 2px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 656,
+            "y": 230,
+            "w": 672,
+            "h": 64
+          },
+          "docY": 4215,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "AMC (annual maintenance contract)",
+          "href": "/contact?topic=hardware_quote",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 191,
+            "y": 0,
+            "w": 293,
+            "h": 44
+          },
+          "docY": 3948,
+          "headerBottom": 81,
+          "underHeader": true,
+          "offscreen": false,
+          "covered": "DIV.max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h"
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Request server installation service",
+          "href": "/contact?topic=hardware_servers",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 112,
+            "y": 30,
+            "w": 295,
+            "h": 48
+          },
+          "docY": 3305,
+          "headerBottom": 81,
+          "underHeader": true,
+          "offscreen": false,
+          "covered": "DIV.font-sans font-medium tracking-tight mt-"
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Request computer quotation",
+          "href": "/contact?topic=hardware_computers",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 112,
+            "y": -106,
+            "w": 254,
+            "h": 48
+          },
+          "docY": 2392,
+          "headerBottom": 81,
+          "underHeader": true,
+          "offscreen": true,
+          "covered": "DIV.max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h"
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Read the CCTV installation guide",
+          "href": "/services/cctv-installation",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 410,
+            "y": -519,
+            "w": 278,
+            "h": 44
+          },
+          "docY": 1215,
+          "headerBottom": 81,
+          "underHeader": true,
+          "offscreen": true,
+          "covered": "DIV.max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h"
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Discuss CCTV for my business",
+          "href": "/contact?topic=cctv_commercial",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 112,
+            "y": 233,
+            "w": 270,
+            "h": 48
+          },
+          "docY": 1213,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "INPUT",
+          "type": "radio",
+          "value": "business",
+          "checked": true,
+          "text": "For my business",
+          "href": null,
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": "solid 3px rgb(34, 76, 136) off 4px",
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 550,
+            "y": 301,
+            "w": 168,
+            "h": 44
+          },
+          "docY": 1112,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Servers",
+          "href": "#servers",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 1173,
+            "y": 299,
+            "w": 104,
+            "h": 44
+          },
+          "docY": 597,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Computers",
+          "href": "#computers",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 1039,
+            "y": 425,
+            "w": 126,
+            "h": 44
+          },
+          "docY": 597,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "CCTV and intercom",
+          "href": "#cctv",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 848,
+            "y": 428,
+            "w": 183,
+            "h": 44
+          },
+          "docY": 597,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "WhatsApp equipment enquiry (opens in a new ta",
+          "href": "https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%20I%20would%20like%20to%20discuss%20a%20requirement.",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 367,
+            "y": 422,
+            "w": 245,
+            "h": 50
+          },
+          "docY": 591,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Request a quotation",
+          "href": "/contact?topic=hardware_quote",
+          "inMain": true,
+          "dark": false,
+          "outline": {
+            "el": "solid 3px rgb(34, 76, 136) off 4px",
+            "label": null,
+            "boxShadow": "none"
+          },
+          "rect": {
+            "x": 112,
+            "y": 422,
+            "w": 245,
+            "h": 50
+          },
+          "docY": 591,
+          "headerBottom": 81,
+          "underHeader": false,
+          "offscreen": false,
+          "covered": null
+        },
+        {
+          "tag": "A",
+          "type": null,
+          "value": null,
+          "checked": null,
+          "text": "Discuss your requirement",
+          "href": "/contact",
+          "inMain": false,
+          "dark": false,
+          "outline": {
+            "el": "solid 2px rgba(255, 255, 255, 0.008) off 1px",
+            "label": null,
+            "boxShadow": "rgba(255, 255, 255, 0.992) 0px 0px 0px 1.98331px, rgba(7, 110, 99, 0.992) 0px 0px 0px 3.96662px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px"
+          },
+          "rect": {
+            "x": 1085,
+            "y": 16,
+            "w": 243,
+            "h": 48
+          },
+          "docY": 185,
+          "headerBottom": 81,
+          "underHeader": true,
+          "offscreen": false,
+          "covered": null
+        }
+      ],
+      "radioFocus": {
+        "tag": "INPUT",
+        "type": "radio",
+        "value": "business",
+        "checked": true,
+        "text": "For my business",
+        "href": null,
+        "inMain": true,
+        "dark": false,
+        "outline": {
+          "el": "solid 3px rgb(34, 76, 136) off 4px",
+          "label": "solid 3px rgb(34, 76, 136) off 4px",
+          "boxShadow": "none"
+        },
+        "rect": {
+          "x": 550,
+          "y": 502,
+          "w": 168,
+          "h": 44
+        },
+        "docY": 1112,
+        "headerBottom": 81,
+        "underHeader": false,
+        "offscreen": false,
+        "covered": null
+      },
+      "afterArrowRight": {
+        "tag": "INPUT",
+        "type": "radio",
+        "value": "home",
+        "checked": true,
+        "text": "For my home",
+        "href": null,
+        "inMain": true,
+        "dark": false,
+        "outline": {
+          "el": "solid 3px rgb(34, 76, 136) off 4px",
+          "label": "solid 3px rgb(34, 76, 136) off 4px",
+          "boxShadow": "none"
+        },
+        "rect": {
+          "x": 722,
+          "y": 484,
+          "w": 168,
+          "h": 44
+        },
+        "docY": 1112,
+        "headerBottom": 81,
+        "underHeader": false,
+        "offscreen": false,
+        "covered": null
+      },
+      "actionAfterRight": [
+        "/contact?topic=cctv_residential"
+      ],
+      "afterArrowLeft": {
+        "tag": "INPUT",
+        "type": "radio",
+        "value": "business",
+        "checked": true,
+        "text": "For my business",
+        "href": null,
+        "inMain": true,
+        "dark": false,
+        "outline": {
+          "el": "solid 3px rgb(34, 76, 136) off 4px",
+          "label": "solid 3px rgb(34, 76, 136) off 4px",
+          "boxShadow": "none"
+        },
+        "rect": {
+          "x": 550,
+          "y": 484,
+          "w": 168,
+          "h": 44
+        },
+        "docY": 1112,
+        "headerBottom": 81,
+        "underHeader": false,
+        "offscreen": false,
+        "covered": null
+      },
+      "actionAfterLeft": [
+        "/contact?topic=cctv_commercial"
+      ],
+      "afterArrowDown": {
+        "tag": "INPUT",
+        "type": "radio",
+        "value": "home",
+        "checked": true,
+        "text": "For my home",
+        "href": null,
+        "inMain": true,
+        "dark": false,
+        "outline": {
+          "el": "solid 3px rgb(34, 76, 136) off 4px",
+          "label": "solid 3px rgb(34, 76, 136) off 4px",
+          "boxShadow": "none"
+        },
+        "rect": {
+          "x": 722,
+          "y": 484,
+          "w": 168,
+          "h": 44
+        },
+        "docY": 1112,
+        "headerBottom": 81,
+        "underHeader": false,
+        "offscreen": false,
+        "covered": null
+      },
+      "afterSpace": {
+        "tag": "INPUT",
+        "type": "radio",
+        "value": "home",
+        "checked": true,
+        "text": "For my home",
+        "href": null,
+        "inMain": true,
+        "dark": false,
+        "outline": {
+          "el": "solid 3px rgb(34, 76, 136) off 4px",
+          "label": "solid 3px rgb(34, 76, 136) off 4px",
+          "boxShadow": "none"
+        },
+        "rect": {
+          "x": 722,
+          "y": 484,
+          "w": 168,
+          "h": 44
+        },
+        "docY": 1112,
+        "headerBottom": 81,
+        "underHeader": false,
+        "offscreen": false,
+        "covered": null
+      },
+      "tabToAction": {
+        "tag": "A",
+        "type": null,
+        "value": null,
+        "checked": null,
+        "text": "Discuss CCTV for my home",
+        "href": "/contact?topic=cctv_residential",
+        "inMain": true,
+        "dark": false,
+        "outline": {
+          "el": "solid 3px rgb(34, 76, 136) off 4px",
+          "label": null,
+          "boxShadow": "none"
+        },
+        "rect": {
+          "x": 112,
+          "y": 585,
+          "w": 246,
+          "h": 48
+        },
+        "docY": 1213,
+        "headerBottom": 81,
+        "underHeader": false,
+        "offscreen": false,
+        "covered": null
+      },
+      "tabToGuide": {
+        "tag": "A",
+        "type": null,
+        "value": null,
+        "checked": null,
+        "text": "Read the CCTV installation guide",
+        "href": "/services/cctv-installation",
+        "inMain": true,
+        "dark": false,
+        "outline": {
+          "el": "solid 3px rgb(34, 76, 136) off 4px",
+          "label": null,
+          "boxShadow": "none"
+        },
+        "rect": {
+          "x": 386,
+          "y": 587,
+          "w": 278,
+          "h": 44
+        },
+        "docY": 1215,
+        "headerBottom": 81,
+        "underHeader": false,
+        "offscreen": false,
+        "covered": null
+      },
+      "enterOnActionUrl": "/contact?topic=cctv_residential",
+      "contactSelected": {
+        "checked": [
+          "Residential / Home / Villa / Apartment"
+        ],
+        "selects": [
+          "serviceTopic=hardware_cctv",
+          "timeframe=flexible"
+        ],
+        "pressed": []
+      },
+      "enterOnGuideUrl": "/services/cctv-installation",
+      "ax": [
+        {
+          "role": "group",
+          "name": "Choose your premises",
+          "ignored": false,
+          "props": ""
+        },
+        {
+          "role": "button",
+          "name": "Is a site assessment available for CCTV?",
+          "ignored": false,
+          "props": "focusable=true,expanded=true"
+        },
+        {
+          "role": "button",
+          "name": "Can remote CCTV viewing be included?",
+          "ignored": false,
+          "props": "focusable=true,expanded=false"
+        },
+        {
+          "role": "button",
+          "name": "What condition and warranty apply to computers or components?",
+          "ignored": false,
+          "props": "focusable=true,expanded=false"
+        },
+        {
+          "role": "button",
+          "name": "What can server servicing include?",
+          "ignored": false,
+          "props": "focusable=true,expanded=false"
+        },
+        {
+          "role": "radio",
+          "name": "For my business",
+          "ignored": false,
+          "props": "focusable=true,checked=true"
+        },
+        {
+          "role": "radio",
+          "name": "For my home",
+          "ignored": false,
+          "props": "focusable=true,checked=false"
+        }
+      ],
+      "faq": [
+        {
+          "q": 0,
+          "initial": "true/shown",
+          "afterEnter": "false/hidden",
+          "afterSpace": "true/shown"
+        },
+        {
+          "q": 1,
+          "initial": "false/hidden",
+          "afterEnter": "true/shown",
+          "afterSpace": "false/hidden"
+        },
+        {
+          "q": 2,
+          "initial": "false/hidden",
+          "afterEnter": "true/shown",
+          "afterSpace": "false/hidden"
+        },
+        {
+          "q": 3,
+          "initial": "false/hidden",
+          "afterEnter": "true/shown",
+          "afterSpace": "false/hidden"
+        }
+      ],
+      "faqAnswersInAx": [],
+      "console": [],
+      "exceptions": []
+    }
+  },
+  "targets": {
+    "360": [],
+    "390": [],
+    "768": [],
+    "1024": [],
+    "1440": [],
+    "360_labels": [
+      "157x44",
+      "157x44"
+    ],
+    "390_labels": [
+      "172x44",
+      "172x44"
+    ],
+    "768_labels": [
+      "168x44",
+      "168x44"
+    ],
+    "1024_labels": [
+      "168x44",
+      "168x44"
+    ],
+    "1440_labels": [
+      "168x44",
+      "168x44"
+    ]
+  }
+}

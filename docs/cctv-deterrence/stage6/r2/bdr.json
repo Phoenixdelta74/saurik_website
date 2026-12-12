@@ -1,0 +1,1485 @@
+{
+  "browser": "Edg/159.0.4402.55",
+  "origin": "http://127.0.0.1:4302",
+  "note": "B-DR concept dry run (local only); concept stills, not shippable until D-17",
+  "cmp": {
+    "360": {
+      "default": {
+        "premises": "business",
+        "view": "with",
+        "imgs": [
+          {
+            "cls": "business-with",
+            "alt": "Shop entrance with a visible CCTV camera above the door (illustration)",
+            "complete": true,
+            "nw": 360,
+            "src": "cctv-shop-with-960.webp"
+          }
+        ],
+        "actions": [
+          "/contact?topic=cctv_commercial"
+        ],
+        "guide": true,
+        "note": true,
+        "figure": {
+          "display": "block",
+          "media": null,
+          "w": 328,
+          "h": 410
+        },
+        "history": 2,
+        "scrollW": 360,
+        "iw": 360
+      },
+      "axDefault": [
+        "group:Choose your premises:",
+        "group:Compare the entrance:",
+        "radio:For my business:true",
+        "radio:For my home:false",
+        "radio:With visible CCTV:true",
+        "radio:Without visible CCTV:false"
+      ],
+      "bizWithout": {
+        "premises": "business",
+        "view": "without",
+        "imgs": [
+          {
+            "cls": "business-without",
+            "alt": "The same shop entrance without a visible CCTV camera (illustration)",
+            "complete": true,
+            "nw": 360,
+            "src": "cctv-shop-without-960.webp"
+          }
+        ],
+        "actions": [
+          "/contact?topic=cctv_commercial"
+        ],
+        "guide": true,
+        "note": true,
+        "figure": {
+          "display": "block",
+          "media": null,
+          "w": 328,
+          "h": 410
+        },
+        "history": 2,
+        "scrollW": 360,
+        "iw": 360
+      },
+      "axBizWithout": [
+        "group:Choose your premises:",
+        "group:Compare the entrance:",
+        "radio:For my business:true",
+        "radio:For my home:false",
+        "radio:With visible CCTV:false",
+        "radio:Without visible CCTV:true"
+      ],
+      "bizWithAgain": {
+        "premises": "business",
+        "view": "with",
+        "imgs": [
+          {
+            "cls": "business-with",
+            "alt": "Shop entrance with a visible CCTV camera above the door (illustration)",
+            "complete": true,
+            "nw": 360,
+            "src": "cctv-shop-with-960.webp"
+          }
+        ],
+        "actions": [
+          "/contact?topic=cctv_commercial"
+        ],
+        "guide": true,
+        "note": true,
+        "figure": {
+          "display": "block",
+          "media": null,
+          "w": 328,
+          "h": 410
+        },
+        "history": 2,
+        "scrollW": 360,
+        "iw": 360
+      },
+      "homeAfterPremisesSwitchFromWithout": {
+        "premises": "home",
+        "view": "without",
+        "imgs": [
+          {
+            "cls": "home-without",
+            "alt": "The same home gate without a visible CCTV camera (illustration)",
+            "complete": true,
+            "nw": 360,
+            "src": "cctv-home-without-960.webp"
+          }
+        ],
+        "actions": [
+          "/contact?topic=cctv_residential"
+        ],
+        "guide": true,
+        "note": true,
+        "figure": {
+          "display": "block",
+          "media": null,
+          "w": 328,
+          "h": 410
+        },
+        "history": 2,
+        "scrollW": 360,
+        "iw": 360
+      },
+      "homeWith": {
+        "premises": "home",
+        "view": "with",
+        "imgs": [
+          {
+            "cls": "home-with",
+            "alt": "Home gate with a visible CCTV camera on the house wall (illustration)",
+            "complete": true,
+            "nw": 360,
+            "src": "cctv-home-with-960.webp"
+          }
+        ],
+        "actions": [
+          "/contact?topic=cctv_residential"
+        ],
+        "guide": true,
+        "note": true,
+        "figure": {
+          "display": "block",
+          "media": null,
+          "w": 328,
+          "h": 410
+        },
+        "history": 2,
+        "scrollW": 360,
+        "iw": 360
+      },
+      "afterSixToggles": {
+        "premises": "home",
+        "view": "with",
+        "imgs": [
+          {
+            "cls": "home-with",
+            "alt": "Home gate with a visible CCTV camera on the house wall (illustration)",
+            "complete": true,
+            "nw": 360,
+            "src": "cctv-home-with-960.webp"
+          }
+        ],
+        "actions": [
+          "/contact?topic=cctv_residential"
+        ],
+        "guide": true,
+        "note": true,
+        "figure": {
+          "display": "block",
+          "media": null,
+          "w": 328,
+          "h": 410
+        },
+        "history": 2,
+        "scrollW": 360,
+        "iw": 360
+      },
+      "homeCameraCrop": {
+        "objectPosition": "36% 50%",
+        "box": "326x408",
+        "natural": "360x202"
+      },
+      "kbFocus": {
+        "name": "hw-view",
+        "value": "with",
+        "checked": true,
+        "outline": "solid 3px rgb(159, 217, 207) off 2px",
+        "shadow": "rgb(18, 40, 62) 0px 0px 0px 2px"
+      },
+      "kbAfterArrow": {
+        "name": "hw-view",
+        "value": "without",
+        "checked": true
+      },
+      "kbStateAfterArrow": {
+        "premises": "home",
+        "view": "without",
+        "imgs": [
+          {
+            "cls": "home-without",
+            "alt": "The same home gate without a visible CCTV camera (illustration)",
+            "complete": true,
+            "nw": 360,
+            "src": "cctv-home-without-960.webp"
+          }
+        ],
+        "actions": [
+          "/contact?topic=cctv_residential"
+        ],
+        "guide": true,
+        "note": true,
+        "figure": {
+          "display": "block",
+          "media": null,
+          "w": 328,
+          "h": 410
+        },
+        "history": 2,
+        "scrollW": 360,
+        "iw": 360
+      },
+      "ringContrast": {
+        "vsNavyInner": 9.51,
+        "worstVsOutside": 2.1,
+        "outsideSamples": 74
+      },
+      "glass": {
+        "business": [
+          {
+            "label": "Illustration",
+            "checked": false,
+            "fg": "rgb(77, 96, 113)",
+            "worstBg": [
+              96,
+              93,
+              100
+            ],
+            "worstContrast": 1.01
+          },
+          {
+            "label": "With visible CCTV",
+            "checked": true,
+            "fg": "rgb(18, 40, 62)",
+            "worstBg": [
+              239,
+              240,
+              241
+            ],
+            "worstContrast": 13.16
+          },
+          {
+            "label": "Without visible CCTV",
+            "checked": false,
+            "fg": "rgb(255, 255, 255)",
+            "worstBg": [
+              57,
+              64,
+              76
+            ],
+            "worstContrast": 10.44
+          }
+        ],
+        "home": [
+          {
+            "label": "Illustration",
+            "checked": false,
+            "fg": "rgb(77, 96, 113)",
+            "worstBg": [
+              108,
+              92,
+              52
+            ],
+            "worstContrast": 1
+          },
+          {
+            "label": "With visible CCTV",
+            "checked": true,
+            "fg": "rgb(18, 40, 62)",
+            "worstBg": [
+              239,
+              239,
+              240
+            ],
+            "worstContrast": 13.06
+          },
+          {
+            "label": "Without visible CCTV",
+            "checked": false,
+            "fg": "rgb(255, 255, 255)",
+            "worstBg": [
+              61,
+              67,
+              75
+            ],
+            "worstContrast": 9.99
+          }
+        ],
+        "homeWithout": [
+          {
+            "label": "Illustration",
+            "checked": false,
+            "fg": "rgb(77, 96, 113)",
+            "worstBg": [
+              106,
+              93,
+              34
+            ],
+            "worstContrast": 1.01
+          },
+          {
+            "label": "With visible CCTV",
+            "checked": false,
+            "fg": "rgb(255, 255, 255)",
+            "worstBg": [
+              53,
+              60,
+              67
+            ],
+            "worstContrast": 11.18
+          },
+          {
+            "label": "Without visible CCTV",
+            "checked": true,
+            "fg": "rgb(18, 40, 62)",
+            "worstBg": [
+              239,
+              240,
+              241
+            ],
+            "worstContrast": 13.16
+          }
+        ],
+        "homeWithoutNoBackdrop": [
+          {
+            "label": "Illustration",
+            "checked": false,
+            "fg": "rgb(77, 96, 113)",
+            "worstBg": [
+              106,
+              93,
+              34
+            ],
+            "worstContrast": 1.01
+          },
+          {
+            "label": "With visible CCTV",
+            "checked": false,
+            "fg": "rgb(255, 255, 255)",
+            "worstBg": [
+              58,
+              69,
+              75
+            ],
+            "worstContrast": 9.85
+          },
+          {
+            "label": "Without visible CCTV",
+            "checked": true,
+            "fg": "rgb(18, 40, 62)",
+            "worstBg": [
+              238,
+              239,
+              240
+            ],
+            "worstContrast": 13.04
+          }
+        ],
+        "businessWithoutNoBackdrop": [
+          {
+            "label": "Illustration",
+            "checked": false,
+            "fg": "rgb(77, 96, 113)",
+            "worstBg": [
+              99,
+              94,
+              68
+            ],
+            "worstContrast": 1
+          },
+          {
+            "label": "With visible CCTV",
+            "checked": false,
+            "fg": "rgb(255, 255, 255)",
+            "worstBg": [
+              75,
+              90,
+              103
+            ],
+            "worstContrast": 7.1
+          },
+          {
+            "label": "Without visible CCTV",
+            "checked": true,
+            "fg": "rgb(18, 40, 62)",
+            "worstBg": [
+              238,
+              238,
+              240
+            ],
+            "worstContrast": 12.96
+          }
+        ]
+      },
+      "exceptions": []
+    },
+    "390": {
+      "default": {
+        "premises": "business",
+        "view": "with",
+        "imgs": [
+          {
+            "cls": "business-with",
+            "alt": "Shop entrance with a visible CCTV camera above the door (illustration)",
+            "complete": true,
+            "nw": 389,
+            "src": "cctv-shop-with-960.webp"
+          }
+        ],
+        "actions": [
+          "/contact?topic=cctv_commercial"
+        ],
+        "guide": true,
+        "note": true,
+        "figure": {
+          "display": "block",
+          "media": null,
+          "w": 358,
+          "h": 448
+        },
+        "history": 4,
+        "scrollW": 390,
+        "iw": 390
+      },
+      "axDefault": [
+        "group:Choose your premises:",
+        "group:Compare the entrance:",
+        "radio:For my business:true",
+        "radio:For my home:false",
+        "radio:With visible CCTV:true",
+        "radio:Without visible CCTV:false"
+      ],
+      "bizWithout": {
+        "premises": "business",
+        "view": "without",
+        "imgs": [
+          {
+            "cls": "business-without",
+            "alt": "The same shop entrance without a visible CCTV camera (illustration)",
+            "complete": true,
+            "nw": 389,
+            "src": "cctv-shop-without-960.webp"
+          }
+        ],
+        "actions": [
+          "/contact?topic=cctv_commercial"
+        ],
+        "guide": true,
+        "note": true,
+        "figure": {
+          "display": "block",
+          "media": null,
+          "w": 358,
+          "h": 448
+        },
+        "history": 4,
+        "scrollW": 390,
+        "iw": 390
+      },
+      "axBizWithout": [
+        "group:Choose your premises:",
+        "group:Compare the entrance:",
+        "radio:For my business:true",
+        "radio:For my home:false",
+        "radio:With visible CCTV:false",
+        "radio:Without visible CCTV:true"
+      ],
+      "bizWithAgain": {
+        "premises": "business",
+        "view": "with",
+        "imgs": [
+          {
+            "cls": "business-with",
+            "alt": "Shop entrance with a visible CCTV camera above the door (illustration)",
+            "complete": true,
+            "nw": 389,
+            "src": "cctv-shop-with-960.webp"
+          }
+        ],
+        "actions": [
+          "/contact?topic=cctv_commercial"
+        ],
+        "guide": true,
+        "note": true,
+        "figure": {
+          "display": "block",
+          "media": null,
+          "w": 358,
+          "h": 448
+        },
+        "history": 4,
+        "scrollW": 390,
+        "iw": 390
+      },
+      "homeAfterPremisesSwitchFromWithout": {
+        "premises": "home",
+        "view": "without",
+        "imgs": [
+          {
+            "cls": "home-without",
+            "alt": "The same home gate without a visible CCTV camera (illustration)",
+            "complete": true,
+            "nw": 389,
+            "src": "cctv-home-without-960.webp"
+          }
+        ],
+        "actions": [
+          "/contact?topic=cctv_residential"
+        ],
+        "guide": true,
+        "note": true,
+        "figure": {
+          "display": "block",
+          "media": null,
+          "w": 358,
+          "h": 448
+        },
+        "history": 4,
+        "scrollW": 390,
+        "iw": 390
+      },
+      "homeWith": {
+        "premises": "home",
+        "view": "with",
+        "imgs": [
+          {
+            "cls": "home-with",
+            "alt": "Home gate with a visible CCTV camera on the house wall (illustration)",
+            "complete": true,
+            "nw": 389,
+            "src": "cctv-home-with-960.webp"
+          }
+        ],
+        "actions": [
+          "/contact?topic=cctv_residential"
+        ],
+        "guide": true,
+        "note": true,
+        "figure": {
+          "display": "block",
+          "media": null,
+          "w": 358,
+          "h": 448
+        },
+        "history": 4,
+        "scrollW": 390,
+        "iw": 390
+      },
+      "afterSixToggles": {
+        "premises": "home",
+        "view": "with",
+        "imgs": [
+          {
+            "cls": "home-with",
+            "alt": "Home gate with a visible CCTV camera on the house wall (illustration)",
+            "complete": true,
+            "nw": 389,
+            "src": "cctv-home-with-960.webp"
+          }
+        ],
+        "actions": [
+          "/contact?topic=cctv_residential"
+        ],
+        "guide": true,
+        "note": true,
+        "figure": {
+          "display": "block",
+          "media": null,
+          "w": 358,
+          "h": 448
+        },
+        "history": 4,
+        "scrollW": 390,
+        "iw": 390
+      },
+      "homeCameraCrop": {
+        "objectPosition": "36% 50%",
+        "box": "356x446",
+        "natural": "389x219"
+      },
+      "kbFocus": {
+        "name": "hw-view",
+        "value": "with",
+        "checked": true,
+        "outline": "solid 3px rgb(159, 217, 207) off 2px",
+        "shadow": "rgb(18, 40, 62) 0px 0px 0px 2px"
+      },
+      "kbAfterArrow": {
+        "name": "hw-view",
+        "value": "without",
+        "checked": true
+      },
+      "kbStateAfterArrow": {
+        "premises": "home",
+        "view": "without",
+        "imgs": [
+          {
+            "cls": "home-without",
+            "alt": "The same home gate without a visible CCTV camera (illustration)",
+            "complete": true,
+            "nw": 389,
+            "src": "cctv-home-without-960.webp"
+          }
+        ],
+        "actions": [
+          "/contact?topic=cctv_residential"
+        ],
+        "guide": true,
+        "note": true,
+        "figure": {
+          "display": "block",
+          "media": null,
+          "w": 358,
+          "h": 448
+        },
+        "history": 4,
+        "scrollW": 390,
+        "iw": 390
+      },
+      "ringContrast": {
+        "vsNavyInner": 9.51,
+        "worstVsOutside": 2.08,
+        "outsideSamples": 80
+      },
+      "glass": {
+        "business": [
+          {
+            "label": "Illustration",
+            "checked": false,
+            "fg": "rgb(77, 96, 113)",
+            "worstBg": [
+              99,
+              94,
+              105
+            ],
+            "worstContrast": 1.03
+          },
+          {
+            "label": "With visible CCTV",
+            "checked": true,
+            "fg": "rgb(18, 40, 62)",
+            "worstBg": [
+              240,
+              240,
+              241
+            ],
+            "worstContrast": 13.18
+          },
+          {
+            "label": "Without visible CCTV",
+            "checked": false,
+            "fg": "rgb(255, 255, 255)",
+            "worstBg": [
+              57,
+              65,
+              77
+            ],
+            "worstContrast": 10.31
+          }
+        ],
+        "home": [
+          {
+            "label": "Illustration",
+            "checked": false,
+            "fg": "rgb(77, 96, 113)",
+            "worstBg": [
+              98,
+              87,
+              49
+            ],
+            "worstContrast": 1.1
+          },
+          {
+            "label": "With visible CCTV",
+            "checked": true,
+            "fg": "rgb(18, 40, 62)",
+            "worstBg": [
+              239,
+              239,
+              240
+            ],
+            "worstContrast": 13.06
+          },
+          {
+            "label": "Without visible CCTV",
+            "checked": false,
+            "fg": "rgb(255, 255, 255)",
+            "worstBg": [
+              61,
+              67,
+              75
+            ],
+            "worstContrast": 9.99
+          }
+        ],
+        "homeWithout": [
+          {
+            "label": "Illustration",
+            "checked": false,
+            "fg": "rgb(77, 96, 113)",
+            "worstBg": [
+              96,
+              94,
+              66
+            ],
+            "worstContrast": 1.02
+          },
+          {
+            "label": "With visible CCTV",
+            "checked": false,
+            "fg": "rgb(255, 255, 255)",
+            "worstBg": [
+              53,
+              60,
+              67
+            ],
+            "worstContrast": 11.18
+          },
+          {
+            "label": "Without visible CCTV",
+            "checked": true,
+            "fg": "rgb(18, 40, 62)",
+            "worstBg": [
+              239,
+              240,
+              241
+            ],
+            "worstContrast": 13.16
+          }
+        ],
+        "homeWithoutNoBackdrop": [
+          {
+            "label": "Illustration",
+            "checked": false,
+            "fg": "rgb(77, 96, 113)",
+            "worstBg": [
+              96,
+              94,
+              66
+            ],
+            "worstContrast": 1.02
+          },
+          {
+            "label": "With visible CCTV",
+            "checked": false,
+            "fg": "rgb(255, 255, 255)",
+            "worstBg": [
+              59,
+              69,
+              75
+            ],
+            "worstContrast": 9.82
+          },
+          {
+            "label": "Without visible CCTV",
+            "checked": true,
+            "fg": "rgb(18, 40, 62)",
+            "worstBg": [
+              238,
+              239,
+              240
+            ],
+            "worstContrast": 13.04
+          }
+        ],
+        "businessWithoutNoBackdrop": [
+          {
+            "label": "Illustration",
+            "checked": false,
+            "fg": "rgb(77, 96, 113)",
+            "worstBg": [
+              104,
+              95,
+              107
+            ],
+            "worstContrast": 1.07
+          },
+          {
+            "label": "With visible CCTV",
+            "checked": false,
+            "fg": "rgb(255, 255, 255)",
+            "worstBg": [
+              75,
+              89,
+              102
+            ],
+            "worstContrast": 7.19
+          },
+          {
+            "label": "Without visible CCTV",
+            "checked": true,
+            "fg": "rgb(18, 40, 62)",
+            "worstBg": [
+              238,
+              239,
+              240
+            ],
+            "worstContrast": 13.04
+          }
+        ]
+      },
+      "exceptions": []
+    },
+    "1440": {
+      "default": {
+        "premises": "business",
+        "view": "with",
+        "imgs": [
+          {
+            "cls": "business-with",
+            "alt": "Shop entrance with a visible CCTV camera above the door (illustration)",
+            "complete": true,
+            "nw": 1216,
+            "src": "cctv-shop-with-1600.webp"
+          }
+        ],
+        "actions": [
+          "/contact?topic=cctv_commercial"
+        ],
+        "guide": true,
+        "note": true,
+        "figure": {
+          "display": "block",
+          "media": null,
+          "w": 1216,
+          "h": 684
+        },
+        "history": 6,
+        "scrollW": 1440,
+        "iw": 1440
+      },
+      "axDefault": [
+        "group:Choose your premises:",
+        "group:Compare the entrance:",
+        "radio:For my business:true",
+        "radio:For my home:false",
+        "radio:With visible CCTV:true",
+        "radio:Without visible CCTV:false"
+      ],
+      "bizWithout": {
+        "premises": "business",
+        "view": "without",
+        "imgs": [
+          {
+            "cls": "business-without",
+            "alt": "The same shop entrance without a visible CCTV camera (illustration)",
+            "complete": true,
+            "nw": 1216,
+            "src": "cctv-shop-without-1600.webp"
+          }
+        ],
+        "actions": [
+          "/contact?topic=cctv_commercial"
+        ],
+        "guide": true,
+        "note": true,
+        "figure": {
+          "display": "block",
+          "media": null,
+          "w": 1216,
+          "h": 684
+        },
+        "history": 6,
+        "scrollW": 1440,
+        "iw": 1440
+      },
+      "axBizWithout": [
+        "group:Choose your premises:",
+        "group:Compare the entrance:",
+        "radio:For my business:true",
+        "radio:For my home:false",
+        "radio:With visible CCTV:false",
+        "radio:Without visible CCTV:true"
+      ],
+      "bizWithAgain": {
+        "premises": "business",
+        "view": "with",
+        "imgs": [
+          {
+            "cls": "business-with",
+            "alt": "Shop entrance with a visible CCTV camera above the door (illustration)",
+            "complete": true,
+            "nw": 1216,
+            "src": "cctv-shop-with-1600.webp"
+          }
+        ],
+        "actions": [
+          "/contact?topic=cctv_commercial"
+        ],
+        "guide": true,
+        "note": true,
+        "figure": {
+          "display": "block",
+          "media": null,
+          "w": 1216,
+          "h": 684
+        },
+        "history": 6,
+        "scrollW": 1440,
+        "iw": 1440
+      },
+      "homeAfterPremisesSwitchFromWithout": {
+        "premises": "home",
+        "view": "without",
+        "imgs": [
+          {
+            "cls": "home-without",
+            "alt": "The same home gate without a visible CCTV camera (illustration)",
+            "complete": true,
+            "nw": 1216,
+            "src": "cctv-home-without-1600.webp"
+          }
+        ],
+        "actions": [
+          "/contact?topic=cctv_residential"
+        ],
+        "guide": true,
+        "note": true,
+        "figure": {
+          "display": "block",
+          "media": null,
+          "w": 1216,
+          "h": 684
+        },
+        "history": 6,
+        "scrollW": 1440,
+        "iw": 1440
+      },
+      "homeWith": {
+        "premises": "home",
+        "view": "with",
+        "imgs": [
+          {
+            "cls": "home-with",
+            "alt": "Home gate with a visible CCTV camera on the house wall (illustration)",
+            "complete": true,
+            "nw": 1216,
+            "src": "cctv-home-with-1600.webp"
+          }
+        ],
+        "actions": [
+          "/contact?topic=cctv_residential"
+        ],
+        "guide": true,
+        "note": true,
+        "figure": {
+          "display": "block",
+          "media": null,
+          "w": 1216,
+          "h": 684
+        },
+        "history": 6,
+        "scrollW": 1440,
+        "iw": 1440
+      },
+      "afterSixToggles": {
+        "premises": "home",
+        "view": "with",
+        "imgs": [
+          {
+            "cls": "home-with",
+            "alt": "Home gate with a visible CCTV camera on the house wall (illustration)",
+            "complete": true,
+            "nw": 1216,
+            "src": "cctv-home-with-1600.webp"
+          }
+        ],
+        "actions": [
+          "/contact?topic=cctv_residential"
+        ],
+        "guide": true,
+        "note": true,
+        "figure": {
+          "display": "block",
+          "media": null,
+          "w": 1216,
+          "h": 684
+        },
+        "history": 6,
+        "scrollW": 1440,
+        "iw": 1440
+      },
+      "homeCameraCrop": {
+        "objectPosition": "50% 50%",
+        "box": "1214x682",
+        "natural": "1216x684"
+      },
+      "kbFocus": {
+        "name": "hw-view",
+        "value": "with",
+        "checked": true,
+        "outline": "solid 3px rgb(159, 217, 207) off 2px",
+        "shadow": "rgb(18, 40, 62) 0px 0px 0px 2px"
+      },
+      "kbAfterArrow": {
+        "name": "hw-view",
+        "value": "without",
+        "checked": true
+      },
+      "kbStateAfterArrow": {
+        "premises": "home",
+        "view": "without",
+        "imgs": [
+          {
+            "cls": "home-without",
+            "alt": "The same home gate without a visible CCTV camera (illustration)",
+            "complete": true,
+            "nw": 1216,
+            "src": "cctv-home-without-1600.webp"
+          }
+        ],
+        "actions": [
+          "/contact?topic=cctv_residential"
+        ],
+        "guide": true,
+        "note": true,
+        "figure": {
+          "display": "block",
+          "media": null,
+          "w": 1216,
+          "h": 684
+        },
+        "history": 6,
+        "scrollW": 1440,
+        "iw": 1440
+      },
+      "ringContrast": {
+        "vsNavyInner": 9.51,
+        "worstVsOutside": 1.72,
+        "outsideSamples": 92
+      },
+      "glass": {
+        "business": [
+          {
+            "label": "Illustration",
+            "checked": false,
+            "fg": "rgb(77, 96, 113)",
+            "worstBg": [
+              99,
+              96,
+              42
+            ],
+            "worstContrast": 1
+          },
+          {
+            "label": "With visible CCTV",
+            "checked": true,
+            "fg": "rgb(18, 40, 62)",
+            "worstBg": [
+              239,
+              240,
+              241
+            ],
+            "worstContrast": 13.16
+          },
+          {
+            "label": "Without visible CCTV",
+            "checked": false,
+            "fg": "rgb(255, 255, 255)",
+            "worstBg": [
+              68,
+              74,
+              84
+            ],
+            "worstContrast": 8.92
+          }
+        ],
+        "home": [
+          {
+            "label": "Illustration",
+            "checked": false,
+            "fg": "rgb(77, 96, 113)",
+            "worstBg": [
+              108,
+              94,
+              30
+            ],
+            "worstContrast": 1.01
+          },
+          {
+            "label": "With visible CCTV",
+            "checked": true,
+            "fg": "rgb(18, 40, 62)",
+            "worstBg": [
+              238,
+              239,
+              240
+            ],
+            "worstContrast": 13.04
+          },
+          {
+            "label": "Without visible CCTV",
+            "checked": false,
+            "fg": "rgb(255, 255, 255)",
+            "worstBg": [
+              51,
+              60,
+              63
+            ],
+            "worstContrast": 11.3
+          }
+        ],
+        "homeWithout": [
+          {
+            "label": "Illustration",
+            "checked": false,
+            "fg": "rgb(77, 96, 113)",
+            "worstBg": [
+              91,
+              97,
+              62
+            ],
+            "worstContrast": 1
+          },
+          {
+            "label": "With visible CCTV",
+            "checked": false,
+            "fg": "rgb(255, 255, 255)",
+            "worstBg": [
+              43,
+              57,
+              58
+            ],
+            "worstContrast": 12.01
+          },
+          {
+            "label": "Without visible CCTV",
+            "checked": true,
+            "fg": "rgb(18, 40, 62)",
+            "worstBg": [
+              238,
+              239,
+              240
+            ],
+            "worstContrast": 13.04
+          }
+        ],
+        "homeWithoutNoBackdrop": [
+          {
+            "label": "Illustration",
+            "checked": false,
+            "fg": "rgb(77, 96, 113)",
+            "worstBg": [
+              91,
+              97,
+              62
+            ],
+            "worstContrast": 1
+          },
+          {
+            "label": "With visible CCTV",
+            "checked": false,
+            "fg": "rgb(255, 255, 255)",
+            "worstBg": [
+              62,
+              68,
+              75
+            ],
+            "worstContrast": 9.84
+          },
+          {
+            "label": "Without visible CCTV",
+            "checked": true,
+            "fg": "rgb(18, 40, 62)",
+            "worstBg": [
+              237,
+              238,
+              239
+            ],
+            "worstContrast": 12.92
+          }
+        ],
+        "businessWithoutNoBackdrop": [
+          {
+            "label": "Illustration",
+            "checked": false,
+            "fg": "rgb(77, 96, 113)",
+            "worstBg": [
+              100,
+              96,
+              45
+            ],
+            "worstContrast": 1.01
+          },
+          {
+            "label": "With visible CCTV",
+            "checked": false,
+            "fg": "rgb(255, 255, 255)",
+            "worstBg": [
+              69,
+              75,
+              83
+            ],
+            "worstContrast": 8.81
+          },
+          {
+            "label": "Without visible CCTV",
+            "checked": true,
+            "fg": "rgb(18, 40, 62)",
+            "worstBg": [
+              239,
+              240,
+              241
+            ],
+            "worstContrast": 13.16
+          }
+        ]
+      },
+      "exceptions": []
+    }
+  },
+  "motion-reduce": {
+    "anims": [],
+    "imgTransition": "0s,0s,0s,0s",
+    "state": {
+      "premises": "business",
+      "view": "without",
+      "imgs": [
+        {
+          "cls": "business-without",
+          "alt": "The same shop entrance without a visible CCTV camera (illustration)",
+          "complete": true,
+          "nw": 1216,
+          "src": "cctv-shop-without-1600.webp"
+        }
+      ],
+      "actions": [
+        "/contact?topic=cctv_commercial"
+      ],
+      "guide": true,
+      "note": true,
+      "figure": {
+        "display": "block",
+        "media": null,
+        "w": 1216,
+        "h": 684
+      },
+      "history": 8,
+      "scrollW": 1440,
+      "iw": 1440
+    }
+  },
+  "motion-no-preference": {
+    "anims": [
+      "opacity/240/hw-scene__img hw-scene__img--business-wi",
+      "visibility/240/hw-scene__img hw-scene__img--business-wi",
+      "opacity/240/hw-scene__img hw-scene__img--business-wi",
+      "visibility/240/hw-scene__img hw-scene__img--business-wi",
+      "transform/300/hw-switch hw-switch--view::before",
+      "color/150/hw-switch__option",
+      "background-color/150/hw-switch__option",
+      "color/150/hw-switch__option"
+    ],
+    "imgTransition": "0.24s, 0.24s,0.24s, 0.24s,0.24s, 0.24s,0.24s, 0.24s",
+    "state": {
+      "premises": "business",
+      "view": "without",
+      "imgs": [
+        {
+          "cls": "business-with",
+          "alt": "Shop entrance with a visible CCTV camera above the door (illustration)",
+          "complete": true,
+          "nw": 1216,
+          "src": "cctv-shop-with-1600.webp"
+        },
+        {
+          "cls": "business-without",
+          "alt": "The same shop entrance without a visible CCTV camera (illustration)",
+          "complete": true,
+          "nw": 1216,
+          "src": "cctv-shop-without-1600.webp"
+        }
+      ],
+      "actions": [
+        "/contact?topic=cctv_commercial"
+      ],
+      "guide": true,
+      "note": true,
+      "figure": {
+        "display": "block",
+        "media": null,
+        "w": 1216,
+        "h": 684
+      },
+      "history": 10,
+      "scrollW": 1440,
+      "iw": 1440
+    }
+  },
+  "failed": {
+    "390": {
+      "blocked": [
+        "*cctv-scenes*"
+      ],
+      "entry": {
+        "premises": "business",
+        "view": "with",
+        "imgs": [],
+        "actions": [
+          "/contact?topic=cctv_commercial"
+        ],
+        "guide": true,
+        "note": true,
+        "figure": {
+          "display": "none",
+          "media": "failed",
+          "w": 0,
+          "h": 0
+        },
+        "history": 12,
+        "scrollW": 390,
+        "iw": 390
+      },
+      "afterHome": {
+        "premises": "home",
+        "view": "with",
+        "imgs": [],
+        "actions": [
+          "/contact?topic=cctv_residential"
+        ],
+        "guide": true,
+        "note": true,
+        "figure": {
+          "display": "none",
+          "media": "failed",
+          "w": 0,
+          "h": 0
+        },
+        "history": 12,
+        "scrollW": 390,
+        "iw": 390
+      },
+      "brokenIcons": 0,
+      "story": true
+    },
+    "1440": {
+      "blocked": [
+        "*cctv-scenes*"
+      ],
+      "entry": {
+        "premises": "business",
+        "view": "with",
+        "imgs": [],
+        "actions": [
+          "/contact?topic=cctv_commercial"
+        ],
+        "guide": true,
+        "note": true,
+        "figure": {
+          "display": "none",
+          "media": "failed",
+          "w": 0,
+          "h": 0
+        },
+        "history": 14,
+        "scrollW": 1440,
+        "iw": 1440
+      },
+      "afterHome": {
+        "premises": "home",
+        "view": "with",
+        "imgs": [],
+        "actions": [
+          "/contact?topic=cctv_residential"
+        ],
+        "guide": true,
+        "note": true,
+        "figure": {
+          "display": "none",
+          "media": "failed",
+          "w": 0,
+          "h": 0
+        },
+        "history": 14,
+        "scrollW": 1440,
+        "iw": 1440
+      },
+      "brokenIcons": 0,
+      "story": true
+    }
+  },
+  "failedCleared": {
+    "blocked": [],
+    "state": {
+      "premises": "business",
+      "view": "with",
+      "imgs": [
+        {
+          "cls": "business-with",
+          "alt": "Shop entrance with a visible CCTV camera above the door (illustration)",
+          "complete": true,
+          "nw": 1216,
+          "src": "cctv-shop-with-1600.webp"
+        }
+      ],
+      "actions": [
+        "/contact?topic=cctv_commercial"
+      ],
+      "guide": true,
+      "note": true,
+      "figure": {
+        "display": "block",
+        "media": null,
+        "w": 1216,
+        "h": 684
+      },
+      "history": 16,
+      "scrollW": 1440,
+      "iw": 1440
+    }
+  },
+  "cls": {
+    "390": {
+      "throttled": true,
+      "box": {
+        "figH": 448,
+        "figW": 358,
+        "aspect": "4 / 5",
+        "imgAttr": "1600x900",
+        "complete": true
+      },
+      "shifts": [
+        {
+          "v": 0.00024011818910256411,
+          "t": 10083,
+          "hadInput": false,
+          "src": [
+            "LI"
+          ]
+        }
+      ],
+      "imgsComplete": [
+        "true:389",
+        "true:389",
+        "true:389",
+        "true:389"
+      ]
+    },
+    "1440": {
+      "throttled": false,
+      "box": {
+        "figH": 684,
+        "figW": 1216,
+        "aspect": "16 / 9",
+        "imgAttr": "1600x900",
+        "complete": true
+      },
+      "shifts": [
+        {
+          "v": 0.0005494837966311943,
+          "t": 1054,
+          "hadInput": false,
+          "src": [
+            "hidden xl:flex items-center gap-1.5",
+            "fixed bottom-6 right-6 z-40 flex flex-co",
+            "hidden xl:block",
+            "#text"
+          ]
+        }
+      ],
+      "imgsComplete": [
+        "true:1216",
+        "true:1216",
+        "true:1216",
+        "true:1216"
+      ]
+    }
+  }
+}

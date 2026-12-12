@@ -1,0 +1,401 @@
+{
+  "browser": "Edg/159.0.4402.55",
+  "runs": {
+    "390": {
+      "direct": {
+        "cctv": {
+          "path": "/hardware#cctv",
+          "scrollY": 656,
+          "sectionTop": 112,
+          "headingTop": 194,
+          "headingBottom": 257,
+          "headerBottom": 81,
+          "ih": 800,
+          "ok": true
+        },
+        "computers": {
+          "path": "/hardware#computers",
+          "scrollY": 2077,
+          "sectionTop": 112,
+          "headingTop": 194,
+          "headingBottom": 226,
+          "headerBottom": 81,
+          "ih": 800,
+          "ok": true
+        },
+        "servers": {
+          "path": "/hardware#servers",
+          "scrollY": 3457,
+          "sectionTop": 112,
+          "headingTop": 193,
+          "headingBottom": 224,
+          "headerBottom": 81,
+          "ih": 800,
+          "ok": true
+        }
+      },
+      "footerFromHome": {
+        "cctv": {
+          "path": "/hardware#cctv",
+          "scrollY": 656,
+          "sectionTop": 112,
+          "headingTop": 194,
+          "headingBottom": 257,
+          "headerBottom": 81,
+          "ih": 800,
+          "ok": true
+        },
+        "computers": {
+          "path": "/hardware#computers",
+          "scrollY": 2077,
+          "sectionTop": 112,
+          "headingTop": 194,
+          "headingBottom": 226,
+          "headerBottom": 81,
+          "ih": 800,
+          "ok": true
+        },
+        "servers": {
+          "path": "/hardware#servers",
+          "scrollY": 3457,
+          "sectionTop": 112,
+          "headingTop": 193,
+          "headingBottom": 224,
+          "headerBottom": 81,
+          "ih": 800,
+          "ok": true
+        }
+      },
+      "footerFromHardware": {
+        "cctv": {
+          "path": "/hardware#cctv",
+          "scrollY": 656,
+          "sectionTop": 112,
+          "headingTop": 194,
+          "headingBottom": 257,
+          "headerBottom": 81,
+          "ih": 800,
+          "ok": true
+        },
+        "computers": {
+          "path": "/hardware#computers",
+          "scrollY": 2077,
+          "sectionTop": 112,
+          "headingTop": 194,
+          "headingBottom": 226,
+          "headerBottom": 81,
+          "ih": 800,
+          "ok": true
+        },
+        "servers": {
+          "path": "/hardware#servers",
+          "scrollY": 3457,
+          "sectionTop": 112,
+          "headingTop": 193,
+          "headingBottom": 224,
+          "headerBottom": 81,
+          "ih": 800,
+          "ok": true
+        }
+      },
+      "s2": {
+        "0 /hardware": {
+          "path": "/hardware",
+          "scrollY": 0
+        },
+        "1 /hardware": {
+          "path": "/hardware",
+          "scrollY": 0
+        },
+        "2 /hardware#cctv": {
+          "path": "/hardware#cctv",
+          "scrollY": 656,
+          "sectionTop": 112,
+          "headingTop": 194,
+          "headingBottom": 257,
+          "headerBottom": 81,
+          "ih": 800,
+          "ok": true
+        },
+        "3 /hardware#computers": {
+          "path": "/hardware#computers",
+          "scrollY": 2077,
+          "sectionTop": 112,
+          "headingTop": 194,
+          "headingBottom": 226,
+          "headerBottom": 81,
+          "ih": 800,
+          "ok": true
+        },
+        "4 /hardware#servers": {
+          "path": "/hardware#servers",
+          "scrollY": 3457,
+          "sectionTop": 112,
+          "headingTop": 193,
+          "headingBottom": 224,
+          "headerBottom": 81,
+          "ih": 800,
+          "ok": true
+        }
+      },
+      "chips": {
+        "cctv": {
+          "path": "/hardware#cctv",
+          "scrollY": 656,
+          "sectionTop": 112,
+          "headingTop": 194,
+          "headingBottom": 257,
+          "headerBottom": 81,
+          "ih": 800,
+          "ok": true
+        },
+        "computers": {
+          "path": "/hardware#computers",
+          "scrollY": 2077,
+          "sectionTop": 112,
+          "headingTop": 194,
+          "headingBottom": 226,
+          "headerBottom": 81,
+          "ih": 800,
+          "ok": true
+        },
+        "servers": {
+          "path": "/hardware#servers",
+          "scrollY": 3457,
+          "sectionTop": 112,
+          "headingTop": 193,
+          "headingBottom": 224,
+          "headerBottom": 81,
+          "ih": 800,
+          "ok": true
+        }
+      },
+      "s2Links": [
+        "/hardware",
+        "/hardware",
+        "/hardware#cctv",
+        "/hardware#computers",
+        "/hardware#servers"
+      ],
+      "amc": {
+        "scrollY": 0,
+        "hasAmcId": false,
+        "exceptions": [],
+        "errors": []
+      },
+      "back": {
+        "h0": 50,
+        "h1": 50,
+        "h2": 50,
+        "afterBack": "/"
+      },
+      "shell": {
+        "header": true,
+        "footer": true,
+        "homeFloating": 0,
+        "ambient": 0,
+        "floatingButtons": [
+          "Close navigation menu",
+          "Open WhatsApp assistance helper",
+          "Chat on WhatsApp with SAURIK IT",
+          "Open AI Voice and Chat Assistant"
+        ]
+      }
+    },
+    "1440": {
+      "direct": {
+        "cctv": {
+          "path": "/hardware#cctv",
+          "scrollY": 678,
+          "sectionTop": 112,
+          "headingTop": 231,
+          "headingBottom": 274,
+          "headerBottom": 81,
+          "ih": 900,
+          "ok": true
+        },
+        "computers": {
+          "path": "/hardware#computers",
+          "scrollY": 1744,
+          "sectionTop": 112,
+          "headingTop": 231,
+          "headingBottom": 274,
+          "headerBottom": 81,
+          "ih": 900,
+          "ok": true
+        },
+        "servers": {
+          "path": "/hardware#servers",
+          "scrollY": 2485,
+          "sectionTop": 112,
+          "headingTop": 230,
+          "headingBottom": 273,
+          "headerBottom": 81,
+          "ih": 900,
+          "ok": true
+        }
+      },
+      "footerFromHome": {
+        "cctv": {
+          "missing": true,
+          "y": 4993
+        },
+        "computers": {
+          "path": "/hardware#computers",
+          "scrollY": 1744,
+          "sectionTop": 112,
+          "headingTop": 231,
+          "headingBottom": 274,
+          "headerBottom": 81,
+          "ih": 900,
+          "ok": true
+        },
+        "servers": {
+          "path": "/hardware#servers",
+          "scrollY": 2485,
+          "sectionTop": 112,
+          "headingTop": 230,
+          "headingBottom": 273,
+          "headerBottom": 81,
+          "ih": 900,
+          "ok": true
+        }
+      },
+      "footerFromHardware": {
+        "cctv": {
+          "path": "/hardware",
+          "scrollY": 4862,
+          "sectionTop": -4072,
+          "headingTop": -3953,
+          "headingBottom": -3910,
+          "headerBottom": 81,
+          "ih": 900,
+          "ok": false
+        },
+        "computers": {
+          "path": "/hardware#computers",
+          "scrollY": 1744,
+          "sectionTop": 112,
+          "headingTop": 231,
+          "headingBottom": 274,
+          "headerBottom": 81,
+          "ih": 900,
+          "ok": true
+        },
+        "servers": {
+          "path": "/hardware#servers",
+          "scrollY": 2485,
+          "sectionTop": 112,
+          "headingTop": 230,
+          "headingBottom": 273,
+          "headerBottom": 81,
+          "ih": 900,
+          "ok": true
+        }
+      },
+      "s2": {
+        "0 /hardware": {
+          "path": "/hardware",
+          "scrollY": 0
+        },
+        "1 /hardware": {
+          "path": "/hardware",
+          "scrollY": 0
+        },
+        "2 /hardware#cctv": {
+          "path": "/hardware#cctv",
+          "scrollY": 678,
+          "sectionTop": 112,
+          "headingTop": 231,
+          "headingBottom": 274,
+          "headerBottom": 81,
+          "ih": 900,
+          "ok": true
+        },
+        "3 /hardware#computers": {
+          "path": "/hardware#computers",
+          "scrollY": 1744,
+          "sectionTop": 112,
+          "headingTop": 231,
+          "headingBottom": 274,
+          "headerBottom": 81,
+          "ih": 900,
+          "ok": true
+        },
+        "4 /hardware#servers": {
+          "path": "/hardware#servers",
+          "scrollY": 2485,
+          "sectionTop": 112,
+          "headingTop": 230,
+          "headingBottom": 273,
+          "headerBottom": 81,
+          "ih": 900,
+          "ok": true
+        }
+      },
+      "chips": {
+        "cctv": {
+          "path": "/hardware#cctv",
+          "scrollY": 678,
+          "sectionTop": 112,
+          "headingTop": 231,
+          "headingBottom": 274,
+          "headerBottom": 81,
+          "ih": 900,
+          "ok": true
+        },
+        "computers": {
+          "path": "/hardware#computers",
+          "scrollY": 1744,
+          "sectionTop": 112,
+          "headingTop": 231,
+          "headingBottom": 274,
+          "headerBottom": 81,
+          "ih": 900,
+          "ok": true
+        },
+        "servers": {
+          "path": "/hardware#servers",
+          "scrollY": 2485,
+          "sectionTop": 112,
+          "headingTop": 230,
+          "headingBottom": 273,
+          "headerBottom": 81,
+          "ih": 900,
+          "ok": true
+        }
+      },
+      "s2Links": [
+        "/hardware",
+        "/hardware",
+        "/hardware#cctv",
+        "/hardware#computers",
+        "/hardware#servers"
+      ],
+      "amc": {
+        "scrollY": 0,
+        "hasAmcId": false,
+        "exceptions": [],
+        "errors": []
+      },
+      "back": {
+        "h0": 50,
+        "h1": 50,
+        "h2": 50,
+        "afterBack": "/"
+      },
+      "shell": {
+        "header": true,
+        "footer": true,
+        "homeFloating": 0,
+        "ambient": 0,
+        "floatingButtons": [
+          "Close navigation menu",
+          "Open WhatsApp assistance helper",
+          "Chat on WhatsApp with SAURIK IT",
+          "Open AI Voice and Chat Assistant"
+        ]
+      }
+    }
+  }
+}

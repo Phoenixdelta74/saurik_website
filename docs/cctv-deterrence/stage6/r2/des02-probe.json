@@ -1,0 +1,122 @@
+{
+  "360": {
+    "withSelected": {
+      "cols": "145px 145px",
+      "segs": [
+        {
+          "w": 145,
+          "x": 6,
+          "textOverflow": false
+        },
+        {
+          "w": 145,
+          "x": 155,
+          "textOverflow": false
+        }
+      ],
+      "pillW": "145px",
+      "pillTransform": "none",
+      "pillLeft": "5px",
+      "scrollW": 360
+    },
+    "withoutSelected": {
+      "cols": "145px 145px",
+      "segs": [
+        {
+          "w": 145,
+          "x": 6,
+          "textOverflow": false
+        },
+        {
+          "w": 145,
+          "x": 155,
+          "textOverflow": false
+        }
+      ],
+      "pillW": "145px",
+      "pillTransform": "matrix(1, 0, 0, 1, 149, 0)",
+      "pillLeft": "5px",
+      "scrollW": 360
+    }
+  },
+  "375": {
+    "withSelected": {
+      "cols": "152.5px 152.5px",
+      "segs": [
+        {
+          "w": 152.5,
+          "x": 6,
+          "textOverflow": false
+        },
+        {
+          "w": 152.5,
+          "x": 162.5,
+          "textOverflow": false
+        }
+      ],
+      "pillW": "152.5px",
+      "pillTransform": "none",
+      "pillLeft": "5px",
+      "scrollW": 375
+    },
+    "withoutSelected": {
+      "cols": "152.5px 152.5px",
+      "segs": [
+        {
+          "w": 152.5,
+          "x": 6,
+          "textOverflow": false
+        },
+        {
+          "w": 152.5,
+          "x": 162.5,
+          "textOverflow": false
+        }
+      ],
+      "pillW": "152.5px",
+      "pillTransform": "matrix(1, 0, 0, 1, 156.5, 0)",
+      "pillLeft": "5px",
+      "scrollW": 375
+    }
+  },
+  "390": {
+    "withSelected": {
+      "cols": "160px 160px",
+      "segs": [
+        {
+          "w": 160,
+          "x": 6,
+          "textOverflow": false
+        },
+        {
+          "w": 160,
+          "x": 170,
+          "textOverflow": false
+        }
+      ],
+      "pillW": "160px",
+      "pillTransform": "none",
+      "pillLeft": "5px",
+      "scrollW": 390
+    },
+    "withoutSelected": {
+      "cols": "160px 160px",
+      "segs": [
+        {
+          "w": 160,
+          "x": 6,
+          "textOverflow": false
+        },
+        {
+          "w": 160,
+          "x": 170,
+          "textOverflow": false
+        }
+      ],
+      "pillW": "160px",
+      "pillTransform": "matrix(1, 0, 0, 1, 164, 0)",
+      "pillLeft": "5px",
+      "scrollW": 390
+    }
+  }
+}

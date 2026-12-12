@@ -102,7 +102,9 @@ All business copy, contact details, capability lists, hardware specifications, a
 - `src/data/navigationContent.js`: FEAT-007 header and footer copy for the Website Development service (P-16 to P-18).
 - `src/data/homepageLowerContent.js`: FEAT-006 copy for the homepage's six lower sections (S-1 to S-6), contact topics, the image register for the inline illustrations, and the FEAT-007 `CLOSING_VIDEO_ENABLED` switch with its `hasClosingVideo()` predicate. It derives software items, process steps and geography from the existing exports, and throws at import if a referenced `/hardware` category id is missing.
 
-The A1 fact exports are read only by `homepageContent.js` and `homepageLowerContent.js`; the FEAT-006 exports only by `homepageLowerContent.js`. `/hardware`, the contact topics, `chatContext.js` and `api/` do not use them, and `test/verify_homepage.cjs` enforces this until the owner asks for a wider rollout (spec O-3).
+The A1 fact exports are read only by `homepageContent.js`, `homepageLowerContent.js` and, since FEAT-008, `hardwareData.js` itself; the FEAT-006 exports only by `homepageLowerContent.js`. `/hardware` renders lines derived from them (P-05 on-site in Tripura, P-08 intercom, P-09 AMC with no terms) through `HARDWARE_PAGE` (FEAT-008 D-12, D-13), so no component names the facts. The contact topics, `chatContext.js` and `api/` do not use them, and `test/verify_homepage.cjs` enforces the identifier guard (spec O-3).
+
+- `src/data/hardwareData.js` also exports `HARDWARE_PAGE` (FEAT-008): every visible string on `/hardware`, with contact topics. `src/data/cctvSceneRegister.js` is the data-only register of the CCTV scene stills (ADR-011).
 - `src/data/trackData.js`: Saurik Track copy, 4 core pillars, problem vs solution matrix, ROI calculator formulas, security specifications, founding partner pricing plans, and FAQs.
 
 **Rule for developers & agents:** Never hardcode phone numbers, emails, or capability lists directly in JSX pages. Always import from the data layer.
@@ -291,6 +293,16 @@ For optimal search indexing and rich social previews on WhatsApp, LinkedIn, and 
 - **Shell (FR-09):** `HomeFloatingControls.jsx` (`isHomePath`, `useCompactFloatingControls`) gives `/` the compact WhatsApp and chat launchers, the assistant nudge and the footer end-space. Every other route keeps the legacy launchers and footer.
 - **Closing video (FEAT-006 Amendment V1):** withdrawn at launch. `CLOSING_VIDEO_ENABLED = false` in `homepageLowerContent.js` keeps VID-01 and VID-02 out of the exported image register, so S-6 renders the plain gradient band with no media DOM, and `scripts/prerender.js` copies nothing. Setting it to `true` (after the ADR-008 preconditions) adds the register entries, renders the media layer, copies the four tracked files from `media/closing-band/` to `dist/media/closing-band/`, and switches the `/privacy` storage notice to its video variant. The playback rules are unchanged: `useClosingVideo` (policy in `src/hooks/closingVideoPolicy.js`) renders the `<video>` only within one viewport of S-6, at 768 px or wider, with reduced motion, forced colours and Save-Data off. [LH-V1](docs/homepage-lower/technical-design.md), ADR-007 addendum V1, ADR-008.
 - **Local preview server:** `previewCleanUrls()` in `vite.config.js` (`vite preview` only) serves `dist/<path>/index.html` for existing routes and `dist/404.html` with HTTP 404 otherwise, mirroring Vercel `cleanUrls` with no SPA catch-all.
+
+### Hardware page (FEAT-008, 2026-12-11)
+
+`/hardware` shares the homepage theme without touching it (ADR-010, ADR-011). The pre-FEAT-008 page and `CCTVSelector` are archived in `archive/hardware-v1/` and are not built.
+
+- **Composition:** `src/pages/Hardware.jsx` renders a `.hw-page` root with the Inter Variable preload inside `<main>`, then hero (with in-page chips to `#cctv`, `#computers`, `#servers`), CCTV, computers, servers, how it works (with the AMC service line), questions and a dark closing band. `useSectionRise` plays the ADR-007 rise on every section after the hero. Components live in `src/components/hardware/` (`HardwareCctv`, `GlassSwitch`, `CctvSceneA`, `HardwareServicePanel`, `HardwareFaq`).
+- **Copy:** every visible string and contact topic comes from `HARDWARE_PAGE` in `src/data/hardwareData.js`.
+- **Styles:** `src/pages/Hardware.css` is imported by `src/main.jsx` after `Homepage.css`. Every selector starts with `.hw-page`; rules that mirror the homepage copy its declarations literally, and `test/verify_hardware.cjs` fails on drift (parity map).
+- **CCTV switches:** native radio groups (`hw-premises`, `hw-view`) whose visible state, pill and premises panels follow `:checked` through CSS `:has()`. No React state, so they work without JavaScript and add no history entries; without `:has()` both premises blocks show.
+- **CCTV scene stills:** `src/data/cctvSceneRegister.js` (data only) and the predicate `cctvScenesReady()` in `src/config/hardwareMedia.js`. While D-17 is open the register is disabled, so the page ships without a scene or comparison switch. When ready, `scripts/prerender.js` copies the listed files from `media/cctv-scenes/` to `dist/media/cctv-scenes/` after a SHA-256 check, and refuses `reviewOverride` on Vercel.
 
 ## 9. Accessibility & Performance Benchmarks
 

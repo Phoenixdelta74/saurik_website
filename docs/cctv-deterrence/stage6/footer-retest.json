@@ -1,0 +1,50 @@
+{
+  "/ 1440": {
+    "path": "/hardware#cctv",
+    "headingTop": 231,
+    "headingBottom": 274,
+    "headerBottom": 81,
+    "ih": 900,
+    "ok": true
+  },
+  "/ 1024": {
+    "path": "/hardware#cctv",
+    "headingTop": 232,
+    "headingBottom": 267,
+    "headerBottom": 81,
+    "ih": 900,
+    "ok": true
+  },
+  "/ 390": {
+    "path": "/hardware#cctv",
+    "headingTop": 194,
+    "headingBottom": 257,
+    "headerBottom": 81,
+    "ih": 800,
+    "ok": true
+  },
+  "/hardware 1440": {
+    "path": "/hardware#cctv",
+    "headingTop": 231,
+    "headingBottom": 274,
+    "headerBottom": 81,
+    "ih": 900,
+    "ok": true
+  },
+  "/hardware 1024": {
+    "path": "/hardware#cctv",
+    "headingTop": 232,
+    "headingBottom": 267,
+    "headerBottom": 81,
+    "ih": 900,
+    "ok": true
+  },
+  "/hardware 390": {
+    "path": "/hardware#cctv",
+    "headingTop": 194,
+    "headingBottom": 257,
+    "headerBottom": 81,
+    "ih": 800,
+    "ok": true
+  }
+}

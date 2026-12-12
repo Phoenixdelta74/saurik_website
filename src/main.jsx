@@ -5,6 +5,8 @@ import ErrorBoundary from './components/ErrorBoundary';
 import './index.css';
 // FEAT-007 (ADR-008, PR-D1): the homepage stylesheet joins the global bundle after Tailwind; every rule is scoped.
 import './components/Homepage.css';
+// FEAT-008 (ADR-010): the /hardware page-scoped stylesheet follows the homepage one; every rule starts with .hw-page.
+import './pages/Hardware.css';
 
 const rootElement = document.getElementById('root');
 

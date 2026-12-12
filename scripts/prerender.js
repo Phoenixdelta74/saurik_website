@@ -1,3 +1,4 @@
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -61,6 +62,31 @@ async function prerender() {
         fs.copyFileSync(path.join(sourceDirectory, mediaFile), path.join(targetDirectory, mediaFile));
       }
       console.log(`  ✔ Copied closing media -> ${path.relative(rootDir, targetDirectory)}`);
+    }
+
+    // FEAT-008 (ADR-011): the CCTV scene stills ship only when cctvScenesReady() accepts the data register. The tracked
+    // sources live in media/cctv-scenes/; a missing file or a SHA-256 mismatch throws. Concept review never builds on Vercel.
+    const { CCTV_MEDIA, cctvScenesReady, cctvSceneProblems } = await vite.ssrLoadModule('/src/config/hardwareMedia.js');
+    const { CCTV_SCENE_REGISTER } = await vite.ssrLoadModule('/src/data/cctvSceneRegister.js');
+    if (CCTV_SCENE_REGISTER.reviewOverride && process.env.VERCEL) {
+      throw new Error('CCTV_SCENE_REGISTER.reviewOverride is true: concept media cannot build on Vercel.');
+    }
+    if (cctvScenesReady(CCTV_SCENE_REGISTER)) {
+      const sourceDirectory = path.join(rootDir, CCTV_MEDIA.sourceDirectory);
+      const targetDirectory = path.join(distDir, CCTV_MEDIA.urlBase.slice(1));
+      fs.mkdirSync(targetDirectory, { recursive: true });
+      for (const slot of Object.values(CCTV_SCENE_REGISTER.slots)) {
+        for (const file of slot.files) {
+          const source = path.join(sourceDirectory, file.name);
+          if (!fs.existsSync(source)) throw new Error(`CCTV scene file is missing: ${CCTV_MEDIA.sourceDirectory}/${file.name}`);
+          const digest = crypto.createHash('sha256').update(fs.readFileSync(source)).digest('hex');
+          if (digest !== file.sha256) throw new Error(`CCTV scene file hash mismatch: ${CCTV_MEDIA.sourceDirectory}/${file.name}`);
+          fs.copyFileSync(source, path.join(targetDirectory, file.name));
+        }
+      }
+      console.log(`  ✔ Copied CCTV scene media -> ${path.relative(rootDir, targetDirectory)}`);
+    } else if (CCTV_SCENE_REGISTER.enabled) {
+      console.warn(`  ! CCTV scene register is enabled but incomplete; building without the scene: ${cctvSceneProblems(CCTV_SCENE_REGISTER).join('; ')}`);
     }
 
     for (const route of routes) {

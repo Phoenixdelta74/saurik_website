@@ -1,0 +1,114 @@
+{
+  "B0 360": {
+    "beforeEnter": {
+      "toggleVisible": true,
+      "expanded": "false",
+      "panelVisible": false,
+      "active": "Open navigation menu"
+    },
+    "afterEnter": {
+      "toggleVisible": true,
+      "expanded": "true",
+      "panelVisible": true,
+      "active": "Close navigation menu"
+    },
+    "afterEsc": {
+      "toggleVisible": true,
+      "expanded": "false",
+      "panelVisible": false,
+      "active": "Open navigation menu"
+    },
+    "tabsToHardware": 8,
+    "landed": "/hardware",
+    "afterNav": {
+      "toggleVisible": true,
+      "expanded": "false",
+      "panelVisible": false,
+      "active": "MAIN"
+    }
+  },
+  "B0 1024": {
+    "beforeEnter": {
+      "toggleVisible": true,
+      "expanded": "false",
+      "panelVisible": false,
+      "active": "Open navigation menu"
+    },
+    "afterEnter": {
+      "toggleVisible": true,
+      "expanded": "true",
+      "panelVisible": true,
+      "active": "Close navigation menu"
+    },
+    "afterEsc": {
+      "toggleVisible": true,
+      "expanded": "false",
+      "panelVisible": false,
+      "active": "Open navigation menu"
+    },
+    "tabsToHardware": 8,
+    "landed": "/hardware",
+    "afterNav": {
+      "toggleVisible": true,
+      "expanded": "false",
+      "panelVisible": false,
+      "active": "MAIN"
+    }
+  },
+  "B1 360": {
+    "beforeEnter": {
+      "toggleVisible": true,
+      "expanded": "false",
+      "panelVisible": false,
+      "active": "Open navigation menu"
+    },
+    "afterEnter": {
+      "toggleVisible": true,
+      "expanded": "true",
+      "panelVisible": true,
+      "active": "Close navigation menu"
+    },
+    "afterEsc": {
+      "toggleVisible": true,
+      "expanded": "false",
+      "panelVisible": false,
+      "active": "Open navigation menu"
+    },
+    "tabsToHardware": 8,
+    "landed": "/hardware",
+    "afterNav": {
+      "toggleVisible": true,
+      "expanded": "false",
+      "panelVisible": false,
+      "active": "MAIN"
+    }
+  },
+  "B1 1024": {
+    "beforeEnter": {
+      "toggleVisible": true,
+      "expanded": "false",
+      "panelVisible": false,
+      "active": "Open navigation menu"
+    },
+    "afterEnter": {
+      "toggleVisible": true,
+      "expanded": "true",
+      "panelVisible": true,
+      "active": "Close navigation menu"
+    },
+    "afterEsc": {
+      "toggleVisible": true,
+      "expanded": "false",
+      "panelVisible": false,
+      "active": "Open navigation menu"
+    },
+    "tabsToHardware": 8,
+    "landed": "/hardware",
+    "afterNav": {
+      "toggleVisible": true,
+      "expanded": "false",
+      "panelVisible": false,
+      "active": "MAIN"
+    }
+  }
+}

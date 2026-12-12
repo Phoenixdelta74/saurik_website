@@ -1,0 +1,3089 @@
+{
+  "browser": "Edg/159.0.4402.55",
+  "origin": "http://127.0.0.1:4300",
+  "reduce": {
+    "390": {
+      "state0": {
+        "blocked": [],
+        "cacheDisabled": true,
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "reduce"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "noScript": false,
+        "viewport": "390x800@1",
+        "origin": "http://127.0.0.1:4300"
+      },
+      "animsAt200ms": [],
+      "animsAt1s": [],
+      "sectionsBeforeScroll": [
+        {
+          "id": "hw-hero",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "cctv",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "computers",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-split",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "servers",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-split",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section hw-section--band",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-faq__grid",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section hw-section--dark",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-closing__grid",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        }
+      ],
+      "scrollSamples": [],
+      "animsAfterScroll": [],
+      "sectionsAfterScroll": [
+        {
+          "id": "hw-hero",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "cctv",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "computers",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-split",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "servers",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-split",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section hw-section--band",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-faq__grid",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section hw-section--dark",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-closing__grid",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        }
+      ],
+      "hover": [
+        {
+          "t": "Request a quotation",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "WhatsApp equipment enq",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "CCTV and intercom",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "Computers",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "Servers",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "Discuss CCTV for my bu",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "Discuss CCTV for my ho",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "Read the CCTV installa",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "Request computer quota",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "Request server install",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "Is a site assessment a",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "Can remote CCTV viewin",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "What condition and war",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "What can server servic",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "Request itemized quota",
+          "transition": "none 0s",
+          "svg": "0s"
+        }
+      ],
+      "pillBefore": {
+        "beforeTransition": "none 0s",
+        "beforeTransform": "none",
+        "afterTransition": "none 0s",
+        "labels": [
+          "0s",
+          "0s"
+        ]
+      },
+      "animsDuringSwitch": [],
+      "animsDuringSwitch30": [],
+      "pillAfter": {
+        "beforeTransition": "none 0s",
+        "beforeTransform": "matrix(1, 0, 0, 1, 176, 0)",
+        "afterTransition": "none 0s",
+        "labels": [
+          "0s",
+          "0s"
+        ]
+      },
+      "mainActionVisibleImmediately": [
+        "Discuss CCTV for my home op1"
+      ],
+      "homepageOnly": {
+        "opening": 0,
+        "nudge": 0,
+        "floating": 0,
+        "settle": 0,
+        "video": 0
+      },
+      "exceptions": []
+    },
+    "1440": {
+      "state0": {
+        "blocked": [],
+        "cacheDisabled": true,
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "reduce"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "noScript": false,
+        "viewport": "1440x900@1",
+        "origin": "http://127.0.0.1:4300"
+      },
+      "animsAt200ms": [],
+      "animsAt1s": [],
+      "sectionsBeforeScroll": [
+        {
+          "id": "hw-hero",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "cctv",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "computers",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-split",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "servers",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-split",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section hw-section--band",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-faq__grid",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section hw-section--dark",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-closing__grid",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        }
+      ],
+      "scrollSamples": [],
+      "animsAfterScroll": [],
+      "sectionsAfterScroll": [
+        {
+          "id": "hw-hero",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "cctv",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "computers",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-split",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "servers",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-split",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section hw-section--band",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-faq__grid",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section hw-section--dark",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-closing__grid",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        }
+      ],
+      "hover": [
+        {
+          "t": "Request a quotation",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "WhatsApp equipment enq",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "CCTV and intercom",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "Computers",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "Servers",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "Discuss CCTV for my bu",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "Discuss CCTV for my ho",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "Read the CCTV installa",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "Request computer quota",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "Request server install",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "Is a site assessment a",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "Can remote CCTV viewin",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "What condition and war",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "What can server servic",
+          "transition": "none 0s",
+          "svg": "0s"
+        },
+        {
+          "t": "Request itemized quota",
+          "transition": "none 0s",
+          "svg": "0s"
+        }
+      ],
+      "pillBefore": {
+        "beforeTransition": "none 0s",
+        "beforeTransform": "none",
+        "afterTransition": "none 0s",
+        "labels": [
+          "0s",
+          "0s"
+        ]
+      },
+      "animsDuringSwitch": [],
+      "animsDuringSwitch30": [],
+      "pillAfter": {
+        "beforeTransition": "none 0s",
+        "beforeTransform": "matrix(1, 0, 0, 1, 172.328, 0)",
+        "afterTransition": "none 0s",
+        "labels": [
+          "0s",
+          "0s"
+        ]
+      },
+      "mainActionVisibleImmediately": [
+        "Discuss CCTV for my home op1"
+      ],
+      "homepageOnly": {
+        "opening": 0,
+        "nudge": 0,
+        "floating": 0,
+        "settle": 0,
+        "video": 0
+      },
+      "exceptions": []
+    }
+  },
+  "no-preference": {
+    "390": {
+      "state0": {
+        "blocked": [],
+        "cacheDisabled": true,
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "noScript": false,
+        "viewport": "390x800@1",
+        "origin": "http://127.0.0.1:4300"
+      },
+      "animsAt200ms": [
+        {
+          "name": "ping",
+          "state": "running",
+          "dur": 1000,
+          "target": "animate-ping absolute -inset-1 rounded-f",
+          "pseudo": null
+        },
+        {
+          "name": "pulse",
+          "state": "running",
+          "dur": 2000,
+          "target": "animate-pulse absolute -inset-2 rounded-",
+          "pseudo": null
+        },
+        {
+          "name": "spin",
+          "state": "running",
+          "dur": 1000,
+          "target": "[object SVGAnimatedString]",
+          "pseudo": null
+        }
+      ],
+      "animsAt1s": [
+        {
+          "name": "ping",
+          "state": "running",
+          "dur": 1000,
+          "target": "animate-ping absolute -inset-1 rounded-f",
+          "pseudo": null
+        },
+        {
+          "name": "pulse",
+          "state": "running",
+          "dur": 2000,
+          "target": "animate-pulse absolute -inset-2 rounded-",
+          "pseudo": null
+        },
+        {
+          "name": "spin",
+          "state": "running",
+          "dur": 1000,
+          "target": "[object SVGAnimatedString]",
+          "pseudo": null
+        }
+      ],
+      "sectionsBeforeScroll": [
+        {
+          "id": "hw-hero",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "cctv",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "computers",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-split",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "servers",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-split",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section hw-section--band",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-faq__grid",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section hw-section--dark",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-closing__grid",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        }
+      ],
+      "scrollSamples": [
+        {
+          "y": 0,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 400,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 800,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 1200,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 1600,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 2000,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 2400,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 2800,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 3200,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 3600,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 4000,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 4400,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 4800,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 5200,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 5600,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 6000,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 6400,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 6800,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 7200,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 7600,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 8000,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 8400,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 8800,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        }
+      ],
+      "animsAfterScroll": [
+        {
+          "name": "ping",
+          "state": "running",
+          "dur": 1000,
+          "target": "animate-ping absolute -inset-1 rounded-f",
+          "pseudo": null
+        },
+        {
+          "name": "pulse",
+          "state": "running",
+          "dur": 2000,
+          "target": "animate-pulse absolute -inset-2 rounded-",
+          "pseudo": null
+        },
+        {
+          "name": "spin",
+          "state": "running",
+          "dur": 1000,
+          "target": "[object SVGAnimatedString]",
+          "pseudo": null
+        }
+      ],
+      "sectionsAfterScroll": [
+        {
+          "id": "hw-hero",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "cctv",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "computers",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-split",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "servers",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-split",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section hw-section--band",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-faq__grid",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section hw-section--dark",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-closing__grid",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        }
+      ],
+      "hover": [
+        {
+          "t": "Request a quotation",
+          "transition": "background-color, border-color 0.15s, 0.15s",
+          "svg": "0.15s"
+        },
+        {
+          "t": "WhatsApp equipment enq",
+          "transition": "background-color, border-color 0.15s, 0.15s",
+          "svg": "0.15s"
+        },
+        {
+          "t": "CCTV and intercom",
+          "transition": "background-color, border-color 0.15s, 0.15s",
+          "svg": "0s"
+        },
+        {
+          "t": "Computers",
+          "transition": "background-color, border-color 0.15s, 0.15s",
+          "svg": "0s"
+        },
+        {
+          "t": "Servers",
+          "transition": "background-color, border-color 0.15s, 0.15s",
+          "svg": "0s"
+        },
+        {
+          "t": "Discuss CCTV for my bu",
+          "transition": "background-color, border-color 0.15s, 0.15s",
+          "svg": "0.15s"
+        },
+        {
+          "t": "Discuss CCTV for my ho",
+          "transition": "background-color, border-color 0.15s, 0.15s",
+          "svg": "0.15s"
+        },
+        {
+          "t": "Read the CCTV installa",
+          "transition": "all 0s",
+          "svg": "0.15s"
+        },
+        {
+          "t": "Request computer quota",
+          "transition": "background-color, border-color 0.15s, 0.15s",
+          "svg": "0.15s"
+        },
+        {
+          "t": "Request server install",
+          "transition": "background-color, border-color 0.15s, 0.15s",
+          "svg": "0.15s"
+        },
+        {
+          "t": "Is a site assessment a",
+          "transition": "all 0s",
+          "svg": "0.15s"
+        },
+        {
+          "t": "Can remote CCTV viewin",
+          "transition": "all 0s",
+          "svg": "0.15s"
+        },
+        {
+          "t": "What condition and war",
+          "transition": "all 0s",
+          "svg": "0.15s"
+        },
+        {
+          "t": "What can server servic",
+          "transition": "all 0s",
+          "svg": "0.15s"
+        },
+        {
+          "t": "Request itemized quota",
+          "transition": "background-color, border-color 0.15s, 0.15s",
+          "svg": "0.15s"
+        }
+      ],
+      "pillBefore": {
+        "beforeTransition": "transform 0.3s",
+        "beforeTransform": "none",
+        "afterTransition": "all 0s",
+        "labels": [
+          "0.15s, 0.15s",
+          "0.15s, 0.15s"
+        ]
+      },
+      "animsDuringSwitch": [
+        {
+          "name": "transform",
+          "state": "running",
+          "dur": 300,
+          "target": "hw-switch hw-switch--premises",
+          "pseudo": "::before"
+        },
+        {
+          "name": "ping",
+          "state": "running",
+          "dur": 1000,
+          "target": "animate-ping absolute -inset-1 rounded-f",
+          "pseudo": null
+        },
+        {
+          "name": "pulse",
+          "state": "running",
+          "dur": 2000,
+          "target": "animate-pulse absolute -inset-2 rounded-",
+          "pseudo": null
+        },
+        {
+          "name": "spin",
+          "state": "running",
+          "dur": 1000,
+          "target": "[object SVGAnimatedString]",
+          "pseudo": null
+        }
+      ],
+      "animsDuringSwitch30": [
+        {
+          "name": "transform",
+          "state": "running",
+          "dur": 300,
+          "target": "hw-switch hw-switch--premises",
+          "pseudo": "::before"
+        },
+        {
+          "name": "ping",
+          "state": "running",
+          "dur": 1000,
+          "target": "animate-ping absolute -inset-1 rounded-f",
+          "pseudo": null
+        },
+        {
+          "name": "pulse",
+          "state": "running",
+          "dur": 2000,
+          "target": "animate-pulse absolute -inset-2 rounded-",
+          "pseudo": null
+        },
+        {
+          "name": "spin",
+          "state": "running",
+          "dur": 1000,
+          "target": "[object SVGAnimatedString]",
+          "pseudo": null
+        }
+      ],
+      "pillAfter": {
+        "beforeTransition": "transform 0.3s",
+        "beforeTransform": "matrix(1, 0, 0, 1, 172.724, 0)",
+        "afterTransition": "all 0s",
+        "labels": [
+          "0.15s, 0.15s",
+          "0.15s, 0.15s"
+        ]
+      },
+      "mainActionVisibleImmediately": [
+        "Discuss CCTV for my home op1"
+      ],
+      "homepageOnly": {
+        "opening": 0,
+        "nudge": 0,
+        "floating": 0,
+        "settle": 0,
+        "video": 0
+      },
+      "exceptions": []
+    },
+    "1440": {
+      "state0": {
+        "blocked": [],
+        "cacheDisabled": true,
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "noScript": false,
+        "viewport": "1440x900@1",
+        "origin": "http://127.0.0.1:4300"
+      },
+      "animsAt200ms": [
+        {
+          "name": "ping",
+          "state": "running",
+          "dur": 1000,
+          "target": "w-2 h-2 rounded-full bg-emerald-500 anim",
+          "pseudo": null
+        },
+        {
+          "name": "bounce",
+          "state": "running",
+          "dur": 1000,
+          "target": "[object SVGAnimatedString]",
+          "pseudo": null
+        },
+        {
+          "name": "ping",
+          "state": "running",
+          "dur": 1000,
+          "target": "animate-ping absolute -inset-1 rounded-f",
+          "pseudo": null
+        },
+        {
+          "name": "pulse",
+          "state": "running",
+          "dur": 2000,
+          "target": "animate-pulse absolute -inset-2 rounded-",
+          "pseudo": null
+        },
+        {
+          "name": "spin",
+          "state": "running",
+          "dur": 1000,
+          "target": "[object SVGAnimatedString]",
+          "pseudo": null
+        }
+      ],
+      "animsAt1s": [
+        {
+          "name": "ping",
+          "state": "running",
+          "dur": 1000,
+          "target": "w-2 h-2 rounded-full bg-emerald-500 anim",
+          "pseudo": null
+        },
+        {
+          "name": "bounce",
+          "state": "running",
+          "dur": 1000,
+          "target": "[object SVGAnimatedString]",
+          "pseudo": null
+        },
+        {
+          "name": "ping",
+          "state": "running",
+          "dur": 1000,
+          "target": "animate-ping absolute -inset-1 rounded-f",
+          "pseudo": null
+        },
+        {
+          "name": "pulse",
+          "state": "running",
+          "dur": 2000,
+          "target": "animate-pulse absolute -inset-2 rounded-",
+          "pseudo": null
+        },
+        {
+          "name": "spin",
+          "state": "running",
+          "dur": 1000,
+          "target": "[object SVGAnimatedString]",
+          "pseudo": null
+        }
+      ],
+      "sectionsBeforeScroll": [
+        {
+          "id": "hw-hero",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "cctv",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "computers",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-split",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "servers",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-split",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section hw-section--band",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-faq__grid",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section hw-section--dark",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-closing__grid",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        }
+      ],
+      "scrollSamples": [
+        {
+          "y": 0,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "w-2 h-2 rounded-full bg-emerald-500 anim",
+              "pseudo": null
+            },
+            {
+              "name": "bounce",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            },
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 400,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "w-2 h-2 rounded-full bg-emerald-500 anim",
+              "pseudo": null
+            },
+            {
+              "name": "bounce",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            },
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 800,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "w-2 h-2 rounded-full bg-emerald-500 anim",
+              "pseudo": null
+            },
+            {
+              "name": "bounce",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            },
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 1200,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "w-2 h-2 rounded-full bg-emerald-500 anim",
+              "pseudo": null
+            },
+            {
+              "name": "bounce",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            },
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 1600,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "w-2 h-2 rounded-full bg-emerald-500 anim",
+              "pseudo": null
+            },
+            {
+              "name": "bounce",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            },
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 2000,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "w-2 h-2 rounded-full bg-emerald-500 anim",
+              "pseudo": null
+            },
+            {
+              "name": "bounce",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            },
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 2400,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "w-2 h-2 rounded-full bg-emerald-500 anim",
+              "pseudo": null
+            },
+            {
+              "name": "bounce",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            },
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 2800,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "w-2 h-2 rounded-full bg-emerald-500 anim",
+              "pseudo": null
+            },
+            {
+              "name": "bounce",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            },
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 3200,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "w-2 h-2 rounded-full bg-emerald-500 anim",
+              "pseudo": null
+            },
+            {
+              "name": "bounce",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            },
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 3600,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "w-2 h-2 rounded-full bg-emerald-500 anim",
+              "pseudo": null
+            },
+            {
+              "name": "bounce",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            },
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 4000,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "w-2 h-2 rounded-full bg-emerald-500 anim",
+              "pseudo": null
+            },
+            {
+              "name": "bounce",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            },
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 4400,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "w-2 h-2 rounded-full bg-emerald-500 anim",
+              "pseudo": null
+            },
+            {
+              "name": "bounce",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            },
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 4800,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "w-2 h-2 rounded-full bg-emerald-500 anim",
+              "pseudo": null
+            },
+            {
+              "name": "bounce",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            },
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 5200,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "w-2 h-2 rounded-full bg-emerald-500 anim",
+              "pseudo": null
+            },
+            {
+              "name": "bounce",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            },
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        },
+        {
+          "y": 5600,
+          "a": [
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "w-2 h-2 rounded-full bg-emerald-500 anim",
+              "pseudo": null
+            },
+            {
+              "name": "bounce",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            },
+            {
+              "name": "ping",
+              "state": "running",
+              "dur": 1000,
+              "target": "animate-ping absolute -inset-1 rounded-f",
+              "pseudo": null
+            },
+            {
+              "name": "pulse",
+              "state": "running",
+              "dur": 2000,
+              "target": "animate-pulse absolute -inset-2 rounded-",
+              "pseudo": null
+            },
+            {
+              "name": "spin",
+              "state": "running",
+              "dur": 1000,
+              "target": "[object SVGAnimatedString]",
+              "pseudo": null
+            }
+          ]
+        }
+      ],
+      "animsAfterScroll": [
+        {
+          "name": "ping",
+          "state": "running",
+          "dur": 1000,
+          "target": "w-2 h-2 rounded-full bg-emerald-500 anim",
+          "pseudo": null
+        },
+        {
+          "name": "bounce",
+          "state": "running",
+          "dur": 1000,
+          "target": "[object SVGAnimatedString]",
+          "pseudo": null
+        },
+        {
+          "name": "ping",
+          "state": "running",
+          "dur": 1000,
+          "target": "animate-ping absolute -inset-1 rounded-f",
+          "pseudo": null
+        },
+        {
+          "name": "pulse",
+          "state": "running",
+          "dur": 2000,
+          "target": "animate-pulse absolute -inset-2 rounded-",
+          "pseudo": null
+        },
+        {
+          "name": "spin",
+          "state": "running",
+          "dur": 1000,
+          "target": "[object SVGAnimatedString]",
+          "pseudo": null
+        }
+      ],
+      "sectionsAfterScroll": [
+        {
+          "id": "hw-hero",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "cctv",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "computers",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-split",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "servers",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-split",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section hw-section--band",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-faq__grid",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section hw-section--dark",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-closing__grid",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        }
+      ],
+      "hover": [
+        {
+          "t": "Request a quotation",
+          "transition": "background-color, border-color 0.15s, 0.15s",
+          "svg": "0.15s"
+        },
+        {
+          "t": "WhatsApp equipment enq",
+          "transition": "background-color, border-color 0.15s, 0.15s",
+          "svg": "0.15s"
+        },
+        {
+          "t": "CCTV and intercom",
+          "transition": "background-color, border-color 0.15s, 0.15s",
+          "svg": "0s"
+        },
+        {
+          "t": "Computers",
+          "transition": "background-color, border-color 0.15s, 0.15s",
+          "svg": "0s"
+        },
+        {
+          "t": "Servers",
+          "transition": "background-color, border-color 0.15s, 0.15s",
+          "svg": "0s"
+        },
+        {
+          "t": "Discuss CCTV for my bu",
+          "transition": "background-color, border-color 0.15s, 0.15s",
+          "svg": "0.15s"
+        },
+        {
+          "t": "Discuss CCTV for my ho",
+          "transition": "background-color, border-color 0.15s, 0.15s",
+          "svg": "0.15s"
+        },
+        {
+          "t": "Read the CCTV installa",
+          "transition": "all 0s",
+          "svg": "0.15s"
+        },
+        {
+          "t": "Request computer quota",
+          "transition": "background-color, border-color 0.15s, 0.15s",
+          "svg": "0.15s"
+        },
+        {
+          "t": "Request server install",
+          "transition": "background-color, border-color 0.15s, 0.15s",
+          "svg": "0.15s"
+        },
+        {
+          "t": "Is a site assessment a",
+          "transition": "all 0s",
+          "svg": "0.15s"
+        },
+        {
+          "t": "Can remote CCTV viewin",
+          "transition": "all 0s",
+          "svg": "0.15s"
+        },
+        {
+          "t": "What condition and war",
+          "transition": "all 0s",
+          "svg": "0.15s"
+        },
+        {
+          "t": "What can server servic",
+          "transition": "all 0s",
+          "svg": "0.15s"
+        },
+        {
+          "t": "Request itemized quota",
+          "transition": "background-color, border-color 0.15s, 0.15s",
+          "svg": "0.15s"
+        }
+      ],
+      "pillBefore": {
+        "beforeTransition": "transform 0.3s",
+        "beforeTransform": "none",
+        "afterTransition": "all 0s",
+        "labels": [
+          "0.15s, 0.15s",
+          "0.15s, 0.15s"
+        ]
+      },
+      "animsDuringSwitch": [
+        {
+          "name": "transform",
+          "state": "running",
+          "dur": 300,
+          "target": "hw-switch hw-switch--premises",
+          "pseudo": "::before"
+        },
+        {
+          "name": "background-color",
+          "state": "running",
+          "dur": 150,
+          "target": "hw-switch__option",
+          "pseudo": null
+        },
+        {
+          "name": "ping",
+          "state": "running",
+          "dur": 1000,
+          "target": "w-2 h-2 rounded-full bg-emerald-500 anim",
+          "pseudo": null
+        },
+        {
+          "name": "bounce",
+          "state": "running",
+          "dur": 1000,
+          "target": "[object SVGAnimatedString]",
+          "pseudo": null
+        },
+        {
+          "name": "ping",
+          "state": "running",
+          "dur": 1000,
+          "target": "animate-ping absolute -inset-1 rounded-f",
+          "pseudo": null
+        },
+        {
+          "name": "pulse",
+          "state": "running",
+          "dur": 2000,
+          "target": "animate-pulse absolute -inset-2 rounded-",
+          "pseudo": null
+        },
+        {
+          "name": "spin",
+          "state": "running",
+          "dur": 1000,
+          "target": "[object SVGAnimatedString]",
+          "pseudo": null
+        }
+      ],
+      "animsDuringSwitch30": [
+        {
+          "name": "transform",
+          "state": "running",
+          "dur": 300,
+          "target": "hw-switch hw-switch--premises",
+          "pseudo": "::before"
+        },
+        {
+          "name": "ping",
+          "state": "running",
+          "dur": 1000,
+          "target": "w-2 h-2 rounded-full bg-emerald-500 anim",
+          "pseudo": null
+        },
+        {
+          "name": "bounce",
+          "state": "running",
+          "dur": 1000,
+          "target": "[object SVGAnimatedString]",
+          "pseudo": null
+        },
+        {
+          "name": "ping",
+          "state": "running",
+          "dur": 1000,
+          "target": "animate-ping absolute -inset-1 rounded-f",
+          "pseudo": null
+        },
+        {
+          "name": "pulse",
+          "state": "running",
+          "dur": 2000,
+          "target": "animate-pulse absolute -inset-2 rounded-",
+          "pseudo": null
+        },
+        {
+          "name": "spin",
+          "state": "running",
+          "dur": 1000,
+          "target": "[object SVGAnimatedString]",
+          "pseudo": null
+        }
+      ],
+      "pillAfter": {
+        "beforeTransition": "transform 0.3s",
+        "beforeTransform": "matrix(1, 0, 0, 1, 168.535, 0)",
+        "afterTransition": "all 0s",
+        "labels": [
+          "0.15s, 0.15s",
+          "0.15s, 0.15s"
+        ]
+      },
+      "mainActionVisibleImmediately": [
+        "Discuss CCTV for my home op1"
+      ],
+      "homepageOnly": {
+        "opening": 0,
+        "nudge": 0,
+        "floating": 0,
+        "settle": 0,
+        "video": 0
+      },
+      "exceptions": []
+    }
+  },
+  "nojs": {
+    "390": {
+      "state0": {
+        "blocked": [],
+        "cacheDisabled": true,
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "noScript": true,
+        "viewport": "390x800@1",
+        "origin": "http://127.0.0.1:4300"
+      },
+      "jsRan": false,
+      "sections": [
+        {
+          "id": "hw-hero",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "cctv",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "computers",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-split",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "servers",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-split",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section hw-section--band",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-faq__grid",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section hw-section--dark",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-closing__grid",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        }
+      ],
+      "hiddenText": [
+        "hidden A Discuss CCTV for my home",
+        "hidden P Residential premises",
+        "hidden P Houses, apartments, and other residentia",
+        "hidden LI Home coverageIdentify the entrances, ind",
+        "hidden H3 Home coverage",
+        "hidden P Identify the entrances, indoor or outdoo",
+        "hidden LI Recording optionsDiscuss local or provid",
+        "hidden H3 Recording options",
+        "hidden P Discuss local or provider-supported reco",
+        "hidden LI Installation & viewingCable routing, fin",
+        "hidden H3 Installation & viewing",
+        "hidden P Cable routing, finishes, mounting, inter",
+        "hidden P Company name is optional. You can begin "
+      ],
+      "cctv": {
+        "checked": "business",
+        "actions": [
+          "/contact?topic=cctv_commercial"
+        ],
+        "panels": [
+          "Commercial premises"
+        ]
+      },
+      "cctvAfterHomeClick": {
+        "checked": "home",
+        "actions": [
+          "/contact?topic=cctv_residential"
+        ],
+        "panels": [
+          "Residential premises"
+        ]
+      },
+      "faq": [
+        "block A site discussion or",
+        "none Remote viewing can b",
+        "none Brand, model, condit",
+        "none The scope may includ"
+      ],
+      "follow": [
+        {
+          "href": "/contact?topic=hardware_quote",
+          "landed": "/contact?topic=hardware_quote",
+          "title": "Discuss your requirement | SAURIK IT",
+          "h1": "Discuss your requirement."
+        },
+        {
+          "href": "#cctv",
+          "landed": "/hardware#cctv",
+          "scrollY": 656
+        },
+        {
+          "href": "#computers",
+          "landed": "/hardware#computers",
+          "scrollY": 1988
+        },
+        {
+          "href": "#servers",
+          "landed": "/hardware#servers",
+          "scrollY": 3071
+        },
+        {
+          "href": "/contact?topic=cctv_commercial",
+          "landed": "/contact?topic=cctv_commercial",
+          "title": "Discuss your requirement | SAURIK IT",
+          "h1": "Discuss your requirement."
+        },
+        {
+          "href": "/contact?topic=cctv_residential",
+          "landed": "/contact?topic=cctv_residential",
+          "title": "Discuss your requirement | SAURIK IT",
+          "h1": "Discuss your requirement."
+        },
+        {
+          "href": "/services/cctv-installation",
+          "landed": "/services/cctv-installation",
+          "title": "CCTV Installation & Maintenance in Tripura | SAURIK IT",
+          "h1": "Reliable CCTV Installation & Maintenance in Tripura"
+        },
+        {
+          "href": "/contact?topic=hardware_computers",
+          "landed": "/contact?topic=hardware_computers",
+          "title": "Discuss your requirement | SAURIK IT",
+          "h1": "Discuss your requirement."
+        },
+        {
+          "href": "/contact?topic=hardware_servers",
+          "landed": "/contact?topic=hardware_servers",
+          "title": "Discuss your requirement | SAURIK IT",
+          "h1": "Discuss your requirement."
+        }
+      ]
+    },
+    "1440": {
+      "state0": {
+        "blocked": [],
+        "cacheDisabled": true,
+        "features": [
+          {
+            "name": "prefers-reduced-motion",
+            "value": "no-preference"
+          },
+          {
+            "name": "forced-colors",
+            "value": "none"
+          }
+        ],
+        "touch": false,
+        "noScript": true,
+        "viewport": "1440x900@1",
+        "origin": "http://127.0.0.1:4300"
+      },
+      "jsRan": false,
+      "sections": [
+        {
+          "id": "hw-hero",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "cctv",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "computers",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-split",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "servers",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-split",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section hw-section--band",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-faq__grid",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-section hw-section--dark",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        },
+        {
+          "id": "hw-wrap hw-closing__grid",
+          "opacity": "1",
+          "transform": "none",
+          "visibility": "visible"
+        }
+      ],
+      "hiddenText": [
+        "hidden A Discuss CCTV for my home",
+        "hidden P Residential premises",
+        "hidden P Houses, apartments, and other residentia",
+        "hidden LI Home coverageIdentify the entrances, ind",
+        "hidden H3 Home coverage",
+        "hidden P Identify the entrances, indoor or outdoo",
+        "hidden LI Recording optionsDiscuss local or provid",
+        "hidden H3 Recording options",
+        "hidden P Discuss local or provider-supported reco",
+        "hidden LI Installation & viewingCable routing, fin",
+        "hidden H3 Installation & viewing",
+        "hidden P Cable routing, finishes, mounting, inter",
+        "hidden P Company name is optional. You can begin "
+      ],
+      "cctv": {
+        "checked": "business",
+        "actions": [
+          "/contact?topic=cctv_commercial"
+        ],
+        "panels": [
+          "Commercial premises"
+        ]
+      },
+      "cctvAfterHomeClick": {
+        "checked": "home",
+        "actions": [
+          "/contact?topic=cctv_residential"
+        ],
+        "panels": [
+          "Residential premises"
+        ]
+      },
+      "faq": [
+        "block A site discussion or",
+        "none Remote viewing can b",
+        "none Brand, model, condit",
+        "none The scope may includ"
+      ],
+      "follow": [
+        {
+          "href": "/contact?topic=hardware_quote",
+          "landed": "/contact?topic=hardware_quote",
+          "title": "Discuss your requirement | SAURIK IT",
+          "h1": "Discuss your requirement."
+        },
+        {
+          "href": "#cctv",
+          "landed": "/hardware#cctv",
+          "scrollY": 678
+        },
+        {
+          "href": "#computers",
+          "landed": "/hardware#computers",
+          "scrollY": 1717
+        },
+        {
+          "href": "#servers",
+          "landed": "/hardware#servers",
+          "scrollY": 2324
+        },
+        {
+          "href": "/contact?topic=cctv_commercial",
+          "landed": "/contact?topic=cctv_commercial",
+          "title": "Discuss your requirement | SAURIK IT",
+          "h1": "Discuss your requirement."
+        },
+        {
+          "href": "/contact?topic=cctv_residential",
+          "landed": "/contact?topic=cctv_residential",
+          "title": "Discuss your requirement | SAURIK IT",
+          "h1": "Discuss your requirement."
+        },
+        {
+          "href": "/services/cctv-installation",
+          "landed": "/services/cctv-installation",
+          "title": "CCTV Installation & Maintenance in Tripura | SAURIK IT",
+          "h1": "Reliable CCTV Installation & Maintenance in Tripura"
+        },
+        {
+          "href": "/contact?topic=hardware_computers",
+          "landed": "/contact?topic=hardware_computers",
+          "title": "Discuss your requirement | SAURIK IT",
+          "h1": "Discuss your requirement."
+        },
+        {
+          "href": "/contact?topic=hardware_servers",
+          "landed": "/contact?topic=hardware_servers",
+          "title": "Discuss your requirement | SAURIK IT",
+          "h1": "Discuss your requirement."
+        }
+      ]
+    }
+  }
+}

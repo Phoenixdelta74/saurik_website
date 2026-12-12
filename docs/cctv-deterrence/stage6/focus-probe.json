@@ -1,0 +1,790 @@
+{
+  "scrollBehavior1440": "auto",
+  "focus1440": [
+    {
+      "inMain": true,
+      "t": "Request a quotation",
+      "top": 429,
+      "bottom": 446,
+      "hb": 243,
+      "ih": 900,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "WhatsApp equipment enquiry (op",
+      "top": 429,
+      "bottom": 446,
+      "hb": 243,
+      "ih": 900,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "CCTV and intercom",
+      "top": 465,
+      "bottom": 482,
+      "hb": 243,
+      "ih": 900,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Computers",
+      "top": 485,
+      "bottom": 502,
+      "hb": 243,
+      "ih": 900,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Servers",
+      "top": 505,
+      "bottom": 522,
+      "hb": 243,
+      "ih": 900,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "For my business",
+      "top": 717,
+      "bottom": 734,
+      "hb": 243,
+      "ih": 900,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Discuss CCTV for my business",
+      "top": 749,
+      "bottom": 766,
+      "hb": 243,
+      "ih": 900,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Discuss CCTV for my home",
+      "top": 749,
+      "bottom": 766,
+      "hb": 243,
+      "ih": 900,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Read the CCTV installation gui",
+      "top": 769,
+      "bottom": 786,
+      "hb": 243,
+      "ih": 900,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Request computer quotation",
+      "top": 442,
+      "bottom": 459,
+      "hb": -1401,
+      "ih": 900,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Request server installation se",
+      "top": 443,
+      "bottom": 460,
+      "hb": -2146,
+      "ih": 900,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "AMC (annual maintenance contra",
+      "top": 440,
+      "bottom": 461,
+      "hb": -3110,
+      "ih": 900,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Is a site assessment available",
+      "top": 599,
+      "bottom": 624,
+      "hb": -3110,
+      "ih": 900,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Can remote CCTV viewing be inc",
+      "top": 698,
+      "bottom": 723,
+      "hb": -3110,
+      "ih": 900,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "What condition and warranty ap",
+      "top": 741,
+      "bottom": 766,
+      "hb": -3110,
+      "ih": 900,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "What can server servicing incl",
+      "top": 785,
+      "bottom": 810,
+      "hb": -3110,
+      "ih": 900,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Request itemized quotation",
+      "top": 444,
+      "bottom": 461,
+      "hb": -3618,
+      "ih": 900,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": false,
+      "t": "BUTTON WhatsApp Enquiry"
+    }
+  ],
+  "scrollBehavior390": "smooth",
+  "focus390": [
+    {
+      "inMain": true,
+      "t": "Request a quotation",
+      "top": 498,
+      "bottom": 544,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "WhatsApp equipment enquiry (op",
+      "top": 554,
+      "bottom": 600,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "CCTV and intercom",
+      "top": 620,
+      "bottom": 664,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "LI.",
+        "LI."
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Computers",
+      "top": 620,
+      "bottom": 664,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "LI.",
+        "LI."
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Servers",
+      "top": 672,
+      "bottom": 716,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "LI.",
+        "LI."
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "For my business",
+      "top": 434,
+      "bottom": 478,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "DIV.hw-switch hw-switch--premises",
+        "DIV.hw-switch hw-switch--premises"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Discuss CCTV for my business",
+      "top": 511,
+      "bottom": 559,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Read the CCTV installation gui",
+      "top": 563,
+      "bottom": 607,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Request computer quotation",
+      "top": 376,
+      "bottom": 424,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Request server installation se",
+      "top": 376,
+      "bottom": 424,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "AMC (annual maintenance contra",
+      "top": 376,
+      "bottom": 425,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Is a site assessment available",
+      "top": 717,
+      "bottom": 781,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Can remote CCTV viewing be inc",
+      "top": 368,
+      "bottom": 432,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "What condition and warranty ap",
+      "top": 433,
+      "bottom": 508,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "What can server servicing incl",
+      "top": 509,
+      "bottom": 573,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Request itemized quotation",
+      "top": 374,
+      "bottom": 426,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": false,
+      "t": "BUTTON "
+    }
+  ],
+  "scrollBehavior360": "smooth",
+  "focus360": [
+    {
+      "inMain": true,
+      "t": "Request a quotation",
+      "top": 487,
+      "bottom": 533,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "WhatsApp equipment enquiry (op",
+      "top": 543,
+      "bottom": 589,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "CCTV and intercom",
+      "top": 609,
+      "bottom": 653,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "LI.",
+        "LI."
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Computers",
+      "top": 609,
+      "bottom": 653,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "LI.",
+        "LI."
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Servers",
+      "top": 661,
+      "bottom": 705,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "LI.",
+        "LI."
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "For my business",
+      "top": 434,
+      "bottom": 478,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "DIV.hw-switch hw-switch--premises",
+        "DIV.hw-switch hw-switch--premises"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Discuss CCTV for my business",
+      "top": 511,
+      "bottom": 559,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Read the CCTV installation gui",
+      "top": 563,
+      "bottom": 607,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Request computer quotation",
+      "top": 376,
+      "bottom": 424,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Request server installation se",
+      "top": 376,
+      "bottom": 424,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "AMC (annual maintenance contra",
+      "top": 375,
+      "bottom": 424,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Is a site assessment available",
+      "top": 725,
+      "bottom": 800,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Can remote CCTV viewing be inc",
+      "top": 363,
+      "bottom": 438,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "What condition and warranty ap",
+      "top": 439,
+      "bottom": 514,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "What can server servicing incl",
+      "top": 515,
+      "bottom": 579,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": true,
+      "t": "Request itemized quotation",
+      "top": 374,
+      "bottom": 426,
+      "hb": 81,
+      "ih": 800,
+      "underHeader": false,
+      "offscreen": false,
+      "hits": [
+        "ok",
+        "ok",
+        "ok"
+      ]
+    },
+    {
+      "inMain": false,
+      "t": "BUTTON "
+    }
+  ],
+  "faqAx": [
+    {
+      "text": "A site discussion or assessment may",
+      "ignored": false
+    }
+  ],
+  "faqDom": [
+    {
+      "hidden": false,
+      "display": "block",
+      "role": "region",
+      "labelledby": "hw-faq-q-0"
+    },
+    {
+      "hidden": true,
+      "display": "none",
+      "role": "region",
+      "labelledby": "hw-faq-q-1"
+    },
+    {
+      "hidden": true,
+      "display": "none",
+      "role": "region",
+      "labelledby": "hw-faq-q-2"
+    },
+    {
+      "hidden": true,
+      "display": "none",
+      "role": "region",
+      "labelledby": "hw-faq-q-3"
+    }
+  ]
+}
