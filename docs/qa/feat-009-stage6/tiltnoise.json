@@ -1,0 +1,43 @@
+{
+  "page-2-2": {
+    "tilt": [
+      "matrix(1, 0, 0, 1, 0, 0) | ,",
+      "matrix(1, 0, 0, 1, 0, 0) | ,",
+      "matrix(1, 0, 0, 1, 0, 0) | ,",
+      "matrix(1, 0, 0, 1, 0, 0) | ,"
+    ],
+    "rafIn2s": 0,
+    "rafDuringNm": 0,
+    "nm": {
+      "label": "page-2-2",
+      "diffBox": null,
+      "identical": true,
+      "runningMax": 0,
+      "running": [],
+      "newStarts": 0,
+      "pass": true
+    },
+    "cssVars": null
+  },
+  "none": {
+    "tilt": [
+      "matrix(1, 0, 0, 1, 0, 0) | 0.000deg,0.000deg",
+      "matrix(1, 0, 0, 1, 0, 0) | 0.000deg,0.000deg",
+      "matrix(1, 0, 0, 1, 0, 0) | 0.000deg,0.000deg",
+      "matrix(1, 0, 0, 1, 0, 0) | 0.000deg,0.000deg"
+    ],
+    "rafIn2s": 0,
+    "rafDuringNm": 0,
+    "nm": {
+      "label": "none",
+      "diffBox": null,
+      "identical": true,
+      "runningMax": 0,
+      "running": [],
+      "newStarts": 0,
+      "pass": true
+    },
+    "cssVars": "--hw3d-tx: 0.000deg; --hw3d-ty: 0.000deg;"
+  },
+  "left": 0
+}

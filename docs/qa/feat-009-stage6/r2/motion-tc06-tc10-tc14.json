@@ -1,0 +1,537 @@
+{
+  "browser": "Edg/159.0.4402.55",
+  "tc06": {
+    "390": {
+      "at5tr": [
+        "opacity@hw3d-pulse-wrap endRel=5181",
+        "opacity@hw3d-pulse-wrap endRel=5181",
+        "opacity@hw3d-pulse-wrap endRel=5181",
+        "opacity@hw3d-pulse-wrap endRel=5181"
+      ],
+      "nav": {
+        "dcl": 373,
+        "load": 475
+      },
+      "entranceStart": 479,
+      "ends": [
+        {
+          "name": "hw3d-draw",
+          "tgt": "hw3d-trace",
+          "absEnd": 3079,
+          "fromEntrance": 2600
+        },
+        {
+          "name": "hw3d-draw",
+          "tgt": "hw3d-trace",
+          "absEnd": 3169,
+          "fromEntrance": 2690
+        },
+        {
+          "name": "hw3d-draw",
+          "tgt": "hw3d-trace",
+          "absEnd": 3259,
+          "fromEntrance": 2780
+        },
+        {
+          "name": "hw3d-draw",
+          "tgt": "hw3d-trace",
+          "absEnd": 3349,
+          "fromEntrance": 2870
+        },
+        {
+          "name": "hw3d-pulse-once",
+          "tgt": "hw3d-pulse",
+          "absEnd": 3979,
+          "fromEntrance": 3500
+        },
+        {
+          "name": "hw3d-pulse-once",
+          "tgt": "hw3d-pulse",
+          "absEnd": 4119,
+          "fromEntrance": 3640
+        },
+        {
+          "name": "hw3d-pulse-once",
+          "tgt": "hw3d-pulse",
+          "absEnd": 4259,
+          "fromEntrance": 3780
+        },
+        {
+          "name": "hw3d-pulse-once",
+          "tgt": "hw3d-pulse",
+          "absEnd": 4399,
+          "fromEntrance": 3920
+        },
+        {
+          "name": "hw3d-sheen",
+          "tgt": "H1",
+          "absEnd": 3579,
+          "fromEntrance": 3100
+        },
+        {
+          "name": "hw3d-fade-in",
+          "tgt": "hw3d-fade",
+          "absEnd": 1679,
+          "fromEntrance": 1200
+        },
+        {
+          "name": "hw3d-world-in",
+          "tgt": "hw3d-world",
+          "absEnd": 3279,
+          "fromEntrance": 2800
+        },
+        {
+          "name": "hw3d-floor-in",
+          "tgt": "hw3d-floor",
+          "absEnd": 2879,
+          "fromEntrance": 2400
+        },
+        {
+          "name": "hw3d-rise-in",
+          "tgt": "hw3d-rise",
+          "absEnd": 2929,
+          "fromEntrance": 2450
+        },
+        {
+          "name": "hw3d-rise-in",
+          "tgt": "hw3d-rise",
+          "absEnd": 3069,
+          "fromEntrance": 2590
+        },
+        {
+          "name": "hw3d-rise-in",
+          "tgt": "hw3d-rise",
+          "absEnd": 3209,
+          "fromEntrance": 2730
+        }
+      ],
+      "maxFromEntrance": 3920,
+      "maxAbs": 4399,
+      "at5": [
+        "undefined@hw3d-pulse-wrap",
+        "undefined@hw3d-pulse-wrap",
+        "undefined@hw3d-pulse-wrap",
+        "undefined@hw3d-pulse-wrap"
+      ],
+      "at6": [],
+      "nm": {
+        "label": "tc06-rest",
+        "strict": true,
+        "maxDiff": 0,
+        "diffBox": null,
+        "identical": true,
+        "runningMax": 0,
+        "running": [],
+        "newStarts": 0,
+        "pass": true
+      },
+      "replay": [],
+      "kinds": {
+        "fade": true,
+        "rise": 3,
+        "draw": 4,
+        "pulseOnce": 4,
+        "sheen": 1
+      },
+      "cdpAnimStarted": 30
+    },
+    "1440": {
+      "at5tr": [],
+      "nav": {
+        "dcl": 935,
+        "load": 1397
+      },
+      "entranceStart": 1455,
+      "ends": [
+        {
+          "name": "hw3d-draw",
+          "tgt": "hw3d-trace",
+          "absEnd": 4055,
+          "fromEntrance": 2600
+        },
+        {
+          "name": "hw3d-draw",
+          "tgt": "hw3d-trace",
+          "absEnd": 4145,
+          "fromEntrance": 2690
+        },
+        {
+          "name": "hw3d-draw",
+          "tgt": "hw3d-trace",
+          "absEnd": 4235,
+          "fromEntrance": 2780
+        },
+        {
+          "name": "hw3d-draw",
+          "tgt": "hw3d-trace",
+          "absEnd": 4325,
+          "fromEntrance": 2870
+        },
+        {
+          "name": "hw3d-draw",
+          "tgt": "hw3d-trace",
+          "absEnd": 4415,
+          "fromEntrance": 2960
+        },
+        {
+          "name": "hw3d-pulse-once",
+          "tgt": "hw3d-pulse",
+          "absEnd": 4955,
+          "fromEntrance": 3500
+        },
+        {
+          "name": "hw3d-pulse-once",
+          "tgt": "hw3d-pulse",
+          "absEnd": 5095,
+          "fromEntrance": 3640
+        },
+        {
+          "name": "hw3d-pulse-once",
+          "tgt": "hw3d-pulse",
+          "absEnd": 5235,
+          "fromEntrance": 3780
+        },
+        {
+          "name": "hw3d-pulse-once",
+          "tgt": "hw3d-pulse",
+          "absEnd": 5375,
+          "fromEntrance": 3920
+        },
+        {
+          "name": "hw3d-pulse-once",
+          "tgt": "hw3d-pulse",
+          "absEnd": 5515,
+          "fromEntrance": 4060
+        },
+        {
+          "name": "hw3d-sheen",
+          "tgt": "H1",
+          "absEnd": 4555,
+          "fromEntrance": 3100
+        },
+        {
+          "name": "hw3d-fade-in",
+          "tgt": "hw3d-fade",
+          "absEnd": 2655,
+          "fromEntrance": 1200
+        },
+        {
+          "name": "hw3d-world-in",
+          "tgt": "hw3d-world",
+          "absEnd": 4255,
+          "fromEntrance": 2800
+        },
+        {
+          "name": "hw3d-floor-in",
+          "tgt": "hw3d-floor",
+          "absEnd": 3855,
+          "fromEntrance": 2400
+        },
+        {
+          "name": "hw3d-rise-in",
+          "tgt": "hw3d-rise",
+          "absEnd": 3905,
+          "fromEntrance": 2450
+        },
+        {
+          "name": "hw3d-rise-in",
+          "tgt": "hw3d-rise",
+          "absEnd": 4045,
+          "fromEntrance": 2590
+        },
+        {
+          "name": "hw3d-rise-in",
+          "tgt": "hw3d-rise",
+          "absEnd": 4185,
+          "fromEntrance": 2730
+        }
+      ],
+      "maxFromEntrance": 4060,
+      "maxAbs": 5515,
+      "at5": [],
+      "at6": [],
+      "nm": {
+        "label": "tc06-rest",
+        "strict": true,
+        "maxDiff": 0,
+        "diffBox": null,
+        "identical": true,
+        "runningMax": 0,
+        "running": [],
+        "newStarts": 0,
+        "pass": true
+      },
+      "replay": [],
+      "kinds": {
+        "fade": true,
+        "rise": 3,
+        "draw": 5,
+        "pulseOnce": 5,
+        "sheen": 1
+      },
+      "cdpAnimStarted": 39
+    }
+  },
+  "tc10": {
+    "1024": {
+      "startJump": {
+        "rest": {
+          "rx": 0,
+          "ry": 0,
+          "rz": 0
+        },
+        "at100": {
+          "rx": 0,
+          "ry": -0.0030829884942615007,
+          "rz": 0
+        }
+      },
+      "leave1": {
+        "pre": {
+          "rx": 0,
+          "ry": -4.327791166382143,
+          "rz": 0
+        },
+        "post": {
+          "rx": 0,
+          "ry": -4.351688998998452,
+          "rz": 0
+        },
+        "frozen": {
+          "rx": 0,
+          "ry": -4.351688998998452,
+          "rz": 0
+        },
+        "preIdle": "matrix3d(0.997149, 0, 0.0754624, 0, 0, 1, 0, 0, -0.0754624, 0, 0.997149, 0, 0, -2.59667, 0, 1)",
+        "frozenIdle": "matrix3d(0.997117, 0, 0.0758783, 0, 0, 1, 0, 0, -0.0758783, 0, 0.997117, 0, 0, -2.61101, 0, 1)",
+        "restIdle": "matrix(1, 0, 0, 1, 0, 0)",
+        "freezeMs": 657,
+        "runAt": "37:5 163:5 287:5 407:5 529:5 657:0 773:0 885:0 1003:0 1116:0 1234:0 1343:0 1452:0 1558:0 1668:0 1777:0 1886:0 1992:0 2104:0 2212:0",
+        "pulseOpacity": [
+          "1/1/1/1/1",
+          "0.104414/0.104414/0.104414/0.104414/0.104414",
+          "0/0/0/0/0",
+          "0/0/0/0/0",
+          "0/0/0/0/0",
+          "0/0/0/0/0",
+          "0/0/0/0/0"
+        ],
+        "nm": {
+          "label": "tc10-after-leave",
+          "strict": true,
+          "maxDiff": 0,
+          "diffBox": null,
+          "identical": true,
+          "runningMax": 0,
+          "running": [],
+          "newStarts": 0,
+          "pass": true
+        }
+      },
+      "reenterRunning": 23,
+      "leave2": {
+        "pre": {
+          "rx": 0,
+          "ry": -3.7985759120199374,
+          "rz": 0
+        },
+        "post": {
+          "rx": 0,
+          "ry": -3.771191827586301,
+          "rz": 0
+        },
+        "frozen": {
+          "rx": 0,
+          "ry": -3.771191827586301,
+          "rz": 0
+        },
+        "preIdle": "matrix3d(0.997803, 0, 0.0662491, 0, 0, 1, 0, 0, -0.0662491, 0, 0.997803, 0, 0, -3.32766, 0, 1)",
+        "frozenIdle": "matrix3d(0.997835, 0, 0.0657722, 0, 0, 1, 0, 0, -0.0657722, 0, 0.997835, 0, 0, -3.33513, 0, 1)",
+        "restIdle": "matrix(1, 0, 0, 1, 0, 0)",
+        "freezeMs": 730,
+        "runAt": "24:5 134:5 244:5 366:5 485:5 610:5 730:0 857:0 981:0 1101:0 1220:0 1328:0 1437:0 1543:0 1653:0 1761:0 1870:0 1982:0 2091:0 2200:0",
+        "pulseOpacity": [
+          "1/1/1/1/1",
+          "0.156223/0.156223/0.156223/0.156223/0.156223",
+          "0/0/0/0/0",
+          "0/0/0/0/0",
+          "0/0/0/0/0",
+          "0/0/0/0/0",
+          "0/0/0/0/0"
+        ],
+        "nm": {
+          "label": "tc10-after-leave",
+          "strict": true,
+          "maxDiff": 0,
+          "diffBox": null,
+          "identical": true,
+          "runningMax": 0,
+          "running": [],
+          "newStarts": 0,
+          "pass": true
+        }
+      },
+      "variantB": {
+        "maxFromEntrance": 4060,
+        "nm": {
+          "label": "tc10b",
+          "strict": true,
+          "maxDiff": 0,
+          "diffBox": null,
+          "identical": true,
+          "runningMax": 0,
+          "running": [],
+          "newStarts": 0,
+          "pass": true
+        },
+        "errs": []
+      }
+    },
+    "1440": {
+      "startJump": {
+        "rest": {
+          "rx": 0,
+          "ry": 0,
+          "rz": 0
+        },
+        "at100": {
+          "rx": 0,
+          "ry": -0.0034640168878019837,
+          "rz": 0
+        }
+      },
+      "leave1": {
+        "pre": {
+          "rx": 0,
+          "ry": -4.32137870025567,
+          "rz": 0
+        },
+        "post": {
+          "rx": 0,
+          "ry": -4.333485435860726,
+          "rz": 0
+        },
+        "frozen": {
+          "rx": 0,
+          "ry": -4.333485435860726,
+          "rz": 0
+        },
+        "preIdle": "matrix3d(0.997157, 0, 0.0753508, 0, 0, 1, 0, 0, -0.0753508, 0, 0.997157, 0, 0, -2.59283, 0, 1)",
+        "frozenIdle": "matrix3d(0.997141, 0, 0.0755615, 0, 0, 1, 0, 0, -0.0755615, 0, 0.997141, 0, 0, -2.60009, 0, 1)",
+        "restIdle": "matrix(1, 0, 0, 1, 0, 0)",
+        "freezeMs": 699,
+        "runAt": "14:5 138:5 244:5 352:5 468:5 576:5 699:0 816:0 928:0 1037:0 1145:0 1254:0 1363:0 1471:0 1579:0 1687:0 1795:0 1903:0 2012:0 2118:0",
+        "pulseOpacity": [
+          "1/1/1/1/1",
+          "0.147819/0.147819/0.147819/0.147819/0.147819",
+          "0/0/0/0/0",
+          "0/0/0/0/0",
+          "0/0/0/0/0",
+          "0/0/0/0/0",
+          "0/0/0/0/0"
+        ],
+        "nm": {
+          "label": "tc10-after-leave",
+          "strict": true,
+          "maxDiff": 0,
+          "diffBox": null,
+          "identical": true,
+          "runningMax": 0,
+          "running": [],
+          "newStarts": 0,
+          "pass": true
+        }
+      },
+      "reenterRunning": 23,
+      "leave2": {
+        "pre": {
+          "rx": 0,
+          "ry": -3.8170544868945155,
+          "rz": 0
+        },
+        "post": {
+          "rx": 0,
+          "ry": -3.8080333555724004,
+          "rz": 0
+        },
+        "frozen": {
+          "rx": 0,
+          "ry": -3.8080333555724004,
+          "rz": 0
+        },
+        "preIdle": "matrix3d(0.997782, 0, 0.0665709, 0, 0, 1, 0, 0, -0.0665709, 0, 0.997782, 0, 0, -3.32262, 0, 1)",
+        "frozenIdle": "matrix3d(0.997792, 0, 0.0664138, 0, 0, 1, 0, 0, -0.0664138, 0, 0.997792, 0, 0, -3.32508, 0, 1)",
+        "restIdle": "matrix(1, 0, 0, 1, 0, 0)",
+        "freezeMs": 627,
+        "runAt": "13:5 135:5 261:5 382:5 508:5 627:0 737:0 846:0 955:0 1065:0 1174:0 1280:0 1390:0 1495:0 1606:0 1714:0 1823:0 1935:0 2046:0 2154:0",
+        "pulseOpacity": [
+          "1/1/1/1/1",
+          "0.110744/0.110744/0.110744/0.110744/0.110744",
+          "0/0/0/0/0",
+          "0/0/0/0/0",
+          "0/0/0/0/0",
+          "0/0/0/0/0",
+          "0/0/0/0/0"
+        ],
+        "nm": {
+          "label": "tc10-after-leave",
+          "strict": true,
+          "maxDiff": 0,
+          "diffBox": null,
+          "identical": true,
+          "runningMax": 0,
+          "running": [],
+          "newStarts": 0,
+          "pass": true
+        }
+      },
+      "variantB": {
+        "maxFromEntrance": 4060,
+        "nm": {
+          "label": "tc10b",
+          "strict": true,
+          "maxDiff": 0,
+          "diffBox": null,
+          "identical": true,
+          "runningMax": 0,
+          "running": [],
+          "newStarts": 0,
+          "pass": true
+        },
+        "errs": []
+      }
+    }
+  },
+  "tc14": {
+    "touch": {
+      "a0": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "a1": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "rafDuring": 0,
+      "rafIdle": 0,
+      "mm": false
+    },
+    "reduce": {
+      "a0": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "a1": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "rafDuring": 0,
+      "rafIdle": 0
+    }
+  },
+  "left": 0
+}

@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hardware hero 3D preview</title>
+<style>
+@font-face { font-family: "Inter Variable"; src: url("../../public/fonts/InterVariable-latin.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+:root {
+  --canvas: #f7f9f8; --surface: #fff; --ink: #12283e; --muted: #4d6071; --line: #dce4e9;
+  --blue: #224c88; --accent-hw: #2456a6; --teal: #087f72; --chip-border: #c5d5ed;
+  --ease-premium: cubic-bezier(.16, 1, .3, 1);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { font: 400 1rem/1.55 "Inter Variable", "Segoe UI", system-ui, sans-serif; background: var(--canvas); color: var(--ink); overflow-x: hidden; }
+h1, p { margin: 0; }
+
+/* ---------- Hero (copy of the built /hardware hero) ---------- */
+.hero { position: relative; isolation: isolate; overflow: hidden; padding-block: 77px 81px; }
+.wrap { width: min(100% - 32px, 1248px); margin-inline: auto; }
+@media (min-width: 640px) { .wrap { width: min(100% - 48px, 1232px); } }
+@media (min-width: 1024px) { .wrap { width: min(100% - 64px, 1216px); } }
+.label { display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: 14px; font-weight: 600; line-height: 1.3; }
+.label::before { content: ""; width: 22px; height: 3px; border-radius: 2px; background: var(--accent-hw); }
+h1 { margin-top: 18px; max-width: 11.5em; font-size: clamp(46px, 4.72vw, 70px); font-weight: 480; line-height: 1.04; letter-spacing: -.046em; text-wrap: balance; }
+.intro { max-width: 46ch; margin-top: 23px; color: var(--muted); font-size: clamp(17px, 1.45vw, 20px); line-height: 1.56; }
+.note { display: flex; align-items: center; gap: 8px; margin-top: 18px; font-size: 15px; font-weight: 550; }
+.note svg { color: var(--accent-hw); }
+.actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; max-width: 500px; margin-top: 29px; }
+.action { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 50px; padding: 9px 13px; border: 1px solid var(--chip-border); border-radius: 8px; background: #edf3fd; color: var(--blue); font-size: 13px; font-weight: 650; text-decoration: none; }
+.action--quiet { background: #fff; }
+.jump__label { margin-bottom: 10px; color: var(--muted); font-size: 13px; font-weight: 600; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; padding: 0 14px 0 12px; border: 1px solid var(--chip-border); border-radius: 999px; background: #fff; color: var(--blue); font-size: 14px; font-weight: 600; text-decoration: none; }
+.chip svg { color: var(--accent-hw); }
+.rule { height: 1px; margin-top: 64px; background: var(--line); }
+.hero__text { position: relative; z-index: 2; }
+.side { display: flex; flex-direction: column; margin-top: 28px; }
+.stage { position: relative; height: 320px; }
+@media (min-width: 1024px) {
+  .hero .grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: 64px; align-items: stretch; }
+  .side { margin-top: 0; }
+  .stage { flex: 1; min-height: 360px; margin-bottom: 18px; }
+}
+@media (max-width: 760px) { h1 { font-size: clamp(39px, 10.7vw, 54px); } .hero { padding-block: 38px 52px; } .actions { grid-template-columns: 1fr; } .stage { height: 280px; } }
+
+/* Ambient field behind the scene (homepage living-background palette) */
+.glow { position: absolute; z-index: -1; inset: 0; pointer-events: none; }
+.glow::before, .glow::after { content: ""; position: absolute; border-radius: 50%; }
+.glow::before { width: 900px; height: 900px; right: -260px; top: -320px; background: radial-gradient(closest-side, rgb(36 86 166 / .13), rgb(36 86 166 / .05) 60%, transparent); }
+.glow::after { width: 700px; height: 700px; right: 120px; top: 160px; background: radial-gradient(closest-side, rgb(8 127 114 / .09), transparent 70%); }
+
+/* ---------- 3D scene ---------- */
+.stage__fade { position: absolute; inset: 0; display: grid; place-items: center; }
+.scene { position: relative; width: 0; height: 0; perspective: 1500px; perspective-origin: 50% 30%; }
+.scaler, .tilt, .idle, .world, .obj, .rise, .grp, .sweep { position: absolute; left: 0; top: 0; transform-style: preserve-3d; }
+.tilt { transform: rotateX(var(--tx, 0deg)) rotateY(var(--ty, 0deg)); }
+.world { transform: translateY(96px) rotateX(-21deg) rotateY(-36deg); }
+.box { position: absolute; left: 0; top: 0; transform-style: preserve-3d; }
+.f { position: absolute; }
+
+/* Theme A: frosted glass */
+.t-glass .f { background: linear-gradient(160deg, rgb(255 255 255 / .94), rgb(233 241 252 / .82)); border: 1px solid rgb(36 86 166 / .2); }
+.t-glass .f-top { background: linear-gradient(135deg, #fff, #f3f7fd); }
+.t-glass .f-right { background: linear-gradient(170deg, rgb(229 238 251 / .95), rgb(208 222 244 / .9)); }
+.t-glass .f-left, .t-glass .f-back, .t-glass .f-bottom { background: rgb(214 227 246 / .9); }
+/* Theme B: blueprint wireframe */
+.t-wire .f { background: rgb(247 249 248 / .35); border: 1px solid rgb(36 86 166 / .55); }
+.t-wire .f-top { background: rgb(237 243 253 / .55); }
+.t-wire .dark { background: rgb(18 40 62 / .04) !important; border-color: rgb(8 127 114 / .7) !important; }
+.t-wire .floor { --grid: rgb(36 86 166 / .22); }
+/* Theme C: porcelain */
+.t-porcelain .f { background: #fff; backface-visibility: hidden; }
+.t-porcelain .f-top { background: linear-gradient(135deg, #fff, #f6f8fb); }
+.t-porcelain .f-right { background: linear-gradient(180deg, #e9eff6, #dde6f0); }
+.t-porcelain .f-left, .t-porcelain .f-back, .t-porcelain .f-bottom { background: #d6e0eb; }
+
+/* Accent faces */
+.dark { background: linear-gradient(165deg, #1d3a5f, #10243a) !important; border: 1px solid rgb(18 40 62 / .9) !important; overflow: hidden; }
+.rack-front { display: grid; grid-template-rows: repeat(7, 1fr); gap: 6px; padding: 12px 10px; }
+.unit { position: relative; border-radius: 3px; background: linear-gradient(180deg, rgb(255 255 255 / .1), rgb(255 255 255 / .03)); border: 1px solid rgb(255 255 255 / .09); }
+.unit::before { content: ""; position: absolute; left: 30px; right: 10px; top: 50%; height: 2px; margin-top: -1px; background: repeating-linear-gradient(90deg, rgb(255 255 255 / .16) 0 3px, transparent 3px 6px); }
+.led { position: absolute; top: 50%; width: 5px; height: 5px; margin-top: -2.5px; border-radius: 50%; background: #5fd3c2; box-shadow: 0 0 6px #5fd3c2; }
+.led + .led { left: 17px; background: #7fb0ff; box-shadow: 0 0 6px #7fb0ff; }
+.led:first-child { left: 8px; }
+.screen { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 7px; }
+.feed { position: relative; border-radius: 3px; overflow: hidden; background: linear-gradient(160deg, #2b4f7a, #183552); }
+.feed:nth-child(2) { background: linear-gradient(160deg, #1f5f66, #153d47); }
+.feed:nth-child(3) { background: linear-gradient(160deg, #22436b, #142c47); }
+.feed:nth-child(4) { background: linear-gradient(160deg, #2a5a73, #173a4f); }
+.feed::before { content: ""; position: absolute; left: 12%; right: 30%; bottom: 0; height: 46%; background: rgb(255 255 255 / .1); clip-path: polygon(0 100%, 30% 20%, 55% 55%, 75% 10%, 100% 100%); }
+.feed::after { content: ""; position: absolute; top: 5px; left: 5px; width: 4px; height: 4px; border-radius: 50%; background: #5fd3c2; }
+.scan { position: absolute; inset: 0; background: linear-gradient(180deg, transparent 0 45%, rgb(255 255 255 / .1) 50%, transparent 55% 100%); transform: translateY(-100%); }
+.lens { display: grid; place-items: center; }
+.lens i { width: 70%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle at 38% 35%, #6aa2e8 0 8%, #18324f 22%, #0b1a2a 60%, #24476f 64%, #10243a 70%); box-shadow: inset 0 0 0 2px rgb(255 255 255 / .18); }
+
+/* Floor */
+.floor { --grid: rgb(36 86 166 / .13); position: absolute; left: -330px; top: -330px; width: 660px; height: 660px; transform: rotateX(90deg); }
+.floor__grid { position: absolute; inset: 0; background:
+    repeating-linear-gradient(0deg, var(--grid) 0 1px, transparent 1px 30px),
+    repeating-linear-gradient(90deg, var(--grid) 0 1px, transparent 1px 30px);
+  -webkit-mask-image: radial-gradient(closest-side, #000 30%, transparent 100%); mask-image: radial-gradient(closest-side, #000 30%, transparent 100%); }
+.floor__glow { position: absolute; inset: 15%; border-radius: 50%; background: radial-gradient(closest-side, rgb(36 86 166 / .1), transparent); }
+.shadow { position: absolute; border-radius: 50%; background: radial-gradient(closest-side, rgb(18 40 62 / .22), rgb(18 40 62 / .08) 60%, transparent); }
+.cone { position: absolute; width: 250px; height: 190px; margin-top: -95px; transform-origin: 0 50%; clip-path: polygon(0 50%, 100% 0, 100% 100%);
+  background: linear-gradient(90deg, rgb(8 127 114 / .32), rgb(8 127 114 / .1) 60%, transparent); transform: rotate(var(--cone, 132deg)); }
+
+/* ---------- Motion ---------- */
+.play .stage__fade { animation: fade-in 1.2s var(--ease-premium) both; }
+.play .world { animation: world-in 2.8s var(--ease-premium) both; }
+.play .rise { animation: rise-in 2.2s var(--ease-premium) both; animation-delay: calc(var(--i) * 140ms + 250ms); }
+.play .floor { animation: floor-in 2.4s var(--ease-premium) both; }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes world-in { from { transform: translateY(126px) rotateX(-8deg) rotateY(-96deg) scale(.86); } to { transform: translateY(96px) rotateX(-21deg) rotateY(-36deg) scale(1); } }
+@keyframes rise-in { from { transform: translateY(70px); } to { transform: translateY(0); } }
+@keyframes floor-in { from { transform: rotateX(90deg) scale(.6); } to { transform: rotateX(90deg) scale(1); } }
+
+.idle-on .idle { animation: idle-turn 16s ease-in-out 2.8s infinite alternate; }
+.idle-on .sweep { animation: cam-sweep 7s ease-in-out 2.4s infinite alternate; }
+.idle-on .cone { animation: cone-sweep 7s ease-in-out 2.4s infinite alternate; }
+.idle-on .scan { animation: scan 4.5s linear 2s infinite; }
+.idle-on .led { animation: led 3.2s ease-in-out infinite; animation-delay: var(--d, 0s); }
+@keyframes idle-turn { from { transform: rotateY(-5deg) translateY(0); } to { transform: rotateY(6deg) translateY(-6px); } }
+@keyframes cam-sweep { from { transform: rotateY(-12deg); } to { transform: rotateY(12deg); } }
+@keyframes cone-sweep { from { transform: rotate(144deg); } to { transform: rotate(120deg); } }
+@keyframes scan { to { transform: translateY(100%); } }
+@keyframes led { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+
+/* Settle-only mode: one entrance, then still (current site rule: settles within 5 s) */
+.reduced .stage__fade, .reduced .world, .reduced .rise, .reduced .floor, .reduced .idle, .reduced .sweep, .reduced .cone, .reduced .scan, .reduced .led { animation: none !important; }
+@media (prefers-reduced-motion: reduce) { .stage * { animation: none !important; } }
+
+/* ---------- Left-side backdrops (one shown at a time) ---------- */
+.backdrop { position: absolute; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; display: none; }
+.bd-signals .backdrop--signals, .bd-grid .backdrop--grid, .bd-aurora .backdrop--aurora { display: block; }
+
+/* 1. Signal lines: PCB-style traces that converge on the monitor; pulses travel along them. */
+.traces { position: absolute; inset: 0; width: 100%; height: 100%; }
+.trace { fill: none; stroke: rgb(36 86 166 / .13); stroke-width: 1.25; stroke-linejoin: round; }
+.trace-draw { fill: none; stroke: rgb(36 86 166 / .13); stroke-width: 1.25; stroke-dasharray: 1 1; stroke-dashoffset: 1; }
+.pulse { fill: none; stroke: url(#pulseGrad); stroke-width: 2; stroke-linecap: round; stroke-dasharray: .07 1; stroke-dashoffset: .07; opacity: 0; }
+.node { fill: #f7f9f8; stroke: rgb(36 86 166 / .28); stroke-width: 1.25; }
+.play .trace-draw { animation: draw 2.4s var(--ease-premium) both; animation-delay: calc(var(--k) * 90ms + 200ms); }
+.play .pulse { animation: pulse-once 2.6s cubic-bezier(.45, 0, .2, 1) both; animation-delay: calc(var(--k) * 140ms + 900ms); }
+.idle-on.play .pulse { animation: pulse-loop var(--dur, 6s) cubic-bezier(.45, 0, .2, 1) infinite; animation-delay: calc(var(--k) * 610ms + 900ms); }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+@keyframes pulse-once { 0% { stroke-dashoffset: .07; opacity: 0; } 10% { opacity: 1; } 85% { opacity: 1; } 100% { stroke-dashoffset: -1; opacity: 0; } }
+@keyframes pulse-loop { 0% { stroke-dashoffset: .07; opacity: 0; } 6% { opacity: 1; } 40% { stroke-dashoffset: -1; opacity: 1; } 44%, 100% { stroke-dashoffset: -1; opacity: 0; } }
+/* Keep the traces faint where the headline and copy sit. */
+.backdrop--signals { -webkit-mask-image: linear-gradient(90deg, transparent, rgb(0 0 0 / .5) 22%, rgb(0 0 0 / .6) 45%, #000 62%); mask-image: linear-gradient(90deg, transparent, rgb(0 0 0 / .5) 22%, rgb(0 0 0 / .6) 45%, #000 62%); }
+
+/* 2. Perspective grid floor across the hero, with a slow light band. */
+.backdrop--grid { perspective: 900px; perspective-origin: 70% 0%; -webkit-mask-image: linear-gradient(90deg, rgb(0 0 0 / .35), rgb(0 0 0 / .5) 40%, #000 65%), linear-gradient(180deg, #000 75%, transparent); -webkit-mask-composite: source-in; mask-image: linear-gradient(90deg, rgb(0 0 0 / .35), rgb(0 0 0 / .5) 40%, #000 65%), linear-gradient(180deg, #000 75%, transparent); mask-composite: intersect; }
+.gridplane { position: absolute; left: -50%; right: -50%; top: 52%; height: 160%; transform-origin: 50% 0; transform: rotateX(78deg);
+  background: repeating-linear-gradient(0deg, rgb(36 86 166 / .1) 0 1px, transparent 1px 56px), repeating-linear-gradient(90deg, rgb(36 86 166 / .1) 0 1px, transparent 1px 56px);
+  -webkit-mask-image: linear-gradient(180deg, transparent, #000 18%, #000 55%, transparent); mask-image: linear-gradient(180deg, transparent, #000 18%, #000 55%, transparent); }
+.gridplane__inner { position: absolute; inset: 0; }
+.gridband { position: absolute; top: 0; bottom: 0; left: 0; width: 34%; background: linear-gradient(90deg, transparent, rgb(8 127 114 / .16), rgb(36 86 166 / .12), transparent); transform: translateX(-120%); }
+.backdrop--grid::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, var(--canvas) 30%, rgb(247 249 248 / 0) 62%); }
+.play .gridplane__inner { animation: grid-in 2.6s var(--ease-premium) both; }
+.play .gridband { animation: band 3.2s var(--ease-premium) .6s both; }
+.idle-on.play .gridband { animation: band 9s ease-in-out .6s infinite; }
+@keyframes grid-in { from { opacity: 0; transform: translateY(8%); } to { opacity: 1; transform: none; } }
+@keyframes band { from { transform: translateX(-120%); } to { transform: translateX(420%); } }
+
+/* 3. Aurora: soft colour fields that drift, with fine grain. */
+.backdrop--aurora { -webkit-mask-image: linear-gradient(180deg, #000 70%, transparent); mask-image: linear-gradient(180deg, #000 70%, transparent); }
+.aurora { position: absolute; border-radius: 50%; }
+.aurora--a { width: 980px; height: 620px; left: -260px; top: -180px; background: radial-gradient(closest-side, rgb(36 86 166 / .14), rgb(36 86 166 / .05) 55%, transparent); }
+.aurora--b { width: 760px; height: 560px; left: 18%; top: 34%; background: radial-gradient(closest-side, rgb(8 127 114 / .12), rgb(8 127 114 / .04) 60%, transparent); }
+.aurora--c { width: 640px; height: 420px; left: -120px; top: 52%; background: radial-gradient(closest-side, rgb(97 140 214 / .12), transparent 70%); }
+.grain { position: absolute; inset: 0; opacity: .32; mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .07  0 0 0 0 .16  0 0 0 0 .24  0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+.play .aurora { animation: aurora-in 2.4s var(--ease-premium) both; }
+.idle-on.play .aurora--a { animation: aurora-in 2.4s var(--ease-premium) both, drift-a 22s ease-in-out 2.4s infinite alternate; }
+.idle-on.play .aurora--b { animation: aurora-in 2.4s var(--ease-premium) both, drift-b 26s ease-in-out 2.4s infinite alternate; }
+.idle-on.play .aurora--c { animation: aurora-in 2.4s var(--ease-premium) both, drift-c 19s ease-in-out 2.4s infinite alternate; }
+@keyframes aurora-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes drift-a { to { transform: translate(90px, 50px) scale(1.08); } }
+@keyframes drift-b { to { transform: translate(-110px, -40px) scale(.94); } }
+@keyframes drift-c { to { transform: translate(70px, -60px) scale(1.1); } }
+
+/* Headline sheen: one light band across the H1 on entrance (band colour keeps 3:1+ for large text). */
+.sheen-on h1 { background: linear-gradient(100deg, var(--ink) 0 40%, #2f63b0 47%, #1f7f74 50%, var(--ink) 57% 100%) 100% 0 / 260% 100% no-repeat; -webkit-background-clip: text; background-clip: text; color: transparent; }
+.sheen-on.play h1 { animation: sheen 2.6s var(--ease-premium) .5s both; }
+@keyframes sheen { from { background-position: 100% 0; } to { background-position: 0% 0; } }
+
+.reduced .backdrop *, .reduced h1 { animation: none !important; }
+.reduced .trace-draw { stroke-dashoffset: 0; }
+@media (prefers-reduced-motion: reduce) { .backdrop *, h1 { animation: none !important; } .trace-draw { stroke-dashoffset: 0; } }
+
+/* ---------- Preview controls (not part of the page) ---------- */
+.controls { position: fixed; left: 50%; bottom: 16px; z-index: 50; transform: translateX(-50%); display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px; max-width: calc(100% - 32px); padding: 8px; border-radius: 14px; background: rgb(18 40 62 / .92); color: #fff; font-size: 13px; box-shadow: 0 12px 32px rgb(18 40 62 / .25); }
+.controls span { padding: 0 6px; color: #b9c8d8; font-weight: 600; }
+.controls button { min-height: 36px; padding: 0 12px; border: 1px solid rgb(255 255 255 / .2); border-radius: 9px; background: transparent; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+.controls button[aria-pressed="true"] { background: #fff; color: var(--ink); }
+.controls button:focus-visible { outline: 3px solid #9fd9cf; outline-offset: 2px; }
+.controls .sep { width: 1px; height: 24px; background: rgb(255 255 255 / .2); }
+</style>
+</head>
+<body>
+<section class="hero">
+  <div class="glow" aria-hidden="true"></div>
+  <div class="backdrop backdrop--signals" aria-hidden="true">
+    <svg class="traces" id="traces"><defs><linearGradient id="pulseGrad" x1="0" x2="1"><stop offset="0" stop-color="#087f72" stop-opacity="0"/><stop offset=".6" stop-color="#087f72"/><stop offset="1" stop-color="#5fd3c2"/></linearGradient></defs></svg>
+  </div>
+  <div class="backdrop backdrop--grid" aria-hidden="true"><div class="gridplane"><div class="gridplane__inner"><div class="gridband"></div></div></div></div>
+  <div class="backdrop backdrop--aurora" aria-hidden="true"><div class="aurora aurora--a"></div><div class="aurora aurora--b"></div><div class="aurora aurora--c"></div><div class="grain"></div></div>
+  <div class="wrap grid">
+    <div class="hero__text">
+      <p class="label">Hardware &amp; IT Support</p>
+      <h1>Computer and CCTV sales. Server installation and service.</h1>
+      <p class="intro">Discuss computer purchasing or service, residential and business CCTV, or installation and servicing for your owned on-premise server equipment.</p>
+      <p class="note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Installed and serviced on-site in Tripura.</p>
+      <div class="actions">
+        <a class="action" href="#">Request a quotation <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        <a class="action action--quiet" href="#">WhatsApp equipment enquiry <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></a>
+      </div>
+    </div>
+    <div class="side">
+      <div class="stage" id="stage" aria-hidden="true">
+        <div class="stage__fade"><div class="scene" id="scene"></div></div>
+      </div>
+      <nav class="jump" aria-labelledby="jump-label">
+        <p class="jump__label" id="jump-label">On this page</p>
+        <div class="chips">
+          <a class="chip" href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>CCTV and intercom</a>
+          <a class="chip" href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>Computers</a>
+          <a class="chip" href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="8" x="2" y="2" rx="2"/><rect width="20" height="8" x="2" y="14" rx="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></svg>Servers</a>
+        </div>
+      </nav>
+    </div>
+  </div>
+  <div class="wrap"><div class="rule"></div></div>
+</section>
+
+<div class="controls" role="toolbar" aria-label="Preview controls (not part of the page)">
+  <span>Style</span>
+  <button data-theme="t-glass" aria-pressed="true">Glass</button>
+  <button data-theme="t-wire" aria-pressed="false">Blueprint</button>
+  <button data-theme="t-porcelain" aria-pressed="false">Porcelain</button>
+  <i class="sep"></i>
+  <span>Left</span>
+  <button data-left="bd-signals" aria-pressed="true">Signals</button>
+  <button data-left="bd-grid" aria-pressed="false">Grid</button>
+  <button data-left="bd-aurora" aria-pressed="false">Aurora</button>
+  <button data-left="bd-none" aria-pressed="false">None</button>
+  <button id="sheen" aria-pressed="true">Sheen</button>
+  <i class="sep"></i>
+  <span>Motion</span>
+  <button data-motion="idle" aria-pressed="true">Entrance + idle</button>
+  <button data-motion="settle" aria-pressed="false">Entrance</button>
+  <button data-motion="still" aria-pressed="false">Still</button>
+  <i class="sep"></i>
+  <button id="tilt" aria-pressed="true">Tilt</button>
+  <button id="replay">Replay</button>
+</div>
+
+<script>
+(() => {
+  const stage = document.getElementById('stage');
+  const scene = document.getElementById('scene');
+  const el = (cls, parent, html = '') => { const n = document.createElement('div'); n.className = cls; n.innerHTML = html; parent && parent.appendChild(n); return n; };
+  const t3 = (n, t) => { n.style.transform = t; return n; };
+
+  // Cuboid of w x h x d centred on its own origin; faces may carry extra classes and inner HTML.
+  function box(parent, { w, h, d, x = 0, y = 0, z = 0, ry = 0, rz = 0, front, right, top, frontCls = '', rightCls = '' }) {
+    const b = t3(el('box', parent), `translate3d(${x}px, ${y}px, ${z}px) rotateY(${ry}deg) rotateZ(${rz}deg)`);
+    const face = (name, fw, fh, t, cls = '', html = '') => {
+      const f = el(`f f-${name} ${cls}`, b, html);
+      Object.assign(f.style, { width: `${fw}px`, height: `${fh}px`, left: `${-fw / 2}px`, top: `${-fh / 2}px`, transform: t });
+    };
+    face('back', w, h, `rotateY(180deg) translateZ(${d / 2}px)`);
+    face('left', d, h, `rotateY(-90deg) translateZ(${w / 2}px)`);
+    face('bottom', w, d, `rotateX(-90deg) translateZ(${h / 2}px)`);
+    face('top', w, d, `rotateX(90deg) translateZ(${h / 2}px)`, '', top || '');
+    face('right', d, h, `rotateY(90deg) translateZ(${w / 2}px)`, rightCls, right || '');
+    face('front', w, h, `translateZ(${d / 2}px)`, frontCls, front || '');
+    return b;
+  }
+
+  const scaler = el('scaler', scene);
+  const tilt = el('tilt', scaler);
+  const idle = el('idle', tilt);
+  const world = el('world', idle);
+
+  // Floor with grid, glow, contact shadows and the camera's light cone (floor coordinates: x = world x, y = world z).
+  const floor = el('floor', world);
+  el('floor__glow', floor); el('floor__grid', floor);
+  const shadow = (x, z, w, h) => Object.assign(el('shadow', floor).style, { left: `${330 + x - w / 2}px`, top: `${330 + z - h / 2}px`, width: `${w}px`, height: `${h}px` });
+  shadow(-175, -50, 190, 170); shadow(25, 95, 180, 110); shadow(205, -110, 50, 50);
+  const cone = el('cone', floor); Object.assign(cone.style, { left: `${330 + 205}px`, top: `${330 - 110}px` });
+
+  const obj = (i, x, y, z) => { const o = t3(el('obj', world), `translate3d(${x}px, ${y}px, ${z}px)`); const r = el('rise', o); r.style.setProperty('--i', i); return r; };
+
+  // Server rack
+  const units = Array.from({ length: 7 }, (_, k) => `<div class="unit"><span class="led" style="--d:${(k * .37) % 2}s"></span><span class="led" style="--d:${(k * .61) % 2}s"></span></div>`).join('');
+  box(obj(0, -175, -115, -50), { w: 120, h: 230, d: 110, front: units, frontCls: 'dark rack-front' });
+
+  // Monitor
+  const mon = obj(1, 25, 0, 95);
+  box(mon, { w: 112, h: 6, d: 64, y: -3 });
+  box(mon, { w: 14, h: 58, d: 10, y: -35, z: -14 });
+  box(mon, { w: 224, h: 138, d: 10, y: -131, z: -10, front: '<div class="feed"></div><div class="feed"></div><div class="feed"></div><div class="feed"></div><div class="scan"></div>', frontCls: 'dark screen' });
+
+  // CCTV camera on a post: lens points front-left and sweeps gently.
+  const cam = obj(2, 205, 0, -110);
+  box(cam, { w: 9, h: 186, d: 9, y: -93 });
+  box(cam, { w: 30, h: 10, d: 30, y: -186 });
+  const grp = t3(el('grp', cam), 'translate3d(0, -196px, 0) rotateY(-132deg)');
+  const sweep = el('sweep', grp);
+  const tiltDown = t3(el('grp', sweep), 'rotateZ(15deg)');
+  box(tiltDown, { w: 34, h: 8, d: 8, x: 17 });
+  box(tiltDown, { w: 100, h: 40, d: 44, x: 80 });
+  box(tiltDown, { w: 116, h: 4, d: 52, x: 88, y: -23 });
+  box(tiltDown, { w: 12, h: 34, d: 36, x: 136, right: '<i></i>', rightCls: 'dark lens' });
+
+  // Fit the 3D group to the stage.
+  const fit = () => { const r = stage.getBoundingClientRect(); scaler.style.transform = `scale(${Math.min(r.width / 620, r.height / 450, 1.15)})`; };
+  addEventListener('resize', fit); fit();
+
+  // Pointer tilt, eased; the loop stops once settled.
+  let tx = 0, ty = 0, gx = 0, gy = 0, raf = 0, tiltOn = true;
+  const step = () => { tx += (gx - tx) * .06; ty += (gy - ty) * .06; tilt.style.setProperty('--tx', `${tx}deg`); tilt.style.setProperty('--ty', `${ty}deg`);
+    raf = Math.abs(gx - tx) + Math.abs(gy - ty) > .01 ? requestAnimationFrame(step) : 0; };
+  const kick = () => { if (!raf) raf = requestAnimationFrame(step); };
+  addEventListener('pointermove', (e) => { if (!tiltOn || document.body.classList.contains('reduced')) return; gy = (e.clientX / innerWidth - .5) * 14; gx = -(e.clientY / innerHeight - .5) * 8; kick(); });
+  document.addEventListener('pointerleave', () => { gx = gy = 0; kick(); });
+
+  // Controls
+  const body = document.body;
+  const setTheme = (t) => { stage.classList.remove('t-glass', 't-wire', 't-porcelain'); stage.classList.add(t); };
+  const replay = () => { body.classList.remove('play'); void body.offsetWidth; body.classList.add('play'); };
+  const setMotion = (m) => { body.classList.toggle('idle-on', m === 'idle'); body.classList.toggle('reduced', m === 'still'); if (m === 'still') { gx = gy = 0; kick(); } };
+  const group = (sel, fn) => document.querySelectorAll(sel).forEach((b) => b.addEventListener('click', () => {
+    document.querySelectorAll(sel).forEach((o) => o.setAttribute('aria-pressed', String(o === b))); fn(b); }));
+  group('[data-theme]', (b) => setTheme(b.dataset.theme));
+  group('[data-motion]', (b) => { setMotion(b.dataset.motion); if (b.dataset.motion !== 'still') replay(); });
+  document.getElementById('tilt').addEventListener('click', (e) => { tiltOn = !tiltOn; e.currentTarget.setAttribute('aria-pressed', String(tiltOn)); if (!tiltOn) { gx = gy = 0; kick(); } });
+  document.getElementById('replay').addEventListener('click', replay);
+
+  // Signal traces: routed from the left edge with 45-degree bends, converging on the monitor base.
+  const hero = document.querySelector('.hero');
+  const svg = document.getElementById('traces');
+  const NS = 'http://www.w3.org/2000/svg';
+  const mk = (tag, attrs, parent) => { const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); parent.appendChild(n); return n; };
+  const route = () => {
+    svg.querySelectorAll('g').forEach((g) => g.remove());
+    const h = hero.getBoundingClientRect(), s = stage.getBoundingClientRect();
+    const W = h.width, H = h.height;
+    svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    const narrow = W < 1024;
+    const tx = narrow ? s.left - h.left + s.width * .3 : s.left - h.left + s.width * .2;
+    const ty = s.top - h.top + s.height * .72;
+    const starts = narrow ? [.12, .3, .48, .62] : [.2, .34, .5, .64, .78];
+    const g = mk('g', {}, svg);
+    starts.forEach((p, k) => {
+      const y0 = H * p, yEnd = ty + (k - (starts.length - 1) / 2) * 7;
+      const bend = W * (narrow ? .25 : .34) + ((k * 53) % 5) * W * .045;
+      const dy = yEnd - y0, run = Math.abs(dy);
+      const x2 = Math.min(bend + run, tx - 30);
+      const d = `M -4 ${y0} H ${bend} L ${x2} ${yEnd} H ${tx}`;
+      mk('path', { d, class: 'trace' }, g);
+      const draw = mk('path', { d, class: 'trace-draw', pathLength: 1 }, g); draw.style.setProperty('--k', k);
+      const pulse = mk('path', { d, class: 'pulse', pathLength: 1 }, g); pulse.style.setProperty('--k', k); pulse.style.setProperty('--dur', `${5.5 + (k % 3) * 1.3}s`);
+      mk('circle', { cx: bend, cy: y0, r: 2.6, class: 'node' }, g);
+    });
+    mk('circle', { cx: tx, cy: ty, r: 3.4, class: 'node' }, g);
+  };
+  addEventListener('resize', route); route();
+  if (document.fonts) document.fonts.ready.then(route);
+
+  const setLeft = (v) => { body.classList.remove('bd-signals', 'bd-grid', 'bd-aurora', 'bd-none'); body.classList.add(v); };
+  group('[data-left]', (b) => { setLeft(b.dataset.left); replay(); });
+  let sheenOn = true;
+  document.getElementById('sheen').addEventListener('click', (e) => { sheenOn = !sheenOn; body.classList.toggle('sheen-on', sheenOn); e.currentTarget.setAttribute('aria-pressed', String(sheenOn)); replay(); });
+
+  const q = new URLSearchParams(location.search);
+  const startLeft = q.get('left') || 'bd-signals';
+  document.querySelectorAll('[data-left]').forEach((o) => o.setAttribute('aria-pressed', String(o.dataset.left === startLeft)));
+  setLeft(startLeft); body.classList.add('sheen-on');
+  const startTheme = q.get('theme') || 't-glass', startMotion = q.get('motion') || 'idle';
+  document.querySelectorAll('[data-theme]').forEach((o) => o.setAttribute('aria-pressed', String(o.dataset.theme === startTheme)));
+  document.querySelectorAll('[data-motion]').forEach((o) => o.setAttribute('aria-pressed', String(o.dataset.motion === startMotion)));
+  setTheme(startTheme); setMotion(startMotion); replay();
+})();
+</script>
+</body>
+</html>

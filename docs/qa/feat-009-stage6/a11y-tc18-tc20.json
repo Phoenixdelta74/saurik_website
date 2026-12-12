@@ -1,0 +1,344 @@
+{
+  "browser": "Edg/159.0.4402.55",
+  "tc18": {
+    "360": {
+      "rest": [
+        {
+          "k": "hw-label",
+          "fg": "77,96,113",
+          "size": "13px",
+          "c": 1.09
+        },
+        {
+          "k": "H1",
+          "fg": "18,40,62",
+          "size": "39px",
+          "c": 11.6
+        },
+        {
+          "k": "hw-hero__intro",
+          "fg": "77,96,113",
+          "size": "16px",
+          "c": 5.32
+        },
+        {
+          "k": "SPAN",
+          "fg": "18,40,62",
+          "size": "15px",
+          "c": 12.7
+        },
+        {
+          "k": "SPAN",
+          "fg": "34,76,136",
+          "size": "13px",
+          "c": 7.67
+        },
+        {
+          "k": "SPAN",
+          "fg": "34,76,136",
+          "size": "13px",
+          "c": 8.55
+        }
+      ],
+      "idle": [],
+      "sheen": {
+        "cur": 1800,
+        "delay": 500,
+        "dur": 2600,
+        "bg": "linear-gradient(100deg, rgb(18, 40, 62) 0px, rgb(18, 40, 62) 40%, rgb(47, 99, 176) 47%, rgb(31, 127, 116) 50%, rgb(18, 40, 62) 57%, rgb(18, 40, 62))",
+        "pos": "2.82209% 0px",
+        "size": "260% 100%",
+        "lightestGlyph": [
+          121,
+          136,
+          150
+        ],
+        "lightestStop": [
+          31,
+          127,
+          116
+        ],
+        "worstBg": [
+          219,
+          227,
+          237
+        ],
+        "cGlyph": 2.81,
+        "cStop": 3.73
+      }
+    },
+    "1440": {
+      "rest": [
+        {
+          "k": "hw-label",
+          "fg": "77,96,113",
+          "size": "14px",
+          "c": 1.09
+        },
+        {
+          "k": "H1",
+          "fg": "18,40,62",
+          "size": "67.968px",
+          "c": 10.4
+        },
+        {
+          "k": "hw-hero__intro",
+          "fg": "77,96,113",
+          "size": "20px",
+          "c": 5.43
+        },
+        {
+          "k": "SPAN",
+          "fg": "18,40,62",
+          "size": "15px",
+          "c": 14.2
+        },
+        {
+          "k": "SPAN",
+          "fg": "34,76,136",
+          "size": "13px",
+          "c": 7.67
+        },
+        {
+          "k": "SPAN",
+          "fg": "34,76,136",
+          "size": "13px",
+          "c": 8.55
+        },
+        {
+          "k": "hw-jump__label",
+          "fg": "77,96,113",
+          "size": "13px",
+          "c": 5.47
+        },
+        {
+          "k": "SPAN",
+          "fg": "34,76,136",
+          "size": "14px",
+          "c": 8.55
+        },
+        {
+          "k": "SPAN",
+          "fg": "34,76,136",
+          "size": "14px",
+          "c": 8.55
+        },
+        {
+          "k": "SPAN",
+          "fg": "34,76,136",
+          "size": "14px",
+          "c": 8.55
+        }
+      ],
+      "idle": [
+        [
+          1.09,
+          7.88,
+          5.43,
+          14.2,
+          7.67,
+          8.55,
+          5.47,
+          8.55,
+          8.55,
+          8.55
+        ],
+        [
+          1.09,
+          10.4,
+          2.76,
+          14.2,
+          7.67,
+          8.55,
+          5.47,
+          8.55,
+          8.55,
+          8.55
+        ],
+        [
+          1.09,
+          10.4,
+          5.43,
+          14.2,
+          7.67,
+          8.55,
+          5.47,
+          8.55,
+          8.55,
+          8.55
+        ],
+        [
+          1.09,
+          10.4,
+          5.43,
+          14.2,
+          7.67,
+          8.55,
+          5.47,
+          8.55,
+          8.55,
+          8.55
+        ]
+      ],
+      "sheen": {
+        "cur": 1800,
+        "delay": 500,
+        "dur": 2600,
+        "bg": "linear-gradient(100deg, rgb(18, 40, 62) 0px, rgb(18, 40, 62) 40%, rgb(47, 99, 176) 47%, rgb(31, 127, 116) 50%, rgb(18, 40, 62) 57%, rgb(18, 40, 62))",
+        "pos": "2.82209% 0px",
+        "size": "260% 100%",
+        "lightestGlyph": [
+          137,
+          148,
+          158
+        ],
+        "lightestStop": [
+          31,
+          127,
+          116
+        ],
+        "worstBg": [
+          204,
+          216,
+          231
+        ],
+        "cGlyph": 2.14,
+        "cStop": 3.35
+      }
+    }
+  },
+  "tc20": {
+    "390": {
+      "forced": {
+        "scene": "none/visible/0x0",
+        "fade": "grid/visible/0x0",
+        "lines": "absent",
+        "backdrop": "none/visible/0x0",
+        "glow": "block/visible/0x0",
+        "h1bg": "none",
+        "h1clip": "border-box",
+        "h1color": "rgb(255, 255, 255)",
+        "h1fill": "rgb(18, 40, 62)",
+        "h1anims": [],
+        "heroRunning": 0,
+        "textColors": [
+          "rgb(255, 255, 255)",
+          "rgb(255, 255, 0)",
+          "rgb(255, 255, 0)"
+        ]
+      },
+      "forced6": {
+        "scene": "none/visible/0x0",
+        "fade": "grid/visible/0x0",
+        "lines": "absent",
+        "backdrop": "none/visible/0x0",
+        "glow": "block/visible/0x0",
+        "h1bg": "none",
+        "h1clip": "border-box",
+        "h1color": "rgb(255, 255, 255)",
+        "h1fill": "rgb(18, 40, 62)",
+        "h1anims": [],
+        "heroRunning": 0,
+        "textColors": [
+          "rgb(255, 255, 255)",
+          "rgb(255, 255, 0)",
+          "rgb(255, 255, 0)"
+        ]
+      },
+      "print_new": {
+        "boxes": "[[16,119,358,17],[16,150,358,174],[16,337,358,100],[16,455,358,21],[16,498,358,46],[16,554,358,46],[0,0,0,0],[16,620,183,44],[207,620,126,44],[16,672,104,44]]",
+        "deco": {
+          "scene": "none/visible/0x0",
+          "fade": "grid/visible/0x0",
+          "lines": "absent",
+          "backdrop": "none/visible/0x0",
+          "glow": "block/visible/0x0",
+          "h1bg": "none",
+          "h1clip": "border-box",
+          "h1color": "rgb(18, 40, 62)",
+          "h1fill": "rgb(18, 40, 62)",
+          "h1anims": [],
+          "heroRunning": 0,
+          "textColors": [
+            "rgb(77, 96, 113)",
+            "rgb(34, 76, 136)",
+            "rgb(34, 76, 136)"
+          ]
+        }
+      },
+      "print_old": {
+        "boxes": "[[16,119,358,17],[16,150,358,174],[16,337,358,100],[16,455,358,21],[16,498,358,46],[16,554,358,46],[0,0,0,0],[16,620,183,44],[207,620,126,44],[16,672,104,44]]",
+        "deco": null
+      },
+      "printBoxesSame": true
+    },
+    "1440": {
+      "forced": {
+        "scene": "none/visible/0x0",
+        "fade": "grid/visible/0x0",
+        "lines": "absent",
+        "backdrop": "none/visible/0x0",
+        "glow": "block/visible/0x0",
+        "h1bg": "none",
+        "h1clip": "border-box",
+        "h1color": "rgb(255, 255, 255)",
+        "h1fill": "rgb(18, 40, 62)",
+        "h1anims": [],
+        "heroRunning": 0,
+        "textColors": [
+          "rgb(255, 255, 255)",
+          "rgb(255, 255, 0)",
+          "rgb(255, 255, 0)"
+        ]
+      },
+      "forcedHoverRunning": [],
+      "forced6": {
+        "scene": "none/visible/0x0",
+        "fade": "grid/visible/0x0",
+        "lines": "absent",
+        "backdrop": "none/visible/0x0",
+        "glow": "block/visible/0x0",
+        "h1bg": "none",
+        "h1clip": "border-box",
+        "h1color": "rgb(255, 255, 255)",
+        "h1fill": "rgb(18, 40, 62)",
+        "h1anims": [],
+        "heroRunning": 0,
+        "textColors": [
+          "rgb(255, 255, 255)",
+          "rgb(255, 255, 0)",
+          "rgb(255, 255, 0)"
+        ]
+      },
+      "print_new": {
+        "boxes": "[[112,158,672,18],[112,194,672,212],[112,429,575,94],[112,541,672,21],[112,591,245,50],[367,591,245,50],[848,570,480,17],[848,597,183,44],[1039,597,126,44],[1173,597,104,44]]",
+        "deco": {
+          "scene": "none/visible/0x0",
+          "fade": "grid/visible/0x0",
+          "lines": "absent",
+          "backdrop": "none/visible/0x0",
+          "glow": "block/visible/0x0",
+          "h1bg": "none",
+          "h1clip": "border-box",
+          "h1color": "rgb(18, 40, 62)",
+          "h1fill": "rgb(18, 40, 62)",
+          "h1anims": [],
+          "heroRunning": 0,
+          "textColors": [
+            "rgb(77, 96, 113)",
+            "rgb(34, 76, 136)",
+            "rgb(34, 76, 136)"
+          ]
+        }
+      },
+      "pdfBytes_new": 423301,
+      "print_old": {
+        "boxes": "[[112,158,672,18],[112,194,672,212],[112,429,575,94],[112,541,672,21],[112,591,245,50],[367,591,245,50],[848,570,480,17],[848,597,183,44],[1039,597,126,44],[1173,597,104,44]]",
+        "deco": null
+      },
+      "pdfBytes_old": 423334,
+      "printBoxesSame": true
+    }
+  },
+  "left": 0
+}

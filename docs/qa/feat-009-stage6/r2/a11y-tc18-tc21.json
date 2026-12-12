@@ -1,0 +1,236 @@
+{
+  "browser": "Edg/159.0.4402.55",
+  "tc18": {
+    "360": {
+      "rest": [
+        {
+          "k": "hw-label",
+          "fg": "77,96,113",
+          "size": "13px",
+          "c": 1.09
+        },
+        {
+          "k": "H1",
+          "fg": "18,40,62",
+          "size": "39px",
+          "c": 11.6
+        },
+        {
+          "k": "hw-hero__intro",
+          "fg": "77,96,113",
+          "size": "16px",
+          "c": 5.32
+        },
+        {
+          "k": "SPAN",
+          "fg": "18,40,62",
+          "size": "15px",
+          "c": 12.7
+        },
+        {
+          "k": "SPAN",
+          "fg": "34,76,136",
+          "size": "13px",
+          "c": 7.67
+        },
+        {
+          "k": "SPAN",
+          "fg": "34,76,136",
+          "size": "13px",
+          "c": 8.55
+        }
+      ],
+      "idle": [],
+      "sheen": {
+        "cur": 1800,
+        "delay": 500,
+        "dur": 2600,
+        "bg": "linear-gradient(100deg, rgb(18, 40, 62) 0px, rgb(18, 40, 62) 40%, rgb(47, 99, 176) 47%, rgb(31, 127, 116) 50%, rgb(18, 40, 62) 57%, rgb(18, 40, 62))",
+        "pos": "2.82209% 0px",
+        "size": "260% 100%",
+        "lightestGlyph": [
+          121,
+          136,
+          150
+        ],
+        "lightestStop": [
+          31,
+          127,
+          116
+        ],
+        "worstBg": [
+          219,
+          227,
+          237
+        ],
+        "cGlyph": 2.81,
+        "cStop": 3.73
+      }
+    },
+    "1440": {
+      "rest": [
+        {
+          "k": "hw-label",
+          "fg": "77,96,113",
+          "size": "14px",
+          "c": 1.09
+        },
+        {
+          "k": "H1",
+          "fg": "18,40,62",
+          "size": "67.968px",
+          "c": 10.39
+        },
+        {
+          "k": "hw-hero__intro",
+          "fg": "77,96,113",
+          "size": "20px",
+          "c": 5.42
+        },
+        {
+          "k": "SPAN",
+          "fg": "18,40,62",
+          "size": "15px",
+          "c": 14.2
+        },
+        {
+          "k": "SPAN",
+          "fg": "34,76,136",
+          "size": "13px",
+          "c": 7.67
+        },
+        {
+          "k": "SPAN",
+          "fg": "34,76,136",
+          "size": "13px",
+          "c": 8.55
+        },
+        {
+          "k": "hw-jump__label",
+          "fg": "77,96,113",
+          "size": "13px",
+          "c": 5.47
+        },
+        {
+          "k": "SPAN",
+          "fg": "34,76,136",
+          "size": "14px",
+          "c": 8.55
+        },
+        {
+          "k": "SPAN",
+          "fg": "34,76,136",
+          "size": "14px",
+          "c": 8.55
+        },
+        {
+          "k": "SPAN",
+          "fg": "34,76,136",
+          "size": "14px",
+          "c": 8.55
+        }
+      ],
+      "idle": [
+        [
+          1.09,
+          10.39,
+          5.42,
+          14.2,
+          7.67,
+          8.55,
+          5.47,
+          8.55,
+          8.55,
+          8.55
+        ],
+        [
+          1.09,
+          10.39,
+          5.42,
+          14.2,
+          7.67,
+          8.55,
+          5.47,
+          8.55,
+          8.55,
+          8.55
+        ],
+        [
+          1.09,
+          10.39,
+          5.42,
+          14.2,
+          7.67,
+          8.55,
+          5.47,
+          8.55,
+          8.55,
+          8.55
+        ],
+        [
+          1.09,
+          10.39,
+          5.42,
+          14.2,
+          7.67,
+          8.55,
+          5.47,
+          8.55,
+          8.55,
+          8.55
+        ]
+      ],
+      "sheen": {
+        "cur": 1800,
+        "delay": 500,
+        "dur": 2600,
+        "bg": "linear-gradient(100deg, rgb(18, 40, 62) 0px, rgb(18, 40, 62) 40%, rgb(47, 99, 176) 47%, rgb(31, 127, 116) 50%, rgb(18, 40, 62) 57%, rgb(18, 40, 62))",
+        "pos": "2.82209% 0px",
+        "size": "260% 100%",
+        "lightestGlyph": [
+          137,
+          148,
+          158
+        ],
+        "lightestStop": [
+          31,
+          127,
+          116
+        ],
+        "worstBg": [
+          205,
+          217,
+          231
+        ],
+        "cGlyph": 2.16,
+        "cStop": 3.38
+      }
+    }
+  },
+  "tc21": {
+    "new": {
+      "media": [
+        "Image /logo-mark.png",
+        "Image /media/cctv-scenes/cctv-home-with-1600.webp",
+        "Image /media/cctv-scenes/cctv-home-without-1600.webp",
+        "Image /media/cctv-scenes/cctv-shop-with-1600.webp",
+        "Image /media/cctv-scenes/cctv-shop-without-1600.webp"
+      ],
+      "dom": "canvas:0 img:6 picture:0 video:0 source:0",
+      "ctx": 0
+    },
+    "old": {
+      "media": [
+        "Image /logo-mark.png",
+        "Image /media/cctv-scenes/cctv-home-with-1600.webp",
+        "Image /media/cctv-scenes/cctv-home-without-1600.webp",
+        "Image /media/cctv-scenes/cctv-shop-with-1600.webp",
+        "Image /media/cctv-scenes/cctv-shop-without-1600.webp"
+      ],
+      "dom": "canvas:0 img:6 picture:0 video:0 source:0",
+      "ctx": 0
+    },
+    "mediaSame": true
+  },
+  "left": 0
+}

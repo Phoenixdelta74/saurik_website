@@ -1,0 +1,13 @@
+{
+  "new": {
+    "calls": [
+      "    at _ (http://localhost:4330/assets/index-CCFZCcI-.js:431:171842) /     at HTMLHtmlElement.S (http://localhost:4330/assets/index-CCFZCcI-.js:431:171884)"
+    ],
+    "scrollY": 0
+  },
+  "old": {
+    "calls": [],
+    "scrollY": 0
+  },
+  "left": 0
+}

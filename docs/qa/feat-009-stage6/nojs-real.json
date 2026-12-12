@@ -1,0 +1,150 @@
+{
+  "browser": "Edg/159.0.4402.55",
+  "runs": {
+    "360": {
+      "scriptingNone": true,
+      "scriptingEnabled": false,
+      "motion": "pending",
+      "op": "1",
+      "vis": "visible",
+      "sceneVis": [
+        71,
+        651,
+        336,
+        853
+      ],
+      "jumpTop": 917,
+      "hits": [],
+      "sw": 360,
+      "iw": 360,
+      "anims": 0,
+      "still": true,
+      "maxDiff": [
+        0,
+        0
+      ],
+      "linesPresent": false
+    },
+    "390": {
+      "scriptingNone": true,
+      "scriptingEnabled": false,
+      "motion": "pending",
+      "op": "1",
+      "vis": "visible",
+      "sceneVis": [
+        86,
+        662,
+        351,
+        864
+      ],
+      "jumpTop": 928,
+      "hits": [],
+      "sw": 390,
+      "iw": 390,
+      "anims": 0,
+      "still": true,
+      "maxDiff": [
+        0,
+        0
+      ],
+      "linesPresent": false
+    },
+    "768": {
+      "scriptingNone": true,
+      "scriptingEnabled": false,
+      "motion": "pending",
+      "op": "1",
+      "vis": "visible",
+      "sceneVis": [
+        253,
+        607,
+        572,
+        851
+      ],
+      "jumpTop": 929,
+      "hits": [],
+      "sw": 768,
+      "iw": 768,
+      "anims": 0,
+      "still": true,
+      "maxDiff": [
+        0,
+        0
+      ],
+      "linesPresent": false
+    },
+    "1023": {
+      "scriptingNone": true,
+      "scriptingEnabled": false,
+      "motion": "pending",
+      "op": "1",
+      "vis": "visible",
+      "sceneVis": [
+        380,
+        614,
+        699,
+        858
+      ],
+      "jumpTop": 936,
+      "hits": [],
+      "sw": 1023,
+      "iw": 1023,
+      "anims": 0,
+      "still": true,
+      "maxDiff": [
+        0,
+        0
+      ],
+      "linesPresent": false
+    },
+    "1024": {
+      "scriptingNone": true,
+      "scriptingEnabled": false,
+      "motion": "pending",
+      "op": "1",
+      "vis": "visible",
+      "sceneVis": [
+        659,
+        174,
+        1015,
+        446
+      ],
+      "jumpTop": 503,
+      "hits": [],
+      "sw": 1024,
+      "iw": 1024,
+      "anims": 0,
+      "still": true,
+      "maxDiff": [
+        0,
+        0
+      ],
+      "linesPresent": false
+    },
+    "1440": {
+      "scriptingNone": true,
+      "scriptingEnabled": false,
+      "motion": "pending",
+      "op": "1",
+      "vis": "visible",
+      "sceneVis": [
+        942,
+        208,
+        1297,
+        480
+      ],
+      "jumpTop": 570,
+      "hits": [],
+      "sw": 1440,
+      "iw": 1440,
+      "anims": 0,
+      "still": true,
+      "maxDiff": [
+        0,
+        0
+      ],
+      "linesPresent": false
+    }
+  },
+  "left": 0
+}

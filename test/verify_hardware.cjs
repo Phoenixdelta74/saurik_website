@@ -469,7 +469,69 @@ for (const [property, value] of hwRoot) {
     assert.doesNotMatch(source, /wa\.me|@saurikit|\+91|98620/, `${path.relative(root, file)} hardcodes no contact detail`);
   }
 
-  console.log('verify_hardware: all FEAT-008 /hardware checks passed.');
+  // 7. FEAT-009 (ADR-012): hero 3D scene and signal backdrop; no pause control (owner D-5).
+  const stageCss = read('src/components/hardware/HardwareHeroStage.css').replace(/\/\*[\s\S]*?\*\//g, '');
+  const stageJsx = read('src/components/hardware/HardwareHeroStage.jsx');
+  assert.ok(read('src/main.jsx').indexOf("import './components/hardware/HardwareHeroStage.css'") > read('src/main.jsx').indexOf("import './pages/Hardware.css'"),
+    'ADR-012 Decision 1: the stage stylesheet is imported after Hardware.css');
+  // Every style rule outside @keyframes is scoped to .hw-page.
+  const stageNoKeyframes = stageCss.replace(/@keyframes[^{]+\{(?:[^{}]*\{[^{}]*\})*[^{}]*\}/g, '');
+  const selectors = [...stageNoKeyframes.matchAll(/(^|[{}])\s*([^{}@\s][^{}]*?)\s*\{/g)].map((m) => m[2].trim()).filter(Boolean);
+  assert.ok(selectors.length > 30, 'Stage stylesheet rules were parsed');
+  for (const selectorList of selectors) {
+    for (const selector of selectorList.split(/,(?![^(]*\))/)) {
+      assert.match(selector.trim(), /^\.hw-page[\s.:[]/, `FEAT-009 rule "${selector.trim()}" is scoped to .hw-page`);
+    }
+  }
+  // Every animation declaration sits inside the screen + no-preference + forced-colors: none block (ADR-012 Decision 4).
+  const motionBlockStart = stageCss.indexOf('@media screen and (prefers-reduced-motion: no-preference) and (forced-colors: none) {');
+  assert.ok(motionBlockStart > -1, 'The stage declares its motion inside the reduced-motion gate');
+  let depth = 0; let motionBlockEnd = -1;
+  for (let i = stageCss.indexOf('{', motionBlockStart); i < stageCss.length; i += 1) {
+    if (stageCss[i] === '{') depth += 1;
+    if (stageCss[i] === '}') { depth -= 1; if (depth === 0) { motionBlockEnd = i; break; } }
+  }
+  for (const match of stageCss.matchAll(/(?<![-\w])animation(?:-name)?\s*:/g)) {
+    assert.ok(match.index > motionBlockStart && match.index < motionBlockEnd, `Animation declaration at offset ${match.index} is inside the motion gate`);
+  }
+  // WCAG 2.2.2 without a pause control (D-5): every infinite animation is held paused unless a mouse is over the hero.
+  for (const decl of stageCss.matchAll(/animation:([^;}]*)[;}]/g)) {
+    for (const part of decl[1].split(/,(?![^(]*\))/)) {
+      if (!/\binfinite\b/.test(part)) continue;
+      const rest = stageCss.slice(decl.index, decl.index + 400);
+      assert.ok(/\bpaused\b/.test(part) || /animation-play-state: running, paused;/.test(rest), `Infinite animation "${part.trim()}" starts paused`);
+    }
+  }
+  assert.match(stageCss, /\[data-hw-motion="ready"\]\[data-hw-active\] :is\([^)]*\.hw3d-idle[^)]*\) \{ animation-play-state: running; \}/, 'Idle motion runs only while the visitor hovers');
+  assert.match(stageCss, /\[data-hw-motion\]\[data-hw-offscreen\] :is\([^)]*\) \{ animation-play-state: paused; \}/, 'Off-screen freezes every hero animation (FR-08)');
+  // Automatic (entrance) animations are finite and end within 5 s: duration + delay (staggered delays use the largest index).
+  const ENTRANCE = ['hw3d-fade-in', 'hw3d-world-in', 'hw3d-rise-in', 'hw3d-floor-in', 'hw3d-draw', 'hw3d-sheen', 'hw3d-pulse-once'];
+  for (const name of ENTRANCE) {
+    const at = stageCss.search(new RegExp(`animation:[^;]*\\b${name}\\s`));
+    assert.ok(at > -1, `Entrance animation ${name} is declared`);
+    const segment = stageCss.slice(stageCss.indexOf(name, at)).split(/[;,](?![^(]*\))/)[0];
+    assert.doesNotMatch(segment, /\binfinite\b/, `${name} is finite`);
+    const duration = Number(segment.match(/\s([\d.]+)s\b/)[1]);
+    const stagger = segment.match(/calc\(var\(--hw3d-[ik]\) \* (\d+)ms \+ (\d+)ms\)/);
+    const plain = segment.replace(/cubic-bezier\([^)]*\)/, '').match(/\s[\d.]+s\s+([\d.]+)s\b/);
+    const delay = stagger ? (Number(stagger[1]) * 4 + Number(stagger[2])) / 1000 : plain ? Number(plain[1]) : 0;
+    assert.ok(duration + delay <= 5, `Entrance animation ${name} ends within 5 s (${(duration + delay).toFixed(2)} s)`);
+  }
+  assert.match(stageCss, /@media \(forced-colors: active\) \{ \.hw-page :is\(\.hw3d-backdrop, \.hw3d-stage\) \{ display: none; \} \}/, 'NFR-03: decoration hidden in forced colours');
+  assert.match(stageCss, /@media print \{ \.hw-page :is\(\.hw3d-backdrop, \.hw3d-stage\) \{ display: none; \} \}/, 'NFR-03: decoration hidden in print');
+  assert.doesNotMatch(stageCss + stageJsx, /<canvas|getContext\(|webgl|three/i, 'NFR-04: no canvas or WebGL');
+  assert.doesNotMatch(stageJsx, /localStorage|<button/, 'D-5: no pause control and no stored motion preference');
+  // Static HTML: resting frame markup, decoration hidden from assistive technology.
+  const heroHtml = main.slice(main.indexOf('<section class="hw-hero"'), main.indexOf('</section>', main.indexOf('<section class="hw-hero"')));
+  assert.match(heroHtml, /^<section class="hw-hero" aria-labelledby="hw-title" data-hw-motion="pending">/, 'The server hero starts in the pending state');
+  assert.match(heroHtml, /<div class="hw3d-backdrop" aria-hidden="true">/, 'The backdrop is aria-hidden');
+  assert.match(heroHtml, /<div class="hw3d-fade" aria-hidden="true">/, 'The 3D scene is aria-hidden');
+  assert.ok(heroHtml.includes('hw3d-rack') && heroHtml.includes('hw3d-screen') && heroHtml.includes('hw3d-lens'), 'The resting frame (rack, monitor, camera) is in the static HTML');
+  assert.doesNotMatch(heroHtml, /<button|<canvas|<img|<video/, 'No button, canvas, image or video in the static hero');
+  const hiddenParts = [...heroHtml.matchAll(/aria-hidden="true"/g)].length;
+  assert.ok(hiddenParts >= 2, 'Decoration subtrees are marked aria-hidden');
+
+  console.log('verify_hardware: all FEAT-008 /hardware checks passed (including FEAT-009 hero stage).');
 })().catch((error) => {
   console.error(error);
   process.exit(1);

@@ -4,6 +4,7 @@ import { ArrowRight, Camera, ClipboardCheck, MapPin, MessageCircle, Monitor, Ser
 import HardwareCctv from '../components/hardware/HardwareCctv';
 import HardwareServicePanel from '../components/hardware/HardwareServicePanel';
 import HardwareFaq from '../components/hardware/HardwareFaq';
+import { HardwareHeroBackdrop, HardwareHeroScene, useHardwareHeroMotion } from '../components/hardware/HardwareHeroStage';
 import useSectionRise from '../hooks/useSectionRise';
 import { HOMEPAGE_FONT_URL } from '../config/homepageMedia';
 import { BUYING_PROCESS, HARDWARE_FAQS, HARDWARE_PAGE } from '../data/hardwareData';
@@ -16,7 +17,10 @@ const contactPath = (topic) => `/contact?topic=${topic}`;
 
 const Hardware = () => {
   const rootRef = useRef(null);
+  const heroRef = useRef(null);
   useSectionRise(rootRef);
+  // FEAT-009 (ADR-012): hero 3D scene and signal backdrop; idle motion only while a mouse is over the hero.
+  const heroMotion = useHardwareHeroMotion(heroRef);
   const { hero, process, amc, faq, closing } = HARDWARE_PAGE;
 
   return (
@@ -25,7 +29,8 @@ const Hardware = () => {
       <link rel="preload" href={HOMEPAGE_FONT_URL} as="font" type="font/woff2" crossOrigin="" />
 
       {/* 1. Hero */}
-      <section className="hw-hero" aria-labelledby="hw-title">
+      <section className="hw-hero" aria-labelledby="hw-title" ref={heroRef} {...heroMotion.sectionProps}>
+        <HardwareHeroBackdrop heroRef={heroRef} />
         <div className="hw-wrap">
           <p className="hw-label">{hero.label}</p>
           <h1 id="hw-title">{hero.title}</h1>
@@ -46,6 +51,7 @@ const Hardware = () => {
               <MessageCircle size={16} aria-hidden="true" />
             </a>
           </div>
+          <HardwareHeroScene motion={heroMotion} />
           <nav className="hw-jump" aria-labelledby="hw-jump-label">
             {/* DES-01: a real element (not CSS content), so the name is announced once; shown at 1024 px and wider. */}
             <p id="hw-jump-label" className="hw-jump__label">{hero.jumpLabel}</p>
