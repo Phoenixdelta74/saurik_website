@@ -1,0 +1,1744 @@
+{
+  "browser": "Edg/159.0.4402.55",
+  "attrs0": [
+    "class=hw-hero",
+    "aria-labelledby=hw-title",
+    "data-hw-motion=ready"
+  ],
+  "a05": [
+    {
+      "name": "hw3d-draw",
+      "tgt": "hw3d-trace",
+      "state": "running",
+      "iters": 1,
+      "end": 2600,
+      "delay": 200,
+      "dur": 2400,
+      "start": 1321.019000002707,
+      "cur": 502.98099999729317,
+      "props": [
+        "strokeDashoffset"
+      ]
+    },
+    {
+      "name": "hw3d-pulse-once",
+      "tgt": "hw3d-pulse",
+      "state": "running",
+      "iters": 1,
+      "end": 3500,
+      "delay": 900,
+      "dur": 2600,
+      "start": 1321.019000002707,
+      "cur": 502.98099999729317,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-pulse",
+      "tgt": "hw3d-pulse",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 300,
+      "dur": 5500,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-draw",
+      "tgt": "hw3d-trace",
+      "state": "running",
+      "iters": 1,
+      "end": 2690,
+      "delay": 290.00000000000006,
+      "dur": 2400,
+      "start": 1321.019000002707,
+      "cur": 502.98099999729317,
+      "props": [
+        "strokeDashoffset"
+      ]
+    },
+    {
+      "name": "hw3d-pulse-once",
+      "tgt": "hw3d-pulse",
+      "state": "running",
+      "iters": 1,
+      "end": 3640,
+      "delay": 1040,
+      "dur": 2600,
+      "start": 1321.019000002707,
+      "cur": 502.98099999729317,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-pulse",
+      "tgt": "hw3d-pulse",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 909.9999999999999,
+      "dur": 6800,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-draw",
+      "tgt": "hw3d-trace",
+      "state": "running",
+      "iters": 1,
+      "end": 2780,
+      "delay": 380,
+      "dur": 2400,
+      "start": 1321.019000002707,
+      "cur": 502.98099999729317,
+      "props": [
+        "strokeDashoffset"
+      ]
+    },
+    {
+      "name": "hw3d-pulse-once",
+      "tgt": "hw3d-pulse",
+      "state": "running",
+      "iters": 1,
+      "end": 3780.0000000000005,
+      "delay": 1180.0000000000002,
+      "dur": 2600,
+      "start": 1321.019000002707,
+      "cur": 502.98099999729317,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-pulse",
+      "tgt": "hw3d-pulse",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 1520,
+      "dur": 8100,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-draw",
+      "tgt": "hw3d-trace",
+      "state": "running",
+      "iters": 1,
+      "end": 2870,
+      "delay": 470.00000000000006,
+      "dur": 2400,
+      "start": 1321.019000002707,
+      "cur": 502.98099999729317,
+      "props": [
+        "strokeDashoffset"
+      ]
+    },
+    {
+      "name": "hw3d-pulse-once",
+      "tgt": "hw3d-pulse",
+      "state": "running",
+      "iters": 1,
+      "end": 3920,
+      "delay": 1320,
+      "dur": 2600,
+      "start": 1321.019000002707,
+      "cur": 502.98099999729317,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-pulse",
+      "tgt": "hw3d-pulse",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 2130,
+      "dur": 5500,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-draw",
+      "tgt": "hw3d-trace",
+      "state": "running",
+      "iters": 1,
+      "end": 2960,
+      "delay": 560,
+      "dur": 2400,
+      "start": 1321.019000002707,
+      "cur": 502.98099999729317,
+      "props": [
+        "strokeDashoffset"
+      ]
+    },
+    {
+      "name": "hw3d-pulse-once",
+      "tgt": "hw3d-pulse",
+      "state": "running",
+      "iters": 1,
+      "end": 4060.0000000000005,
+      "delay": 1460,
+      "dur": 2600,
+      "start": 1321.019000002707,
+      "cur": 502.98099999729317,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-pulse",
+      "tgt": "hw3d-pulse",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 2739.9999999999995,
+      "dur": 6800,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-sheen",
+      "tgt": "H1",
+      "state": "running",
+      "iters": 1,
+      "end": 3100,
+      "delay": 500,
+      "dur": 2600,
+      "start": 1321.019000002707,
+      "cur": 502.98099999729317,
+      "props": [
+        "backgroundPositionX",
+        "backgroundPositionY"
+      ]
+    },
+    {
+      "name": "hw3d-fade-in",
+      "tgt": "hw3d-fade",
+      "state": "running",
+      "iters": 1,
+      "end": 1200,
+      "delay": 0,
+      "dur": 1200,
+      "start": 1321.019000002707,
+      "cur": 502.98099999729317,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-idle-turn",
+      "tgt": "hw3d-idle",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 0,
+      "dur": 18000,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "transform"
+      ]
+    },
+    {
+      "name": "hw3d-world-in",
+      "tgt": "hw3d-world",
+      "state": "running",
+      "iters": 1,
+      "end": 2800,
+      "delay": 0,
+      "dur": 2800,
+      "start": 1321.019000002707,
+      "cur": 502.98099999729317,
+      "props": [
+        "transform"
+      ]
+    },
+    {
+      "name": "hw3d-floor-in",
+      "tgt": "hw3d-floor",
+      "state": "running",
+      "iters": 1,
+      "end": 2400,
+      "delay": 0,
+      "dur": 2400,
+      "start": 1321.019000002707,
+      "cur": 502.98099999729317,
+      "props": [
+        "transform"
+      ]
+    },
+    {
+      "name": "hw3d-cone-sweep",
+      "tgt": "hw3d-cone",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 0,
+      "dur": 9000,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "transform"
+      ]
+    },
+    {
+      "name": "hw3d-rise-in",
+      "tgt": "hw3d-rise",
+      "state": "running",
+      "iters": 1,
+      "end": 2450,
+      "delay": 250,
+      "dur": 2200,
+      "start": 1321.019000002707,
+      "cur": 502.98099999729317,
+      "props": [
+        "transform"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 0,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 0,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 370,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 610,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 740,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 1220,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 1110,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 1830,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 1480,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 440,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 1850,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 1050,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 220,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 1660,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-rise-in",
+      "tgt": "hw3d-rise",
+      "state": "running",
+      "iters": 1,
+      "end": 2590.0000000000005,
+      "delay": 390,
+      "dur": 2200,
+      "start": 1321.019000002707,
+      "cur": 502.98099999729317,
+      "props": [
+        "transform"
+      ]
+    },
+    {
+      "name": "hw3d-scan",
+      "tgt": "hw3d-scan",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 0,
+      "dur": 4500,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "transform"
+      ]
+    },
+    {
+      "name": "hw3d-rise-in",
+      "tgt": "hw3d-rise",
+      "state": "running",
+      "iters": 1,
+      "end": 2730.0000000000005,
+      "delay": 530,
+      "dur": 2200,
+      "start": 1321.019000002707,
+      "cur": 502.98099999729317,
+      "props": [
+        "transform"
+      ]
+    },
+    {
+      "name": "hw3d-cam-sweep",
+      "tgt": "hw3d-sweep",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 0,
+      "dur": 9000,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "transform"
+      ]
+    }
+  ],
+  "a6": [
+    {
+      "name": "hw3d-draw",
+      "tgt": "hw3d-trace",
+      "state": "finished",
+      "iters": 1,
+      "end": 2600,
+      "delay": 200,
+      "dur": 2400,
+      "start": 1321.019000002707,
+      "cur": 2600,
+      "props": [
+        "strokeDashoffset"
+      ]
+    },
+    {
+      "name": "hw3d-pulse-once",
+      "tgt": "hw3d-pulse",
+      "state": "finished",
+      "iters": 1,
+      "end": 3500,
+      "delay": 900,
+      "dur": 2600,
+      "start": 1321.019000002707,
+      "cur": 3500,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-pulse",
+      "tgt": "hw3d-pulse",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 300,
+      "dur": 5500,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-draw",
+      "tgt": "hw3d-trace",
+      "state": "finished",
+      "iters": 1,
+      "end": 2690,
+      "delay": 290.00000000000006,
+      "dur": 2400,
+      "start": 1321.019000002707,
+      "cur": 2690,
+      "props": [
+        "strokeDashoffset"
+      ]
+    },
+    {
+      "name": "hw3d-pulse-once",
+      "tgt": "hw3d-pulse",
+      "state": "finished",
+      "iters": 1,
+      "end": 3640,
+      "delay": 1040,
+      "dur": 2600,
+      "start": 1321.019000002707,
+      "cur": 3640,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-pulse",
+      "tgt": "hw3d-pulse",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 909.9999999999999,
+      "dur": 6800,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-draw",
+      "tgt": "hw3d-trace",
+      "state": "finished",
+      "iters": 1,
+      "end": 2780,
+      "delay": 380,
+      "dur": 2400,
+      "start": 1321.019000002707,
+      "cur": 2780,
+      "props": [
+        "strokeDashoffset"
+      ]
+    },
+    {
+      "name": "hw3d-pulse-once",
+      "tgt": "hw3d-pulse",
+      "state": "finished",
+      "iters": 1,
+      "end": 3780.0000000000005,
+      "delay": 1180.0000000000002,
+      "dur": 2600,
+      "start": 1321.019000002707,
+      "cur": 3780.0000000000005,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-pulse",
+      "tgt": "hw3d-pulse",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 1520,
+      "dur": 8100,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-draw",
+      "tgt": "hw3d-trace",
+      "state": "finished",
+      "iters": 1,
+      "end": 2870,
+      "delay": 470.00000000000006,
+      "dur": 2400,
+      "start": 1321.019000002707,
+      "cur": 2870,
+      "props": [
+        "strokeDashoffset"
+      ]
+    },
+    {
+      "name": "hw3d-pulse-once",
+      "tgt": "hw3d-pulse",
+      "state": "finished",
+      "iters": 1,
+      "end": 3920,
+      "delay": 1320,
+      "dur": 2600,
+      "start": 1321.019000002707,
+      "cur": 3920,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-pulse",
+      "tgt": "hw3d-pulse",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 2130,
+      "dur": 5500,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-draw",
+      "tgt": "hw3d-trace",
+      "state": "finished",
+      "iters": 1,
+      "end": 2960,
+      "delay": 560,
+      "dur": 2400,
+      "start": 1321.019000002707,
+      "cur": 2960,
+      "props": [
+        "strokeDashoffset"
+      ]
+    },
+    {
+      "name": "hw3d-pulse-once",
+      "tgt": "hw3d-pulse",
+      "state": "finished",
+      "iters": 1,
+      "end": 4060.0000000000005,
+      "delay": 1460,
+      "dur": 2600,
+      "start": 1321.019000002707,
+      "cur": 4060.0000000000005,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-pulse",
+      "tgt": "hw3d-pulse",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 2739.9999999999995,
+      "dur": 6800,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-sheen",
+      "tgt": "H1",
+      "state": "finished",
+      "iters": 1,
+      "end": 3100,
+      "delay": 500,
+      "dur": 2600,
+      "start": 1321.019000002707,
+      "cur": 3100,
+      "props": [
+        "backgroundPositionX",
+        "backgroundPositionY"
+      ]
+    },
+    {
+      "name": "hw3d-fade-in",
+      "tgt": "hw3d-fade",
+      "state": "finished",
+      "iters": 1,
+      "end": 1200,
+      "delay": 0,
+      "dur": 1200,
+      "start": 1321.019000002707,
+      "cur": 1200,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-idle-turn",
+      "tgt": "hw3d-idle",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 0,
+      "dur": 18000,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "transform"
+      ]
+    },
+    {
+      "name": "hw3d-world-in",
+      "tgt": "hw3d-world",
+      "state": "finished",
+      "iters": 1,
+      "end": 2800,
+      "delay": 0,
+      "dur": 2800,
+      "start": 1321.019000002707,
+      "cur": 2800,
+      "props": [
+        "transform"
+      ]
+    },
+    {
+      "name": "hw3d-floor-in",
+      "tgt": "hw3d-floor",
+      "state": "finished",
+      "iters": 1,
+      "end": 2400,
+      "delay": 0,
+      "dur": 2400,
+      "start": 1321.019000002707,
+      "cur": 2400,
+      "props": [
+        "transform"
+      ]
+    },
+    {
+      "name": "hw3d-cone-sweep",
+      "tgt": "hw3d-cone",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 0,
+      "dur": 9000,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "transform"
+      ]
+    },
+    {
+      "name": "hw3d-rise-in",
+      "tgt": "hw3d-rise",
+      "state": "finished",
+      "iters": 1,
+      "end": 2450,
+      "delay": 250,
+      "dur": 2200,
+      "start": 1321.019000002707,
+      "cur": 2450,
+      "props": [
+        "transform"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 0,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 0,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 370,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 610,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 740,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 1220,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 1110,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 1830,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 1480,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 440,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 1850,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 1050,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 220,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 1660,
+      "dur": 3200,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-rise-in",
+      "tgt": "hw3d-rise",
+      "state": "finished",
+      "iters": 1,
+      "end": 2590.0000000000005,
+      "delay": 390,
+      "dur": 2200,
+      "start": 1321.019000002707,
+      "cur": 2590.0000000000005,
+      "props": [
+        "transform"
+      ]
+    },
+    {
+      "name": "hw3d-scan",
+      "tgt": "hw3d-scan",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 0,
+      "dur": 4500,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "transform"
+      ]
+    },
+    {
+      "name": "hw3d-rise-in",
+      "tgt": "hw3d-rise",
+      "state": "finished",
+      "iters": 1,
+      "end": 2730.0000000000005,
+      "delay": 530,
+      "dur": 2200,
+      "start": 1321.019000002707,
+      "cur": 2730.0000000000005,
+      "props": [
+        "transform"
+      ]
+    },
+    {
+      "name": "hw3d-cam-sweep",
+      "tgt": "hw3d-sweep",
+      "state": "paused",
+      "iters": null,
+      "end": null,
+      "delay": 0,
+      "dur": 9000,
+      "start": null,
+      "cur": 0,
+      "props": [
+        "transform"
+      ]
+    }
+  ],
+  "attrs6": [
+    "class=hw-hero",
+    "aria-labelledby=hw-title",
+    "data-hw-motion=ready",
+    "data-hw-entered="
+  ],
+  "hover": true,
+  "aHover": [
+    {
+      "name": "hw3d-draw",
+      "tgt": "hw3d-trace",
+      "state": "finished",
+      "iters": 1,
+      "end": 2600,
+      "delay": 200,
+      "dur": 2400,
+      "start": 1321.019000002707,
+      "cur": 2600,
+      "props": [
+        "strokeDashoffset"
+      ]
+    },
+    {
+      "name": "hw3d-pulse-once",
+      "tgt": "hw3d-pulse",
+      "state": "finished",
+      "iters": 1,
+      "end": 3500,
+      "delay": 900,
+      "dur": 2600,
+      "start": 1321.019000002707,
+      "cur": 3500,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-pulse",
+      "tgt": "hw3d-pulse",
+      "state": "running",
+      "iters": null,
+      "end": null,
+      "delay": 300,
+      "dur": 5500,
+      "start": 7355.691999997362,
+      "cur": 993.8080000026392,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-draw",
+      "tgt": "hw3d-trace",
+      "state": "finished",
+      "iters": 1,
+      "end": 2690,
+      "delay": 290.00000000000006,
+      "dur": 2400,
+      "start": 1321.019000002707,
+      "cur": 2690,
+      "props": [
+        "strokeDashoffset"
+      ]
+    },
+    {
+      "name": "hw3d-pulse-once",
+      "tgt": "hw3d-pulse",
+      "state": "finished",
+      "iters": 1,
+      "end": 3640,
+      "delay": 1040,
+      "dur": 2600,
+      "start": 1321.019000002707,
+      "cur": 3640,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-pulse",
+      "tgt": "hw3d-pulse",
+      "state": "running",
+      "iters": null,
+      "end": null,
+      "delay": 909.9999999999999,
+      "dur": 6800,
+      "start": 7355.691999997362,
+      "cur": 993.8080000026392,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-draw",
+      "tgt": "hw3d-trace",
+      "state": "finished",
+      "iters": 1,
+      "end": 2780,
+      "delay": 380,
+      "dur": 2400,
+      "start": 1321.019000002707,
+      "cur": 2780,
+      "props": [
+        "strokeDashoffset"
+      ]
+    },
+    {
+      "name": "hw3d-pulse-once",
+      "tgt": "hw3d-pulse",
+      "state": "finished",
+      "iters": 1,
+      "end": 3780.0000000000005,
+      "delay": 1180.0000000000002,
+      "dur": 2600,
+      "start": 1321.019000002707,
+      "cur": 3780.0000000000005,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-pulse",
+      "tgt": "hw3d-pulse",
+      "state": "running",
+      "iters": null,
+      "end": null,
+      "delay": 1520,
+      "dur": 8100,
+      "start": 7355.691999997362,
+      "cur": 993.8080000026392,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-draw",
+      "tgt": "hw3d-trace",
+      "state": "finished",
+      "iters": 1,
+      "end": 2870,
+      "delay": 470.00000000000006,
+      "dur": 2400,
+      "start": 1321.019000002707,
+      "cur": 2870,
+      "props": [
+        "strokeDashoffset"
+      ]
+    },
+    {
+      "name": "hw3d-pulse-once",
+      "tgt": "hw3d-pulse",
+      "state": "finished",
+      "iters": 1,
+      "end": 3920,
+      "delay": 1320,
+      "dur": 2600,
+      "start": 1321.019000002707,
+      "cur": 3920,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-pulse",
+      "tgt": "hw3d-pulse",
+      "state": "running",
+      "iters": null,
+      "end": null,
+      "delay": 2130,
+      "dur": 5500,
+      "start": 7355.691999997362,
+      "cur": 993.8080000026392,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-draw",
+      "tgt": "hw3d-trace",
+      "state": "finished",
+      "iters": 1,
+      "end": 2960,
+      "delay": 560,
+      "dur": 2400,
+      "start": 1321.019000002707,
+      "cur": 2960,
+      "props": [
+        "strokeDashoffset"
+      ]
+    },
+    {
+      "name": "hw3d-pulse-once",
+      "tgt": "hw3d-pulse",
+      "state": "finished",
+      "iters": 1,
+      "end": 4060.0000000000005,
+      "delay": 1460,
+      "dur": 2600,
+      "start": 1321.019000002707,
+      "cur": 4060.0000000000005,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-pulse",
+      "tgt": "hw3d-pulse",
+      "state": "running",
+      "iters": null,
+      "end": null,
+      "delay": 2739.9999999999995,
+      "dur": 6800,
+      "start": 7355.691999997362,
+      "cur": 993.8080000026392,
+      "props": [
+        "strokeDashoffset",
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-sheen",
+      "tgt": "H1",
+      "state": "finished",
+      "iters": 1,
+      "end": 3100,
+      "delay": 500,
+      "dur": 2600,
+      "start": 1321.019000002707,
+      "cur": 3100,
+      "props": [
+        "backgroundPositionX",
+        "backgroundPositionY"
+      ]
+    },
+    {
+      "name": "hw3d-fade-in",
+      "tgt": "hw3d-fade",
+      "state": "finished",
+      "iters": 1,
+      "end": 1200,
+      "delay": 0,
+      "dur": 1200,
+      "start": 1321.019000002707,
+      "cur": 1200,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-idle-turn",
+      "tgt": "hw3d-idle",
+      "state": "running",
+      "iters": null,
+      "end": null,
+      "delay": 0,
+      "dur": 18000,
+      "start": 7355.691999997362,
+      "cur": 993.8080000026392,
+      "props": [
+        "transform"
+      ]
+    },
+    {
+      "name": "hw3d-world-in",
+      "tgt": "hw3d-world",
+      "state": "finished",
+      "iters": 1,
+      "end": 2800,
+      "delay": 0,
+      "dur": 2800,
+      "start": 1321.019000002707,
+      "cur": 2800,
+      "props": [
+        "transform"
+      ]
+    },
+    {
+      "name": "hw3d-floor-in",
+      "tgt": "hw3d-floor",
+      "state": "finished",
+      "iters": 1,
+      "end": 2400,
+      "delay": 0,
+      "dur": 2400,
+      "start": 1321.019000002707,
+      "cur": 2400,
+      "props": [
+        "transform"
+      ]
+    },
+    {
+      "name": "hw3d-cone-sweep",
+      "tgt": "hw3d-cone",
+      "state": "running",
+      "iters": null,
+      "end": null,
+      "delay": 0,
+      "dur": 9000,
+      "start": 7355.691999997362,
+      "cur": 993.8080000026392,
+      "props": [
+        "transform"
+      ]
+    },
+    {
+      "name": "hw3d-rise-in",
+      "tgt": "hw3d-rise",
+      "state": "finished",
+      "iters": 1,
+      "end": 2450,
+      "delay": 250,
+      "dur": 2200,
+      "start": 1321.019000002707,
+      "cur": 2450,
+      "props": [
+        "transform"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "running",
+      "iters": null,
+      "end": null,
+      "delay": 0,
+      "dur": 3200,
+      "start": 7355.691999997362,
+      "cur": 993.8080000026392,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "running",
+      "iters": null,
+      "end": null,
+      "delay": 0,
+      "dur": 3200,
+      "start": 7355.691999997362,
+      "cur": 993.8080000026392,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "running",
+      "iters": null,
+      "end": null,
+      "delay": 370,
+      "dur": 3200,
+      "start": 7355.691999997362,
+      "cur": 993.8080000026392,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "running",
+      "iters": null,
+      "end": null,
+      "delay": 610,
+      "dur": 3200,
+      "start": 7355.691999997362,
+      "cur": 993.8080000026392,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "running",
+      "iters": null,
+      "end": null,
+      "delay": 740,
+      "dur": 3200,
+      "start": 7355.691999997362,
+      "cur": 993.8080000026392,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "running",
+      "iters": null,
+      "end": null,
+      "delay": 1220,
+      "dur": 3200,
+      "start": 7355.691999997362,
+      "cur": 993.8080000026392,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "running",
+      "iters": null,
+      "end": null,
+      "delay": 1110,
+      "dur": 3200,
+      "start": 7355.691999997362,
+      "cur": 993.8080000026392,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "running",
+      "iters": null,
+      "end": null,
+      "delay": 1830,
+      "dur": 3200,
+      "start": 7355.691999997362,
+      "cur": 993.8080000026392,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "running",
+      "iters": null,
+      "end": null,
+      "delay": 1480,
+      "dur": 3200,
+      "start": 7355.691999997362,
+      "cur": 993.8080000026392,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "running",
+      "iters": null,
+      "end": null,
+      "delay": 440,
+      "dur": 3200,
+      "start": 7355.691999997362,
+      "cur": 993.8080000026392,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "running",
+      "iters": null,
+      "end": null,
+      "delay": 1850,
+      "dur": 3200,
+      "start": 7355.691999997362,
+      "cur": 993.8080000026392,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "running",
+      "iters": null,
+      "end": null,
+      "delay": 1050,
+      "dur": 3200,
+      "start": 7355.691999997362,
+      "cur": 993.8080000026392,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "running",
+      "iters": null,
+      "end": null,
+      "delay": 220,
+      "dur": 3200,
+      "start": 7355.691999997362,
+      "cur": 993.8080000026392,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-led",
+      "tgt": "hw3d-led",
+      "state": "running",
+      "iters": null,
+      "end": null,
+      "delay": 1660,
+      "dur": 3200,
+      "start": 7355.691999997362,
+      "cur": 993.8080000026392,
+      "props": [
+        "opacity"
+      ]
+    },
+    {
+      "name": "hw3d-rise-in",
+      "tgt": "hw3d-rise",
+      "state": "finished",
+      "iters": 1,
+      "end": 2590.0000000000005,
+      "delay": 390,
+      "dur": 2200,
+      "start": 1321.019000002707,
+      "cur": 2590.0000000000005,
+      "props": [
+        "transform"
+      ]
+    },
+    {
+      "name": "hw3d-scan",
+      "tgt": "hw3d-scan",
+      "state": "running",
+      "iters": null,
+      "end": null,
+      "delay": 0,
+      "dur": 4500,
+      "start": 7355.691999997362,
+      "cur": 993.8080000026392,
+      "props": [
+        "transform"
+      ]
+    },
+    {
+      "name": "hw3d-rise-in",
+      "tgt": "hw3d-rise",
+      "state": "finished",
+      "iters": 1,
+      "end": 2730.0000000000005,
+      "delay": 530,
+      "dur": 2200,
+      "start": 1321.019000002707,
+      "cur": 2730.0000000000005,
+      "props": [
+        "transform"
+      ]
+    },
+    {
+      "name": "hw3d-cam-sweep",
+      "tgt": "hw3d-sweep",
+      "state": "running",
+      "iters": null,
+      "end": null,
+      "delay": 0,
+      "dur": 9000,
+      "start": 7355.691999997362,
+      "cur": 993.8080000026392,
+      "props": [
+        "transform"
+      ]
+    }
+  ],
+  "attrsH": [
+    "class=hw-hero",
+    "aria-labelledby=hw-title",
+    "data-hw-motion=ready",
+    "data-hw-entered=",
+    "data-hw-active="
+  ],
+  "svg": "<svg class=\"hw3d-traces\" viewBox=\"0 0 1440 641\" preserveAspectRatio=\"none\" focusable=\"false\"><defs><linearGradient id=\"hw3d-pulse-gradient\" x1=\"0\" x2=\"1\"><stop offset=\"0\" stop-color=\"#087f72\" stop-opacity=\"0\"></stop><stop offset=\"0.6\" stop-color=\"#087f72\"></stop><stop offset=\"1\" stop-color=\"#5fd3c2\"></stop></linearGradient></defs><g class=\"hw3d-line\" style=\"--hw3d-k: 0; --hw3d-dur: 5.5s;\"><path class=\"hw3d-trace\" d=\"M -4 128.2 H 489.6 L 702.9 341.5 H 944.0\" pathLength=\"1\"></path><g class=\"hw3d-pulse-wrap\"><path class=\"hw3d-pulse\" d=\"M -4 128.2 H 489.6 L 702.9 341.5 H 944.0\" pathLength=\"1\"></path></g><circle class=\"hw3d-node\" cx=\"489.6\" cy=\"128.2\" r=\"2.6\"></circle></g><g class=\"hw3d-line\" style=\"--hw3d-k: 1; --hw3d-dur: 6.8s;\"><path class=\"hw3d-trace\" d=\"M -4 217.9 H 684.0 L 814.6 348.5 H 944.0\" pathLength=\"1\"></path><g class=\"hw3d-pulse-wrap\"><path class=\"hw3d-pulse\" d=\"M -4 217.9 H 684.0 L 814.6 348.5 H 944.0\" pathLength=\"1\"></path></g><circle class=\"hw3d-node\" cx=\"684.0\" cy=\"217.9\" r=\"2.6\"></circle></g><g class=\"hw3d-line\" style=\"--hw3d-k: 2; --hw3d-dur: 8.1s;\"><path class=\"hw3d-trace\" d=\"M -4 320.5 H 554.4 L 589.4 355.5 H 944.0\" pathLength=\"1\"></path><g class=\"hw3d-pulse-wrap\"><path class=\"hw3d-pulse\" d=\"M -4 320.5 H 554.4 L 589.4 355.5 H 944.0\" pathLength=\"1\"></path></g><circle class=\"hw3d-node\" cx=\"554.4\" cy=\"320.5\" r=\"2.6\"></circle></g><g class=\"hw3d-line\" style=\"--hw3d-k: 3; --hw3d-dur: 5.5s;\"><path class=\"hw3d-trace\" d=\"M -4 410.2 H 748.8 L 796.5 362.5 H 944.0\" pathLength=\"1\"></path><g class=\"hw3d-pulse-wrap\"><path class=\"hw3d-pulse\" d=\"M -4 410.2 H 748.8 L 796.5 362.5 H 944.0\" pathLength=\"1\"></path></g><circle class=\"hw3d-node\" cx=\"748.8\" cy=\"410.2\" r=\"2.6\"></circle></g><g class=\"hw3d-line\" style=\"--hw3d-k: 4; --hw3d-dur: 6.8s;\"><path class=\"hw3d-trace\" d=\"M -4 500.0 H 619.2 L 749.7 369.5 H 944.0\" pathLength=\"1\"></path><g class=\"hw3d-pulse-wrap\"><path class=\"hw3d-pulse\" d=\"M -4 500.0 H 619.2 L 749.7 369.5 H 944.0\" pathLength=\"1\"></path></g><circle class=\"hw3d-node\" cx=\"619.2\" cy=\"500.0\" r=\"2.6\"></circle></g><circle class=\"hw3d-node\" cx=\"944.0\" cy=\"355.5\" r=\"3.4\"></circle></svg>",
+  "ev": 83,
+  "left": 0
+}

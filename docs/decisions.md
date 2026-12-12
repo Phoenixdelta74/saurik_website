@@ -390,3 +390,30 @@ The owner-approved glass switches also bring three things the existing ADRs do n
 - Rollback for the images is `enabled: false`. Rollback for the feature is a commit revert.
 
 Revisit this ADR if real photographs replace the stills (they are ADR-007 type C and need consent references), if B is chosen, or if the switch needs to change content that is not already in the static HTML. [FEAT-008 technical design, HW-5 to HW-7](cctv-deterrence/technical-design.md)
+
+## ADR-012 — Hover-driven hero motion on `/hardware` with no pause control
+
+- **Status** · Accepted 2026-12-12 (owner in chat, FEAT-009 Gates A and B, revised by owner decision D-5 the same day before release). Amends ADR-006 Decision 1 for the `/hardware` hero only. ADR-009 Decision 1 (finite homepage settle) is unchanged.
+- **Date** · 2026-12-12
+- **Decision owner** · Solution Architect and site owner
+
+### Context
+
+The owner approved a CSS 3D equipment scene and a signal-line backdrop for the `/hardware` hero ([preview](hardware-hero-3d/preview.html)), and desktop pointer tilt. The first build had continuous idle motion with a corner pause control. The owner then asked for no pause button (D-5). WCAG 2.2.2 requires a pause mechanism for motion that starts by itself and lasts more than 5 s, and ADR-009 had already removed the homepage's pause pill for looking out of place.
+
+### Decisions
+
+1. **Scope.** The motion lives in the `/hardware` hero only, in its own stylesheet (`src/components/hardware/HardwareHeroStage.css`). `Hardware.css` stays the ADR-010 parity file with no `@keyframes` or `infinite`.
+2. **Automatic motion is finite.** Only the entrance starts without visitor action: scene, lines, one pulse per line and the headline sheen. Every entrance animation ends within 5 s.
+3. **Idle motion is visitor-initiated.** Infinite animations are attached paused at their resting pose. They run only while a mouse pointer is over the hero (`[data-hw-active]`), and freeze when it leaves. Touch devices get the entrance only. No pause control is needed, and nothing is stored in the browser.
+4. **Allowed techniques.** CSS 3D transforms and `opacity` on the scene; SVG `stroke-dashoffset` on the few signal paths; `background-position` on the H1 for the single sheen. There is no WebGL, canvas, media or dependency.
+5. **One bounded rAF loop.** Pointer tilt may use `requestAnimationFrame` only while easing toward a pointer target. It stops when settled, and only runs with `(hover: hover) and (pointer: fine)` and motion allowed.
+6. **Gating (as ADR-006).** Motion starts after hydration with the tab visible. It never runs under reduced motion, the stage is hidden under forced colours and in print, and everything freezes when the hero is off-screen or the tab is hidden.
+
+### Consequences
+
+- The global CSS grows by about 2 KB gzip, and no focusable control is added.
+- The test suite asserts the gating, the paused-by-default idle animations, the 5 s entrance bound, the scoping and the isolation.
+- Rollback is a commit revert, or removing the two components from `Hardware.jsx`.
+
+Revisit this ADR if the owner wants motion without hover (that needs a pause control again), if the motion moves to other routes, or if per-frame JavaScript beyond the tilt is needed. [FEAT-009 spec](hardware-hero-3d/spec.md)

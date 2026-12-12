@@ -1,0 +1,303 @@
+{
+  "routesNew": [
+    "404.html",
+    "about/index.html",
+    "ai-chatbot/index.html",
+    "arthos/index.html",
+    "contact/index.html",
+    "google902af784f9f2d6e9.html",
+    "hardware/index.html",
+    "index.html",
+    "privacy/index.html",
+    "refund-policy/index.html",
+    "services/cctv-installation/index.html",
+    "services/custom-software/index.html",
+    "services/website-development/index.html",
+    "software/index.html",
+    "terms/index.html",
+    "track/index.html",
+    "use-cases/apparel-demand-planning/index.html",
+    "use-cases/fmcg-demand-planning/index.html",
+    "use-cases/index.html",
+    "use-cases/manufacturing-demand-planning/index.html"
+  ],
+  "routesOld": [
+    "404.html",
+    "about/index.html",
+    "ai-chatbot/index.html",
+    "arthos/index.html",
+    "contact/index.html",
+    "google902af784f9f2d6e9.html",
+    "hardware/index.html",
+    "index.html",
+    "privacy/index.html",
+    "refund-policy/index.html",
+    "services/cctv-installation/index.html",
+    "services/custom-software/index.html",
+    "services/website-development/index.html",
+    "software/index.html",
+    "terms/index.html",
+    "track/index.html",
+    "use-cases/apparel-demand-planning/index.html",
+    "use-cases/fmcg-demand-planning/index.html",
+    "use-cases/index.html",
+    "use-cases/manufacturing-demand-planning/index.html"
+  ],
+  "mainHashes": [
+    {
+      "f": "404.html",
+      "bytes": 1604,
+      "new": "12c254829e7190b8f56ba14271330902b1ef7dc5a09cbb9058e9c8b1a0563a15",
+      "old": "12c254829e7190b8f56ba14271330902b1ef7dc5a09cbb9058e9c8b1a0563a15",
+      "same": true
+    },
+    {
+      "f": "about/index.html",
+      "bytes": 10232,
+      "new": "bba657632ff1d3193c08b83ee51afc6d783c47a210963ee40e108b72f5987a1b",
+      "old": "bba657632ff1d3193c08b83ee51afc6d783c47a210963ee40e108b72f5987a1b",
+      "same": true
+    },
+    {
+      "f": "ai-chatbot/index.html",
+      "bytes": 68637,
+      "new": "b4c0a4a2c95662fb4789fb0742b8d2deeca03f440642111dcf9f8ec5f811c085",
+      "old": "b4c0a4a2c95662fb4789fb0742b8d2deeca03f440642111dcf9f8ec5f811c085",
+      "same": true
+    },
+    {
+      "f": "arthos/index.html",
+      "bytes": 17000,
+      "new": "a27aab58a5fc8adc6ead1f7388da0ba4ab243d40cd19cd8125aec1dcc74a4ff5",
+      "old": "a27aab58a5fc8adc6ead1f7388da0ba4ab243d40cd19cd8125aec1dcc74a4ff5",
+      "same": true
+    },
+    {
+      "f": "contact/index.html",
+      "bytes": 13738,
+      "new": "a827e850735e5379002f021cd348929480b4bfaf09d7e174fc366b0595304496",
+      "old": "a827e850735e5379002f021cd348929480b4bfaf09d7e174fc366b0595304496",
+      "same": true
+    },
+    {
+      "f": "google902af784f9f2d6e9.html",
+      "bytes": 0,
+      "new": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "old": "",
+      "same": true
+    },
+    {
+      "f": "hardware/index.html",
+      "bytes": 43661,
+      "new": "4457874a245560a2a9494351a1cf4d867c65bfd2c73a85d2e7266629b514bfb4",
+      "old": "5ae2602a37a25c2bd1b246794ad61ee24c36cc3fd95d46b71c8db45870152dc4",
+      "same": false
+    },
+    {
+      "f": "index.html",
+      "bytes": 35725,
+      "new": "30d5d188cde4f149bf80b03379d474c183d0c1c89d2af7f77acc88364cd39648",
+      "old": "30d5d188cde4f149bf80b03379d474c183d0c1c89d2af7f77acc88364cd39648",
+      "same": true
+    },
+    {
+      "f": "privacy/index.html",
+      "bytes": 10587,
+      "new": "6b977fcc3ea66e4f39c38fb0f4e0b3b0d087bccb5499c1db7db37819c9b091d1",
+      "old": "6b977fcc3ea66e4f39c38fb0f4e0b3b0d087bccb5499c1db7db37819c9b091d1",
+      "same": true
+    },
+    {
+      "f": "refund-policy/index.html",
+      "bytes": 6957,
+      "new": "19c0e1eb0b1ec777ff7991ce7cfa1bd3846cfd63b80e9023ac0a408f14f95bb5",
+      "old": "19c0e1eb0b1ec777ff7991ce7cfa1bd3846cfd63b80e9023ac0a408f14f95bb5",
+      "same": true
+    },
+    {
+      "f": "services/cctv-installation/index.html",
+      "bytes": 27969,
+      "new": "0354017939315f1026803f8bf81478c9e568aa727ce29f66bf011079b45fadac",
+      "old": "0354017939315f1026803f8bf81478c9e568aa727ce29f66bf011079b45fadac",
+      "same": true
+    },
+    {
+      "f": "services/custom-software/index.html",
+      "bytes": 26259,
+      "new": "33d1e2a30d463db3aa55c2b34dd9c5f47051a3edd20626ddc3eda39f5506c06e",
+      "old": "33d1e2a30d463db3aa55c2b34dd9c5f47051a3edd20626ddc3eda39f5506c06e",
+      "same": true
+    },
+    {
+      "f": "services/website-development/index.html",
+      "bytes": 25764,
+      "new": "94a31cc014b5bfd02cfde21965e7baf21964121f82487d398e44c5a01ab0f532",
+      "old": "94a31cc014b5bfd02cfde21965e7baf21964121f82487d398e44c5a01ab0f532",
+      "same": true
+    },
+    {
+      "f": "software/index.html",
+      "bytes": 63188,
+      "new": "25126e02b211d3d16e835b3678d2d3a2be4dcec84b00ae6090e13d25df3bc638",
+      "old": "25126e02b211d3d16e835b3678d2d3a2be4dcec84b00ae6090e13d25df3bc638",
+      "same": true
+    },
+    {
+      "f": "terms/index.html",
+      "bytes": 9569,
+      "new": "0978d067ccf5f8032842789303a4687076f0901637920e3f911916d4b58dcfa5",
+      "old": "0978d067ccf5f8032842789303a4687076f0901637920e3f911916d4b58dcfa5",
+      "same": true
+    },
+    {
+      "f": "track/index.html",
+      "bytes": 19818,
+      "new": "88c4414777172c43631106468812e0808800a9f8dd98fed8743c7079281f5c60",
+      "old": "88c4414777172c43631106468812e0808800a9f8dd98fed8743c7079281f5c60",
+      "same": true
+    },
+    {
+      "f": "use-cases/apparel-demand-planning/index.html",
+      "bytes": 3221,
+      "new": "0919784734118995f4dc6276095dccad00da0df41db61a80f500f03c9346c560",
+      "old": "0919784734118995f4dc6276095dccad00da0df41db61a80f500f03c9346c560",
+      "same": true
+    },
+    {
+      "f": "use-cases/fmcg-demand-planning/index.html",
+      "bytes": 3201,
+      "new": "e7ef5474d015e783311bb32225d9a41c7094f3084c779ba763aaef1afd157339",
+      "old": "e7ef5474d015e783311bb32225d9a41c7094f3084c779ba763aaef1afd157339",
+      "same": true
+    },
+    {
+      "f": "use-cases/index.html",
+      "bytes": 3235,
+      "new": "bb95d40fcc1f6fa8a6b7edb9a7bcaa81587fcd4f8215bfe8f98f751f372307a6",
+      "old": "bb95d40fcc1f6fa8a6b7edb9a7bcaa81587fcd4f8215bfe8f98f751f372307a6",
+      "same": true
+    },
+    {
+      "f": "use-cases/manufacturing-demand-planning/index.html",
+      "bytes": 3247,
+      "new": "7b05ae8746397d3f91cf338f7ddd370134b002a485a1ba0e1fac14da18744f9c",
+      "old": "7b05ae8746397d3f91cf338f7ddd370134b002a485a1ba0e1fac14da18744f9c",
+      "same": true
+    }
+  ],
+  "hardwareAfterHeroSame": true,
+  "hardwareBeforeHeroOld": "<main id=\"main-content\" tabindex=\"-1\" class=\"flex-grow focus:outline-none\"><div class=\"hw-page\"><link rel=\"preload\" href=\"/fonts/InterVariable-latin.woff2\" as=\"font\" type=\"font/woff2\" crossorigin=\"\"/>",
+  "hardwareBeforeHeroNew": "<main id=\"main-content\" tabindex=\"-1\" class=\"flex-grow focus:outline-none\"><div class=\"hw-page\"><link rel=\"preload\" href=\"/fonts/InterVariable-latin.woff2\" as=\"font\" type=\"font/woff2\" crossorigin=\"\"/>",
+  "heroNewStrippedEqualsOld": true,
+  "heroButtonsNew": 0,
+  "heroButtonsOld": 0,
+  "heroPausePlayNames": [
+    "motion"
+  ],
+  "headingsNew": [
+    "1:Computer and CCTV sales. Server installation and service.",
+    "2:CCTV installation for homes and businesses in Tripura",
+    "3:Coverage &amp; camera options",
+    "3:Recording &amp; access",
+    "3:Cabling &amp; installation context",
+    "3:Home coverage",
+    "3:Recording options",
+    "3:Installation &amp; viewing",
+    "2:Computer sales &amp; upgrades",
+    "3:Possible computer service scope",
+    "3:Terms to confirm before purchase",
+    "2:Server installation &amp; service",
+    "3:Server deployment scope",
+    "3:Possible maintenance checks",
+    "2:How our equipment quotation and deployment works",
+    "3:Step 1: Requirement",
+    "3:Step 2: Recommendation &amp; Quotation",
+    "3:Step 3: Supply &amp; Setup",
+    "3:Step 4: Handover &amp; Agreed Support",
+    "3:AMC (annual maintenance contract)",
+    "2:Common questions regarding hardware and installations",
+    "3:Is a site assessment available for CCTV?",
+    "3:Can remote CCTV viewing be included?",
+    "3:What condition and warranty apply to computers or components?",
+    "3:What can server servicing include?",
+    "2:Need an itemized quotation for your facility or home?"
+  ],
+  "headingsOld": [
+    "1:Computer and CCTV sales. Server installation and service.",
+    "2:CCTV installation for homes and businesses in Tripura",
+    "3:Coverage &amp; camera options",
+    "3:Recording &amp; access",
+    "3:Cabling &amp; installation context",
+    "3:Home coverage",
+    "3:Recording options",
+    "3:Installation &amp; viewing",
+    "2:Computer sales &amp; upgrades",
+    "3:Possible computer service scope",
+    "3:Terms to confirm before purchase",
+    "2:Server installation &amp; service",
+    "3:Server deployment scope",
+    "3:Possible maintenance checks",
+    "2:How our equipment quotation and deployment works",
+    "3:Step 1: Requirement",
+    "3:Step 2: Recommendation &amp; Quotation",
+    "3:Step 3: Supply &amp; Setup",
+    "3:Step 4: Handover &amp; Agreed Support",
+    "3:AMC (annual maintenance contract)",
+    "2:Common questions regarding hardware and installations",
+    "3:Is a site assessment available for CCTV?",
+    "3:Can remote CCTV viewing be included?",
+    "3:What condition and warranty apply to computers or components?",
+    "3:What can server servicing include?",
+    "2:Need an itemized quotation for your facility or home?"
+  ],
+  "headingsSame": true,
+  "count_canvas": {
+    "new": 0,
+    "old": 0
+  },
+  "count_img": {
+    "new": 6,
+    "old": 6
+  },
+  "count_picture": {
+    "new": 0,
+    "old": 0
+  },
+  "count_video": {
+    "new": 0,
+    "old": 0
+  },
+  "count_source": {
+    "new": 0,
+    "old": 0
+  },
+  "decoTextContent": "",
+  "decoTextTitleDescImg": {
+    "text": 0,
+    "title": 0,
+    "desc": 0,
+    "img": 0
+  },
+  "decoAriaHidden": 2,
+  "decoFocusable": 0,
+  "stageWrapperAttrs": "<div class=\"hw3d-stage\">",
+  "cssNew": [
+    {
+      "f": "index-FMwy13wB.css",
+      "raw": 179937,
+      "gz": 29302
+    }
+  ],
+  "cssOld": [
+    {
+      "f": "index-Cq2aM0Rl.css",
+      "raw": 169381,
+      "gz": 27156
+    }
+  ],
+  "cssGzDelta": 2146,
+  "jsGzDelta": 3045,
+  "depsSame": true,
+  "lockDiffLines": "",
+  "addedMediaFiles": []
+}

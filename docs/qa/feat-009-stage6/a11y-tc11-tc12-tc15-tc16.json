@@ -1,0 +1,574 @@
+{
+  "browser": "Edg/159.0.4402.55",
+  "tc11": {
+    "new": {
+      "first": {
+        "get": 2,
+        "set": 0,
+        "rm": 0,
+        "clear": 0,
+        "key": 0,
+        "cget": 0,
+        "cset": 0,
+        "keys": [
+          "getItem:site-metrics"
+        ]
+      },
+      "second": {
+        "get": 2,
+        "set": 0,
+        "rm": 0,
+        "clear": 0,
+        "key": 0,
+        "cget": 0,
+        "cset": 0,
+        "keys": [
+          "getItem:site-metrics"
+        ]
+      },
+      "keys": {
+        "local": [],
+        "session": []
+      },
+      "cookies": []
+    },
+    "old": {
+      "first": {
+        "get": 2,
+        "set": 0,
+        "rm": 0,
+        "clear": 0,
+        "key": 0,
+        "cget": 0,
+        "cset": 0,
+        "keys": [
+          "getItem:site-metrics"
+        ]
+      },
+      "second": {
+        "get": 2,
+        "set": 0,
+        "rm": 0,
+        "clear": 0,
+        "key": 0,
+        "cget": 0,
+        "cset": 0,
+        "keys": [
+          "getItem:site-metrics"
+        ]
+      },
+      "keys": {
+        "local": [],
+        "session": []
+      },
+      "cookies": []
+    },
+    "same": true,
+    "featureKeys": []
+  },
+  "tc12": {
+    "a": {
+      "new": {
+        "finite": 17,
+        "maxFrom": 4060,
+        "rendered": true,
+        "restRunning": 0,
+        "hoverRunning": 23,
+        "leaveRunning": 0,
+        "reloadFinite": 17,
+        "reloadHoverRunning": 23,
+        "exceptions": [],
+        "consoleErrors": [
+          "log:Failed to load resource: the server responded with a status of 404 (Not Found)",
+          "log:Failed to load resource: the server responded with a status of 404 (Not Found)"
+        ]
+      },
+      "old": {
+        "finite": 0,
+        "maxFrom": null,
+        "rendered": true,
+        "exceptions": [],
+        "consoleErrors": [
+          "log:Failed to load resource: the server responded with a status of 404 (Not Found)",
+          "log:Failed to load resource: the server responded with a status of 404 (Not Found)"
+        ]
+      }
+    },
+    "b": {
+      "new": {
+        "finite": 17,
+        "maxFrom": 4060,
+        "rendered": true,
+        "restRunning": 0,
+        "hoverRunning": 23,
+        "leaveRunning": 0,
+        "reloadFinite": 17,
+        "reloadHoverRunning": 23,
+        "exceptions": [],
+        "consoleErrors": [
+          "log:Failed to load resource: the server responded with a status of 404 (Not Found)",
+          "log:Failed to load resource: the server responded with a status of 404 (Not Found)"
+        ]
+      },
+      "old": {
+        "finite": 0,
+        "maxFrom": null,
+        "rendered": true,
+        "exceptions": [],
+        "consoleErrors": [
+          "log:Failed to load resource: the server responded with a status of 404 (Not Found)",
+          "log:Failed to load resource: the server responded with a status of 404 (Not Found)"
+        ]
+      }
+    }
+  },
+  "tc15": {
+    "360": {
+      "n1": {
+        "label": "reduce-1s",
+        "strict": true,
+        "maxDiff": 0,
+        "diffBox": null,
+        "identical": true,
+        "runningMax": 0,
+        "running": [],
+        "newStarts": 0,
+        "pass": true
+      },
+      "n6": {
+        "label": "reduce-6s",
+        "strict": true,
+        "maxDiff": 0,
+        "diffBox": null,
+        "identical": true,
+        "runningMax": 0,
+        "running": [],
+        "newStarts": 0,
+        "pass": true
+      },
+      "anyHeroAnims": 0,
+      "evs": 0,
+      "box": {
+        "w": 328,
+        "h": 280,
+        "op": "1",
+        "vis": "visible",
+        "disp": "grid"
+      },
+      "tilt": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "facesNoJs": "[[111,651,52,128],[71,651,43,132],[77,765,87,33],[71,651,91,23],[123,660,40,138],[71,663,55,135],[143,817,54,21],[119,817,24,17],[119,821,79,32],[119,817,79,32],[174,835,23,18],[119,831,55,22],[161,795,7,35],[158,795,4,35],[158,828,11,4],[158,795,11,4],[165,797,4,35],[158,797,7,35],[108,704,115,111],[104,704,6,80],[106,782,115,35],[104,704,119,29],[218,731,5,87],[104,706,115,112],[315,715,11,106],[313,715,9,106],[313,819,7,3],[319,715,8,2],[318,716,9,106],[313,716,11,106],[319,709,17,9],[310,709,9,11],[310,715,25,8],[310,709,25,8],[327,712,9,11],[310,713,17,9],[304,708,21,11],[322,707,3,6],[303,711,21,8],[302,707,21,8],[302,713,3,6],[302,707,21,11],[249,708,64,42],[299,700,14,31],[246,723,67,28],[241,700,67,28],[241,719,13,31],[241,700,63,41],[239,706,70,25],[297,697,11,12],[231,699,78,33],[230,697,78,33],[230,719,9,13],[230,697,68,24],[241,729,12,22],[242,722,11,26],[240,741,13,10],[235,722,13,10],[235,724,11,26],[235,722,12,21]]",
+      "facesSameAsNoJs": false,
+      "facesReduce": "[[117,660,48,117],[81,660,40,120],[86,764,79,30],[81,660,83,21],[128,669,36,125],[81,671,50,123],[146,812,50,19],[124,812,22,15],[124,815,72,29],[124,812,72,29],[175,828,21,17],[124,824,50,20],[163,792,6,32],[160,792,4,31],[160,821,10,4],[160,792,10,4],[166,794,4,32],[160,794,7,32],[114,709,105,101],[111,709,6,73],[113,780,105,32],[111,709,109,26],[214,733,5,79],[111,710,105,102],[303,718,10,96],[301,718,8,97],[301,813,7,3],[307,718,7,2],[305,719,8,97],[301,720,10,97],[306,713,16,8],[299,713,8,10],[299,718,23,8],[299,713,23,7],[314,716,8,10],[299,717,16,9],[293,713,19,10],[309,711,2,5],[292,715,20,7],[291,711,20,7],[291,717,2,5],[291,711,19,10],[243,713,59,39],[288,705,13,28],[241,726,61,26],[236,705,61,25],[236,723,12,29],[236,705,57,38],[234,711,64,23],[287,702,10,11],[226,704,71,30],[226,702,71,30],[226,722,8,12],[226,702,62,22],[236,732,11,20],[237,725,10,24],[235,742,12,9],[230,725,12,9],[230,727,10,24],[230,725,11,19]]",
+      "maxFaceDelta": 13
+    },
+    "390": {
+      "n1": {
+        "label": "reduce-1s",
+        "strict": true,
+        "maxDiff": 0,
+        "diffBox": null,
+        "identical": true,
+        "runningMax": 0,
+        "running": [],
+        "newStarts": 0,
+        "pass": true
+      },
+      "n6": {
+        "label": "reduce-6s",
+        "strict": true,
+        "maxDiff": 0,
+        "diffBox": null,
+        "identical": true,
+        "runningMax": 0,
+        "running": [],
+        "newStarts": 0,
+        "pass": true
+      },
+      "anyHeroAnims": 0,
+      "evs": 0,
+      "box": {
+        "w": 358,
+        "h": 280,
+        "op": "1",
+        "vis": "visible",
+        "disp": "grid"
+      },
+      "tilt": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "facesNoJs": "[[126,662,52,128],[86,662,43,132],[92,776,87,33],[86,662,91,23],[138,672,40,138],[86,674,55,135],[158,829,54,21],[134,829,24,17],[134,832,79,32],[134,829,79,32],[189,846,23,18],[134,842,55,22],[176,807,7,35],[173,807,4,35],[173,839,11,4],[173,807,11,4],[180,809,4,35],[173,809,7,35],[123,716,115,111],[119,716,6,80],[121,794,115,35],[119,716,119,29],[233,742,5,87],[119,717,115,112],[330,726,11,106],[328,726,9,106],[328,830,7,3],[334,726,8,2],[333,727,9,106],[328,727,11,106],[334,720,17,9],[325,720,9,11],[325,726,25,8],[325,720,25,8],[342,724,9,11],[325,725,17,9],[319,720,21,11],[337,718,3,6],[318,723,21,8],[317,718,21,8],[317,725,3,6],[317,718,21,11],[264,720,64,42],[314,712,14,31],[261,734,67,28],[256,712,67,28],[256,731,13,31],[256,712,63,41],[254,718,70,25],[312,708,11,12],[246,710,78,33],[245,708,78,33],[245,730,9,13],[245,708,68,24],[256,740,12,22],[257,733,11,26],[255,752,13,10],[250,733,13,10],[250,736,11,26],[250,733,12,21]]",
+      "facesSameAsNoJs": false,
+      "facesReduce": "[[127,663,52,128],[87,663,43,131],[92,776,86,33],[87,663,91,23],[139,672,40,137],[87,675,55,134],[158,829,54,20],[134,829,24,17],[134,832,78,32],[134,829,78,32],[189,846,23,18],[134,842,55,22],[177,806,7,34],[173,806,4,34],[173,839,10,4],[173,806,11,4],[180,808,4,35],[173,808,7,35],[123,716,115,111],[119,716,6,80],[122,794,114,35],[119,716,119,28],[233,742,5,86],[119,717,115,111],[330,726,11,105],[327,726,9,106],[327,830,7,3],[333,726,8,2],[332,727,9,106],[327,728,11,105],[333,720,17,9],[324,720,9,10],[324,726,25,8],[325,720,25,8],[341,724,9,11],[324,725,17,9],[318,720,21,11],[336,719,3,6],[318,723,21,8],[317,719,21,8],[317,725,3,6],[317,719,20,11],[263,720,64,42],[313,712,14,31],[261,734,66,28],[256,712,67,28],[256,731,13,31],[256,712,62,41],[254,718,70,25],[312,708,11,12],[246,711,78,32],[245,708,78,32],[245,731,9,13],[245,708,67,24],[256,741,12,21],[257,733,11,26],[254,752,13,10],[250,733,13,10],[250,736,11,26],[250,733,12,21]]",
+      "maxFaceDelta": 1
+    },
+    "768": {
+      "n1": {
+        "label": "reduce-1s",
+        "strict": false,
+        "maxDiff": 2,
+        "diffBox": null,
+        "identical": true,
+        "runningMax": 0,
+        "running": [],
+        "newStarts": 0,
+        "pass": true
+      },
+      "n6": {
+        "label": "reduce-6s",
+        "strict": true,
+        "maxDiff": 0,
+        "diffBox": null,
+        "identical": true,
+        "runningMax": 0,
+        "running": [],
+        "newStarts": 0,
+        "pass": true
+      },
+      "anyHeroAnims": 0,
+      "evs": 0,
+      "box": {
+        "w": 720,
+        "h": 340,
+        "op": "1",
+        "vis": "visible",
+        "disp": "grid"
+      },
+      "tilt": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "facesNoJs": "[[301,607,63,155],[253,607,52,159],[259,745,105,39],[253,607,110,28],[316,619,48,166],[253,622,67,163],[340,808,66,25],[310,808,29,20],[310,812,95,39],[310,808,95,39],[377,829,28,22],[310,825,67,26],[362,781,9,42],[357,781,5,42],[357,821,13,5],[357,781,13,5],[365,784,5,42],[357,784,9,42],[297,672,139,134],[292,672,8,97],[295,766,139,42],[292,672,144,34],[430,704,6,105],[292,673,139,135],[547,684,14,127],[544,684,11,128],[544,810,9,4],[552,684,9,3],[550,685,11,128],[544,686,14,128],[551,677,21,11],[541,677,11,13],[541,684,31,10],[541,677,31,10],[561,681,11,13],[541,683,21,11],[534,677,25,13],[555,675,3,7],[533,680,26,10],[531,675,26,10],[531,683,3,7],[531,675,25,13],[467,677,78,51],[527,667,17,37],[464,694,80,34],[458,667,81,34],[458,690,16,38],[458,667,76,50],[455,674,84,31],[526,663,14,14],[445,665,94,39],[445,663,94,39],[445,689,11,15],[445,663,82,29],[458,702,14,26],[459,693,13,32],[456,716,16,12],[450,693,16,12],[450,696,13,32],[450,693,14,26]]",
+      "facesSameAsNoJs": false,
+      "facesReduce": "[[294,597,68,167],[242,597,57,172],[249,746,113,43],[242,597,119,30],[310,609,52,179],[242,613,72,176],[336,814,71,27],[304,814,32,22],[304,818,103,42],[304,814,103,42],[376,837,31,24],[304,832,72,29],[360,785,9,45],[355,785,5,45],[355,827,14,6],[355,785,14,5],[364,788,5,45],[355,788,9,45],[290,666,150,145],[285,666,8,104],[288,768,150,46],[285,666,155,37],[433,701,7,113],[285,668,150,146],[560,680,15,138],[557,680,12,138],[557,816,9,4],[565,680,10,3],[563,681,12,139],[557,682,15,138],[565,673,22,12],[553,673,12,14],[553,680,33,11],[554,673,33,11],[575,677,12,14],[553,679,22,12],[545,672,27,14],[569,670,4,8],[545,676,28,10],[543,670,28,10],[543,679,3,8],[543,670,27,14],[473,672,84,55],[539,661,18,40],[471,690,87,37],[463,661,88,36],[463,686,17,41],[463,661,82,54],[461,669,91,33],[537,657,15,15],[450,660,102,42],[449,657,102,42],[449,686,12,17],[449,657,88,32],[464,699,16,28],[465,690,14,34],[462,714,17,13],[456,690,17,12],[456,693,14,34],[456,690,15,28]]",
+      "maxFaceDelta": 14
+    },
+    "1024": {
+      "n1": {
+        "label": "reduce-1s",
+        "strict": true,
+        "maxDiff": 0,
+        "diffBox": null,
+        "identical": true,
+        "runningMax": 0,
+        "running": [],
+        "newStarts": 0,
+        "pass": true
+      },
+      "n6": {
+        "label": "reduce-6s",
+        "strict": true,
+        "maxDiff": 0,
+        "diffBox": null,
+        "identical": true,
+        "runningMax": 0,
+        "running": [],
+        "newStarts": 0,
+        "pass": true
+      },
+      "anyHeroAnims": 0,
+      "evs": 0,
+      "box": {
+        "w": 373.34375,
+        "h": 317.484375,
+        "op": "1",
+        "vis": "visible",
+        "disp": "grid"
+      },
+      "tilt": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "hover": {
+        "label": "reduce-hover",
+        "strict": true,
+        "maxDiff": 0,
+        "diffBox": null,
+        "identical": true,
+        "runningMax": 0,
+        "running": [],
+        "newStarts": 0,
+        "pass": true
+      },
+      "hoverTilt": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "hoverAnims": 0,
+      "facesNoJs": "[[713,174,70,172],[659,174,58,177],[666,328,117,44],[659,174,123,31],[729,187,54,185],[659,190,74,181],[756,398,73,28],[723,398,33,23],[723,403,106,43],[723,398,106,43],[797,421,32,24],[723,416,74,29],[780,368,10,46],[775,368,5,46],[776,412,14,6],[775,368,14,5],[785,371,5,47],[775,371,10,47],[708,246,155,150],[703,246,9,108],[706,351,155,47],[703,246,160,38],[856,282,7,117],[703,248,155,151],[987,260,15,142],[984,260,12,143],[984,400,10,4],[992,260,10,3],[990,261,12,143],[984,262,15,143],[992,252,23,12],[980,252,12,14],[980,260,34,11],[981,252,34,11],[1003,257,12,14],[980,258,23,13],[972,251,28,15],[996,249,4,8],[971,256,29,11],[970,249,29,11],[970,258,4,8],[970,249,28,15],[898,252,87,57],[965,241,19,42],[895,270,90,38],[887,241,90,37],[887,266,18,42],[887,241,84,55],[885,249,94,34],[963,236,15,16],[874,239,105,44],[873,236,105,44],[873,266,13,17],[873,236,91,33],[888,279,16,29],[889,270,15,36],[886,295,18,13],[879,270,18,13],[879,273,15,36],[879,270,16,28]]",
+      "facesSameAsNoJs": false,
+      "facesReduce": "[[734,206,54,133],[692,206,45,137],[698,325,90,34],[692,206,95,24],[747,216,41,143],[692,219,57,140],[767,380,57,21],[742,380,25,17],[742,383,82,33],[742,380,82,33],[799,397,24,19],[742,394,57,23],[786,356,7,36],[782,356,4,36],[782,390,11,5],[782,356,11,4],[789,359,4,36],[782,359,7,36],[730,262,119,115],[726,262,7,83],[729,343,119,36],[726,262,124,30],[845,290,5,90],[726,264,120,116],[946,273,12,110],[943,273,9,110],[943,381,8,3],[950,273,8,3],[948,274,9,110],[943,274,12,110],[949,267,18,10],[940,267,9,11],[940,273,26,9],[941,267,26,8],[958,270,9,11],[940,272,18,10],[934,266,21,11],[953,265,3,6],[933,269,22,8],[932,265,22,8],[932,272,3,6],[932,265,21,11],[876,266,67,44],[929,258,15,32],[874,281,69,29],[869,258,70,29],[869,278,14,33],[869,258,65,43],[866,264,73,26],[927,254,12,12],[858,257,81,34],[857,254,81,34],[857,277,10,13],[857,254,70,25],[869,288,12,22],[870,280,11,27],[867,300,14,10],[862,280,14,10],[862,283,11,27],[862,280,12,22]]",
+      "maxFaceDelta": 45
+    },
+    "1440": {
+      "n1": {
+        "label": "reduce-1s",
+        "strict": true,
+        "maxDiff": 0,
+        "diffBox": null,
+        "identical": true,
+        "runningMax": 0,
+        "running": [],
+        "newStarts": 0,
+        "pass": true
+      },
+      "n6": {
+        "label": "reduce-6s",
+        "strict": true,
+        "maxDiff": 0,
+        "diffBox": null,
+        "identical": true,
+        "runningMax": 0,
+        "running": [],
+        "newStarts": 0,
+        "pass": true
+      },
+      "anyHeroAnims": 0,
+      "evs": 0,
+      "box": {
+        "w": 480,
+        "h": 386.8125,
+        "op": "1",
+        "vis": "visible",
+        "disp": "grid"
+      },
+      "tilt": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "hover": {
+        "label": "reduce-hover",
+        "strict": true,
+        "maxDiff": 0,
+        "diffBox": null,
+        "identical": true,
+        "runningMax": 0,
+        "running": [],
+        "newStarts": 0,
+        "pass": true
+      },
+      "hoverTilt": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "hoverAnims": 0,
+      "facesNoJs": "[[996,208,70,172],[942,208,58,177],[949,362,117,44],[942,208,123,31],[1012,221,54,185],[942,225,74,181],[1038,433,73,28],[1006,433,33,23],[1006,437,106,43],[1006,433,106,43],[1080,456,32,24],[1006,451,74,29],[1063,403,10,46],[1058,403,5,46],[1058,446,14,6],[1058,403,14,5],[1067,406,5,47],[1058,406,10,47],[991,280,155,150],[986,280,9,108],[989,386,155,47],[986,280,160,38],[1139,316,7,117],[986,282,155,151],[1270,294,15,142],[1267,294,12,143],[1267,435,10,4],[1275,294,10,3],[1273,296,12,143],[1267,296,15,143],[1274,287,23,12],[1263,287,12,14],[1263,295,34,11],[1263,287,34,11],[1285,291,12,14],[1263,293,23,13],[1255,286,28,15],[1279,284,4,8],[1254,290,29,11],[1252,284,29,11],[1252,293,4,8],[1252,284,28,15],[1180,286,87,57],[1248,275,19,42],[1177,305,90,38],[1170,275,90,37],[1170,301,18,42],[1170,275,84,55],[1167,283,94,34],[1246,271,15,16],[1156,274,105,44],[1156,271,105,44],[1156,300,13,17],[1156,271,91,33],[1170,314,16,29],[1171,304,15,36],[1168,330,18,13],[1162,304,18,13],[1162,307,15,36],[1162,304,16,28]]",
+      "facesSameAsNoJs": false,
+      "facesReduce": "[[996,210,70,171],[943,210,58,176],[950,362,116,44],[943,210,122,31],[1013,222,53,184],[943,226,74,180],[1039,432,73,27],[1006,432,33,22],[1007,437,105,43],[1006,432,105,43],[1080,455,31,24],[1006,450,74,29],[1063,403,9,46],[1058,403,5,46],[1059,446,14,6],[1058,403,14,5],[1067,405,5,46],[1058,405,10,46],[992,281,154,148],[986,281,9,107],[990,385,153,47],[986,281,159,38],[1138,317,7,116],[986,283,154,149],[1268,295,15,141],[1265,295,12,142],[1265,434,10,4],[1274,295,10,3],[1271,296,12,142],[1265,297,15,141],[1273,287,23,12],[1261,287,12,14],[1261,295,34,11],[1262,287,34,11],[1284,292,12,14],[1261,293,23,13],[1253,287,28,15],[1277,285,4,8],[1252,291,29,11],[1251,285,29,11],[1251,293,4,8],[1251,285,27,15],[1180,287,86,57],[1247,276,19,41],[1177,306,89,38],[1169,276,90,37],[1169,301,18,42],[1169,276,84,55],[1167,284,93,34],[1245,271,15,16],[1156,274,104,43],[1155,271,104,43],[1155,301,12,17],[1155,271,90,33],[1170,314,16,29],[1171,305,15,35],[1168,330,18,13],[1161,305,18,13],[1161,308,15,35],[1161,305,16,28]]",
+      "maxFaceDelta": 2
+    },
+    "c": {
+      "before": 23,
+      "after150": 0,
+      "nm": {
+        "label": "reduce-switch",
+        "strict": true,
+        "maxDiff": 0,
+        "diffBox": null,
+        "identical": true,
+        "runningMax": 0,
+        "running": [],
+        "newStarts": 0,
+        "pass": true
+      },
+      "tilt": {
+        "rx": 0.8777113545568731,
+        "ry": 3.577580915047372,
+        "rz": 0.054773384752347026
+      }
+    }
+  },
+  "tc16": {
+    "360": {
+      "new": {
+        "scripting": true,
+        "text": [
+          "Hardware & IT Support|",
+          "Computer and CCTV sales. Server installation and service.|",
+          "Discuss computer purchasing or service, residential and business CCTV, or installation and servicing for your owned on-premise server equipment.|",
+          "Installed and serviced on-site in Tripura.|",
+          "Request a quotation|/contact?topic=hardware_quote",
+          "WhatsApp equipment enquiry (opens in a new tab)|https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%20I%20would%20like%20to%20discuss%20a%20requirement.",
+          "On this page|",
+          "CCTV and intercom|#cctv",
+          "Computers|#computers",
+          "Servers|#servers"
+        ],
+        "boxes": "[[16,119,328,17],[16,150,328,162],[16,326,328,100],[16,444,328,21],[16,487,328,46],[16,543,328,46],[0,0,0,0],[16,917,183,44],[207,917,126,44],[16,969,104,44]]",
+        "focusables": [
+          "A|/contact?topic=hardware_quote|Request a quotation|",
+          "A|https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%20I%20would%20like%20to%20discuss%20a%20requirement.|WhatsApp equipment enquiry (opens in a new tab)|",
+          "A|#cctv|CCTV and intercom|",
+          "A|#computers|Computers|",
+          "A|#servers|Servers|"
+        ],
+        "tab": [
+          "A|#main-content|Skip to content",
+          "A|/|SAURIK IT Private Limited Home",
+          "BUTTON||Open navigation menu",
+          "HERO A|/contact?topic=hardware_quote|Request a quotation",
+          "HERO A|https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%20I%20would%20like%20to%20discuss%20a%20requirement.|WhatsApp equipment enquiry (opens in a n",
+          "HERO A|#cctv|CCTV and intercom",
+          "HERO A|#computers|Computers",
+          "HERO A|#servers|Servers",
+          "INPUT||",
+          "INPUT||"
+        ],
+        "scene": {
+          "w": 328,
+          "h": 280,
+          "op": "1",
+          "vis": "visible",
+          "disp": "grid",
+          "visibleFaces": 60,
+          "motion": "pending",
+          "lines": false
+        },
+        "anims": [],
+        "nm": true
+      },
+      "old": {
+        "scripting": true,
+        "text": [
+          "Hardware & IT Support|",
+          "Computer and CCTV sales. Server installation and service.|",
+          "Discuss computer purchasing or service, residential and business CCTV, or installation and servicing for your owned on-premise server equipment.|",
+          "Installed and serviced on-site in Tripura.|",
+          "Request a quotation|/contact?topic=hardware_quote",
+          "WhatsApp equipment enquiry (opens in a new tab)|https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%20I%20would%20like%20to%20discuss%20a%20requirement.",
+          "On this page|",
+          "CCTV and intercom|#cctv",
+          "Computers|#computers",
+          "Servers|#servers"
+        ],
+        "boxes": "[[16,119,328,17],[16,150,328,162],[16,326,328,100],[16,444,328,21],[16,487,328,46],[16,543,328,46],[0,0,0,0],[16,609,183,44],[207,609,126,44],[16,661,104,44]]",
+        "focusables": [
+          "A|/contact?topic=hardware_quote|Request a quotation|",
+          "A|https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%20I%20would%20like%20to%20discuss%20a%20requirement.|WhatsApp equipment enquiry (opens in a new tab)|",
+          "A|#cctv|CCTV and intercom|",
+          "A|#computers|Computers|",
+          "A|#servers|Servers|"
+        ],
+        "tab": [
+          "A|#main-content|Skip to content",
+          "A|/|SAURIK IT Private Limited Home",
+          "BUTTON||Open navigation menu",
+          "HERO A|/contact?topic=hardware_quote|Request a quotation",
+          "HERO A|https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%20I%20would%20like%20to%20discuss%20a%20requirement.|WhatsApp equipment enquiry (opens in a n",
+          "HERO A|#cctv|CCTV and intercom",
+          "HERO A|#computers|Computers",
+          "HERO A|#servers|Servers",
+          "INPUT||",
+          "INPUT||"
+        ]
+      },
+      "textSame": true,
+      "boxesSame": false,
+      "focusablesSame": true,
+      "tabSame": true
+    },
+    "1440": {
+      "new": {
+        "scripting": true,
+        "text": [
+          "Hardware & IT Support|",
+          "Computer and CCTV sales. Server installation and service.|",
+          "Discuss computer purchasing or service, residential and business CCTV, or installation and servicing for your owned on-premise server equipment.|",
+          "Installed and serviced on-site in Tripura.|",
+          "Request a quotation|/contact?topic=hardware_quote",
+          "WhatsApp equipment enquiry (opens in a new tab)|https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%20I%20would%20like%20to%20discuss%20a%20requirement.",
+          "On this page|",
+          "CCTV and intercom|#cctv",
+          "Computers|#computers",
+          "Servers|#servers"
+        ],
+        "boxes": "[[112,158,672,18],[112,194,672,212],[112,429,575,94],[112,541,672,21],[112,591,245,50],[367,591,245,50],[848,570,480,17],[848,597,183,44],[1039,597,126,44],[1173,597,104,44]]",
+        "focusables": [
+          "A|/contact?topic=hardware_quote|Request a quotation|",
+          "A|https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%20I%20would%20like%20to%20discuss%20a%20requirement.|WhatsApp equipment enquiry (opens in a new tab)|",
+          "A|#cctv|CCTV and intercom|",
+          "A|#computers|Computers|",
+          "A|#servers|Servers|"
+        ],
+        "tab": [
+          "A|#main-content|Skip to content",
+          "A|/|SAURIK IT Private Limited Home",
+          "BUTTON||Products",
+          "BUTTON||Services",
+          "A|/software|Software & IT",
+          "A|/hardware|Hardware & IT Support",
+          "A|/about|About",
+          "A|/contact|Discuss your requirement",
+          "HERO A|/contact?topic=hardware_quote|Request a quotation",
+          "HERO A|https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%20I%20would%20like%20to%20discuss%20a%20requirement.|WhatsApp equipment enquiry (opens in a n",
+          "HERO A|#cctv|CCTV and intercom",
+          "HERO A|#computers|Computers"
+        ],
+        "scene": {
+          "w": 480,
+          "h": 386.8125,
+          "op": "1",
+          "vis": "visible",
+          "disp": "grid",
+          "visibleFaces": 60,
+          "motion": "pending",
+          "lines": false
+        },
+        "anims": [],
+        "nm": true
+      },
+      "old": {
+        "scripting": true,
+        "text": [
+          "Hardware & IT Support|",
+          "Computer and CCTV sales. Server installation and service.|",
+          "Discuss computer purchasing or service, residential and business CCTV, or installation and servicing for your owned on-premise server equipment.|",
+          "Installed and serviced on-site in Tripura.|",
+          "Request a quotation|/contact?topic=hardware_quote",
+          "WhatsApp equipment enquiry (opens in a new tab)|https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%20I%20would%20like%20to%20discuss%20a%20requirement.",
+          "On this page|",
+          "CCTV and intercom|#cctv",
+          "Computers|#computers",
+          "Servers|#servers"
+        ],
+        "boxes": "[[112,158,672,18],[112,194,672,212],[112,429,575,94],[112,541,672,21],[112,591,245,50],[367,591,245,50],[848,570,480,17],[848,597,183,44],[1039,597,126,44],[1173,597,104,44]]",
+        "focusables": [
+          "A|/contact?topic=hardware_quote|Request a quotation|",
+          "A|https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%20I%20would%20like%20to%20discuss%20a%20requirement.|WhatsApp equipment enquiry (opens in a new tab)|",
+          "A|#cctv|CCTV and intercom|",
+          "A|#computers|Computers|",
+          "A|#servers|Servers|"
+        ],
+        "tab": [
+          "A|#main-content|Skip to content",
+          "A|/|SAURIK IT Private Limited Home",
+          "BUTTON||Products",
+          "BUTTON||Services",
+          "A|/software|Software & IT",
+          "A|/hardware|Hardware & IT Support",
+          "A|/about|About",
+          "A|/contact|Discuss your requirement",
+          "HERO A|/contact?topic=hardware_quote|Request a quotation",
+          "HERO A|https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%20I%20would%20like%20to%20discuss%20a%20requirement.|WhatsApp equipment enquiry (opens in a n",
+          "HERO A|#cctv|CCTV and intercom",
+          "HERO A|#computers|Computers"
+        ]
+      },
+      "textSame": true,
+      "boxesSame": true,
+      "focusablesSame": true,
+      "tabSame": true
+    }
+  },
+  "left": 0
+}

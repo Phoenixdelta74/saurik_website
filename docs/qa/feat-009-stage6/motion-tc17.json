@@ -1,0 +1,76 @@
+{
+  "browser": "Edg/159.0.4402.55",
+  "tc17": {
+    "1024": {
+      "hoverRunning": 23,
+      "offscreen": {
+        "running": 0,
+        "runningNames": [],
+        "transitions": [],
+        "idleSame": true,
+        "camSame": true,
+        "attrs": "class,aria-labelledby,data-hw-motion,data-hw-entered,data-hw-offscreen"
+      },
+      "back": {
+        "running": 23,
+        "idleChanged": true
+      },
+      "hiddenSim": {
+        "running": 0,
+        "idleSame": true
+      },
+      "visibleAgain": {
+        "running": 23,
+        "idleChanged": true
+      },
+      "realBackground": {
+        "visibilityState": "hidden",
+        "running": 0,
+        "idleSame": true
+      },
+      "realForeground": {
+        "visibilityState": "visible"
+      },
+      "newStarts": []
+    },
+    "1440": {
+      "hoverRunning": 23,
+      "offscreen": {
+        "running": 5,
+        "runningNames": [
+          "undefined@hw3d-pulse-wrap",
+          "undefined@hw3d-pulse-wrap",
+          "undefined@hw3d-pulse-wrap",
+          "undefined@hw3d-pulse-wrap",
+          "undefined@hw3d-pulse-wrap"
+        ],
+        "transitions": [],
+        "idleSame": true,
+        "camSame": true,
+        "attrs": "class,aria-labelledby,data-hw-motion,data-hw-entered,data-hw-offscreen"
+      },
+      "back": {
+        "running": 23,
+        "idleChanged": true
+      },
+      "hiddenSim": {
+        "running": 0,
+        "idleSame": true
+      },
+      "visibleAgain": {
+        "running": 23,
+        "idleChanged": true
+      },
+      "realBackground": {
+        "visibilityState": "hidden",
+        "running": 0,
+        "idleSame": true
+      },
+      "realForeground": {
+        "visibilityState": "visible"
+      },
+      "newStarts": []
+    }
+  },
+  "left": 0
+}

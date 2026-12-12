@@ -1,0 +1,580 @@
+{
+  "browser": "Edg/159.0.4402.55",
+  "tc06": {
+    "390": {
+      "at5tr": [],
+      "nav": {
+        "dcl": 778,
+        "load": 788
+      },
+      "entranceStart": 1204,
+      "ends": [
+        {
+          "name": "hw3d-draw",
+          "tgt": "hw3d-trace",
+          "absEnd": 3804,
+          "fromEntrance": 2600
+        },
+        {
+          "name": "hw3d-pulse-once",
+          "tgt": "hw3d-pulse",
+          "absEnd": 4704,
+          "fromEntrance": 3500
+        },
+        {
+          "name": "hw3d-draw",
+          "tgt": "hw3d-trace",
+          "absEnd": 3894,
+          "fromEntrance": 2690
+        },
+        {
+          "name": "hw3d-pulse-once",
+          "tgt": "hw3d-pulse",
+          "absEnd": 4844,
+          "fromEntrance": 3640
+        },
+        {
+          "name": "hw3d-draw",
+          "tgt": "hw3d-trace",
+          "absEnd": 3984,
+          "fromEntrance": 2780
+        },
+        {
+          "name": "hw3d-pulse-once",
+          "tgt": "hw3d-pulse",
+          "absEnd": 4984,
+          "fromEntrance": 3780
+        },
+        {
+          "name": "hw3d-draw",
+          "tgt": "hw3d-trace",
+          "absEnd": 4074,
+          "fromEntrance": 2870
+        },
+        {
+          "name": "hw3d-pulse-once",
+          "tgt": "hw3d-pulse",
+          "absEnd": 5124,
+          "fromEntrance": 3920
+        },
+        {
+          "name": "hw3d-sheen",
+          "tgt": "H1",
+          "absEnd": 4304,
+          "fromEntrance": 3100
+        },
+        {
+          "name": "hw3d-fade-in",
+          "tgt": "hw3d-fade",
+          "absEnd": 2404,
+          "fromEntrance": 1200
+        },
+        {
+          "name": "hw3d-world-in",
+          "tgt": "hw3d-world",
+          "absEnd": 4004,
+          "fromEntrance": 2800
+        },
+        {
+          "name": "hw3d-floor-in",
+          "tgt": "hw3d-floor",
+          "absEnd": 3604,
+          "fromEntrance": 2400
+        },
+        {
+          "name": "hw3d-rise-in",
+          "tgt": "hw3d-rise",
+          "absEnd": 3654,
+          "fromEntrance": 2450
+        },
+        {
+          "name": "hw3d-rise-in",
+          "tgt": "hw3d-rise",
+          "absEnd": 3794,
+          "fromEntrance": 2590
+        },
+        {
+          "name": "hw3d-rise-in",
+          "tgt": "hw3d-rise",
+          "absEnd": 3934,
+          "fromEntrance": 2730
+        }
+      ],
+      "maxFromEntrance": 3920,
+      "maxAbs": 5124,
+      "at5": [],
+      "at6": [],
+      "nm": {
+        "label": "tc06-rest",
+        "strict": true,
+        "maxDiff": 0,
+        "diffBox": null,
+        "identical": true,
+        "runningMax": 0,
+        "running": [],
+        "newStarts": 0,
+        "pass": true
+      },
+      "replay": [],
+      "kinds": {
+        "fade": true,
+        "rise": 3,
+        "draw": 4,
+        "pulseOnce": 4,
+        "sheen": 1
+      },
+      "cdpAnimStarted": 30
+    },
+    "1440": {
+      "at5tr": [],
+      "nav": {
+        "dcl": 678,
+        "load": 1248
+      },
+      "entranceStart": 1219,
+      "ends": [
+        {
+          "name": "hw3d-draw",
+          "tgt": "hw3d-trace",
+          "absEnd": 3819,
+          "fromEntrance": 2600
+        },
+        {
+          "name": "hw3d-pulse-once",
+          "tgt": "hw3d-pulse",
+          "absEnd": 4719,
+          "fromEntrance": 3500
+        },
+        {
+          "name": "hw3d-draw",
+          "tgt": "hw3d-trace",
+          "absEnd": 3909,
+          "fromEntrance": 2690
+        },
+        {
+          "name": "hw3d-pulse-once",
+          "tgt": "hw3d-pulse",
+          "absEnd": 4859,
+          "fromEntrance": 3640
+        },
+        {
+          "name": "hw3d-draw",
+          "tgt": "hw3d-trace",
+          "absEnd": 3999,
+          "fromEntrance": 2780
+        },
+        {
+          "name": "hw3d-pulse-once",
+          "tgt": "hw3d-pulse",
+          "absEnd": 4999,
+          "fromEntrance": 3780
+        },
+        {
+          "name": "hw3d-draw",
+          "tgt": "hw3d-trace",
+          "absEnd": 4089,
+          "fromEntrance": 2870
+        },
+        {
+          "name": "hw3d-pulse-once",
+          "tgt": "hw3d-pulse",
+          "absEnd": 5139,
+          "fromEntrance": 3920
+        },
+        {
+          "name": "hw3d-draw",
+          "tgt": "hw3d-trace",
+          "absEnd": 4179,
+          "fromEntrance": 2960
+        },
+        {
+          "name": "hw3d-pulse-once",
+          "tgt": "hw3d-pulse",
+          "absEnd": 5279,
+          "fromEntrance": 4060
+        },
+        {
+          "name": "hw3d-sheen",
+          "tgt": "H1",
+          "absEnd": 4319,
+          "fromEntrance": 3100
+        },
+        {
+          "name": "hw3d-fade-in",
+          "tgt": "hw3d-fade",
+          "absEnd": 2419,
+          "fromEntrance": 1200
+        },
+        {
+          "name": "hw3d-world-in",
+          "tgt": "hw3d-world",
+          "absEnd": 4019,
+          "fromEntrance": 2800
+        },
+        {
+          "name": "hw3d-floor-in",
+          "tgt": "hw3d-floor",
+          "absEnd": 3619,
+          "fromEntrance": 2400
+        },
+        {
+          "name": "hw3d-rise-in",
+          "tgt": "hw3d-rise",
+          "absEnd": 3669,
+          "fromEntrance": 2450
+        },
+        {
+          "name": "hw3d-rise-in",
+          "tgt": "hw3d-rise",
+          "absEnd": 3809,
+          "fromEntrance": 2590
+        },
+        {
+          "name": "hw3d-rise-in",
+          "tgt": "hw3d-rise",
+          "absEnd": 3949,
+          "fromEntrance": 2730
+        }
+      ],
+      "maxFromEntrance": 4060,
+      "maxAbs": 5279,
+      "at5": [],
+      "at6": [],
+      "nm": {
+        "label": "tc06-rest",
+        "strict": true,
+        "maxDiff": 0,
+        "diffBox": null,
+        "identical": true,
+        "runningMax": 0,
+        "running": [],
+        "newStarts": 0,
+        "pass": true
+      },
+      "replay": [],
+      "kinds": {
+        "fade": true,
+        "rise": 3,
+        "draw": 5,
+        "pulseOnce": 5,
+        "sheen": 1
+      },
+      "cdpAnimStarted": 39
+    }
+  },
+  "tc07": {
+    "360": {
+      "sheen": [
+        {
+          "name": "hw3d-sheen",
+          "it": 1,
+          "end": 3100,
+          "state": "running"
+        }
+      ],
+      "sheen6": [
+        {
+          "name": "hw3d-sheen",
+          "state": "finished"
+        }
+      ],
+      "st": {
+        "color": "rgba(0, 0, 0, 0)",
+        "fill": "rgba(0, 0, 0, 0)",
+        "bg": "linear-gradient(100deg, rgb(18, 40, 62) 0px, rgb(18, 40, 62) 40%, rgb(47, 99, 176) 47%, rgb(31, 127, 116) 50%, rgb(18, 40, 62) 57%, rgb(18, 40, 62))",
+        "clip": "text",
+        "bgPos": "0% 0px"
+      },
+      "stOff": {
+        "color": "rgb(18, 40, 62)",
+        "fill": "rgb(18, 40, 62)",
+        "bg": "none",
+        "clip": "border-box",
+        "bgPos": "0% 0%"
+      },
+      "stOld": {
+        "color": "rgb(18, 40, 62)",
+        "fill": "rgb(18, 40, 62)",
+        "bg": "none",
+        "clip": "border-box",
+        "bgPos": "0% 0%"
+      },
+      "onVsOff": {
+        "max": 2,
+        "over2": 0
+      },
+      "onVsOld": {
+        "max": 28,
+        "over2": 138041
+      }
+    },
+    "1440": {
+      "sheen": [
+        {
+          "name": "hw3d-sheen",
+          "it": 1,
+          "end": 3100,
+          "state": "running"
+        }
+      ],
+      "sheen6": [
+        {
+          "name": "hw3d-sheen",
+          "state": "finished"
+        }
+      ],
+      "st": {
+        "color": "rgba(0, 0, 0, 0)",
+        "fill": "rgba(0, 0, 0, 0)",
+        "bg": "linear-gradient(100deg, rgb(18, 40, 62) 0px, rgb(18, 40, 62) 40%, rgb(47, 99, 176) 47%, rgb(31, 127, 116) 50%, rgb(18, 40, 62) 57%, rgb(18, 40, 62))",
+        "clip": "text",
+        "bgPos": "0% 0px"
+      },
+      "stOff": {
+        "color": "rgb(18, 40, 62)",
+        "fill": "rgb(18, 40, 62)",
+        "bg": "none",
+        "clip": "border-box",
+        "bgPos": "0% 0%"
+      },
+      "stOld": {
+        "color": "rgb(18, 40, 62)",
+        "fill": "rgb(18, 40, 62)",
+        "bg": "none",
+        "clip": "border-box",
+        "bgPos": "0% 0%"
+      },
+      "onVsOff": {
+        "max": 43,
+        "over2": 7807
+      },
+      "onVsOld": {
+        "max": 43,
+        "over2": 7807
+      }
+    }
+  },
+  "tc08": {
+    "1024": {
+      "hov": true,
+      "before": {
+        "label": "tc08-no-pointer",
+        "strict": true,
+        "maxDiff": 0,
+        "diffBox": null,
+        "identical": true,
+        "runningMax": 0,
+        "running": [],
+        "newStarts": 0,
+        "pass": true
+      },
+      "a": {
+        "idle": "matrix3d(0.999999, 0, 0.00138112, 0, 0, 1, 0, 0, -0.00138112, 0, 0.999999, 0, 0, -0.0474796, 0, 1)",
+        "cam": "matrix3d(0.999801, 0, 0.0199263, 0, 0, 1, 0, 0, -0.0199263, 0, 0.999801, 0, 0, 0, 0, 1)",
+        "cone": "matrix(-0.683806, 0.729664, -0.729664, -0.683806, 0, 0)",
+        "scan": "matrix(1, 0, 0, 1, 0, -106.701)|1",
+        "leds": "0.87575,0.87575,0.993485,1,1,1",
+        "pulses": [
+          "0.0553295px|0.833983|0.977635",
+          "-1px|0|0.977635",
+          "-1px|0|0.977635",
+          "-1px|0|0.977635",
+          "-1px|0|0.977635"
+        ],
+        "tilt": "matrix3d(0.998482, 0.000529608, -0.0550696, 0, 0, 0.999954, 0.00961662, 0, 0.0550722, -0.00960202, 0.998436, 0, 0, 0, 0, 1)",
+        "t": 10387
+      },
+      "b": {
+        "idle": "matrix3d(0.997819, 0, 0.0660078, 0, 0, 1, 0, 0, -0.0660078, 0, 0.997819, 0, 0, -2.27083, 0, 1)",
+        "cam": "matrix3d(0.99077, 0, 0.135552, 0, 0, 1, 0, 0, -0.135552, 0, 0.99077, 0, 0, 0, 0, 1)",
+        "cone": "matrix(-0.76369, 0.645584, -0.645584, -0.76369, 0, 0)",
+        "scan": "matrix(1, 0, 0, 1, 0, 78.9841)|1",
+        "leds": "0.933634,0.933634,0.999915,0.967179,0.923087,0.630855",
+        "pulses": [
+          "-1px|0|1",
+          "-0.999586px|1|1",
+          "-0.886125px|1|1",
+          "-0.900769px|1|1",
+          "-0.259927px|1|1"
+        ],
+        "tilt": "matrix3d(0.997552, 0.000855562, -0.0699253, 0, 0, 0.999925, 0.0122345, 0, 0.0699306, -0.0122045, 0.997477, 0, 0, 0, 0, 1)",
+        "t": 13442
+      },
+      "changed": {
+        "idle": true,
+        "cam": true,
+        "cone": true,
+        "scan": true,
+        "leds": true,
+        "pulses": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "infRunning": 23,
+      "infTotal": 23,
+      "pulseTimings": [
+        "5500/300",
+        "6800/909.9999999999999",
+        "8100/1520",
+        "5500/2130",
+        "6800/2739.9999999999995"
+      ],
+      "props": [
+        "strokeDashoffset",
+        "opacity",
+        "transform"
+      ],
+      "iters": [
+        "1",
+        "null"
+      ]
+    },
+    "1440": {
+      "hov": true,
+      "before": {
+        "label": "tc08-no-pointer",
+        "strict": true,
+        "maxDiff": 0,
+        "diffBox": null,
+        "identical": true,
+        "runningMax": 0,
+        "running": [],
+        "newStarts": 0,
+        "pass": true
+      },
+      "a": {
+        "idle": "matrix3d(0.999999, 0, 0.00141613, 0, 0, 1, 0, 0, -0.00141613, 0, 0.999999, 0, 0, -0.0486831, 0, 1)",
+        "cam": "matrix3d(0.999791, 0, 0.0204363, 0, 0, 1, 0, 0, -0.0204363, 0, 0.999791, 0, 0, 0, 0, 1)",
+        "cone": "matrix(-0.684178, 0.729315, -0.729315, -0.684178, 0, 0)",
+        "scan": "matrix(1, 0, 0, 1, 0, -106.339)|1",
+        "leds": "0.872618,0.872618,0.992775,1,1,1",
+        "pulses": [
+          "0.0542683px|0.851775|0.980045",
+          "-1px|0|0.980045",
+          "-1px|0|0.980045",
+          "-1px|0|0.980045",
+          "-1px|0|0.980045"
+        ],
+        "tilt": "matrix3d(0.998582, 0.000695061, -0.0532377, 0, 0, 0.999915, 0.0130547, 0, 0.0532423, -0.0130362, 0.998497, 0, 0, 0, 0, 1)",
+        "t": 10548
+      },
+      "b": {
+        "idle": "matrix3d(0.997865, 0, 0.065306, 0, 0, 1, 0, 0, -0.065306, 0, 0.997865, 0, 0, -2.24665, 0, 1)",
+        "cam": "matrix3d(0.990298, 0, 0.138958, 0, 0, 1, 0, 0, -0.138958, 0, 0.990298, 0, 0, 0, 0, 1)",
+        "cone": "matrix(-0.765905, 0.642954, -0.642954, -0.765905, 0, 0)",
+        "scan": "matrix(1, 0, 0, 1, 0, 77.1463)|1",
+        "leds": "0.944743,0.944743,0.999073,0.958569,0.910055,0.609951",
+        "pulses": [
+          "-1px|0|1",
+          "-0.999164px|1|1",
+          "-0.878685px|1|1",
+          "-0.890753px|1|1",
+          "-0.228148px|1|1"
+        ],
+        "tilt": "matrix3d(0.998051, 0.000954113, -0.0624, 0, 0, 0.999883, 0.0152885, 0, 0.0624073, -0.0152587, 0.997934, 0, 0, 0, 0, 1)",
+        "t": 13569
+      },
+      "changed": {
+        "idle": true,
+        "cam": true,
+        "cone": true,
+        "scan": true,
+        "leds": true,
+        "pulses": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "infRunning": 23,
+      "infTotal": 23,
+      "pulseTimings": [
+        "5500/300",
+        "6800/909.9999999999999",
+        "8100/1520",
+        "5500/2130",
+        "6800/2739.9999999999995"
+      ],
+      "props": [
+        "strokeDashoffset",
+        "opacity",
+        "transform"
+      ],
+      "iters": [
+        "1",
+        "null"
+      ]
+    }
+  },
+  "tc08b": {
+    "390": {
+      "mm": {
+        "hover": false,
+        "fine": false,
+        "coarse": true
+      },
+      "startedEntrance": 15,
+      "n1": {
+        "label": "tc08b-after-entrance",
+        "strict": true,
+        "maxDiff": 0,
+        "diffBox": null,
+        "identical": true,
+        "runningMax": 0,
+        "running": [],
+        "newStarts": 0,
+        "pass": true
+      },
+      "n2": {
+        "label": "tc08b-after-tap",
+        "strict": true,
+        "maxDiff": 0,
+        "diffBox": null,
+        "identical": true,
+        "runningMax": 0,
+        "running": [],
+        "newStarts": 0,
+        "pass": true
+      },
+      "attrs": "class,aria-labelledby,data-hw-motion,data-hw-entered"
+    },
+    "1440": {
+      "mm": {
+        "hover": false,
+        "fine": false,
+        "coarse": true
+      },
+      "startedEntrance": 17,
+      "n1": {
+        "label": "tc08b-after-entrance",
+        "strict": true,
+        "maxDiff": 0,
+        "diffBox": null,
+        "identical": true,
+        "runningMax": 0,
+        "running": [],
+        "newStarts": 0,
+        "pass": true
+      },
+      "n2": {
+        "label": "tc08b-after-tap",
+        "strict": true,
+        "maxDiff": 0,
+        "diffBox": null,
+        "identical": true,
+        "runningMax": 0,
+        "running": [],
+        "newStarts": 0,
+        "pass": true
+      },
+      "attrs": "class,aria-labelledby,data-hw-motion,data-hw-entered"
+    }
+  },
+  "left": 0
+}

@@ -7,6 +7,8 @@ import './index.css';
 import './components/Homepage.css';
 // FEAT-008 (ADR-010): the /hardware page-scoped stylesheet follows the homepage one; every rule starts with .hw-page.
 import './pages/Hardware.css';
+// FEAT-009 (ADR-012): /hardware hero stage; scoped to .hw-page, kept out of the Hardware.css parity file.
+import './components/hardware/HardwareHeroStage.css';
 
 const rootElement = document.getElementById('root');
 

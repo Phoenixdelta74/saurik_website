@@ -1,0 +1,373 @@
+{
+  "browser": "Edg/159.0.4402.55",
+  "tc0919": {
+    "390": {
+      "new": {
+        "focusables": [
+          "A|/contact?topic=hardware_quote|Request a quotation|",
+          "A|https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%20I%20would%20like%20to%20discuss%20a%20requirement.|WhatsApp equipment enquiry (opens in a new tab)|",
+          "A|#cctv|CCTV and intercom|",
+          "A|#computers|Computers|",
+          "A|#servers|Servers|"
+        ],
+        "ax": [
+          "0:region:Computer and CCTV sales. Server installation and service.",
+          "3:StaticText:Hardware & IT Support",
+          "4:InlineTextBox:Hardware & IT Support",
+          "2:heading:Computer and CCTV sales. Server installation and service.",
+          "3:StaticText:Computer and CCTV sales. Server installation and service.",
+          "4:InlineTextBox:Computer and ",
+          "4:InlineTextBox:CCTV sales. ",
+          "4:InlineTextBox:Server installation ",
+          "4:InlineTextBox:and service.",
+          "2:paragraph:",
+          "3:StaticText:Discuss computer purchasing or service, residential and busi",
+          "4:InlineTextBox:Discuss computer purchasing or service, ",
+          "4:InlineTextBox:residential and business CCTV, or installation ",
+          "4:InlineTextBox:and servicing for your owned on-premise ",
+          "4:InlineTextBox:server equipment.",
+          "4:StaticText:Installed and serviced on-site in Tripura.",
+          "5:InlineTextBox:Installed and serviced on-site in Tripura.",
+          "3:link:Request a quotation",
+          "5:StaticText:Request a quotation",
+          "6:InlineTextBox:Request a quotation",
+          "3:link:WhatsApp equipment enquiry (opens in a new tab)",
+          "5:StaticText:WhatsApp equipment enquiry",
+          "6:InlineTextBox:WhatsApp equipment enquiry",
+          "6:StaticText:(opens in a new tab)",
+          "7:InlineTextBox:(opens in a new tab)",
+          "2:navigation:On this page",
+          "3:list:",
+          "4:listitem:",
+          "5:link:CCTV and intercom",
+          "7:StaticText:CCTV and intercom",
+          "8:InlineTextBox:CCTV and intercom",
+          "4:listitem:",
+          "5:link:Computers",
+          "7:StaticText:Computers",
+          "8:InlineTextBox:Computers",
+          "4:listitem:",
+          "5:link:Servers",
+          "7:StaticText:Servers",
+          "8:InlineTextBox:Servers"
+        ],
+        "tab": [
+          "HERO A|/contact?topic=hardware_quote|Request a quotation",
+          "HERO A|https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%20I%20would%20like%20to%20discuss%20a%20requirement.|WhatsApp equipment enquiry (opens in a n",
+          "HERO A|#cctv|CCTV and intercom",
+          "HERO A|#computers|Computers",
+          "HERO A|#servers|Servers",
+          "INPUT||",
+          "INPUT||",
+          "A|/contact?topic=cctv_commercial|Discuss CCTV for my business",
+          "A|/services/cctv-installation|Read the CCTV installation guide",
+          "A|/contact?topic=hardware_computers|Request computer quotation",
+          "A|/contact?topic=hardware_servers|Request server installation service",
+          "A|/contact?topic=hardware_quote|AMC (annual maintenance contract)"
+        ],
+        "deco": [
+          {
+            "cls": "hw3d-backdrop",
+            "ah": "true",
+            "focusables": 0,
+            "svgFocusable": [
+              "false"
+            ],
+            "contains": {
+              "svg": true,
+              "glow": true,
+              "scene": false
+            }
+          },
+          {
+            "cls": "hw3d-fade",
+            "ah": "true",
+            "focusables": 0,
+            "svgFocusable": [],
+            "contains": {
+              "svg": false,
+              "glow": false,
+              "scene": true
+            }
+          }
+        ],
+        "buttons": 0,
+        "decoOutsideHidden": 0
+      },
+      "old": {
+        "focusables": [
+          "A|/contact?topic=hardware_quote|Request a quotation|",
+          "A|https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%20I%20would%20like%20to%20discuss%20a%20requirement.|WhatsApp equipment enquiry (opens in a new tab)|",
+          "A|#cctv|CCTV and intercom|",
+          "A|#computers|Computers|",
+          "A|#servers|Servers|"
+        ],
+        "ax": [
+          "0:region:Computer and CCTV sales. Server installation and service.",
+          "3:StaticText:Hardware & IT Support",
+          "4:InlineTextBox:Hardware & IT Support",
+          "2:heading:Computer and CCTV sales. Server installation and service.",
+          "3:StaticText:Computer and CCTV sales. Server installation and service.",
+          "4:InlineTextBox:Computer and ",
+          "4:InlineTextBox:CCTV sales. ",
+          "4:InlineTextBox:Server installation ",
+          "4:InlineTextBox:and service.",
+          "2:paragraph:",
+          "3:StaticText:Discuss computer purchasing or service, residential and busi",
+          "4:InlineTextBox:Discuss computer purchasing or service, ",
+          "4:InlineTextBox:residential and business CCTV, or installation ",
+          "4:InlineTextBox:and servicing for your owned on-premise ",
+          "4:InlineTextBox:server equipment.",
+          "4:StaticText:Installed and serviced on-site in Tripura.",
+          "5:InlineTextBox:Installed and serviced on-site in Tripura.",
+          "3:link:Request a quotation",
+          "5:StaticText:Request a quotation",
+          "6:InlineTextBox:Request a quotation",
+          "3:link:WhatsApp equipment enquiry (opens in a new tab)",
+          "5:StaticText:WhatsApp equipment enquiry",
+          "6:InlineTextBox:WhatsApp equipment enquiry",
+          "6:StaticText:(opens in a new tab)",
+          "7:InlineTextBox:(opens in a new tab)",
+          "2:navigation:On this page",
+          "3:list:",
+          "4:listitem:",
+          "5:link:CCTV and intercom",
+          "7:StaticText:CCTV and intercom",
+          "8:InlineTextBox:CCTV and intercom",
+          "4:listitem:",
+          "5:link:Computers",
+          "7:StaticText:Computers",
+          "8:InlineTextBox:Computers",
+          "4:listitem:",
+          "5:link:Servers",
+          "7:StaticText:Servers",
+          "8:InlineTextBox:Servers"
+        ],
+        "tab": [
+          "HERO A|/contact?topic=hardware_quote|Request a quotation",
+          "HERO A|https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%20I%20would%20like%20to%20discuss%20a%20requirement.|WhatsApp equipment enquiry (opens in a n",
+          "HERO A|#cctv|CCTV and intercom",
+          "HERO A|#computers|Computers",
+          "HERO A|#servers|Servers",
+          "INPUT||",
+          "INPUT||",
+          "A|/contact?topic=cctv_commercial|Discuss CCTV for my business",
+          "A|/services/cctv-installation|Read the CCTV installation guide",
+          "A|/contact?topic=hardware_computers|Request computer quotation",
+          "A|/contact?topic=hardware_servers|Request server installation service",
+          "A|/contact?topic=hardware_quote|AMC (annual maintenance contract)"
+        ]
+      },
+      "focusablesSame": true,
+      "axSame": true,
+      "tabSame": true
+    },
+    "1440": {
+      "new": {
+        "focusables": [
+          "A|/contact?topic=hardware_quote|Request a quotation|",
+          "A|https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%20I%20would%20like%20to%20discuss%20a%20requirement.|WhatsApp equipment enquiry (opens in a new tab)|",
+          "A|#cctv|CCTV and intercom|",
+          "A|#computers|Computers|",
+          "A|#servers|Servers|"
+        ],
+        "ax": [
+          "0:region:Computer and CCTV sales. Server installation and service.",
+          "3:StaticText:Hardware & IT Support",
+          "4:InlineTextBox:Hardware & IT Support",
+          "2:heading:Computer and CCTV sales. Server installation and service.",
+          "3:StaticText:Computer and CCTV sales. Server installation and service.",
+          "4:InlineTextBox:Computer and ",
+          "4:InlineTextBox:CCTV sales. Server ",
+          "4:InlineTextBox:installation and service.",
+          "2:paragraph:",
+          "3:StaticText:Discuss computer purchasing or service, residential and busi",
+          "4:InlineTextBox:Discuss computer purchasing or service, residential and ",
+          "4:InlineTextBox:business CCTV, or installation and servicing for your owned ",
+          "4:InlineTextBox:on-premise server equipment.",
+          "4:StaticText:Installed and serviced on-site in Tripura.",
+          "5:InlineTextBox:Installed and serviced on-site in Tripura.",
+          "3:link:Request a quotation",
+          "5:StaticText:Request a quotation",
+          "6:InlineTextBox:Request a quotation",
+          "3:link:WhatsApp equipment enquiry (opens in a new tab)",
+          "5:StaticText:WhatsApp equipment enquiry",
+          "6:InlineTextBox:WhatsApp equipment enquiry",
+          "6:StaticText:(opens in a new tab)",
+          "7:InlineTextBox:(opens in a new tab)",
+          "2:navigation:On this page",
+          "3:paragraph:",
+          "4:StaticText:On this page",
+          "5:InlineTextBox:On this page",
+          "3:list:",
+          "4:listitem:",
+          "5:link:CCTV and intercom",
+          "7:StaticText:CCTV and intercom",
+          "8:InlineTextBox:CCTV and intercom",
+          "4:listitem:",
+          "5:link:Computers",
+          "7:StaticText:Computers",
+          "8:InlineTextBox:Computers",
+          "4:listitem:",
+          "5:link:Servers",
+          "7:StaticText:Servers",
+          "8:InlineTextBox:Servers"
+        ],
+        "tab": [
+          "HERO A|/contact?topic=hardware_quote|Request a quotation",
+          "HERO A|https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%20I%20would%20like%20to%20discuss%20a%20requirement.|WhatsApp equipment enquiry (opens in a n",
+          "HERO A|#cctv|CCTV and intercom",
+          "HERO A|#computers|Computers",
+          "HERO A|#servers|Servers",
+          "INPUT||",
+          "INPUT||",
+          "A|/contact?topic=cctv_commercial|Discuss CCTV for my business",
+          "A|/services/cctv-installation|Read the CCTV installation guide",
+          "A|/contact?topic=hardware_computers|Request computer quotation",
+          "A|/contact?topic=hardware_servers|Request server installation service",
+          "A|/contact?topic=hardware_quote|AMC (annual maintenance contract)",
+          "BUTTON||Is a site assessment available for CCTV?",
+          "BUTTON||Can remote CCTV viewing be included?"
+        ],
+        "deco": [
+          {
+            "cls": "hw3d-backdrop",
+            "ah": "true",
+            "focusables": 0,
+            "svgFocusable": [
+              "false"
+            ],
+            "contains": {
+              "svg": true,
+              "glow": true,
+              "scene": false
+            }
+          },
+          {
+            "cls": "hw3d-fade",
+            "ah": "true",
+            "focusables": 0,
+            "svgFocusable": [],
+            "contains": {
+              "svg": false,
+              "glow": false,
+              "scene": true
+            }
+          }
+        ],
+        "buttons": 0,
+        "decoOutsideHidden": 0
+      },
+      "old": {
+        "focusables": [
+          "A|/contact?topic=hardware_quote|Request a quotation|",
+          "A|https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%20I%20would%20like%20to%20discuss%20a%20requirement.|WhatsApp equipment enquiry (opens in a new tab)|",
+          "A|#cctv|CCTV and intercom|",
+          "A|#computers|Computers|",
+          "A|#servers|Servers|"
+        ],
+        "ax": [
+          "0:region:Computer and CCTV sales. Server installation and service.",
+          "3:StaticText:Hardware & IT Support",
+          "4:InlineTextBox:Hardware & IT Support",
+          "2:heading:Computer and CCTV sales. Server installation and service.",
+          "3:StaticText:Computer and CCTV sales. Server installation and service.",
+          "4:InlineTextBox:Computer and ",
+          "4:InlineTextBox:CCTV sales. Server ",
+          "4:InlineTextBox:installation and service.",
+          "2:paragraph:",
+          "3:StaticText:Discuss computer purchasing or service, residential and busi",
+          "4:InlineTextBox:Discuss computer purchasing or service, residential and ",
+          "4:InlineTextBox:business CCTV, or installation and servicing for your owned ",
+          "4:InlineTextBox:on-premise server equipment.",
+          "4:StaticText:Installed and serviced on-site in Tripura.",
+          "5:InlineTextBox:Installed and serviced on-site in Tripura.",
+          "3:link:Request a quotation",
+          "5:StaticText:Request a quotation",
+          "6:InlineTextBox:Request a quotation",
+          "3:link:WhatsApp equipment enquiry (opens in a new tab)",
+          "5:StaticText:WhatsApp equipment enquiry",
+          "6:InlineTextBox:WhatsApp equipment enquiry",
+          "6:StaticText:(opens in a new tab)",
+          "7:InlineTextBox:(opens in a new tab)",
+          "2:navigation:On this page",
+          "3:paragraph:",
+          "4:StaticText:On this page",
+          "5:InlineTextBox:On this page",
+          "3:list:",
+          "4:listitem:",
+          "5:link:CCTV and intercom",
+          "7:StaticText:CCTV and intercom",
+          "8:InlineTextBox:CCTV and intercom",
+          "4:listitem:",
+          "5:link:Computers",
+          "7:StaticText:Computers",
+          "8:InlineTextBox:Computers",
+          "4:listitem:",
+          "5:link:Servers",
+          "7:StaticText:Servers",
+          "8:InlineTextBox:Servers"
+        ],
+        "tab": [
+          "HERO A|/contact?topic=hardware_quote|Request a quotation",
+          "HERO A|https://wa.me/919862087157?text=Hello%20Saurik%20IT%2C%20I%20would%20like%20to%20discuss%20a%20requirement.|WhatsApp equipment enquiry (opens in a n",
+          "HERO A|#cctv|CCTV and intercom",
+          "HERO A|#computers|Computers",
+          "HERO A|#servers|Servers",
+          "INPUT||",
+          "INPUT||",
+          "A|/contact?topic=cctv_commercial|Discuss CCTV for my business",
+          "A|/services/cctv-installation|Read the CCTV installation guide",
+          "A|/contact?topic=hardware_computers|Request computer quotation",
+          "A|/contact?topic=hardware_servers|Request server installation service",
+          "A|/contact?topic=hardware_quote|AMC (annual maintenance contract)",
+          "BUTTON||Is a site assessment available for CCTV?",
+          "BUTTON||Can remote CCTV viewing be included?"
+        ]
+      },
+      "focusablesSame": true,
+      "axSame": true,
+      "tabSame": true
+    }
+  },
+  "tc21": {
+    "new": {
+      "media": [
+        "Image /logo-mark.png",
+        "Image /media/cctv-scenes/cctv-home-with-1600.webp",
+        "Image /media/cctv-scenes/cctv-home-without-1600.webp",
+        "Image /media/cctv-scenes/cctv-shop-with-1600.webp",
+        "Image /media/cctv-scenes/cctv-shop-without-1600.webp"
+      ],
+      "dom": "canvas:0 img:6 picture:0 video:0 source:0",
+      "ctx": 0
+    },
+    "old": {
+      "media": [
+        "Image /logo-mark.png",
+        "Image /media/cctv-scenes/cctv-home-with-1600.webp",
+        "Image /media/cctv-scenes/cctv-home-without-1600.webp",
+        "Image /media/cctv-scenes/cctv-shop-with-1600.webp",
+        "Image /media/cctv-scenes/cctv-shop-without-1600.webp"
+      ],
+      "dom": "canvas:0 img:6 picture:0 video:0 source:0",
+      "ctx": 0
+    },
+    "mediaSame": true
+  },
+  "tc23": {
+    "390": {
+      "text": "",
+      "svgText": 0,
+      "img": 0,
+      "bgUrlImages": []
+    },
+    "1440": {
+      "text": "",
+      "svgText": 0,
+      "img": 0,
+      "bgUrlImages": []
+    }
+  },
+  "left": 0
+}
